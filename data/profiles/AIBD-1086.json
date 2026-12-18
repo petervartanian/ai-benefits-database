@@ -1,0 +1,1520 @@
+{
+  "case_id": "AIBD-1086",
+  "catalog_version": "1.0.0",
+  "source_fingerprint": "4904f979ae86ec63d71f468f92ab02c5da914ab7260baad43059b426289d6465",
+  "collection_refs": [
+    {
+      "collection_id": "aibd",
+      "version": "2026-10-31"
+    }
+  ],
+  "source_ids": [
+    "AIBD-1086-source-0001",
+    "AIBD-1086-source-0002"
+  ],
+  "families": {
+    "strategic assessments": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established strategic assessments record for this case.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "record_ids": []
+    },
+    "evaluations": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established evaluations record for this case.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "record_ids": []
+    },
+    "monetary observations": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established monetary observations record for this case.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "record_ids": []
+    },
+    "institutional decisions": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established institutional decisions record for this case.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "record_ids": []
+    }
+  },
+  "fields": {
+    "actors[]": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "developer": "Infervision Medical Technology Co., Ltd. (推想医疗科技股份有限公司)",
+          "deployer": "Infervision Medical Technology (trial with 485 cases at two institutions)"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "developer",
+          "deployer"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "actors[].ownership_control": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "ai_contribution": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "ai_relationship": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "category": "aggregate result",
+          "ai_role": {
+            "status": "unassessed",
+            "statement": "The trial measured the software's triage calls against an expert panel and set them against targets of 80%. It did not compare doctors' diagnoses with and without the software. Its time comparison set the software's processing time against the hospitals' routine time to a report. The trial was the maker's own. The report says that the product uses deep learning."
+          }
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "ai_role",
+          "category"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "assessments[].alternatives": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "assessments[].assessor_date": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "assessments[].depth": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "No depth is assigned. The accuracy and speed were measured in the maker's pre-market trial, and the report gives no outcome of care, so no realized outcome is reported for any group."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 6 November 2026.",
+        "record_fields": [
+          "ratings"
+        ],
+        "source_refs": [
+          "AIBD-1086-source-0001",
+          "AIBD-1086-source-0002"
+        ],
+        "reviewed_on": "2026-11-06"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "No depth is assigned. The accuracy and speed were measured in the maker's pre-market trial, and the report gives no outcome of care, so no realized outcome is reported for any group."
+      }
+    },
+    "assessments[].display_confidence": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "confidence": "high",
+          "evidence_word": "found",
+          "claim_status": "Found by a regulator",
+          "basis": "Sources: one independent regulatory document. The cited evidence includes no independent study or research report.",
+          "interpretation": "Existing display rule preserved; the richer outcome-specific confidence question still needs review."
+        }
+      },
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Derived from the existing case display properties; not a new evidentiary judgment.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "assessments[].rationale": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "ratings": [
+            {
+              "group": "organizational",
+              "depth": null,
+              "reason": "The report does not say that doctors acted on the prompts in the maker's pre-market trial, and it reports no outcome of care."
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "ratings"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "assessments[].rubric_version": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "assessments[].status_basis": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "Tested. The maker's single-arm trial measured sensitivity and specificity against an expert panel, a trial result that is not a deployment, and the report gives no outcome of care."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "record_fields": [
+          "benefit_status"
+        ],
+        "source_refs": [],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Tested. The maker's single-arm trial measured sensitivity and specificity against an expert panel, a trial result that is not a deployment, and the report gives no outcome of care."
+      }
+    },
+    "assessments[].target": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "ratings": [
+            {
+              "group": "organizational",
+              "depth": null,
+              "reason": "The report does not say that doctors acted on the prompts in the maker's pre-market trial, and it reports no outcome of care."
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "ratings"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "availability": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "brief": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "case_kind": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "case_links[]": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "claims[].evidence_links": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "claims[].evidence_strength": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "answer": "Found by a regulator. Sources: one independent regulatory document. The cited evidence includes no independent study or research report.",
+          "evidence_word": "found",
+          "claim_status": "Found by a regulator"
+        }
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "record_fields": [
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-1086-source-0001",
+          "AIBD-1086-source-0002"
+        ],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Found by a regulator. Sources: one independent regulatory document. The cited evidence includes no independent study or research report."
+      }
+    },
+    "claims[].missingness": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "Infervision's single-arm trial of IR-CT-PE at two institutions compared the software with preset targets of 80% and had no comparison group. An expert panel's reading of the images was the reference. The software's time to a result was compared with the hospitals' time to issue routine reports, which are different measures. The software cannot be the sole basis for decisions."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 6 November 2026.",
+        "record_fields": [
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-1086-source-0001"
+        ],
+        "reviewed_on": "2026-11-06"
+      },
+      "review_state": "reviewed",
+      "coverage": "partial",
+      "display": {
+        "answer": "Infervision's single-arm trial of IR-CT-PE at two institutions compared the software with preset targets of 80% and had no comparison group. An expert panel's reading of the images was the reference. The software's time to a result was compared with the hospitals' time to issue routine reports, which are different measures. The software cannot be the sole basis for decisions."
+      }
+    },
+    "claims[].proposition": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "cross_border_flows[]": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "decisions[].action_outcome": {
+      "state": "unresolved",
+      "family": "institutional decisions",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "decisions[].grounds": {
+      "state": "unresolved",
+      "family": "institutional decisions",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "decisions[].institution_task": {
+      "state": "unresolved",
+      "family": "institutional decisions",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "decisions[].success_criterion": {
+      "state": "unresolved",
+      "family": "institutional decisions",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "deployment_stage": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "classification": "unknown",
+          "answer": "The stage of use is unknown. The report says that the trial assessed triage in the clinical workflow at two institutions, and it does not say whether the trial was prospective or whether doctors saw the prompts.",
+          "scope": "The period and activity described in the case."
+        }
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "record_fields": [
+          "account",
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-1086-source-0001"
+        ],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "The stage of use is unknown. The report says that the trial assessed triage in the clinical workflow at two institutions, and it does not say whether the trial was prospective or whether doctors saw the prompts."
+      }
+    },
+    "economics[].amount": {
+      "state": "unresolved",
+      "family": "monetary observations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "economics[].costs[]": {
+      "state": "unresolved",
+      "family": "monetary observations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "economics[].counterfactual": {
+      "state": "unresolved",
+      "family": "monetary observations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "economics[].currency_price_basis": {
+      "state": "unresolved",
+      "family": "monetary observations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "economics[].gross_net": {
+      "state": "unresolved",
+      "family": "monetary observations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "economics[].measure_type": {
+      "state": "unresolved",
+      "family": "monetary observations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "economics[].period_unit": {
+      "state": "unresolved",
+      "family": "monetary observations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "economics[].realization": {
+      "state": "unresolved",
+      "family": "monetary observations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "economics[].recipient_payer": {
+      "state": "unresolved",
+      "family": "monetary observations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "economics[].return_payback": {
+      "state": "unresolved",
+      "family": "monetary observations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "economics[].valuation_method": {
+      "state": "unresolved",
+      "family": "monetary observations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "editorial.capture_quality": {
+      "state": "not_assessed",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "editorial.inclusion_decision": {
+      "state": "not_assessed",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "editorial.information_gaps": {
+      "state": "not_assessed",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "editorial.review_state": {
+      "state": "not_assessed",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].ai_uplift": {
+      "state": "unresolved",
+      "family": "evaluations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].comparator": {
+      "state": "unresolved",
+      "family": "evaluations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].design": {
+      "state": "unresolved",
+      "family": "evaluations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].effect": {
+      "state": "unresolved",
+      "family": "evaluations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].exposure": {
+      "state": "unresolved",
+      "family": "evaluations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].id": {
+      "state": "unresolved",
+      "family": "evaluations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].measurement_method": {
+      "state": "unresolved",
+      "family": "evaluations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].metric": {
+      "state": "unresolved",
+      "family": "evaluations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].reproduction_materials": {
+      "state": "unresolved",
+      "family": "evaluations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].setting_sample": {
+      "state": "unresolved",
+      "family": "evaluations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].uncertainty_limitations": {
+      "state": "unresolved",
+      "family": "evaluations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "external_references[]": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "follow_up[]": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "later": {
+            "status": "unknown",
+            "date": null,
+            "note": "No report after the February 2025 CMDE review was found on whether IR-CT-PE received approval or came into clinical use.",
+            "quote": null,
+            "url": null
+          }
+        }
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 6 November 2026.",
+        "record_fields": [
+          "later"
+        ],
+        "source_refs": [],
+        "reviewed_on": "2026-11-06"
+      },
+      "review_state": "reviewed",
+      "coverage": "partial",
+      "display": {
+        "answer": "No report after the February 2025 CMDE review was found on whether IR-CT-PE received approval or came into clinical use."
+      }
+    },
+    "human_oversight": {
+      "state": "value_present",
+      "review_state": "reviewed",
+      "coverage": "partial",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Read from the benefit's account, the editor's statement of the system's part and the quoted sources on 7 November 2026.",
+        "record_fields": [
+          "account",
+          "ai_role",
+          "evidence"
+        ],
+        "source_refs": [],
+        "reviewed_on": "2026-11-07"
+      },
+      "display": {
+        "answer": "An expert panel's judgments served as the reference. The report does not show whether doctors saw the software's prompts or whether the prompts guided any patient's care."
+      },
+      "value": {
+        "kind": "text",
+        "text": "An expert panel's judgments served as the reference. The report does not show whether doctors saw the software's prompts or whether the prompts guided any patient's care."
+      }
+    },
+    "id": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "id": "AIBD-1086"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "id"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "infrastructure_dependencies[]": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "outcomes[].beneficiaries": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "outcomes[].beneficiary_count": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "outcomes[].benefit_type": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "benefit_type": "Improved Task Accuracy"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "benefit_type"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "outcomes[].claim": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "account": "Infervision Medical Technology built IR-CT-PE, software that uses deep learning to segment the airways, pulmonary vessels, lung lobes, and emboli on pulmonary CT angiography. It flags adults with suspected acute pulmonary embolism for triage. The Center for Medical Device Evaluation (CMDE) of China's National Medical Products Administration reviewed the company's application for Class III registration. The trial was the maker's own, a multicenter, single-arm study of 485 cases at two institutions. An expert panel's case judgments served as the reference. Sensitivity was 92.27% (95% CI 87.57% to 95.61%). Specificity was 96.91% (95% CI 94.21% to 98.58%). Both were above targets of 80%. The software's median time to a result was 167.0 seconds. The hospitals' routine imaging reports took a median of 55431.0 seconds, about 15.4 hours. No software fault occurred. There was no adverse event. On February 19, 2025, CMDE concluded that “该产品上市带来的受益大于风险” (the benefits of putting the product on the market outweigh the risks). It recommended approval. The report does not show whether the trial was prospective. It does not show whether doctors saw the prompts.",
+          "benefit_type": "Improved Task Accuracy"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "account",
+          "benefit_type"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "outcomes[].distribution": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "outcomes[].duration": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "outcomes[].id": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "outcomes[].stakeholder_group": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "ratings": [
+            {
+              "group": "organizational",
+              "depth": null,
+              "reason": "The report does not say that doctors acted on the prompts in the maker's pre-market trial, and it reports no outcome of care."
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "ratings"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "outcomes[].status": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "Tested. The maker's single-arm trial measured sensitivity and specificity against an expert panel, a trial result that is not a deployment, and the report gives no outcome of care."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "record_fields": [
+          "benefit_status"
+        ],
+        "source_refs": [],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Tested. The maker's single-arm trial measured sensitivity and specificity against an expert panel, a trial result that is not a deployment, and the report gives no outcome of care."
+      }
+    },
+    "outcomes[].tradeoffs": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "CMDE lists two main clinical risks of IR-CT-PE. A false-positive result may lead to unnecessary further tests, and a false-negative result may mean that a patient's pulmonary embolism is missed."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 6 November 2026.",
+        "record_fields": [
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-1086-source-0001"
+        ],
+        "reviewed_on": "2026-11-06"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "CMDE lists two main clinical risks of IR-CT-PE. A false-positive result may lead to unnecessary further tests, and a false-negative result may mean that a patient's pulmonary embolism is missed."
+      }
+    },
+    "outcomes[].unexpected": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "unexpected": false,
+          "purpose": "Infervision Medical Technology built IR-CT-PE to flag adults with suspected acute pulmonary embolism on pulmonary CT angiography so that trained physicians can triage them."
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "unexpected",
+          "purpose"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "places[]": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "location": "Two trial institutions in China that the report does not name",
+          "developer_country": "China",
+          "deployer_country": "China"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "location",
+          "developer_country",
+          "deployer_country"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "publication_terms": {
+      "state": "not_assessed",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "purpose": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "purpose": "Infervision Medical Technology built IR-CT-PE to flag adults with suspected acute pulmonary embolism on pulmonary CT angiography so that trained physicians can triage them."
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "purpose"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "record_dates": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "date_observed": "2025-02-19",
+          "date_basis": "source publication",
+          "date_precision": "day",
+          "revisions": [
+            {
+              "date": "2026-11-01",
+              "change": "Added the record from the finding of the Center for Medical Device Evaluation (CMDE) of China's National Medical Products Administration.",
+              "source": "https://www.cmde.org.cn/directory/web/cmde/images/1740618990620049428.pdf",
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-01",
+              "change": "Placed the benefit under its broad categories.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-02",
+              "change": "Added English translations of 2 quotations in other languages.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-03",
+              "change": "Reworded the account in the house style. No fact changed.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-06",
+              "change": "Recorded what happened later (unknown).",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-06",
+              "change": "Changed the benefit status from intended to tested.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-11",
+              "change": "Recorded the size inputs from the benefit's own sources.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-12-13",
+              "change": "Rewrote the headline and the description for a reader who knows none of the names in them. The facts and figures are unchanged.",
+              "source": null,
+              "editor": "AIBD"
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "date_observed",
+          "date_basis",
+          "date_precision",
+          "revisions"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "replication.attempts[]": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "replication.conditions": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "replication": {
+            "produced_by": [
+              "The software segmented the airways, pulmonary vessels, lung lobes and emboli with deep learning and gave a triage prompt for suspected acute pulmonary embolism.",
+              "An expert panel's case judgments served as the reference."
+            ],
+            "must_hold": [
+              "Patients are adults with suspected acute pulmonary embolism.",
+              "Trained physicians use the prompt and do not base a clinical decision on it alone."
+            ],
+            "echoes": []
+          }
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "replication"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "revision_history[]": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "revisions": [
+            {
+              "date": "2026-11-01",
+              "change": "Added the record from the finding of the Center for Medical Device Evaluation (CMDE) of China's National Medical Products Administration.",
+              "source": "https://www.cmde.org.cn/directory/web/cmde/images/1740618990620049428.pdf",
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-01",
+              "change": "Placed the benefit under its broad categories.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-02",
+              "change": "Added English translations of 2 quotations in other languages.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-03",
+              "change": "Reworded the account in the house style. No fact changed.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-06",
+              "change": "Recorded what happened later (unknown).",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-06",
+              "change": "Changed the benefit status from intended to tested.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-11",
+              "change": "Recorded the size inputs from the benefit's own sources.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-12-13",
+              "change": "Rewrote the headline and the description for a reader who knows none of the names in them. The facts and figures are unchanged.",
+              "source": null,
+              "editor": "AIBD"
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "revisions"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "sector": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "domain": "Healthcare"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "domain"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "sources[].access_version": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "sources[].citation_locator": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "evidence": [
+            {
+              "kind": "regulatory document",
+              "citation": "Center for Medical Device Evaluation (CMDE), National Medical Products Administration, China. 医疗器械产品注册技术审评报告：肺栓塞CT血管造影图像辅助分诊软件 (technical review report for the registration of pulmonary embolism CT angiography image triage-aid software), acceptance no. CQZ2400926, applicant 推想医疗科技股份有限公司. 19 February 2025. Section 三、临床评价概述 (clinical evaluation).",
+              "title": "医疗器械产品注册技术审评报告：肺栓塞CT血管造影图像辅助分诊软件（CQZ2400926）",
+              "url": "https://www.cmde.org.cn/directory/web/cmde/images/1740618990620049428.pdf",
+              "date": "2025-02-19",
+              "written_by": "independent",
+              "quote": "软件的分诊灵敏度 92.27%（95%CI，87.57%-95.61%），区间下限大于目标值 80%",
+              "quote_translation": "The software's triage sensitivity was 92.27% (95% CI, 87.57%-95.61%), with the lower limit of the interval greater than the target value of 80%"
+            },
+            {
+              "kind": "regulatory document",
+              "citation": "Center for Medical Device Evaluation (CMDE), National Medical Products Administration, China. 医疗器械产品注册技术审评报告：肺栓塞CT血管造影图像辅助分诊软件 (technical review report for the registration of pulmonary embolism CT angiography image triage-aid software), acceptance no. CQZ2400926, applicant 推想医疗科技股份有限公司. 19 February 2025. Section 四、产品受益风险判定 (benefit-risk determination), CMDE's own judgment of benefit and risk.",
+              "title": "医疗器械产品注册技术审评报告：肺栓塞CT血管造影图像辅助分诊软件（CQZ2400926）",
+              "url": "https://www.cmde.org.cn/directory/web/cmde/images/1740618990620049428.pdf",
+              "date": "2025-02-19",
+              "written_by": "independent",
+              "quote": "经综合评价，认为该产品上市带来的受益大于风险，综合剩余风险可接受。",
+              "quote_translation": "After comprehensive evaluation, the benefits brought by marketing this product are considered to outweigh the risks, and the overall residual risk is acceptable."
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "evidence"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "sources[].id": {
+      "state": "value_present",
+      "value": {
+        "kind": "identifiers",
+        "identifiers": [
+          "AIBD-1086-source-0001",
+          "AIBD-1086-source-0002"
+        ],
+        "role": "Existing evidence items, in their original order"
+      },
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Stable within the fingerprinted record version; no source content or source review has been added.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "complete"
+    },
+    "sources[].language": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "sources[].relationship": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "evidence": [
+            {
+              "kind": "regulatory document",
+              "citation": "Center for Medical Device Evaluation (CMDE), National Medical Products Administration, China. 医疗器械产品注册技术审评报告：肺栓塞CT血管造影图像辅助分诊软件 (technical review report for the registration of pulmonary embolism CT angiography image triage-aid software), acceptance no. CQZ2400926, applicant 推想医疗科技股份有限公司. 19 February 2025. Section 三、临床评价概述 (clinical evaluation).",
+              "title": "医疗器械产品注册技术审评报告：肺栓塞CT血管造影图像辅助分诊软件（CQZ2400926）",
+              "url": "https://www.cmde.org.cn/directory/web/cmde/images/1740618990620049428.pdf",
+              "date": "2025-02-19",
+              "written_by": "independent",
+              "quote": "软件的分诊灵敏度 92.27%（95%CI，87.57%-95.61%），区间下限大于目标值 80%",
+              "quote_translation": "The software's triage sensitivity was 92.27% (95% CI, 87.57%-95.61%), with the lower limit of the interval greater than the target value of 80%"
+            },
+            {
+              "kind": "regulatory document",
+              "citation": "Center for Medical Device Evaluation (CMDE), National Medical Products Administration, China. 医疗器械产品注册技术审评报告：肺栓塞CT血管造影图像辅助分诊软件 (technical review report for the registration of pulmonary embolism CT angiography image triage-aid software), acceptance no. CQZ2400926, applicant 推想医疗科技股份有限公司. 19 February 2025. Section 四、产品受益风险判定 (benefit-risk determination), CMDE's own judgment of benefit and risk.",
+              "title": "医疗器械产品注册技术审评报告：肺栓塞CT血管造影图像辅助分诊软件（CQZ2400926）",
+              "url": "https://www.cmde.org.cn/directory/web/cmde/images/1740618990620049428.pdf",
+              "date": "2025-02-19",
+              "written_by": "independent",
+              "quote": "经综合评价，认为该产品上市带来的受益大于风险，综合剩余风险可接受。",
+              "quote_translation": "After comprehensive evaluation, the benefits brought by marketing this product are considered to outweigh the risks, and the overall residual risk is acceptable."
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "evidence"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "sources[].upstream_sources": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "strategic_assessments[]": {
+      "state": "unresolved",
+      "family": "strategic assessments",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "summary": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "summary": "In the maker's two-site trial that the Center for Medical Device Evaluation in China reviewed, IR-CT-PE (CT angiography software from Infervision Medical Technology) flagged pulmonary embolism with 92.27% sensitivity and 96.91% specificity, above 80% targets.",
+          "account": "Infervision Medical Technology built IR-CT-PE, software that uses deep learning to segment the airways, pulmonary vessels, lung lobes, and emboli on pulmonary CT angiography. It flags adults with suspected acute pulmonary embolism for triage. The Center for Medical Device Evaluation (CMDE) of China's National Medical Products Administration reviewed the company's application for Class III registration. The trial was the maker's own, a multicenter, single-arm study of 485 cases at two institutions. An expert panel's case judgments served as the reference. Sensitivity was 92.27% (95% CI 87.57% to 95.61%). Specificity was 96.91% (95% CI 94.21% to 98.58%). Both were above targets of 80%. The software's median time to a result was 167.0 seconds. The hospitals' routine imaging reports took a median of 55431.0 seconds, about 15.4 hours. No software fault occurred. There was no adverse event. On February 19, 2025, CMDE concluded that “该产品上市带来的受益大于风险” (the benefits of putting the product on the market outweigh the risks). It recommended approval. The report does not show whether the trial was prospective. It does not show whether doctors saw the prompts."
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "summary",
+          "account"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "systems[].autonomy_permissions": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "systems[].component_role": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "systems[].deployment_configuration": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "systems[].inputs_outputs": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "systems[].model_name": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "systems[].model_version": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "model_version": "Release 1 (full version 1.0.3.0)"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "model_version"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "systems[].product_name": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "system": "IR-CT-PE (肺栓塞CT血管造影图像辅助分诊软件), models IR-CT-PE(A) and IR-CT-PE(B)"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "system"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "systems[].provider": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "taxonomy_crosswalks[]": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "title": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "title": "China's CMDE finds that Infervision's IR-CT-PE flagged pulmonary embolism with 92.27% sensitivity at 96.91% specificity in the maker's trial",
+          "headline": "AI flags pulmonary embolism in a two-site trial in China"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "title",
+          "headline"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "version": {
+      "state": "value_present",
+      "value": {
+        "kind": "identifiers",
+        "identifiers": [
+          "4904f979ae86ec63d71f468f92ab02c5da914ab7260baad43059b426289d6465"
+        ],
+        "role": "SHA-256 of normalized original case data"
+      },
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Deterministic content version assigned by the local migration.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "complete"
+    },
+    "workflow": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "account": "Infervision Medical Technology built IR-CT-PE, software that uses deep learning to segment the airways, pulmonary vessels, lung lobes, and emboli on pulmonary CT angiography. It flags adults with suspected acute pulmonary embolism for triage. The Center for Medical Device Evaluation (CMDE) of China's National Medical Products Administration reviewed the company's application for Class III registration. The trial was the maker's own, a multicenter, single-arm study of 485 cases at two institutions. An expert panel's case judgments served as the reference. Sensitivity was 92.27% (95% CI 87.57% to 95.61%). Specificity was 96.91% (95% CI 94.21% to 98.58%). Both were above targets of 80%. The software's median time to a result was 167.0 seconds. The hospitals' routine imaging reports took a median of 55431.0 seconds, about 15.4 hours. No software fault occurred. There was no adverse event. On February 19, 2025, CMDE concluded that “该产品上市带来的受益大于风险” (the benefits of putting the product on the market outweigh the risks). It recommended approval. The report does not show whether the trial was prospective. It does not show whether doctors saw the prompts.",
+          "replication": {
+            "produced_by": [
+              "The software segmented the airways, pulmonary vessels, lung lobes and emboli with deep learning and gave a triage prompt for suspected acute pulmonary embolism.",
+              "An expert panel's case judgments served as the reference."
+            ],
+            "must_hold": [
+              "Patients are adults with suspected acute pulmonary embolism.",
+              "Trained physicians use the prompt and do not base a clinical decision on it alone."
+            ],
+            "echoes": []
+          }
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "account",
+          "replication"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    }
+  },
+  "curation_complete": false
+}

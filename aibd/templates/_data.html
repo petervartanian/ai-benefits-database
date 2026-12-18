@@ -1,0 +1,105 @@
+<div class="doc">
+<p>Cite the database as {{ dataset_metadata.main.creditText }} <a class="fmt" href="aibd.bib">BibTeX</a> <a class="fmt" href="aibd.ris">RIS</a> <a class="fmt" href="aibd.csl.json">CSL</a></p>
+<p>Permanent addresses: <a href="https://w3id.org/aibd/">https://w3id.org/aibd/</a> reaches the database and <a href="https://w3id.org/aibd/AIBD-0001">https://w3id.org/aibd/AIBD-0001</a> a benefit, and both keep working if the site moves.</p>
+{% if hidden_total %}<p>The files hold all {{ "{:,}".format(every_total) }} benefits. For now the site shows the {{ "{:,}".format(every_total - hidden_total) }} that an independent source supports.</p>{% endif %}
+<p>Each link below downloads the current file. <a href="{{ archive_zip }}">Download every file at once</a></p>
+<p>The dataset is one file, <a href="{{ archive_file('records.json') }}">{{ archive_name('records.json') }}</a>, released under {{ site.license }}. Three flat tables come from it:</p>
+<ul>
+  <li><a href="{{ archive_file('records.csv') }}">records.csv</a>, one row per benefit</li>
+  <li><a href="{{ archive_file('ratings.csv') }}">ratings.csv</a>, one row for each rated kind of beneficiary</li>
+  <li><a href="{{ archive_file('echoes.csv') }}">echoes.csv</a>, one row per attempt to make a benefit happen again</li>
+</ul>
+<p><a href="https://lite.datasette.io/?url={{ archive_file('aibd.sqlite') }}">Query the tables with SQL in your browser</a></p>
+<p>The <a href="{{ archive_file('schema.json') }}">schema</a> defines every field. Each benefit is also available on its own page as JSON.</p>
+<h2>For one reader’s questions</h2>
+<p>Each file puts the benefits under the questions of one document, in that document’s words. A cell reads “not in the sources” when the sources were read for its question and do not answer it, and “not checked” when no one has read them for it yet.</p>
+<ul>
+  {% for slug, reader in readers.items() %}<li><a href="{{ archive_file('for-' ~ slug ~ '.csv') }}">{{ reader.label }}</a>: {{ reader.document }}, {{ reader.section }}</li>
+  {% endfor %}
+</ul>
+<p>The <a href="{{ archive_file('readers.json') }}">list of readers</a> gives each document’s passage and address.</p>
+<h2>For research</h2>
+<ul>
+  <li>Measured outcomes: <a class="fmt" href="{{ archive_file('measurements.csv') }}">CSV</a> <a class="fmt" href="{{ archive_file('measurements.json') }}">JSON</a></li>
+</ul>
+<p>A <a href="{{ archive_file('research-schema.json') }}">schema</a> defines this table.</p>
+<h2>Profiles of the benefits</h2>
+<p><a href="fields.html">What the fields mean</a>.</p>
+<p>These files can be downloaded:</p>
+<ul>
+  <li><a href="{{ archive_file('profiles.json') }}">The public profiles of the benefits</a></li>
+  <li><a href="{{ archive_file('requirements.json') }}">The dictionary of fields</a></li>
+  <li><a href="{{ archive_file('collections.json') }}">The profiles of the collections</a></li>
+</ul>
+<h2>Monetary outcomes</h2>
+<p><a href="benefits.html?m={{ monetary_letter }}">The amounts of money, each with its sources.</a> <a class="fmt" href="{{ archive_file(monetary_slug ~ '.json') }}">JSON</a> <a class="fmt" href="{{ archive_file(monetary_slug ~ '.csv') }}">CSV</a></p>
+<h2>Counting</h2>
+<p>A benefit is one good from one system in one setting. A benefit reported in several sources is one benefit with several sources. A benefit that happened again elsewhere is an echo of the first.</p>
+<h2>Fields</h2>
+<dl class="facts wide">
+  <div><dt>id</dt><dd>A stable identifier.</dd></div>
+  <div><dt>title, summary, date_observed, account</dt><dd>What happened. The title gives it in one line. The summary gives it in a paragraph. The account gives the full story. The date gives when it happened.</dd></div>
+  <div><dt>brief</dt><dd>A brief from Peter H. Vartanian, where he has written one. It gives his reading of the evidence. Its sidenotes are in brief_notes.</dd></div>
+  <div><dt>headline, metric</dt><dd>The headline is a short title that adds no fact. Asterisks around a name set it in italics. The metric is the measured effect of the AI, copied verbatim from the text of the benefit. It is null when the benefit gives no number.</dd></div>
+  <div><dt>date_basis, date_precision</dt><dd>The basis shows what date_observed marks. The precision is the unit of the date. A partial date uses the first day of its period only for sorting.</dd></div>
+  <div><dt>benefit_status</dt><dd>How far the benefit happened, from intended to realized. In the data, the value for realized is reported. The value for partly realized is mixed. The status is separate from the grade of the evidence.</dd></div>
+  <div><dt>category</dt><dd>The kind of benefit. The editor’s guide lists the five kinds.</dd></div>
+  <div><dt>unexpected, purpose</dt><dd>The purpose is what the system was built to do. The field unexpected shows whether the benefit differed from that purpose.</dd></div>
+  <div><dt>system, model_version, developer, deployer, location, domain, segment</dt><dd>The system, with its version where known. The developer made it. The deployer ran it. The remaining fields show where it was used.</dd></div>
+  <div><dt>sector</dt><dd>The field of work in which the system was used, in the CSV. The fields domain and segment give the detail.</dd></div>
+  <div><dt>policy_area, policy_subtopic (CSV)</dt><dd>The field of public policy in which the benefit did its good, and its subtopic. Both come from the Master Codebook of the Comparative Agendas Project. Each benefit has one. The codebook places Indigenous affairs under Public Lands, disaster relief at home under Domestic Commerce, and weather forecasting under Technology.</dd></div>
+  <div><dt>selected_by (CSV)</dt><dd>The published collections that carry the entry, separated by semicolons. A collection selects an entry. It does not change who wrote the entry’s sources. The column is empty when the entry comes from no collection.</dd></div>
+  <div><dt>kind_of_ai (CSV)</dt><dd>The kind of AI behind the benefit, read from the entry’s own words. The kinds are images and video, text and language, speech and sound, prediction from data, machines that act, and planning and control. A system of two kinds lists both, separated by semicolons. The column is empty when the entry does not say.</dd></div>
+  <div><dt>people_helped (CSV)</dt><dd>The people whom the benefit helped, as the entry names them, in 17 groups, separated by semicolons. The column is empty when the entry names none.</dd></div>
+  <div><dt>global_goals (CSV)</dt><dd>The Sustainable Development Goals that the stated result serves, by number, separated by semicolons. The reading is the editor’s unless a source names the goal.</dd></div>
+  <div><dt>income_groups (CSV)</dt><dd>The World Bank’s income group of each country where the system was used, for the fiscal year 2027, separated by semicolons.</dd></div>
+  <div><dt>unrated_because</dt><dd>For a benefit with no depth, the reason.</dd></div>
+  <div><dt>ratings</dt><dd>For each kind of beneficiary that benefited, a depth from 1 to 5 with its reason. The depth is null when it is not rated.</dd></div>
+  <div><dt>ai_role</dt><dd>What the system contributed, assessed apart from the rest. It can be marked as not assessed.</dd></div>
+  <div><dt>learns_from_data</dt><dd>Whether a source shows that the system learned from data how to produce its outputs. The value comes with the words of the source. It is empty when unknown.</dd></div>
+  <div><dt>evidence, confidence</dt><dd>Each source carries its details with the tie of its authors to the system. Only sources that support the benefit set confidence, the grade of the evidence. The value of confidence follows the three levels:<ul>
+    <li>high: found</li>
+    <li>medium: independent, the level of the two middle grades</li>
+    <li>low: claimed</li>
+  </ul>The editor’s guide explains these grades. An evaluator’s role alone does not show whether it is independent.</dd></div>
+  <div><dt>comparator</dt><dd>What the benefit is better than, in these parts:<ul>
+    <li>against: the baseline that the benefit is measured against</li>
+    <li>before: the figure without the AI</li>
+    <li>after: the figure with the AI</li>
+    <li>basis: whether the difference was measured</li>
+    <li>quote: the passage that gives the comparison</li>
+    <li>url: the address of that passage</li>
+  </ul>It is null when no comparison is recorded. The profile of the benefit shows whether anyone looked for a comparison.</dd></div>
+  <div><dt>later</dt><dd>What happened after the first report. The editor’s guide lists the outcomes. Each comes with its date, beside the passage that supports it. A challenge means that someone disputed a claim. It does not mean that the claim was reversed. Unknown means that no later outcome is established in the benefit.</dd></div>
+  <div><dt>value</dt><dd>A financial benefit that a source gives. The amount is quoted with its currency, beside the passage that supports it.</dd></div>
+  <div><dt>claim_status, claim_basis</dt><dd>The claim_status gives the authority of the strongest source. The claim_basis gives the cited evidence with its limitations. Both are computed from the evidence.</dd></div>
+  <div><dt>replication</dt><dd>The conditions that produced the benefit, which must hold again for it to recur. The echoes are the attempts to repeat the benefit, each with its outcome.</dd></div>
+  <div><dt>benefit_categories, broad_benefits</dt><dd>The broad benefits: up to two categories, the main one first. Ten take their names from the framework of SCSP and Johns Hopkins APL (2023). The other four are the database’s own. The definitions are the database’s own.</dd></div>
+  <div><dt>scsp_example</dt><dd>The example in SCSP’s list that the benefit matches, by name, when one does.</dd></div>
+  <div><dt>size</dt><dd>Four inputs of the magnitude. Each is a band from 1 to 5, with the quotation that it rests on. When the sources give none, the reason appears instead. The CSV gives the bands.</dd></div>
+  <div><dt>probability, magnitude</dt><dd>Both are computed, never entered. Probability is 3 for a realized benefit. It is 2 for a partly realized one. It gains one for each other deployment where the benefit recurred, up to two. Magnitude follows SCSP’s formula, which the editor’s guide gives. It is exact, a multiple of 0.005. It appears only when all six inputs are documented.</dd></div>
+  <div><dt>registry_ids</dt><dd>The numbers under which trials were registered, where a benefit rests on a registered trial.</dd></div>
+  <div><dt>deepest, groups (CSV)</dt><dd>deepest gives the highest depth across the kinds of beneficiary. groups lists the kinds that were rated, separated by semicolons.</dd></div>
+  <div><dt>comparator_against, comparator_before, comparator_after, comparator_basis (CSV)</dt><dd>The comparator above, flattened into four columns.</dd></div>
+  <div><dt>later_status, later_date (CSV)</dt><dd>The later outcome above, with its date.</dd></div>
+  <div><dt>learns_from_data_source (CSV)</dt><dd>The address of the source that shows whether the system learns from data.</dd></div>
+  <div><dt>benefits (CSV)</dt><dd>The separate benefits of an entry that describes more than one, as a list. The list is empty when an entry describes one benefit, as nearly all do.</dd></div>
+  <div><dt>value_amount, value_what, value_estimate (CSV)</dt><dd>The financial value above, flattened into three columns.</dd></div>
+  <div><dt>sources (CSV)</dt><dd>The number of distinct addresses of sources. Several quotations from one document count once, so it can be lower than the length of evidence in the JSON.</dd></div>
+  <div><dt>The CSV of the list of benefits</dt><dd>The benefits shown, in the order of the list. Its columns:<ul>
+    <li>ID</li>
+    <li>Benefit</li>
+    <li>Benefit status</li>
+    <li>Date, to the precision shown</li>
+    <li>Date basis</li>
+    <li>Countries</li>
+    <li>Sector</li>
+    <li>Broad benefits</li>
+    <li>Depth</li>
+    <li>Evidence, the label of the grade</li>
+    <li>Sources</li>
+    <li>Reported measure</li>
+    <li>Link</li>
+  </ul>Lists inside a cell use semicolons.</dd></div>
+</dl>
+</div>

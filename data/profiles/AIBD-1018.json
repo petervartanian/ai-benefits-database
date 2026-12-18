@@ -1,0 +1,1490 @@
+{
+  "case_id": "AIBD-1018",
+  "catalog_version": "1.0.0",
+  "source_fingerprint": "3d52425f097f0f75e56b646533456f3f82ed57d77bedba05b782addf10e88653",
+  "collection_refs": [
+    {
+      "collection_id": "aibd",
+      "version": "2026-10-31"
+    }
+  ],
+  "source_ids": [
+    "AIBD-1018-source-0001"
+  ],
+  "families": {
+    "strategic assessments": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established strategic assessments record for this case.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "record_ids": []
+    },
+    "evaluations": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established evaluations record for this case.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "record_ids": []
+    },
+    "monetary observations": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established monetary observations record for this case.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "record_ids": []
+    },
+    "institutional decisions": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established institutional decisions record for this case.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "record_ids": []
+    }
+  },
+  "fields": {
+    "actors[]": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "developer": "Huawei (ADS), fitted by Seres on the AITO M9",
+          "deployer": "Seres (重庆赛力斯汽车有限公司), factory-fitted on the AITO M9"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "developer",
+          "deployer"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "actors[].ownership_control": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "ai_contribution": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "ai_relationship": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "category": "aggregate result",
+          "ai_role": {
+            "status": "unassessed",
+            "statement": "CATARC tested the car with the system switched on, so the scores describe the system's own responses in the tests. There was no run without the system for comparison. The page lists the software version, a 200 TOPS chip, cameras, radar and lidar, but it does not describe machine learning or show that the system learns from data."
+          }
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "ai_role",
+          "category"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "assessments[].alternatives": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "assessments[].assessor_date": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "assessments[].depth": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "No depth is assigned. CATARC measured the system in its tests, and no outcome in everyday driving is reported."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 6 November 2026.",
+        "record_fields": [
+          "ratings"
+        ],
+        "source_refs": [
+          "AIBD-1018-source-0001"
+        ],
+        "reviewed_on": "2026-11-06"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "No depth is assigned. CATARC measured the system in its tests, and no outcome in everyday driving is reported."
+      }
+    },
+    "assessments[].display_confidence": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "confidence": "high",
+          "evidence_word": "found",
+          "claim_status": "Found by an assessment body",
+          "basis": "Sources: one independent assessment report. The cited evidence includes no independent study or research report.",
+          "interpretation": "Existing display rule preserved; the richer outcome-specific confidence question still needs review."
+        }
+      },
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Derived from the existing case display properties; not a new evidentiary judgment.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "assessments[].rationale": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "ratings": [
+            {
+              "group": "personal",
+              "depth": null,
+              "reason": "CATARC measured the system in its tests, and no crash outcome for drivers or passengers is reported."
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "ratings"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "assessments[].rubric_version": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "assessments[].status_basis": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "assessments[].target": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "ratings": [
+            {
+              "group": "personal",
+              "depth": null,
+              "reason": "CATARC measured the system in its tests, and no crash outcome for drivers or passengers is reported."
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "ratings"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "availability": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "brief": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "case_kind": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "case_links[]": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "claims[].evidence_links": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "claims[].evidence_strength": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "answer": "Found by an assessment body. Sources: one independent assessment report. The cited evidence includes no independent study or research report.",
+          "evidence_word": "found",
+          "claim_status": "Found by an assessment body"
+        }
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 6 November 2026.",
+        "record_fields": [
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-1018-source-0001"
+        ],
+        "reviewed_on": "2026-11-06"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Found by an assessment body. Sources: one independent assessment report. The cited evidence includes no independent study or research report."
+      }
+    },
+    "claims[].missingness": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "CATARC states that the report is valid only for this sample, this software version and this test environment. The results come from scripted tests of one AITO M9 Ultra running ADS Pro V2.0, and no outcome in everyday driving is reported. CATARC warns that assisted driving carries risk and that the driver remains responsible."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 6 November 2026.",
+        "record_fields": [
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-1018-source-0001"
+        ],
+        "reviewed_on": "2026-11-06"
+      },
+      "review_state": "reviewed",
+      "coverage": "partial",
+      "display": {
+        "answer": "CATARC states that the report is valid only for this sample, this software version and this test environment. The results come from scripted tests of one AITO M9 Ultra running ADS Pro V2.0, and no outcome in everyday driving is reported. CATARC warns that assisted driving carries risk and that the driver remains responsible."
+      }
+    },
+    "claims[].proposition": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "cross_border_flows[]": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "decisions[].action_outcome": {
+      "state": "unresolved",
+      "family": "institutional decisions",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "decisions[].grounds": {
+      "state": "unresolved",
+      "family": "institutional decisions",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "decisions[].institution_task": {
+      "state": "unresolved",
+      "family": "institutional decisions",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "decisions[].success_criterion": {
+      "state": "unresolved",
+      "family": "institutional decisions",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "deployment_stage": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "classification": "routine use",
+          "answer": "The system was in routine use. CATARC tested the system as fitted to an AITO M9 on sale in China.",
+          "scope": "The period and activity described in the case."
+        }
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "record_fields": [
+          "account",
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-1018-source-0001"
+        ],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "The system was in routine use. CATARC tested the system as fitted to an AITO M9 on sale in China."
+      }
+    },
+    "economics[].amount": {
+      "state": "unresolved",
+      "family": "monetary observations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "economics[].costs[]": {
+      "state": "unresolved",
+      "family": "monetary observations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "economics[].counterfactual": {
+      "state": "unresolved",
+      "family": "monetary observations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "economics[].currency_price_basis": {
+      "state": "unresolved",
+      "family": "monetary observations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "economics[].gross_net": {
+      "state": "unresolved",
+      "family": "monetary observations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "economics[].measure_type": {
+      "state": "unresolved",
+      "family": "monetary observations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "economics[].period_unit": {
+      "state": "unresolved",
+      "family": "monetary observations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "economics[].realization": {
+      "state": "unresolved",
+      "family": "monetary observations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "economics[].recipient_payer": {
+      "state": "unresolved",
+      "family": "monetary observations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "economics[].return_payback": {
+      "state": "unresolved",
+      "family": "monetary observations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "economics[].valuation_method": {
+      "state": "unresolved",
+      "family": "monetary observations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "editorial.capture_quality": {
+      "state": "not_assessed",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "editorial.inclusion_decision": {
+      "state": "not_assessed",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "editorial.information_gaps": {
+      "state": "not_assessed",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "editorial.review_state": {
+      "state": "not_assessed",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].ai_uplift": {
+      "state": "unresolved",
+      "family": "evaluations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].comparator": {
+      "state": "unresolved",
+      "family": "evaluations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].design": {
+      "state": "unresolved",
+      "family": "evaluations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].effect": {
+      "state": "unresolved",
+      "family": "evaluations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].exposure": {
+      "state": "unresolved",
+      "family": "evaluations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].id": {
+      "state": "unresolved",
+      "family": "evaluations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].measurement_method": {
+      "state": "unresolved",
+      "family": "evaluations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].metric": {
+      "state": "unresolved",
+      "family": "evaluations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].reproduction_materials": {
+      "state": "unresolved",
+      "family": "evaluations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].setting_sample": {
+      "state": "unresolved",
+      "family": "evaluations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].uncertainty_limitations": {
+      "state": "unresolved",
+      "family": "evaluations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "external_references[]": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "paired_incident": {
+            "source": "Sina News",
+            "date": "2024-09-19",
+            "title": "男子称试驾问界M5撞上公交车：销售人员演示智驾功能，双手离开方向盘",
+            "url": "https://news.sina.com.cn/s/2024-09-19/doc-incpspin6914336.shtml",
+            "severity": null,
+            "group": "personal",
+            "basis": "A comparable harm: Sina News reported on September 19, 2024, that a customer said that an AITO M5 collided with a bus that was turning left ahead of it in Xiangyang, Hubei, on August 28, 2024, during a test drive at an AITO center. A salesperson was demonstrating the car's intelligent driving function with both hands off the wheel, and the customer said that the car did not brake in an emergency. The data that the center showed his father recorded braking at 7 meters from the bus, and both occupants were injured, one with a fractured neck. The benefit is an assisted driving system on another AITO car, the M9, and the benefit's sources do not cite this crash."
+          }
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Mapped from the revised AIBD record; see its revision history for the sources of the revision.",
+        "record_fields": [
+          "paired_incident"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "follow_up[]": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "later": {
+            "status": "unknown",
+            "date": null,
+            "note": "No later CATARC rating or other report after the 2024 result was found on ADS Pro V2.0 on the AITO M9.",
+            "quote": null,
+            "url": null
+          }
+        }
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 6 November 2026.",
+        "record_fields": [
+          "later"
+        ],
+        "source_refs": [],
+        "reviewed_on": "2026-11-06"
+      },
+      "review_state": "reviewed",
+      "coverage": "partial",
+      "display": {
+        "answer": "No later CATARC rating or other report after the 2024 result was found on ADS Pro V2.0 on the AITO M9."
+      }
+    },
+    "human_oversight": {
+      "state": "value_present",
+      "review_state": "reviewed",
+      "coverage": "partial",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Read from the benefit's account, the editor's statement of the system's part and the quoted sources on 7 November 2026.",
+        "record_fields": [
+          "account",
+          "ai_role",
+          "evidence"
+        ],
+        "source_refs": [],
+        "reviewed_on": "2026-11-07"
+      },
+      "display": {
+        "answer": "In the tests the system itself responded to crossing pedestrians, two-wheelers, an accident vehicle and road works, and CATARC scored its responses. CATARC notes that the car braked too hard when a car ahead moved aside."
+      },
+      "value": {
+        "kind": "text",
+        "text": "In the tests the system itself responded to crossing pedestrians, two-wheelers, an accident vehicle and road works, and CATARC scored its responses. CATARC notes that the car braked too hard when a car ahead moved aside."
+      }
+    },
+    "id": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "id": "AIBD-1018"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "id"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "infrastructure_dependencies[]": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "outcomes[].beneficiaries": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "outcomes[].beneficiary_count": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "outcomes[].benefit_type": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "benefit_type": "Increased Product Safety"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "benefit_type"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "outcomes[].claim": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "account": "The China Automotive Technology and Research Center (CATARC) rates assisted driving in C-ICAP, its own program. The C-ICAP rules, version 1.1, state that CATARC's Management Center \"shall independently acquire the vehicle according to the random principle.\" CATARC's own yearly budget pays for buying the cars. It pays for the tests. On September 23, 2024, CATARC published its results for a battery-electric AITO M9 Ultra made by Seres. The car ran Huawei's ADS Pro V2.0 with the ADS high-level function pack. It scored 100.0% for emergency avoidance, which covered crossing pedestrians and two-wheelers, an accident vehicle, and road works. It scored 100.0% for combined control and driver interaction. It scored 95.8% for navigation-guided driving assistance. According to CATARC's rating report, the car braked too hard when a car ahead moved aside, with no collision. CATARC scores some simulated scenarios from reports that the carmaker supplies. The tests ran on a closed track. They ran on highway and expressway routes. The result covers a single car with a single software version. No outcome in everyday driving is reported.",
+          "benefit_type": "Increased Product Safety"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "account",
+          "benefit_type"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "outcomes[].distribution": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "outcomes[].duration": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "outcomes[].id": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "outcomes[].stakeholder_group": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "ratings": [
+            {
+              "group": "personal",
+              "depth": null,
+              "reason": "CATARC measured the system in its tests, and no crash outcome for drivers or passengers is reported."
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "ratings"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "outcomes[].status": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "benefit_status": "tested"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "benefit_status"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "outcomes[].tradeoffs": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "The AITO M9 scored 85.0% for recognizing and responding to a car ahead that cut out of its lane, short of a full score."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 6 November 2026.",
+        "record_fields": [
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-1018-source-0001"
+        ],
+        "reviewed_on": "2026-11-06"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "The AITO M9 scored 85.0% for recognizing and responding to a car ahead that cut out of its lane, short of a full score."
+      }
+    },
+    "outcomes[].unexpected": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "unexpected": false,
+          "purpose": "Huawei built ADS Pro to help the driver control speed, following distance and steering and to follow a navigation route on highways."
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "unexpected",
+          "purpose"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "places[]": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "location": "China",
+          "developer_country": "China",
+          "deployer_country": "China"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "location",
+          "developer_country",
+          "deployer_country"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "publication_terms": {
+      "state": "not_assessed",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "purpose": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "purpose": "Huawei built ADS Pro to help the driver control speed, following distance and steering and to follow a navigation route on highways."
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "purpose"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "record_dates": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "date_observed": "2024-09-23",
+          "date_basis": "source publication",
+          "date_precision": "day",
+          "revisions": [
+            {
+              "date": "2026-11-01",
+              "change": "Added the record from the finding of the China Automotive Technology and Research Center (CATARC).",
+              "source": "https://www.c-ncap.org.cn/evaluation/e45fb38aacbd2f6e4afd9f24728b0a14",
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-01",
+              "change": "Placed the benefit under its broad categories and recorded its reach, duration, distribution and frequency from its sources.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-02",
+              "change": "Added English translations of 1 quotation in other languages.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-03",
+              "change": "Reworded the account in the house style. No fact changed.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-03",
+              "change": "Marked the benefit as tested: a test showed it, but no one has received it yet.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-06",
+              "change": "Recorded what happened later (unknown).",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-12-13",
+              "change": "Rewrote the headline and the description for a reader who knows none of the names in them. The facts and figures are unchanged.",
+              "source": null,
+              "editor": "AIBD"
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "date_observed",
+          "date_basis",
+          "date_precision",
+          "revisions"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "replication.attempts[]": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "replication.conditions": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "replication": {
+            "produced_by": [
+              "CATARC acquired the car itself and chose the configuration with the highest level of intelligence after asking the carmaker for technical information.",
+              "The car ran ADS Pro V2.0 with the ADS high-level function pack.",
+              "The car carried 11 cameras, 3 millimeter-wave radars, 12 ultrasonic radars and 1 lidar, with a 200 TOPS chip."
+            ],
+            "must_hold": [
+              "The driver stays in charge, since the page warns that assisted driving carries risk and that the driver bears first responsibility.",
+              "The result applies only to the tested sample, software version and test environment."
+            ],
+            "echoes": []
+          }
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "replication"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "revision_history[]": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "revisions": [
+            {
+              "date": "2026-11-01",
+              "change": "Added the record from the finding of the China Automotive Technology and Research Center (CATARC).",
+              "source": "https://www.c-ncap.org.cn/evaluation/e45fb38aacbd2f6e4afd9f24728b0a14",
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-01",
+              "change": "Placed the benefit under its broad categories and recorded its reach, duration, distribution and frequency from its sources.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-02",
+              "change": "Added English translations of 1 quotation in other languages.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-03",
+              "change": "Reworded the account in the house style. No fact changed.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-03",
+              "change": "Marked the benefit as tested: a test showed it, but no one has received it yet.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-06",
+              "change": "Recorded what happened later (unknown).",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-12-13",
+              "change": "Rewrote the headline and the description for a reader who knows none of the names in them. The facts and figures are unchanged.",
+              "source": null,
+              "editor": "AIBD"
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "revisions"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "sector": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "domain": "Road vehicle crash avoidance / assisted driving"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "domain"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "sources[].access_version": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "sources[].citation_locator": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "evidence": [
+            {
+              "kind": "assessment report",
+              "citation": "China Automotive Technology and Research Center (CATARC), Automotive Test & Assessment Management Center. C-ICAP result for the 赛力斯问界M9 Ultra纯电版 (AITO M9 Ultra BEV), protocol version 1.1, test year 2024. Result page published 23 September 2024, with CATARC's rating report linked from it.",
+              "title": "C-ICAP result: 赛力斯问界M9 Ultra纯电版",
+              "url": "https://www.c-ncap.org.cn/evaluation/e45fb38aacbd2f6e4afd9f24728b0a14",
+              "date": "2024-09-23",
+              "written_by": "independent",
+              "quote": "组合控制能力（得分率：100.0%） 紧急避险能力（得分率：100.0%） 驾驶员交互能力（得分率：100.0%） 领航行车辅助（得分率：95.8%）",
+              "quote_translation": "Combined control capability (score rate: 100.0%) Emergency hazard avoidance capability (score rate: 100.0%) Driver interaction capability (score rate: 100.0%) Navigation pilot driving assistance (score rate: 95.8%)"
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "evidence"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "sources[].id": {
+      "state": "value_present",
+      "value": {
+        "kind": "identifiers",
+        "identifiers": [
+          "AIBD-1018-source-0001"
+        ],
+        "role": "Existing evidence items, in their original order"
+      },
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Stable within the fingerprinted record version; no source content or source review has been added.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "complete"
+    },
+    "sources[].language": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "sources[].relationship": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "evidence": [
+            {
+              "kind": "assessment report",
+              "citation": "China Automotive Technology and Research Center (CATARC), Automotive Test & Assessment Management Center. C-ICAP result for the 赛力斯问界M9 Ultra纯电版 (AITO M9 Ultra BEV), protocol version 1.1, test year 2024. Result page published 23 September 2024, with CATARC's rating report linked from it.",
+              "title": "C-ICAP result: 赛力斯问界M9 Ultra纯电版",
+              "url": "https://www.c-ncap.org.cn/evaluation/e45fb38aacbd2f6e4afd9f24728b0a14",
+              "date": "2024-09-23",
+              "written_by": "independent",
+              "quote": "组合控制能力（得分率：100.0%） 紧急避险能力（得分率：100.0%） 驾驶员交互能力（得分率：100.0%） 领航行车辅助（得分率：95.8%）",
+              "quote_translation": "Combined control capability (score rate: 100.0%) Emergency hazard avoidance capability (score rate: 100.0%) Driver interaction capability (score rate: 100.0%) Navigation pilot driving assistance (score rate: 95.8%)"
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "evidence"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "sources[].upstream_sources": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "strategic_assessments[]": {
+      "state": "unresolved",
+      "family": "strategic assessments",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "summary": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "summary": "The Chinese center CATARC rated a battery-electric AITO M9 with the driving software ADS Pro V2.0 from the company Huawei at 100.0% for emergency avoidance and 95.8% for navigation-guided driving assistance in its C-ICAP program and published the results on September 23, 2024.",
+          "account": "The China Automotive Technology and Research Center (CATARC) rates assisted driving in C-ICAP, its own program. The C-ICAP rules, version 1.1, state that CATARC's Management Center \"shall independently acquire the vehicle according to the random principle.\" CATARC's own yearly budget pays for buying the cars. It pays for the tests. On September 23, 2024, CATARC published its results for a battery-electric AITO M9 Ultra made by Seres. The car ran Huawei's ADS Pro V2.0 with the ADS high-level function pack. It scored 100.0% for emergency avoidance, which covered crossing pedestrians and two-wheelers, an accident vehicle, and road works. It scored 100.0% for combined control and driver interaction. It scored 95.8% for navigation-guided driving assistance. According to CATARC's rating report, the car braked too hard when a car ahead moved aside, with no collision. CATARC scores some simulated scenarios from reports that the carmaker supplies. The tests ran on a closed track. They ran on highway and expressway routes. The result covers a single car with a single software version. No outcome in everyday driving is reported."
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "summary",
+          "account"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "systems[].autonomy_permissions": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "systems[].component_role": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "systems[].deployment_configuration": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "systems[].inputs_outputs": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "systems[].model_name": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "systems[].model_version": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "model_version": "ADS Pro V2.0(2024.24.1eAcK8T3K0Ye) (software version tested)"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "model_version"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "systems[].product_name": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "system": "ADS Pro V2.0 with the ADS high-level function pack (ADS高阶功能包), as fitted to the AITO M9 (问界M9) Ultra BEV"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "system"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "systems[].provider": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "taxonomy_crosswalks[]": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "title": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "title": "CATARC found in C-ICAP tests that ADS Pro V2.0 on the AITO M9 scored 100.0% for emergency avoidance, with 95.8% for navigation-guided driving",
+          "headline": "AI driving software on a Chinese car scores 100.0% for emergency avoidance"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "title",
+          "headline"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "version": {
+      "state": "value_present",
+      "value": {
+        "kind": "identifiers",
+        "identifiers": [
+          "3d52425f097f0f75e56b646533456f3f82ed57d77bedba05b782addf10e88653"
+        ],
+        "role": "SHA-256 of normalized original case data"
+      },
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Deterministic content version assigned by the local migration.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "complete"
+    },
+    "workflow": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "account": "The China Automotive Technology and Research Center (CATARC) rates assisted driving in C-ICAP, its own program. The C-ICAP rules, version 1.1, state that CATARC's Management Center \"shall independently acquire the vehicle according to the random principle.\" CATARC's own yearly budget pays for buying the cars. It pays for the tests. On September 23, 2024, CATARC published its results for a battery-electric AITO M9 Ultra made by Seres. The car ran Huawei's ADS Pro V2.0 with the ADS high-level function pack. It scored 100.0% for emergency avoidance, which covered crossing pedestrians and two-wheelers, an accident vehicle, and road works. It scored 100.0% for combined control and driver interaction. It scored 95.8% for navigation-guided driving assistance. According to CATARC's rating report, the car braked too hard when a car ahead moved aside, with no collision. CATARC scores some simulated scenarios from reports that the carmaker supplies. The tests ran on a closed track. They ran on highway and expressway routes. The result covers a single car with a single software version. No outcome in everyday driving is reported.",
+          "replication": {
+            "produced_by": [
+              "CATARC acquired the car itself and chose the configuration with the highest level of intelligence after asking the carmaker for technical information.",
+              "The car ran ADS Pro V2.0 with the ADS high-level function pack.",
+              "The car carried 11 cameras, 3 millimeter-wave radars, 12 ultrasonic radars and 1 lidar, with a 200 TOPS chip."
+            ],
+            "must_hold": [
+              "The driver stays in charge, since the page warns that assisted driving carries risk and that the driver bears first responsibility.",
+              "The result applies only to the tested sample, software version and test environment."
+            ],
+            "echoes": []
+          }
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "account",
+          "replication"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    }
+  },
+  "curation_complete": false
+}

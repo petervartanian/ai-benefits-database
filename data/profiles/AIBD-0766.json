@@ -1,0 +1,1458 @@
+{
+  "case_id": "AIBD-0766",
+  "catalog_version": "1.0.0",
+  "source_fingerprint": "9f5bc511e52b172aa68a41fcfa65702e9dd46403186a9a847163316ca892f6d6",
+  "collection_refs": [
+    {
+      "collection_id": "aibd",
+      "version": "2026-10-31"
+    }
+  ],
+  "source_ids": [
+    "AIBD-0766-source-0001"
+  ],
+  "families": {
+    "strategic assessments": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established strategic assessments record for this case.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "record_ids": []
+    },
+    "evaluations": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established evaluations record for this case.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "record_ids": []
+    },
+    "monetary observations": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established monetary observations record for this case.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "record_ids": []
+    },
+    "institutional decisions": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established institutional decisions record for this case.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "record_ids": []
+    }
+  },
+  "fields": {
+    "actors[]": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "developer": "Google DeepMind (GraphCast), ECMWF (AIFS) and Fudan University with the Shanghai AI Laboratory (FuXi)"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "developer"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "actors[].ownership_control": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "ai_contribution": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "ai_role": {
+            "status": "assessed",
+            "statement": "All systems drew their initial and boundary information from ERA5 and were checked at the same independent stations. Their effective starting states differed, since WRF was cycled and corrected by observations."
+          }
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "ai_role"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "ai_relationship": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "category": "aggregate result",
+          "ai_role": {
+            "status": "assessed",
+            "statement": "All systems drew their initial and boundary information from ERA5 and were checked at the same independent stations. Their effective starting states differed, since WRF was cycled and corrected by observations."
+          }
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "ai_role",
+          "category"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "assessments[].alternatives": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "assessments[].assessor_date": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "assessments[].depth": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "No depth is assigned. The models were run on three past floods for comparison, so no gain to forecasters or residents is reported."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 6 November 2026.",
+        "record_fields": [
+          "ratings"
+        ],
+        "source_refs": [
+          "AIBD-0766-source-0001"
+        ],
+        "reviewed_on": "2026-11-06"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "No depth is assigned. The models were run on three past floods for comparison, so no gain to forecasters or residents is reported."
+      }
+    },
+    "assessments[].display_confidence": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "confidence": "medium",
+          "evidence_word": "studied",
+          "claim_status": "Independently studied",
+          "basis": "Sources: one independent peer-reviewed study. The cited evidence includes no finding by an external body.",
+          "interpretation": "Existing display rule preserved; the richer outcome-specific confidence question still needs review."
+        }
+      },
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Derived from the existing case display properties; not a new evidentiary judgment.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "assessments[].rationale": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "ratings": [
+            {
+              "group": "organizational",
+              "depth": null,
+              "reason": "The forecasts were run for past floods, and no warning service is reported to have used them."
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "ratings"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "assessments[].rubric_version": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "assessments[].status_basis": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "assessments[].target": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "ratings": [
+            {
+              "group": "organizational",
+              "depth": null,
+              "reason": "The forecasts were run for past floods, and no warning service is reported to have used them."
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "ratings"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "availability": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "brief": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "case_kind": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "case_links[]": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "claims[].evidence_links": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "claims[].evidence_strength": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "answer": "Independently studied. Sources: one independent peer-reviewed study. The cited evidence includes no finding by an external body.",
+          "evidence_word": "studied",
+          "claim_status": "Independently studied"
+        }
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 6 November 2026.",
+        "record_fields": [
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0766-source-0001"
+        ],
+        "reviewed_on": "2026-11-06"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Independently studied. Sources: one independent peer-reviewed study. The cited evidence includes no finding by an external body."
+      }
+    },
+    "claims[].missingness": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "The study covers three past flood events, and the authors say that this limits generalization to floods in general. The forecasts are retrospective 6-hour hindcasts restarted from reanalysis. AIFS was fine-tuned on years that include all three events, so its skill could not be tested out of sample."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 6 November 2026.",
+        "record_fields": [
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0766-source-0001"
+        ],
+        "reviewed_on": "2026-11-06"
+      },
+      "review_state": "reviewed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The study covers three past flood events, and the authors say that this limits generalization to floods in general. The forecasts are retrospective 6-hour hindcasts restarted from reanalysis. AIFS was fine-tuned on years that include all three events, so its skill could not be tested out of sample."
+      }
+    },
+    "claims[].proposition": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "cross_border_flows[]": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "decisions[].action_outcome": {
+      "state": "unresolved",
+      "family": "institutional decisions",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "decisions[].grounds": {
+      "state": "unresolved",
+      "family": "institutional decisions",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "decisions[].institution_task": {
+      "state": "unresolved",
+      "family": "institutional decisions",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "decisions[].success_criterion": {
+      "state": "unresolved",
+      "family": "institutional decisions",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "deployment_stage": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "classification": "laboratory test",
+          "answer": "The system was tested in a laboratory. The researchers ran the models on three past flood events to compare them with a regional model.",
+          "scope": "The period and activity described in the case."
+        }
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "record_fields": [
+          "account",
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0766-source-0001"
+        ],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "The system was tested in a laboratory. The researchers ran the models on three past flood events to compare them with a regional model."
+      }
+    },
+    "economics[].amount": {
+      "state": "unresolved",
+      "family": "monetary observations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "economics[].costs[]": {
+      "state": "unresolved",
+      "family": "monetary observations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "economics[].counterfactual": {
+      "state": "unresolved",
+      "family": "monetary observations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "economics[].currency_price_basis": {
+      "state": "unresolved",
+      "family": "monetary observations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "economics[].gross_net": {
+      "state": "unresolved",
+      "family": "monetary observations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "economics[].measure_type": {
+      "state": "unresolved",
+      "family": "monetary observations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "economics[].period_unit": {
+      "state": "unresolved",
+      "family": "monetary observations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "economics[].realization": {
+      "state": "unresolved",
+      "family": "monetary observations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "economics[].recipient_payer": {
+      "state": "unresolved",
+      "family": "monetary observations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "economics[].return_payback": {
+      "state": "unresolved",
+      "family": "monetary observations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "economics[].valuation_method": {
+      "state": "unresolved",
+      "family": "monetary observations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "editorial.capture_quality": {
+      "state": "not_assessed",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "editorial.inclusion_decision": {
+      "state": "not_assessed",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "editorial.information_gaps": {
+      "state": "not_assessed",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "editorial.review_state": {
+      "state": "not_assessed",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].ai_uplift": {
+      "state": "unresolved",
+      "family": "evaluations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].comparator": {
+      "state": "unresolved",
+      "family": "evaluations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].design": {
+      "state": "unresolved",
+      "family": "evaluations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].effect": {
+      "state": "unresolved",
+      "family": "evaluations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].exposure": {
+      "state": "unresolved",
+      "family": "evaluations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].id": {
+      "state": "unresolved",
+      "family": "evaluations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].measurement_method": {
+      "state": "unresolved",
+      "family": "evaluations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].metric": {
+      "state": "unresolved",
+      "family": "evaluations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].reproduction_materials": {
+      "state": "unresolved",
+      "family": "evaluations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].setting_sample": {
+      "state": "unresolved",
+      "family": "evaluations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].uncertainty_limitations": {
+      "state": "unresolved",
+      "family": "evaluations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "external_references[]": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "follow_up[]": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "later": {
+            "status": "unknown",
+            "date": null,
+            "note": "No report after October 2026 was found of a Luxembourg warning service using GraphCast or AIFS for flood forecasts.",
+            "quote": null,
+            "url": null
+          }
+        }
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 6 November 2026.",
+        "record_fields": [
+          "later"
+        ],
+        "source_refs": [],
+        "reviewed_on": "2026-11-06"
+      },
+      "review_state": "reviewed",
+      "coverage": "partial",
+      "display": {
+        "answer": "No report after October 2026 was found of a Luxembourg warning service using GraphCast or AIFS for flood forecasts."
+      }
+    },
+    "human_oversight": {
+      "state": "value_present",
+      "review_state": "reviewed",
+      "coverage": "partial",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Read from the benefit's account, the editor's statement of the system's part and the quoted sources on 7 November 2026.",
+        "record_fields": [
+          "account",
+          "ai_role",
+          "evidence"
+        ],
+        "source_refs": [],
+        "reviewed_on": "2026-11-07"
+      },
+      "display": {
+        "answer": "The two researchers checked the forecasts for floods from 2016 to 2021 against independent station observations after the floods. The forecasts guided no flood warning."
+      },
+      "value": {
+        "kind": "text",
+        "text": "The two researchers checked the forecasts for floods from 2016 to 2021 against independent station observations after the floods. The forecasts guided no flood warning."
+      }
+    },
+    "id": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "id": "AIBD-0766"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "id"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "infrastructure_dependencies[]": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "outcomes[].beneficiaries": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "outcomes[].beneficiary_count": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "outcomes[].benefit_type": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "benefit_type": "Improved Task Accuracy"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "benefit_type"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "outcomes[].claim": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "account": "Two researchers at the University of Luxembourg compared GraphCast, AIFS Single 1.0 and FuXi with a regional WRF model that assimilates observations. They covered flood events in Luxembourg and the Greater Region in July 2016, May and June 2018 and July 2021. Forecasts were checked at 259 to 280 stations per event that were independent of the assimilated observations. The authors report that, at the 1 mm threshold, AIFS had the highest detection rate. GraphCast had the highest net skill, a CSI of 0.424 against 0.389 for WRF. AIFS and GraphCast cut temperature RMSE by 19.0% and 17.6% against the assimilated WRF. The order reversed for heavy rain. At 20 mm in 6 hours, WRF scored 0.160, ahead of AIFS at 0.141 and GraphCast at 0.114. FuXi forecast no exceedances. GraphCast kept its skill in 2021, after its training period, while AIFS was fine-tuned on years that cover all three events. Geoscientific Model Development published the study on October 13, 2026.",
+          "benefit_type": "Improved Task Accuracy"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "account",
+          "benefit_type"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "outcomes[].distribution": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "outcomes[].duration": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "outcomes[].id": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "outcomes[].stakeholder_group": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "ratings": [
+            {
+              "group": "organizational",
+              "depth": null,
+              "reason": "The forecasts were run for past floods, and no warning service is reported to have used them."
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "ratings"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "outcomes[].status": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "benefit_status": "tested"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "benefit_status"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "outcomes[].tradeoffs": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "At the 1 mm threshold the AI models had higher false-alarm ratios than either WRF run. At 20 mm in 6 hours they were less skillful than WRF, and FuXi forecast no exceedances at all."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 6 November 2026.",
+        "record_fields": [
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0766-source-0001"
+        ],
+        "reviewed_on": "2026-11-06"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "At the 1 mm threshold the AI models had higher false-alarm ratios than either WRF run. At 20 mm in 6 hours they were less skillful than WRF, and FuXi forecast no exceedances at all."
+      }
+    },
+    "outcomes[].unexpected": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "unexpected": false,
+          "purpose": "Google DeepMind built GraphCast, ECMWF built AIFS and Fudan University with the Shanghai AI Laboratory built FuXi to forecast global weather with machine learning."
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "unexpected",
+          "purpose"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "places[]": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "location": "Luxembourg and the Greater Region (flash floods of 2016, 2018 and 2021)",
+          "developer_country": "Multiple: United Kingdom, China"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "location",
+          "developer_country"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "publication_terms": {
+      "state": "not_assessed",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "purpose": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "purpose": "Google DeepMind built GraphCast, ECMWF built AIFS and Fudan University with the Shanghai AI Laboratory built FuXi to forecast global weather with machine learning."
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "purpose"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "record_dates": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "date_observed": "2026-10-13",
+          "date_basis": "source publication",
+          "date_precision": "day",
+          "revisions": [
+            {
+              "date": "2026-10-31",
+              "change": "Added the record from the report of the University of Luxembourg researchers.",
+              "source": "https://gmd.copernicus.org/articles/19/9831/2026/",
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-01",
+              "change": "Placed the benefit under its broad categories and recorded its reach, duration, distribution and frequency from its sources.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-03",
+              "change": "Reworded the summary in the house style. No fact changed.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-03",
+              "change": "Marked the benefit as tested: a test showed it, but no one has received it yet.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-06",
+              "change": "Recorded what happened later (unknown).",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-12-13",
+              "change": "Rewrote the headline and the description for a reader who knows none of the names in them. The facts and figures are unchanged.",
+              "source": null,
+              "editor": "AIBD"
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "date_observed",
+          "date_basis",
+          "date_precision",
+          "revisions"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "replication.attempts[]": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "replication.conditions": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "replication": {
+            "produced_by": [
+              "The AI models and WRF drew initial and boundary data from ERA5 for about 90 simulated days each.",
+              "Forecasts were scored at stations screened to be independent of the assimilated observations."
+            ],
+            "must_hold": [
+              "Forecasts of the heavy rain that causes floods need the regional model, which scored better at high thresholds.",
+              "The event must lie outside the AI model's training data for a fair test."
+            ],
+            "echoes": []
+          }
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "replication"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "revision_history[]": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "revisions": [
+            {
+              "date": "2026-10-31",
+              "change": "Added the record from the report of the University of Luxembourg researchers.",
+              "source": "https://gmd.copernicus.org/articles/19/9831/2026/",
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-01",
+              "change": "Placed the benefit under its broad categories and recorded its reach, duration, distribution and frequency from its sources.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-03",
+              "change": "Reworded the summary in the house style. No fact changed.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-03",
+              "change": "Marked the benefit as tested: a test showed it, but no one has received it yet.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-06",
+              "change": "Recorded what happened later (unknown).",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-12-13",
+              "change": "Rewrote the headline and the description for a reader who knows none of the names in them. The facts and figures are unchanged.",
+              "source": null,
+              "editor": "AIBD"
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "revisions"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "sector": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "domain": "Weather forecasting / flash floods"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "domain"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "sources[].access_version": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "sources[].citation_locator": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "evidence": [
+            {
+              "kind": "peer-reviewed study",
+              "citation": "Rehman HU, Teferle FNR. Physics vs. AI in weather prediction: evaluating GraphCast, AIFS, and FuXi against an observation-corrected WRF model for flash floods. Geoscientific Model Development 19, 9831-9855 (2026).",
+              "title": "Physics vs. AI in weather prediction: evaluating GraphCast, AIFS, and FuXi against an observation-corrected WRF model for flash floods",
+              "url": "https://gmd.copernicus.org/articles/19/9831/2026/",
+              "date": "2026-10-13",
+              "written_by": "independent",
+              "quote": "At the 1 mm threshold AIFS achieves the highest detection rate (POD 0.835) and GraphCast the highest net categorical skill (CSI 0.424, against 0.415 for AIFS and 0.389 for the assimilated WRF), and AIFS and GraphCast reduce temperature RMSE by 19.0 % and 17.6 % relative to assimilated WRF"
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "evidence"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "sources[].id": {
+      "state": "value_present",
+      "value": {
+        "kind": "identifiers",
+        "identifiers": [
+          "AIBD-0766-source-0001"
+        ],
+        "role": "Existing evidence items, in their original order"
+      },
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Stable within the fingerprinted record version; no source content or source review has been added.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "complete"
+    },
+    "sources[].language": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "sources[].relationship": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "evidence": [
+            {
+              "kind": "peer-reviewed study",
+              "citation": "Rehman HU, Teferle FNR. Physics vs. AI in weather prediction: evaluating GraphCast, AIFS, and FuXi against an observation-corrected WRF model for flash floods. Geoscientific Model Development 19, 9831-9855 (2026).",
+              "title": "Physics vs. AI in weather prediction: evaluating GraphCast, AIFS, and FuXi against an observation-corrected WRF model for flash floods",
+              "url": "https://gmd.copernicus.org/articles/19/9831/2026/",
+              "date": "2026-10-13",
+              "written_by": "independent",
+              "quote": "At the 1 mm threshold AIFS achieves the highest detection rate (POD 0.835) and GraphCast the highest net categorical skill (CSI 0.424, against 0.415 for AIFS and 0.389 for the assimilated WRF), and AIFS and GraphCast reduce temperature RMSE by 19.0 % and 17.6 % relative to assimilated WRF"
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "evidence"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "sources[].upstream_sources": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "strategic_assessments[]": {
+      "state": "unresolved",
+      "family": "strategic assessments",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "summary": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "summary": "In 3 Luxembourg flash floods, the AI weather models GraphCast and AIFS detected light rain and predicted temperature better than a regional model that assimilates observations, although that model did better on heavy rain.",
+          "account": "Two researchers at the University of Luxembourg compared GraphCast, AIFS Single 1.0 and FuXi with a regional WRF model that assimilates observations. They covered flood events in Luxembourg and the Greater Region in July 2016, May and June 2018 and July 2021. Forecasts were checked at 259 to 280 stations per event that were independent of the assimilated observations. The authors report that, at the 1 mm threshold, AIFS had the highest detection rate. GraphCast had the highest net skill, a CSI of 0.424 against 0.389 for WRF. AIFS and GraphCast cut temperature RMSE by 19.0% and 17.6% against the assimilated WRF. The order reversed for heavy rain. At 20 mm in 6 hours, WRF scored 0.160, ahead of AIFS at 0.141 and GraphCast at 0.114. FuXi forecast no exceedances. GraphCast kept its skill in 2021, after its training period, while AIFS was fine-tuned on years that cover all three events. Geoscientific Model Development published the study on October 13, 2026."
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "summary",
+          "account"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "systems[].autonomy_permissions": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "systems[].component_role": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "systems[].deployment_configuration": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "systems[].inputs_outputs": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "systems[].model_name": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "systems[].model_version": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "systems[].product_name": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "system": "GraphCast, AIFS Single 1.0 and FuXi"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "system"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "systems[].provider": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "taxonomy_crosswalks[]": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "title": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "title": "University of Luxembourg researchers find that GraphCast and AIFS beat a regional model on light rain in three flood events",
+          "headline": "Two AI weather models detect light rain better than a regional model in Luxembourg floods"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "title",
+          "headline"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "version": {
+      "state": "value_present",
+      "value": {
+        "kind": "identifiers",
+        "identifiers": [
+          "9f5bc511e52b172aa68a41fcfa65702e9dd46403186a9a847163316ca892f6d6"
+        ],
+        "role": "SHA-256 of normalized original case data"
+      },
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Deterministic content version assigned by the local migration.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "complete"
+    },
+    "workflow": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "account": "Two researchers at the University of Luxembourg compared GraphCast, AIFS Single 1.0 and FuXi with a regional WRF model that assimilates observations. They covered flood events in Luxembourg and the Greater Region in July 2016, May and June 2018 and July 2021. Forecasts were checked at 259 to 280 stations per event that were independent of the assimilated observations. The authors report that, at the 1 mm threshold, AIFS had the highest detection rate. GraphCast had the highest net skill, a CSI of 0.424 against 0.389 for WRF. AIFS and GraphCast cut temperature RMSE by 19.0% and 17.6% against the assimilated WRF. The order reversed for heavy rain. At 20 mm in 6 hours, WRF scored 0.160, ahead of AIFS at 0.141 and GraphCast at 0.114. FuXi forecast no exceedances. GraphCast kept its skill in 2021, after its training period, while AIFS was fine-tuned on years that cover all three events. Geoscientific Model Development published the study on October 13, 2026.",
+          "replication": {
+            "produced_by": [
+              "The AI models and WRF drew initial and boundary data from ERA5 for about 90 simulated days each.",
+              "Forecasts were scored at stations screened to be independent of the assimilated observations."
+            ],
+            "must_hold": [
+              "Forecasts of the heavy rain that causes floods need the regional model, which scored better at high thresholds.",
+              "The event must lie outside the AI model's training data for a fair test."
+            ],
+            "echoes": []
+          }
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "account",
+          "replication"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    }
+  },
+  "curation_complete": false
+}

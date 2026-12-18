@@ -1,0 +1,1563 @@
+{
+  "case_id": "AIBD-0837",
+  "catalog_version": "1.0.0",
+  "source_fingerprint": "5c9bc612c179942ca8c8a7c38e5c7334af6606035db16079be45c923703d079d",
+  "collection_refs": [
+    {
+      "collection_id": "aibd",
+      "version": "2026-10-31"
+    }
+  ],
+  "source_ids": [
+    "AIBD-0837-source-0001",
+    "AIBD-0837-source-0002",
+    "AIBD-0837-source-0003"
+  ],
+  "families": {
+    "strategic assessments": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established strategic assessments record for this case.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "record_ids": []
+    },
+    "evaluations": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established evaluations record for this case.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "record_ids": []
+    },
+    "monetary observations": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established monetary observations record for this case.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "record_ids": []
+    },
+    "institutional decisions": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established institutional decisions record for this case.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "record_ids": []
+    }
+  },
+  "fields": {
+    "actors[]": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "developer": "Wintics",
+          "deployer": "SNCF (rail security services), at stations in the Paris region"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "developer",
+          "deployer"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "actors[].ownership_control": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "ai_contribution": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "ai_relationship": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "category": "aggregate result",
+          "ai_role": {
+            "status": "unassessed",
+            "statement": "The committee counts SNCF's alerts and does not compare detection with and without the tool. Video operators checked each alert and decided on action. The committee states that the vendor trained the models before use and that they did not keep learning."
+          }
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "ai_role",
+          "category"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "assessments[].alternatives": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "assessments[].assessor_date": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "assessments[].depth": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "ratings": [
+            {
+              "group": "organizational",
+              "depth": 2,
+              "reason": "SNCF received 660 true intrusion alerts against 233 false ones, and the committee credits the tool with detecting people on the tracks more regularly."
+            },
+            {
+              "group": "societal",
+              "depth": null,
+              "reason": "The committee names risks to people and equipment that the tool prevents but counts only three interventions owed to it during the Olympics."
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 6 November 2026.",
+        "record_fields": [
+          "ratings"
+        ],
+        "source_refs": [
+          "AIBD-0837-source-0001",
+          "AIBD-0837-source-0002",
+          "AIBD-0837-source-0003"
+        ],
+        "reviewed_on": "2026-11-06"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Organizations: 2. Society: Not assessed."
+      }
+    },
+    "assessments[].display_confidence": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "confidence": "high",
+          "evidence_word": "found",
+          "claim_status": "Found by an inquiry",
+          "basis": "Sources: two independent inquiry reports and the evaluators' inquiry report. For the benefit itself, the cited sources include no independent study or research report.",
+          "interpretation": "Existing display rule preserved; the richer outcome-specific confidence question still needs review."
+        }
+      },
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Derived from the existing case display properties; not a new evidentiary judgment.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "assessments[].rationale": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "ratings": [
+            {
+              "group": "organizational",
+              "depth": 2,
+              "reason": "SNCF received 660 true intrusion alerts against 233 false ones, and the committee credits the tool with detecting people on the tracks more regularly."
+            },
+            {
+              "group": "societal",
+              "depth": null,
+              "reason": "The committee names risks to people and equipment that the tool prevents but counts only three interventions owed to it during the Olympics."
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "ratings"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "assessments[].rubric_version": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "assessments[].status_basis": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "assessments[].target": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "ratings": [
+            {
+              "group": "organizational",
+              "depth": 2,
+              "reason": "SNCF received 660 true intrusion alerts against 233 false ones, and the committee credits the tool with detecting people on the tracks more regularly."
+            },
+            {
+              "group": "societal",
+              "depth": null,
+              "reason": "The committee names risks to people and equipment that the tool prevents but counts only three interventions owed to it during the Olympics."
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "ratings"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "availability": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "brief": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "case_kind": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "case_links[]": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "claims[].evidence_links": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "claims[].evidence_strength": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "answer": "Found by an inquiry. Sources: two independent inquiry reports and the evaluators' inquiry report. For the benefit itself, the cited sources include no independent study or research report.",
+          "evidence_word": "found",
+          "claim_status": "Found by an inquiry"
+        }
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 6 November 2026.",
+        "record_fields": [
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0837-source-0001",
+          "AIBD-0837-source-0002",
+          "AIBD-0837-source-0003"
+        ],
+        "reviewed_on": "2026-11-06"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Found by an inquiry. Sources: two independent inquiry reports and the evaluators' inquiry report. For the benefit itself, the cited sources include no independent study or research report."
+      }
+    },
+    "claims[].missingness": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "The committee evaluated the experiment over about nine months and in practice tested one provider, Wintics. SNCF counted its own alerts. Missed detections could rarely be measured, because that needed operators to watch every feed. The French Senate found the results too limited and fragmentary to justify either keeping or abandoning the tool."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 6 November 2026.",
+        "record_fields": [
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0837-source-0001",
+          "AIBD-0837-source-0002"
+        ],
+        "reviewed_on": "2026-11-06"
+      },
+      "review_state": "reviewed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The committee evaluated the experiment over about nine months and in practice tested one provider, Wintics. SNCF counted its own alerts. Missed detections could rarely be measured, because that needed operators to watch every feed. The French Senate found the results too limited and fragmentary to justify either keeping or abandoning the tool."
+      }
+    },
+    "claims[].proposition": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "cross_border_flows[]": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "decisions[].action_outcome": {
+      "state": "unresolved",
+      "family": "institutional decisions",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "decisions[].grounds": {
+      "state": "unresolved",
+      "family": "institutional decisions",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "decisions[].institution_task": {
+      "state": "unresolved",
+      "family": "institutional decisions",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "decisions[].success_criterion": {
+      "state": "unresolved",
+      "family": "institutional decisions",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "deployment_stage": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "classification": "pilot",
+          "answer": "The system was used in a pilot. The use was a statutory experiment for the 2024 Olympic and Paralympic Games and other events.",
+          "scope": "The period and activity described in the case."
+        }
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "record_fields": [
+          "account",
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0837-source-0001"
+        ],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "The system was used in a pilot. The use was a statutory experiment for the 2024 Olympic and Paralympic Games and other events."
+      }
+    },
+    "economics[].amount": {
+      "state": "unresolved",
+      "family": "monetary observations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "economics[].costs[]": {
+      "state": "unresolved",
+      "family": "monetary observations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "economics[].counterfactual": {
+      "state": "unresolved",
+      "family": "monetary observations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "economics[].currency_price_basis": {
+      "state": "unresolved",
+      "family": "monetary observations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "economics[].gross_net": {
+      "state": "unresolved",
+      "family": "monetary observations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "economics[].measure_type": {
+      "state": "unresolved",
+      "family": "monetary observations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "economics[].period_unit": {
+      "state": "unresolved",
+      "family": "monetary observations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "economics[].realization": {
+      "state": "unresolved",
+      "family": "monetary observations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "economics[].recipient_payer": {
+      "state": "unresolved",
+      "family": "monetary observations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "economics[].return_payback": {
+      "state": "unresolved",
+      "family": "monetary observations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "economics[].valuation_method": {
+      "state": "unresolved",
+      "family": "monetary observations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "editorial.capture_quality": {
+      "state": "not_assessed",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "editorial.inclusion_decision": {
+      "state": "not_assessed",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "editorial.information_gaps": {
+      "state": "not_assessed",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "editorial.review_state": {
+      "state": "not_assessed",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].ai_uplift": {
+      "state": "unresolved",
+      "family": "evaluations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].comparator": {
+      "state": "unresolved",
+      "family": "evaluations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].design": {
+      "state": "unresolved",
+      "family": "evaluations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].effect": {
+      "state": "unresolved",
+      "family": "evaluations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].exposure": {
+      "state": "unresolved",
+      "family": "evaluations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].id": {
+      "state": "unresolved",
+      "family": "evaluations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].measurement_method": {
+      "state": "unresolved",
+      "family": "evaluations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].metric": {
+      "state": "unresolved",
+      "family": "evaluations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].reproduction_materials": {
+      "state": "unresolved",
+      "family": "evaluations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].setting_sample": {
+      "state": "unresolved",
+      "family": "evaluations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].uncertainty_limitations": {
+      "state": "unresolved",
+      "family": "evaluations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "external_references[]": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "follow_up[]": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "later": {
+            "status": "persisted",
+            "date": "2026-05-26",
+            "note": "France extended the algorithmic video experiment that SNCF used to the end of 2027, and the Constitutional Council upheld the extension. On May 26, 2026, the Senate voted to extend it to December 2030.",
+            "quote": "À peine la prolongation de l'expérimentation de la vidéosurveillance algorithmique aux Jeux olympiques validée jusqu'en 2027 par le Conseil constitutionnel, le Sénat vient de voter sa prolongation jusqu'en décembre 2030.",
+            "url": "https://next.ink/239545/videosurveillance-algorithmique-la-loi-ripost-etend-encore-la-prolongation-jusquen-2030/"
+          }
+        }
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 6 November 2026.",
+        "record_fields": [
+          "later"
+        ],
+        "source_refs": [
+          "https://next.ink/239545/videosurveillance-algorithmique-la-loi-ripost-etend-encore-la-prolongation-jusquen-2030/"
+        ],
+        "reviewed_on": "2026-11-06"
+      },
+      "review_state": "reviewed",
+      "coverage": "partial",
+      "display": {
+        "answer": "France extended the algorithmic video experiment that SNCF used to the end of 2027, and the Constitutional Council upheld the extension. On May 26, 2026, the Senate voted to extend it to December 2030."
+      }
+    },
+    "human_oversight": {
+      "state": "value_present",
+      "review_state": "reviewed",
+      "coverage": "partial",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Read from the benefit's account, the editor's statement of the system's part and the quoted sources on 7 November 2026.",
+        "record_fields": [
+          "account",
+          "ai_role",
+          "evidence"
+        ],
+        "source_refs": [],
+        "reviewed_on": "2026-11-07"
+      },
+      "display": {
+        "answer": "The software flagged people entering forbidden zones to SNCF's video operators, who checked each alert and decided on action. The committee found that interventions owed to the AI alone were rare."
+      },
+      "value": {
+        "kind": "text",
+        "text": "The software flagged people entering forbidden zones to SNCF's video operators, who checked each alert and decided on action. The committee found that interventions owed to the AI alone were rare."
+      }
+    },
+    "id": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "id": "AIBD-0837"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "id"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "infrastructure_dependencies[]": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "outcomes[].beneficiaries": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "outcomes[].beneficiary_count": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "outcomes[].benefit_type": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "benefit_type": "Reduced Risk"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "benefit_type"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "outcomes[].claim": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "account": "A 2023 law let French police and transport operators test algorithmic video analysis at events, among them the 2024 Olympic and Paralympic Games. A statutory committee chaired by Christian Vigouroux evaluated the experiment. It reported in January 2025. Its members included the heads of SNCF and RATP. Each head could send a representative instead. At SNCF stations in the Paris region, Wintics software flagged people entering forbidden zones to video operators. Over 56 days at six events, SNCF counted 660 true and 233 false intrusion alerts. The committee found that the tool let SNCF detect people on the tracks more regularly, preventing risks to people. It found that the tool also prevented risks to equipment. During the Olympics SNCF made three interventions owed to the AI, all for intrusions. Once, police arrested a person whom an alert had flagged on the tracks at Gare du Nord. SNCF's abandoned-object alerts were 62% false. The committee found that interventions owed to the AI alone were rare.",
+          "benefit_type": "Reduced Risk"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "account",
+          "benefit_type"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "outcomes[].distribution": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "outcomes[].duration": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "outcomes[].id": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "outcomes[].stakeholder_group": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "ratings": [
+            {
+              "group": "organizational",
+              "depth": 2,
+              "reason": "SNCF received 660 true intrusion alerts against 233 false ones, and the committee credits the tool with detecting people on the tracks more regularly."
+            },
+            {
+              "group": "societal",
+              "depth": null,
+              "reason": "The committee names risks to people and equipment that the tool prevents but counts only three interventions owed to it during the Olympics."
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "ratings"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "outcomes[].status": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "benefit_status": "mixed"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "benefit_status"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "outcomes[].tradeoffs": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "SNCF logged 233 false intrusion alerts, and about two-thirds of its abandoned-object alerts were false. The committee notes that false alerts take up operators' time and erode their trust. A moved camera produces many false positives and negatives and needs tedious recalibration. The committee judged the interventions owed to the AI extremely few for the technical and financial means deployed."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 6 November 2026.",
+        "record_fields": [
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0837-source-0001"
+        ],
+        "reviewed_on": "2026-11-06"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "SNCF logged 233 false intrusion alerts, and about two-thirds of its abandoned-object alerts were false. The committee notes that false alerts take up operators' time and erode their trust. A moved camera produces many false positives and negatives and needs tedious recalibration. The committee judged the interventions owed to the AI extremely few for the technical and financial means deployed."
+      }
+    },
+    "outcomes[].unexpected": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "unexpected": false,
+          "purpose": "Wintics built its algorithmic video processing to alert operators to predetermined events in camera images, such as people entering forbidden zones."
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "unexpected",
+          "purpose"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "places[]": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "location": "Paris region, France",
+          "developer_country": "France",
+          "deployer_country": "France"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "location",
+          "developer_country",
+          "deployer_country"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "publication_terms": {
+      "state": "not_assessed",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "purpose": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "purpose": "Wintics built its algorithmic video processing to alert operators to predetermined events in camera images, such as people entering forbidden zones."
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "purpose"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "record_dates": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "date_observed": "2024-01-01",
+          "date_basis": "event",
+          "date_precision": "year",
+          "revisions": [
+            {
+              "date": "2026-10-31",
+              "change": "Added the record from the report of the Comité d'évaluation de l'expérimentation de traitements algorithmiques d'images.",
+              "source": "https://www.interieur.gouv.fr/sites/minint/files/medias/documents/2025-01/Rapport1701_v200125%20avecannexes1a%CC%806.pdf",
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-10-31",
+              "change": "Added an independent inquiry report that supports the benefit.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-10-31",
+              "change": "Added an independent inquiry report that questions the benefit.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-01",
+              "change": "Placed the benefit under its broad categories and recorded its reach, duration, distribution and frequency from its sources.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-02",
+              "change": "Added English translations of 3 quotations in other languages.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-03",
+              "change": "Reworded the account in the house style. No fact changed.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-06",
+              "change": "Recorded what happened later (persisted).",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-12-13",
+              "change": "Rewrote the headline and the description for a reader who knows none of the names in them. The facts and figures are unchanged.",
+              "source": null,
+              "editor": "AIBD"
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "date_observed",
+          "date_basis",
+          "date_precision",
+          "revisions"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "replication.attempts[]": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "replication.conditions": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "replication": {
+            "produced_by": [
+              "The vendor trained the models before deployment, and they did not keep learning in use.",
+              "Operators set the parameters for each camera during a calibration phase.",
+              "Video operators checked each alert before any intervention."
+            ],
+            "must_hold": [
+              "The camera's view is well lit.",
+              "Staff can reach the spot quickly after an alert.",
+              "The station has too few agents to watch every zone."
+            ],
+            "echoes": []
+          }
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "replication"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "revision_history[]": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "revisions": [
+            {
+              "date": "2026-10-31",
+              "change": "Added the record from the report of the Comité d'évaluation de l'expérimentation de traitements algorithmiques d'images.",
+              "source": "https://www.interieur.gouv.fr/sites/minint/files/medias/documents/2025-01/Rapport1701_v200125%20avecannexes1a%CC%806.pdf",
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-10-31",
+              "change": "Added an independent inquiry report that supports the benefit.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-10-31",
+              "change": "Added an independent inquiry report that questions the benefit.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-01",
+              "change": "Placed the benefit under its broad categories and recorded its reach, duration, distribution and frequency from its sources.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-02",
+              "change": "Added English translations of 3 quotations in other languages.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-03",
+              "change": "Reworded the account in the house style. No fact changed.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-06",
+              "change": "Recorded what happened later (persisted).",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-12-13",
+              "change": "Rewrote the headline and the description for a reader who knows none of the names in them. The facts and figures are unchanged.",
+              "source": null,
+              "editor": "AIBD"
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "revisions"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "sector": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "domain": "Railway safety / trespass detection"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "domain"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "sources[].access_version": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "sources[].citation_locator": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "evidence": [
+            {
+              "kind": "inquiry report",
+              "citation": "Comité d'évaluation de l'expérimentation de traitements algorithmiques d'images (chair Christian Vigouroux). Expérimentation de traitements algorithmiques d'images légalement collectées au moyen de systèmes de vidéoprotection, rapport du comité d'évaluation. Ministère de l'Intérieur, January 2025. § 3.2.1, p. 68, and § 2.3.5, p. 59.",
+              "title": "Expérimentation de traitements algorithmiques d'images légalement collectées au moyen de systèmes de vidéoprotection – Rapport du comité d'évaluation",
+              "url": "https://www.interieur.gouv.fr/sites/minint/files/medias/documents/2025-01/Rapport1701_v200125%20avecannexes1a%CC%806.pdf",
+              "date": null,
+              "written_by": "evaluator",
+              "quote": "Il en est ainsi, en particulier, pour la SNCF et la RATP, à qui il permet de détecter de façon plus régulière la présence de personnes sur les voies, en prévenant ainsi des risques pour la sécurité des personnes ou du matériel (en cas de tentative de sabotage) et, accessoirement, en limitant les perturbations causées à l’exploitation du réseau.",
+              "quote_translation": "This is the case, in particular, for the SNCF and the RATP, for which it makes it possible to detect more consistently the presence of people on the tracks, thereby preventing risks to the safety of people or equipment (in the event of attempted sabotage) and, incidentally, limiting disruptions to network operations."
+            },
+            {
+              "kind": "inquiry report",
+              "citation": "Sénat, commission des lois. Rapport d'information n° 374 (2024-2025) sur le bilan de la mise en œuvre de la loi du 19 mai 2023 relative aux jeux Olympiques et Paralympiques de 2024 (vidéoprotection intelligente et sécurité privée), by Françoise Dumont and Marie-Pierre de La Gontrie. Registered 19 February 2025.",
+              "title": "Rapport d'information sur le bilan de la mise en œuvre de la loi du 19 mai 2023 relative aux jeux Olympiques et Paralympiques de 2024 (vidéoprotection intelligente et sécurité privée)",
+              "url": "https://www.senat.fr/rap/r24-374/r24-3741.pdf",
+              "date": "2025-02-19",
+              "written_by": "independent",
+              "quote": "De même, les signalements relatifs à des intrusions représentent 57 % des signalements totaux opérés par le dispositif expérimenté par la SNCF (1 552 signalements), avec un taux de « vrais positifs » de 74 %.",
+              "quote_translation": "Likewise, alerts relating to intrusions account for 57% of the total alerts issued by the system trialed by the SNCF (1,552 alerts), with a “true positive” rate of 74%."
+            },
+            {
+              "kind": "inquiry report",
+              "citation": "Assemblée nationale, Commission des lois (mission flash; rapporteurs Éric Martineau and Stéphane Peu) (2025). Rapport d'information sur le bilan sécuritaire des Jeux olympiques et paralympiques de 2024 (n° 1156), Quatrième partie, I (pp. 121-138), especially I.D 'Des conditions d'expérimentation insuffisantes' (p. 136).",
+              "title": "Rapport d'information sur le bilan sécuritaire des Jeux olympiques et paralympiques de 2024 (n° 1156)",
+              "url": "https://www.assemblee-nationale.fr/dyn/17/rapports/cion_lois/l17b1156_rapport-information.pdf",
+              "date": "2025-03-19",
+              "written_by": "independent",
+              "quote": "vos rapporteurs ont pu constater que l'expérimentation a apporté quelques enseignements mais pas de réponse satisfaisante et pérenne quant à la pertinence du recours à l'intelligence artificielle (IA) en matière de vidéoprotection.",
+              "supports_benefit": false,
+              "quote_translation": "your rapporteurs found that the experiment provided some lessons but no satisfactory and lasting answer as to the relevance of using artificial intelligence (AI) for video protection."
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "evidence"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "sources[].id": {
+      "state": "value_present",
+      "value": {
+        "kind": "identifiers",
+        "identifiers": [
+          "AIBD-0837-source-0001",
+          "AIBD-0837-source-0002",
+          "AIBD-0837-source-0003"
+        ],
+        "role": "Existing evidence items, in their original order"
+      },
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Stable within the fingerprinted record version; no source content or source review has been added.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "complete"
+    },
+    "sources[].language": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "sources[].relationship": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "evidence": [
+            {
+              "kind": "inquiry report",
+              "citation": "Comité d'évaluation de l'expérimentation de traitements algorithmiques d'images (chair Christian Vigouroux). Expérimentation de traitements algorithmiques d'images légalement collectées au moyen de systèmes de vidéoprotection, rapport du comité d'évaluation. Ministère de l'Intérieur, January 2025. § 3.2.1, p. 68, and § 2.3.5, p. 59.",
+              "title": "Expérimentation de traitements algorithmiques d'images légalement collectées au moyen de systèmes de vidéoprotection – Rapport du comité d'évaluation",
+              "url": "https://www.interieur.gouv.fr/sites/minint/files/medias/documents/2025-01/Rapport1701_v200125%20avecannexes1a%CC%806.pdf",
+              "date": null,
+              "written_by": "evaluator",
+              "quote": "Il en est ainsi, en particulier, pour la SNCF et la RATP, à qui il permet de détecter de façon plus régulière la présence de personnes sur les voies, en prévenant ainsi des risques pour la sécurité des personnes ou du matériel (en cas de tentative de sabotage) et, accessoirement, en limitant les perturbations causées à l’exploitation du réseau.",
+              "quote_translation": "This is the case, in particular, for the SNCF and the RATP, for which it makes it possible to detect more consistently the presence of people on the tracks, thereby preventing risks to the safety of people or equipment (in the event of attempted sabotage) and, incidentally, limiting disruptions to network operations."
+            },
+            {
+              "kind": "inquiry report",
+              "citation": "Sénat, commission des lois. Rapport d'information n° 374 (2024-2025) sur le bilan de la mise en œuvre de la loi du 19 mai 2023 relative aux jeux Olympiques et Paralympiques de 2024 (vidéoprotection intelligente et sécurité privée), by Françoise Dumont and Marie-Pierre de La Gontrie. Registered 19 February 2025.",
+              "title": "Rapport d'information sur le bilan de la mise en œuvre de la loi du 19 mai 2023 relative aux jeux Olympiques et Paralympiques de 2024 (vidéoprotection intelligente et sécurité privée)",
+              "url": "https://www.senat.fr/rap/r24-374/r24-3741.pdf",
+              "date": "2025-02-19",
+              "written_by": "independent",
+              "quote": "De même, les signalements relatifs à des intrusions représentent 57 % des signalements totaux opérés par le dispositif expérimenté par la SNCF (1 552 signalements), avec un taux de « vrais positifs » de 74 %.",
+              "quote_translation": "Likewise, alerts relating to intrusions account for 57% of the total alerts issued by the system trialed by the SNCF (1,552 alerts), with a “true positive” rate of 74%."
+            },
+            {
+              "kind": "inquiry report",
+              "citation": "Assemblée nationale, Commission des lois (mission flash; rapporteurs Éric Martineau and Stéphane Peu) (2025). Rapport d'information sur le bilan sécuritaire des Jeux olympiques et paralympiques de 2024 (n° 1156), Quatrième partie, I (pp. 121-138), especially I.D 'Des conditions d'expérimentation insuffisantes' (p. 136).",
+              "title": "Rapport d'information sur le bilan sécuritaire des Jeux olympiques et paralympiques de 2024 (n° 1156)",
+              "url": "https://www.assemblee-nationale.fr/dyn/17/rapports/cion_lois/l17b1156_rapport-information.pdf",
+              "date": "2025-03-19",
+              "written_by": "independent",
+              "quote": "vos rapporteurs ont pu constater que l'expérimentation a apporté quelques enseignements mais pas de réponse satisfaisante et pérenne quant à la pertinence du recours à l'intelligence artificielle (IA) en matière de vidéoprotection.",
+              "supports_benefit": false,
+              "quote_translation": "your rapporteurs found that the experiment provided some lessons but no satisfactory and lasting answer as to the relevance of using artificial intelligence (AI) for video protection."
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "evidence"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "sources[].upstream_sources": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "strategic_assessments[]": {
+      "state": "unresolved",
+      "family": "strategic assessments",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "summary": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "summary": "In its evaluation of a French experiment with algorithmic video analysis, a statutory committee found that video analytics from Wintics let SNCF (the French rail operator) detect people on the tracks more regularly. SNCF counted 660 true and 233 false intrusion alerts.",
+          "account": "A 2023 law let French police and transport operators test algorithmic video analysis at events, among them the 2024 Olympic and Paralympic Games. A statutory committee chaired by Christian Vigouroux evaluated the experiment. It reported in January 2025. Its members included the heads of SNCF and RATP. Each head could send a representative instead. At SNCF stations in the Paris region, Wintics software flagged people entering forbidden zones to video operators. Over 56 days at six events, SNCF counted 660 true and 233 false intrusion alerts. The committee found that the tool let SNCF detect people on the tracks more regularly, preventing risks to people. It found that the tool also prevented risks to equipment. During the Olympics SNCF made three interventions owed to the AI, all for intrusions. Once, police arrested a person whom an alert had flagged on the tracks at Gare du Nord. SNCF's abandoned-object alerts were 62% false. The committee found that interventions owed to the AI alone were rare."
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "summary",
+          "account"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "systems[].autonomy_permissions": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "systems[].component_role": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "systems[].deployment_configuration": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "systems[].inputs_outputs": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "systems[].model_name": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "systems[].model_version": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "systems[].product_name": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "system": "Algorithmic video processing developed by Wintics"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "system"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "systems[].provider": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "taxonomy_crosswalks[]": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "title": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "title": "A French evaluation committee found that Wintics analytics helped SNCF spot people on tracks more often, with a quarter of intrusion alerts false",
+          "headline": "Video analytics with AI help a French rail operator spot people on the tracks"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "title",
+          "headline"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "version": {
+      "state": "value_present",
+      "value": {
+        "kind": "identifiers",
+        "identifiers": [
+          "5c9bc612c179942ca8c8a7c38e5c7334af6606035db16079be45c923703d079d"
+        ],
+        "role": "SHA-256 of normalized original case data"
+      },
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Deterministic content version assigned by the local migration.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "complete"
+    },
+    "workflow": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "account": "A 2023 law let French police and transport operators test algorithmic video analysis at events, among them the 2024 Olympic and Paralympic Games. A statutory committee chaired by Christian Vigouroux evaluated the experiment. It reported in January 2025. Its members included the heads of SNCF and RATP. Each head could send a representative instead. At SNCF stations in the Paris region, Wintics software flagged people entering forbidden zones to video operators. Over 56 days at six events, SNCF counted 660 true and 233 false intrusion alerts. The committee found that the tool let SNCF detect people on the tracks more regularly, preventing risks to people. It found that the tool also prevented risks to equipment. During the Olympics SNCF made three interventions owed to the AI, all for intrusions. Once, police arrested a person whom an alert had flagged on the tracks at Gare du Nord. SNCF's abandoned-object alerts were 62% false. The committee found that interventions owed to the AI alone were rare.",
+          "replication": {
+            "produced_by": [
+              "The vendor trained the models before deployment, and they did not keep learning in use.",
+              "Operators set the parameters for each camera during a calibration phase.",
+              "Video operators checked each alert before any intervention."
+            ],
+            "must_hold": [
+              "The camera's view is well lit.",
+              "Staff can reach the spot quickly after an alert.",
+              "The station has too few agents to watch every zone."
+            ],
+            "echoes": []
+          }
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "account",
+          "replication"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    }
+  },
+  "curation_complete": false
+}

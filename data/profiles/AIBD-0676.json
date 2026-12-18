@@ -1,0 +1,1471 @@
+{
+  "case_id": "AIBD-0676",
+  "catalog_version": "1.0.0",
+  "source_fingerprint": "8f9106602379a6a72a727fdcda9b4e69a2f474b7d21734e0eb2c8c292f70e660",
+  "collection_refs": [
+    {
+      "collection_id": "aibd",
+      "version": "2026-10-31"
+    }
+  ],
+  "source_ids": [
+    "AIBD-0676-source-0001"
+  ],
+  "families": {
+    "strategic assessments": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established strategic assessments record for this case.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "record_ids": []
+    },
+    "evaluations": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established evaluations record for this case.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "record_ids": []
+    },
+    "monetary observations": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established monetary observations record for this case.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "record_ids": []
+    },
+    "institutional decisions": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established institutional decisions record for this case.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "record_ids": []
+    }
+  },
+  "fields": {
+    "actors[]": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "developer": "U.S. Customs and Border Protection (GAO does not name the algorithm's supplier)",
+          "deployer": "U.S. Customs and Border Protection with airline and airport partners"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "developer",
+          "deployer"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "actors[].ownership_control": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "ai_contribution": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "ai_relationship": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "category": "aggregate result",
+          "ai_role": {
+            "status": "unassessed",
+            "statement": "The accuracy figures come from CBP's own test agent, and GAO checked the calculations. GAO notes that NIST was to test an algorithm similar to the one in the service for demographic effects. GAO does not name the algorithm's supplier or say how it was trained."
+          }
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "ai_role",
+          "category"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "assessments[].alternatives": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "assessments[].assessor_date": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "assessments[].depth": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "ratings": [
+            {
+              "group": "organizational",
+              "depth": 2,
+              "reason": "The test measured 98% correct matches and 0.0092% false matches, which lets CBP record departures as biometrically confirmed."
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 6 November 2026.",
+        "record_fields": [
+          "ratings"
+        ],
+        "source_refs": [
+          "AIBD-0676-source-0001"
+        ],
+        "reviewed_on": "2026-11-06"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Organizations: 2."
+      }
+    },
+    "assessments[].display_confidence": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "confidence": "high",
+          "evidence_word": "found",
+          "claim_status": "Found by an auditor",
+          "basis": "Sources: one independent audit report. The cited evidence includes no independent study or research report.",
+          "interpretation": "Existing display rule preserved; the richer outcome-specific confidence question still needs review."
+        }
+      },
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Derived from the existing case display properties; not a new evidentiary judgment.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "assessments[].rationale": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "ratings": [
+            {
+              "group": "organizational",
+              "depth": 2,
+              "reason": "The test measured 98% correct matches and 0.0092% false matches, which lets CBP record departures as biometrically confirmed."
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "ratings"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "assessments[].rubric_version": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "assessments[].status_basis": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "assessments[].target": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "ratings": [
+            {
+              "group": "organizational",
+              "depth": 2,
+              "reason": "The test measured 98% correct matches and 0.0092% false matches, which lets CBP record departures as biometrically confirmed."
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "ratings"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "availability": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "brief": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "case_kind": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "case_links[]": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "claims[].evidence_links": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "claims[].evidence_strength": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "answer": "Found by an auditor. Sources: one independent audit report. The cited evidence includes no independent study or research report.",
+          "evidence_word": "found",
+          "claim_status": "Found by an auditor"
+        }
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 6 November 2026.",
+        "record_fields": [
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0676-source-0001"
+        ],
+        "reviewed_on": "2026-11-06"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Found by an auditor. Sources: one independent audit report. The cited evidence includes no independent study or research report."
+      }
+    },
+    "claims[].missingness": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "CBP's own test agent ran the operational test for about three weeks, from 20 May to 13 June 2019, at three airports. CBP monitors performance, but officials are not alerted when it falls below minimum requirements. DHS's test director found no clear, measurable benefit to CBP's existing operations at airports."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 6 November 2026.",
+        "record_fields": [
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0676-source-0001"
+        ],
+        "reviewed_on": "2026-11-06"
+      },
+      "review_state": "reviewed",
+      "coverage": "partial",
+      "display": {
+        "answer": "CBP's own test agent ran the operational test for about three weeks, from May 20 to June 13, 2019, at three airports. CBP monitors performance, but officials are not alerted when it falls below minimum requirements. DHS's test director found no clear, measurable benefit to CBP's existing operations at airports."
+      }
+    },
+    "claims[].proposition": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "cross_border_flows[]": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "decisions[].action_outcome": {
+      "state": "unresolved",
+      "family": "institutional decisions",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "decisions[].grounds": {
+      "state": "unresolved",
+      "family": "institutional decisions",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "decisions[].institution_task": {
+      "state": "unresolved",
+      "family": "institutional decisions",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "decisions[].success_criterion": {
+      "state": "unresolved",
+      "family": "institutional decisions",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "deployment_stage": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "classification": "pilot",
+          "answer": "The system was used in a pilot. By May 2020 CBP and airlines used air exit at one or more gates in 27 airports, and the test covered three of them.",
+          "scope": "The period and activity described in the case."
+        }
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "record_fields": [
+          "account",
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0676-source-0001"
+        ],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "The system was used in a pilot. By May 2020 CBP and airlines used air exit at one or more gates in 27 airports, and the test covered three of them."
+      }
+    },
+    "economics[].amount": {
+      "state": "unresolved",
+      "family": "monetary observations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "economics[].costs[]": {
+      "state": "unresolved",
+      "family": "monetary observations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "economics[].counterfactual": {
+      "state": "unresolved",
+      "family": "monetary observations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "economics[].currency_price_basis": {
+      "state": "unresolved",
+      "family": "monetary observations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "economics[].gross_net": {
+      "state": "unresolved",
+      "family": "monetary observations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "economics[].measure_type": {
+      "state": "unresolved",
+      "family": "monetary observations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "economics[].period_unit": {
+      "state": "unresolved",
+      "family": "monetary observations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "economics[].realization": {
+      "state": "unresolved",
+      "family": "monetary observations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "economics[].recipient_payer": {
+      "state": "unresolved",
+      "family": "monetary observations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "economics[].return_payback": {
+      "state": "unresolved",
+      "family": "monetary observations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "economics[].valuation_method": {
+      "state": "unresolved",
+      "family": "monetary observations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "editorial.capture_quality": {
+      "state": "not_assessed",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "editorial.inclusion_decision": {
+      "state": "not_assessed",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "editorial.information_gaps": {
+      "state": "not_assessed",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "editorial.review_state": {
+      "state": "not_assessed",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].ai_uplift": {
+      "state": "unresolved",
+      "family": "evaluations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].comparator": {
+      "state": "unresolved",
+      "family": "evaluations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].design": {
+      "state": "unresolved",
+      "family": "evaluations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].effect": {
+      "state": "unresolved",
+      "family": "evaluations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].exposure": {
+      "state": "unresolved",
+      "family": "evaluations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].id": {
+      "state": "unresolved",
+      "family": "evaluations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].measurement_method": {
+      "state": "unresolved",
+      "family": "evaluations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].metric": {
+      "state": "unresolved",
+      "family": "evaluations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].reproduction_materials": {
+      "state": "unresolved",
+      "family": "evaluations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].setting_sample": {
+      "state": "unresolved",
+      "family": "evaluations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].uncertainty_limitations": {
+      "state": "unresolved",
+      "family": "evaluations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "external_references[]": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "paired_incident": {
+            "source": "CNN",
+            "date": "2020-09-23",
+            "title": "Border agency did 'not adequately safeguard' facial recognition data, watchdog finds",
+            "url": "https://www.cnn.com/2020/09/23/politics/customs-border-protection-data-breach-watchdog-report/index.html",
+            "severity": null,
+            "group": "organizational",
+            "basis": "A comparable harm: CNN reported on September 23, 2020, that the DHS Inspector General had reviewed a 2019 breach of data from Customs and Border Protection's pilot of facial recognition for people leaving the United States by land. A subcontractor copied about 184,000 traveler images to its own network without the agency's knowledge, and at least 19 of them were later posted to the dark web. The Inspector General concluded that the agency had not adequately safeguarded the data and warned that the breach may make travelers reluctant to let the Department of Homeland Security capture their biometrics. The GAO report of September 2, 2020, that the benefit rests on predates the Inspector General's review and does not cite it."
+          }
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Mapped from the revised AIBD record; see its revision history for the sources of the revision.",
+        "record_fields": [
+          "paired_incident"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "follow_up[]": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "later": {
+            "status": "scaled",
+            "date": null,
+            "note": "GAO reports that DHS leadership approved air exit in December 2019 to move forward and fully deploy to airports.",
+            "quote": "DHS leadership reviewed the Director’s findings at an Acquisition Review Board meeting in December 2019 and approved air exit to move forward and fully deploy to airports.",
+            "url": "https://www.gao.gov/assets/gao-20-568.pdf"
+          }
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "later"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "human_oversight": {
+      "state": "value_present",
+      "review_state": "reviewed",
+      "coverage": "partial",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Read from the benefit's account, the editor's statement of the system's part and the quoted sources on 7 November 2026.",
+        "record_fields": [
+          "account",
+          "ai_role",
+          "evidence"
+        ],
+        "source_refs": [],
+        "reviewed_on": "2026-11-07"
+      },
+      "display": {
+        "answer": "The sources do not say whether an officer verified each match before the departure was confirmed."
+      },
+      "value": {
+        "kind": "text",
+        "text": "The sources do not say whether an officer verified each match before the departure was confirmed."
+      }
+    },
+    "id": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "id": "AIBD-0676"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "id"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "infrastructure_dependencies[]": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "outcomes[].beneficiaries": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "outcomes[].beneficiary_count": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "outcomes[].benefit_type": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "benefit_type": "Improved Task Accuracy"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "benefit_type"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "outcomes[].claim": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "account": "U.S. Customs and Border Protection (CBP) uses facial recognition at departure gates to confirm that foreign travelers have left the United States. By May 2020 it had deployed this capability, called air exit, with airlines at 27 airports. From May 20 to June 13, 2019, a test agent within CBP ran an operational test at Detroit, New York JFK, and Orlando airports. The test found that the system correctly matched 98% of travelers' photos, against a requirement of 90%. False matches occurred in 0.0092% of cases, against a limit of 0.1%. The Government Accountability Office (GAO) reviewed the calculations and judged the data sufficiently reliable. In a report of September 2, 2020, GAO found that airlines captured photos of only about 80% of in-scope travelers, short of the 97% requirement. The test agent traced the gap to camera outages, badly configured gates, and agents who skipped the cameras for some travelers. DHS's test director found no clear, measurable benefit to officers' work at airports. He judged that confirmed departures made exit records more reliable.",
+          "benefit_type": "Improved Task Accuracy"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "account",
+          "benefit_type"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "outcomes[].distribution": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "outcomes[].duration": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "outcomes[].id": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "outcomes[].stakeholder_group": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "ratings": [
+            {
+              "group": "organizational",
+              "depth": 2,
+              "reason": "The test measured 98% correct matches and 0.0092% false matches, which lets CBP record departures as biometrically confirmed."
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "ratings"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "outcomes[].status": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "benefit_status": "mixed"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "benefit_status"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "outcomes[].tradeoffs": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "As of May 2020, CBP had audited only one of more than 20 airline partners for privacy compliance. On one flight GAO observed, the system could not match about 25% of travelers because of camera and lighting problems. After a 2019 data breach, CBP increased audits of contractors. Airline agents skipped photos of some families and wheelchair users."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 6 November 2026.",
+        "record_fields": [
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0676-source-0001"
+        ],
+        "reviewed_on": "2026-11-06"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "As of May 2020, CBP had audited only one of more than 20 airline partners for privacy compliance. On one flight GAO observed, the system could not match about 25% of travelers because of camera and lighting problems. After a 2019 data breach, CBP increased audits of contractors. Airline agents skipped photos of some families and wheelchair users."
+      }
+    },
+    "outcomes[].unexpected": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "unexpected": false,
+          "purpose": "U.S. Customs and Border Protection built the Traveler Verification Service to match a traveler's live photo at the gate with photos of the passengers on the flight."
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "unexpected",
+          "purpose"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "places[]": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "location": "Detroit, New York JFK and Orlando airports, United States (test sites)",
+          "developer_country": "United States",
+          "deployer_country": "United States"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "location",
+          "developer_country",
+          "deployer_country"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "publication_terms": {
+      "state": "not_assessed",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "purpose": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "purpose": "U.S. Customs and Border Protection built the Traveler Verification Service to match a traveler's live photo at the gate with photos of the passengers on the flight."
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "purpose"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "record_dates": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "date_observed": "2019-05-20",
+          "date_basis": "event",
+          "date_precision": "year",
+          "revisions": [
+            {
+              "date": "2026-10-31",
+              "change": "Added the record from the finding of the Government Accountability Office.",
+              "source": "https://www.gao.gov/assets/gao-20-568.pdf",
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-01",
+              "change": "Placed the benefit under its broad categories and recorded its reach, duration, distribution and frequency from its sources.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-03",
+              "change": "Reworded the title and summary in the house style. No fact changed.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-03",
+              "change": "Corrected whether the system learns from data to not shown, because no source shows that it learned from data.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-05",
+              "change": "Recorded the distribution of the benefit from its sources.",
+              "source": "https://www.gao.gov/assets/gao-20-568.pdf",
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-12-13",
+              "change": "Rewrote the headline and the description for a reader who knows none of the names in them. The facts and figures are unchanged.",
+              "source": null,
+              "editor": "AIBD"
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "date_observed",
+          "date_basis",
+          "date_precision",
+          "revisions"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "replication.attempts[]": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "replication.conditions": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "replication": {
+            "produced_by": [
+              "Galleries for each flight were built from passenger manifests and photos in government records.",
+              "Airline staff photographed travelers at the gate with cameras linked to the service."
+            ],
+            "must_hold": [
+              "Cameras and gate systems must work and be set up correctly.",
+              "Airlines must photograph all in-scope travelers and avoid manual boarding."
+            ],
+            "echoes": []
+          }
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "replication"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "revision_history[]": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "revisions": [
+            {
+              "date": "2026-10-31",
+              "change": "Added the record from the finding of the Government Accountability Office.",
+              "source": "https://www.gao.gov/assets/gao-20-568.pdf",
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-01",
+              "change": "Placed the benefit under its broad categories and recorded its reach, duration, distribution and frequency from its sources.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-03",
+              "change": "Reworded the title and summary in the house style. No fact changed.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-03",
+              "change": "Corrected whether the system learns from data to not shown, because no source shows that it learned from data.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-05",
+              "change": "Recorded the distribution of the benefit from its sources.",
+              "source": "https://www.gao.gov/assets/gao-20-568.pdf",
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-12-13",
+              "change": "Rewrote the headline and the description for a reader who knows none of the names in them. The facts and figures are unchanged.",
+              "source": null,
+              "editor": "AIBD"
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "revisions"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "sector": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "domain": "Border control (exit records)"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "domain"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "sources[].access_version": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "sources[].citation_locator": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "evidence": [
+            {
+              "kind": "audit report",
+              "citation": "U.S. Government Accountability Office. Facial Recognition: CBP and TSA are Taking Steps to Implement Programs, but CBP Should Address Privacy and System Performance Issues. GAO-20-568, 2 September 2020, pp. 50-52.",
+              "title": "Facial Recognition: CBP and TSA are Taking Steps to Implement Programs, but CBP Should Address Privacy and System Performance Issues",
+              "url": "https://www.gao.gov/assets/gao-20-568.pdf",
+              "date": "2020-09-02",
+              "written_by": "independent",
+              "quote": "Operational testing showed that air exit was able to correctly match 98 percent of travelers’ photos with photo galleries built from passenger manifests, a key capability for the program."
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "evidence"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "sources[].id": {
+      "state": "value_present",
+      "value": {
+        "kind": "identifiers",
+        "identifiers": [
+          "AIBD-0676-source-0001"
+        ],
+        "role": "Existing evidence items, in their original order"
+      },
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Stable within the fingerprinted record version; no source content or source review has been added.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "complete"
+    },
+    "sources[].language": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "sources[].relationship": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "evidence": [
+            {
+              "kind": "audit report",
+              "citation": "U.S. Government Accountability Office. Facial Recognition: CBP and TSA are Taking Steps to Implement Programs, but CBP Should Address Privacy and System Performance Issues. GAO-20-568, 2 September 2020, pp. 50-52.",
+              "title": "Facial Recognition: CBP and TSA are Taking Steps to Implement Programs, but CBP Should Address Privacy and System Performance Issues",
+              "url": "https://www.gao.gov/assets/gao-20-568.pdf",
+              "date": "2020-09-02",
+              "written_by": "independent",
+              "quote": "Operational testing showed that air exit was able to correctly match 98 percent of travelers’ photos with photo galleries built from passenger manifests, a key capability for the program."
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "evidence"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "sources[].upstream_sources": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "strategic_assessments[]": {
+      "state": "unresolved",
+      "family": "strategic assessments",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "summary": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "summary": "The Government Accountability Office reports that in a 2019 test by U.S. Customs and Border Protection, its Traveler Verification Service (a facial matching service) correctly matched 98% of travelers' photos at departure gates, while airlines photographed only about 80% of travelers.",
+          "account": "U.S. Customs and Border Protection (CBP) uses facial recognition at departure gates to confirm that foreign travelers have left the United States. By May 2020 it had deployed this capability, called air exit, with airlines at 27 airports. From May 20 to June 13, 2019, a test agent within CBP ran an operational test at Detroit, New York JFK, and Orlando airports. The test found that the system correctly matched 98% of travelers' photos, against a requirement of 90%. False matches occurred in 0.0092% of cases, against a limit of 0.1%. The Government Accountability Office (GAO) reviewed the calculations and judged the data sufficiently reliable. In a report of September 2, 2020, GAO found that airlines captured photos of only about 80% of in-scope travelers, short of the 97% requirement. The test agent traced the gap to camera outages, badly configured gates, and agents who skipped the cameras for some travelers. DHS's test director found no clear, measurable benefit to officers' work at airports. He judged that confirmed departures made exit records more reliable."
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "summary",
+          "account"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "systems[].autonomy_permissions": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "systems[].component_role": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "systems[].deployment_configuration": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "systems[].inputs_outputs": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "systems[].model_name": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "systems[].model_version": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "systems[].product_name": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "system": "Traveler Verification Service (TVS), facial recognition for biometric air exit"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "system"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "systems[].provider": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "taxonomy_crosswalks[]": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "title": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "title": "GAO reports that in a 2019 CBP test, Traveler Verification Service air exit correctly matched 98% of travelers' photos",
+          "headline": "Face matching at U.S. airport exits meets its accuracy goals in a 2019 test"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "title",
+          "headline"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "version": {
+      "state": "value_present",
+      "value": {
+        "kind": "identifiers",
+        "identifiers": [
+          "8f9106602379a6a72a727fdcda9b4e69a2f474b7d21734e0eb2c8c292f70e660"
+        ],
+        "role": "SHA-256 of normalized original case data"
+      },
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Deterministic content version assigned by the local migration.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "complete"
+    },
+    "workflow": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "account": "U.S. Customs and Border Protection (CBP) uses facial recognition at departure gates to confirm that foreign travelers have left the United States. By May 2020 it had deployed this capability, called air exit, with airlines at 27 airports. From May 20 to June 13, 2019, a test agent within CBP ran an operational test at Detroit, New York JFK, and Orlando airports. The test found that the system correctly matched 98% of travelers' photos, against a requirement of 90%. False matches occurred in 0.0092% of cases, against a limit of 0.1%. The Government Accountability Office (GAO) reviewed the calculations and judged the data sufficiently reliable. In a report of September 2, 2020, GAO found that airlines captured photos of only about 80% of in-scope travelers, short of the 97% requirement. The test agent traced the gap to camera outages, badly configured gates, and agents who skipped the cameras for some travelers. DHS's test director found no clear, measurable benefit to officers' work at airports. He judged that confirmed departures made exit records more reliable.",
+          "replication": {
+            "produced_by": [
+              "Galleries for each flight were built from passenger manifests and photos in government records.",
+              "Airline staff photographed travelers at the gate with cameras linked to the service."
+            ],
+            "must_hold": [
+              "Cameras and gate systems must work and be set up correctly.",
+              "Airlines must photograph all in-scope travelers and avoid manual boarding."
+            ],
+            "echoes": []
+          }
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "account",
+          "replication"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    }
+  },
+  "curation_complete": false
+}

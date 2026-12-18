@@ -1,0 +1,1 @@
+{% if page == 'home' %}<script type="application/ld+json">{{ dataset_metadata.main|tojson }}</script>{% elif collection is defined %}<script type="application/ld+json">{{ dataset_metadata[collection.slug]|tojson }}</script>{% elif page == monetary_slug %}<script type="application/ld+json">{{ dataset_metadata[monetary_slug]|tojson }}</script>{% endif %}

@@ -1,0 +1,34 @@
+{% from "_mode_fields.html" import flag_img with context %}
+{% macro facet_group(key, label) %}
+  {% set f = facets_by_key[key] %}
+  <details class="fgroup" data-facet-group="{{ key }}">
+    <summary>{{ label }}</summary>
+    {% if key == 'broad' %}<p class="note">The kind of good that AI did. <a href="broad-benefits.html">The categories</a> mostly follow SCSP and Johns Hopkins APL.</p>{% elif key == 'policy' %}<p class="note">The field of public policy in which the good was done. <a href="policy-areas.html">The areas</a> are the major topics of the Comparative Agendas Project.</p>{% elif key == 'sector' %}<p class="note">Where the AI was used.</p>{% elif key == 'type' %}<p class="note">The types of benefit in Trustible’s scheme.</p>{% elif key == 'iso' %}<p class="note">The eight dimensions of ISO/IEC TR 21221:2025.</p>{% elif key == 'activity' %}<p class="note">The work that the AI did, in O*NET’s terms.</p>{% endif %}
+    {% if key in ['country', 'sector'] %}<label class="facet-search"><span class="visually-hidden">Find {{ label|lower }}</span><input type="search" data-facet-search placeholder="Find {{ label|lower }}" autocomplete="off"></label>{% endif %}
+    {% if key == 'evidence' %}{% set ns = namespace(level=none) %}{% for v in f["values"] %}{% if v.level != ns.level %}{% if ns.level is not none %}</div>{% endif %}<p class="facet-level">{{ v.level }}</p><div class="row">{% set ns.level = v.level %}{% endif %}<button type="button" data-facet="{{ key }}" data-value="{{ v.value }}">{{ mark('personal', none, v.value, 12) }}<span class="v">{{ v.label }}</span><span class="n" data-n>{{ v.count }}</span></button>{% endfor %}{% if ns.level is not none %}</div>{% endif %}{% else %}
+    <div class="row{% if key == 'country' %} compact{% endif %}">
+      {% for v in f["values"] %}<button type="button" data-facet="{{ key }}" data-value="{{ v.value }}">{% if key == 'sector' %}{{ icon(v.value) }}{% elif key == 'depth' %}<i class="sw {{ v.cls }}"></i>{% elif key == 'group' %}{{ mark(v.value, none, 'high', 12) }}{% elif key == 'country' %}{{ flag_img(v.value) }}{% endif %}<span class="v">{{ v.label }}</span><span class="n" data-n>{{ v.count }}</span></button>{% endfor %}
+    </div>{% endif %}
+    <p class="note" data-facet-empty hidden>No matching options.</p>
+  </details>
+{% endmacro %}
+<div class="lists explorer-facet-list">
+  <details class="fgroup" data-facet-group="status" open>
+    <summary>Status</summary>
+    <div class="row">
+      {% for value, label in [('reported', 'Realized'), ('mixed', 'Partly realized'), ('tested', 'Tested'), ('intended', 'Intended'), ('unclear', 'Unclear')] %}<button type="button" data-facet="status" data-value="{{ value }}"><span class="v">{{ label }}</span><span class="n" data-n>{{ records|selectattr('benefit_status', 'equalto', value)|list|length }}</span></button>{% endfor %}
+    </div>
+  </details>
+  <details class="fgroup date-filters">
+    <summary>Dates</summary>
+    <div class="date-filter-fields"><label>From<input type="date" data-date-from></label><label>Through<input type="date" data-date-to></label></div>
+    <p class="note">The filter uses the date that each benefit shows. Published marks the day when a source came out.</p>
+    <p class="note" id="date-range-error" data-date-error role="status"></p>
+  </details>
+  {% if facets_by_key['policy']['values'] %}{{ facet_group('policy', 'Policy area') }}{% endif %}
+  {% for key, label in [('sector', 'Sector'), ('country', 'Country'), ('broad', 'Broad benefit'), ('evidence', 'Evidence'), ('depth', 'Depth')] %}{{ facet_group(key, label) }}{% endfor %}
+  <details class="more-filters" data-more-filters>
+    <summary><span class="v">More filters</span></summary>
+  {% for key, label in [('group', 'Beneficiary'), ('claim', 'Source of claim'), ('kind', 'Kind'), ('stage', 'Stage of use'), ('comparison', 'Comparison'), ('later', 'Later outcome'), ('learns', 'Learns from data')] %}{{ facet_group(key, label) }}{% endfor %}
+  </details>
+</div>

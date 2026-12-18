@@ -1,0 +1,122 @@
+{% extends "shell.html" %}
+{% set page = 'records' %}
+{% set dataset_page = true %}
+{% import "_formulas.html" as formula %}
+{% import "_signposts.html" as signposting %}
+{% set page_description = r.summary %}
+{% block title %}{{ (r.headline or r.title)|plain }} – {{ site.name }}{% endblock %}
+{% block bodyclass %}record-page record-fields-page {{ r.deepest|depth_class }}{% endblock %}
+{% block meta %}<meta name="citation_title" content="{{ (r.headline or r.title)|plain }}">
+<meta name="citation_author" content="{{ site.author }}">
+<meta name="citation_publication_date" content="{{ r.updated.strftime('%Y/%m/%d') }}">
+<meta name="citation_publisher" content="{{ site.name }}">
+<meta name="citation_public_url" content="{{ site.url }}benefit/{{ r.id }}.html">
+<meta name="citation_technical_report_number" content="{{ r.id }}">
+<meta name="citation_language" content="en">
+<meta name="DC.type" content="Dataset">
+<meta name="DC.rights" content="{{ site.license }}">
+{{ signposting.signposts(record_links(r)) }}<script type="application/ld+json">{{ record_metadata(r)|tojson }}</script>{% endblock %}
+{% block styles %}<link rel="stylesheet" href="{{ root }}benefit.css?v={{ asset_versions['benefit.css'] }}">{% endblock %}
+{% block scripts %}<script src="{{ root }}record.js?v={{ asset_versions.get('record.js', '') }}" defer></script>{% endblock %}
+{% block main %}
+{% set record_sources = r|sources %}
+{% set chronology = r|chronology %}
+{% set v = record_view %}
+{% set date_phrases = {'Source published': 'when the source was published', 'Source information as of': 'the date of the source’s information', 'Source checked': 'when the source was checked'} %}
+{# The benefit's place in the taxonomy, over a rule in its domain's color. #}
+<nav class="outcome-line" aria-label="Outcome"{% if outcome %} style="--color: {{ outcome.domain.color }}"{% endif %}>{% if outcome %}<a class="outcome-domain" href="../?domain={{ outcome.domain.key }}">{{ outcome.domain.icon }}<span>{{ outcome.domain.number }}</span> {{ outcome.domain.name }}</a><a class="outcome-unit" href="../?unit={{ outcome.unit.code }}"><i class="sq" style="--color: {{ outcome.unit.color }}"></i><span>{{ outcome.unit.number }}</span> {{ outcome.unit.name }}</a>{% endif %}<a class="outcome-all" href="../">All benefits</a></nav>
+<header class="record-head">
+  <h1 data-field-key="title">{{ (r.headline or r.title)|headline_html }}</h1>
+  <p class="sum" data-field-key="summary">{{ r.summary|home_text_html }}</p>
+</header>
+{% if fact %}<dl class="benefit-facts">
+  {% if outcome %}<div><dt>Outcome</dt><dd><i class="sq" style="--color: {{ outcome.unit.color }}"></i>{{ outcome.unit.number }} {{ outcome.unit.name }}</dd></div>{% endif %}
+  <div><dt>Reported</dt><dd>{% if fact.day %}<time datetime="{{ fact.day }}">{{ fact.shown }}</time>{% endif %}</dd></div>
+  <div><dt>Place</dt><dd>{% if fact.flag %}<img class="flag" src="../flags/{{ fact.flag }}" alt="" width="18" height="12">{% endif %}{{ fact.place }}</dd></div>
+  <div><dt>Evidence</dt><dd>{{ fact.evidence }}</dd></div>
+  <div><dt>Depth</dt><dd>{{ fact.depth or '' }}</dd></div>
+  <div><dt>Beneficiary</dt><dd>{{ fact.who }}</dd></div>
+</dl>{% endif %}
+<section class="record-findings" aria-label="Findings">
+  <ul class="findings">
+    {% for row in v.findings %}
+    <li class="finding"{% if row.id %} id="{{ row.id }}"{% endif %}>
+      <div class="finding-marks">
+        {% for m in row.marks %}<p class="finding-mark">{% if m.depth is not none %}Depth {% endif %}<span class="finding-depth">{% if m.depth is not none %}{{ m.depth }}{% else %}Not rated{% endif %}</span> <span class="finding-group">for {{ m.word }}</span></p>{% endfor %}
+      </div>
+      <p class="finding-text">{% if row.title %}<strong>{{ row.title|headline_html }}.</strong> {% endif %}{{ row.text|home_text_html }}{% for n in row.sources %} <a href="#source-{{ n }}" class="source-number" data-source-preview aria-label="Source {{ n }}">[{{ n }}]</a>{% endfor %}</p>
+    </li>
+    {% endfor %}
+  </ul>
+  <p class="depth-key"><a href="../guide.html#depth">Depth</a> runs from 1, a small gain, to 5, survival.</p>
+</section>
+  {% if r.brief %}<section class="sec record-account">
+    <h2 class="brief-head"><em>Brief from <strong>Peter</strong></em></h2>
+    <div class="brief-wrap"><p class="brief">{{ r.brief|sidenoted }}</p>{% if r.brief_notes %}<aside class="sidenotes" aria-label="Sidenotes"><ol>{% for n in r.brief_notes %}<li><sup class="sn-mark">{{ loop.index }}</sup> {{ n|linked_urls }}</li>{% endfor %}</ol></aside>{% endif %}</div>
+  </section>{% else %}<section class="sec record-account">
+    <h2>What happened</h2>
+    <p>{{ r.account|home_text_html }}</p>
+  </section>{% endif %}
+<h2 id="trust-title">How sure it is</h2>
+<dl class="record-verdict">
+  <div id="field-outcomes-status"><dt>Status</dt><dd>{{ v.status }}.{% if v.status_basis %} {{ v.status_basis|home_text_html }}{% endif %}{% if v.notes.status %}<p class="field-editor-note"><em>Editor’s note.</em> {{ v.notes.status|home_text_html }}</p>{% endif %}</dd></div>
+  <div><dt><a href="../guide.html#grade">Evidence</a></dt><dd><p class="grade-scale">{% for g in v.grades %}<span class="grade{% if g.current %} grade-current{% endif %}">{{ g.word }}{% if g.current %}<span class="visually-hidden">, the grade of this benefit</span>{% endif %}</span>{% endfor %}</p><p>{{ v.evidence_reason }}</p>{% if v.notes.evidence %}<p class="field-editor-note"><em>Editor’s note.</em> {{ v.notes.evidence|home_text_html }}</p>{% endif %}</dd></div>
+  {% if show_certainty %}{% set cert = certainty(r) %}{% set k = {'high': 4, 'moderate': 3, 'low': 2, 'very low': 1}.get(cert.level) %}{% if k %}<div id="certainty"><dt><a href="../guide.html#certainty">Certainty</a></dt><dd><p class="record-certainty">{{ cert.level|capitalize }}.</p>{% if cert.reasons %}<p>{{ cert.reasons|join(' ') }}</p>{% endif %}</dd></div>{% endif %}{% endif %}
+  {% set sb = r.size_bands %}{% set sz = r.size %}
+  <div id="size"><dt><a href="../guide.html#size">Size</a></dt><dd>{% if r.benefit_status not in ('reported', 'mixed') %}<p>None. The benefit is not shown to have happened.</p>{% else %}{% if r.magnitude is not none %}<p><strong class="size-magnitude">{{ r.magnitude|exact_magnitude }}</strong> <span class="size-worked">{{ formula.worked(sb) }}</span></p>{% else %}{% set missing = [] %}{% for key, label in [('scale', 'scale'), ('reach', 'reach'), ('duration', 'duration'), ('distribution', 'distribution'), ('frequency', 'frequency')] %}{% if sb[key] is none %}{% set _ = missing.append(label) %}{% endif %}{% endfor %}{% if missing|length == 1 %}<p>No magnitude yet. The {{ missing[0] }} is not documented.</p>{% elif missing %}<p>No magnitude yet. These inputs are not documented:</p><ul class="size-missing">{% for label in missing %}<li>{{ label }}</li>{% endfor %}</ul>{% else %}<p>No magnitude yet.</p>{% endif %}{% endif %}
+    {% if r.magnitude is not none %}<table class="size-table"><tbody>
+      <tr><th scope="row">Scale</th><td class="size-band">{{ sb.scale if sb.scale is not none else '' }}</td><td>{% if sb.scale is not none %}The highest depth above{% else %}<span class="size-reason">No group is rated.</span>{% endif %}</td></tr>
+      {% for key, label in [('reach', 'Reach'), ('duration', 'Duration'), ('distribution', 'Distribution')] %}{% set f = sz[key] if sz else none %}<tr><th scope="row">{{ label }}</th><td class="size-band">{{ f.band if f and f.band is not none else '' }}</td><td>{% if f and f.band is not none %}{{ f.fact }} <a href="{{ f.url }}" class="size-source" title="“{{ f.quote }}”">Source</a>{% else %}<span class="size-reason">{{ f.reason if f else 'Not yet checked.' }}</span>{% endif %}</td></tr>{% endfor %}
+      <tr><th scope="row">Probability</th><td class="size-band">{{ sb.probability }}</td><td>{{ 'Realized.' if r.benefit_status == 'reported' else 'Partly realized.' }}{% if r.recurrences %} It recurred in {{ r.recurrences }} other deployment{{ 's' if r.recurrences != 1 }}.{% endif %}</td></tr>
+      {% set f = sz.frequency if sz else none %}<tr><th scope="row">Frequency</th><td class="size-band">{{ f.band if f and f.band is not none else '' }}</td><td>{% if f and f.band is not none %}{{ f.fact }} <a href="{{ f.url }}" class="size-source" title="“{{ f.quote }}”">Source</a>{% else %}<span class="size-reason">{{ f.reason if f else 'Not yet checked.' }}</span>{% endif %}</td></tr>
+    </tbody></table>{% endif %}{% endif %}</dd></div>
+  {% if v.study %}<div><dt>Study</dt><dd>{{ v.study|home_text_html }}{% if v.notes.study %}<p class="field-editor-note"><em>Editor’s note.</em> {{ v.notes.study|home_text_html }}</p>{% endif %}</dd></div>{% elif v.notes.study %}<div><dt>Study</dt><dd>{{ v.open.study|home_text_html }}{% if v.notes.study %}<p class="field-editor-note"><em>Editor’s note.</em> {{ v.notes.study|home_text_html }}</p>{% endif %}</dd></div>{% endif %}
+  {% if v.comparison %}<div><dt>Compared with</dt><dd><p>{{ v.comparison.against|home_text_html }}{% if v.comparison.basis %} <span class="comparison-basis">{{ v.comparison.basis }}</span>{% endif %}</p>{% if v.comparison.figures %}<dl class="comparison-figures">{% for label, figure in v.comparison.figures %}<div><dt>{{ label }}</dt><dd>{{ figure }}</dd></div>{% endfor %}</dl>{% endif %}{% if v.notes.comparison %}<p class="field-editor-note"><em>Editor’s note.</em> {{ v.notes.comparison|home_text_html }}</p>{% endif %}</dd></div>{% elif v.notes.comparison %}<div><dt>Compared with</dt><dd><p>{{ v.open.comparison|home_text_html }}</p>{% if v.notes.comparison %}<p class="field-editor-note"><em>Editor’s note.</em> {{ v.notes.comparison|home_text_html }}</p>{% endif %}</dd></div>{% endif %}
+  <div><dt><a href="../guide.html#contribution">The system’s part</a></dt><dd>{{ v.system_part|home_text_html }}</dd></div>
+  {# Fields with nothing to say share one row instead of repeating "Not yet checked." #}
+  {% set unchecked = [] %}
+  {% if v.limits == 'Not yet checked.' and not v.notes.limits %}{% set _ = unchecked.append('Limits') %}{% else %}<div><dt>Limits</dt><dd>{{ v.limits|home_text_html }}{% if v.notes.limits %}<p class="field-editor-note"><em>Editor’s note.</em> {{ v.notes.limits|home_text_html }}</p>{% endif %}</dd></div>{% endif %}
+  {% if v.harms == 'Not yet checked.' and not v.notes.harms %}{% set _ = unchecked.append('Trade-offs') %}{% else %}<div><dt>Trade-offs</dt><dd>{{ v.harms|home_text_html }}{% if v.notes.harms %}<p class="field-editor-note"><em>Editor’s note.</em> {{ v.notes.harms|home_text_html }}</p>{% endif %}</dd></div>{% endif %}
+  {% if v.learns %}<div><dt><a href="../guide.html#definition">Learns from data</a></dt><dd><p>{{ v.learns.word }}. {{ v.learns.note|home_text_html }}</p>{% if v.learns.quote %}<p class="learns-quote">“{{ v.learns.quote }}”{% if v.learns.url %} <a href="{{ v.learns.url }}">Source</a>{% endif %}</p>{% endif %}</dd></div>{% else %}{% set _ = unchecked.append('Learns from data') %}{% endif %}
+  {% if v.later == 'Not yet checked.' %}{% set _ = unchecked.append('Later outcome') %}{% else %}<div><dt><a href="../guide.html#follow-up">Later outcome</a></dt><dd>{{ v.later|home_text_html }}</dd></div>{% endif %}
+</dl>
+<p class="record-links">
+  <a href="{{ r.id }}.json" download>Download data</a>
+  <a href="#cite">Cite</a>
+  {% if site.contact %}<a href="../benefits.html?open=submit&amp;case={{ r.id }}&amp;contribution=correction">Suggest a correction</a>{% endif %}
+</p>
+<h2 id="system-title">The system and its use</h2>
+<dl class="record-facts">
+  <div><dt>System</dt><dd>{{ r.system|home_text_html }}</dd></div>
+  {% if r.developer %}<div><dt>Developer</dt><dd>{{ r.developer }}</dd></div>{% endif %}
+  {% if r.deployer %}<div><dt>Deployer</dt><dd>{{ r.deployer }}</dd></div>{% endif %}
+  {% if r.location %}<div><dt>Where</dt><dd>{{ r.location }}</dd></div>{% endif %}
+  {% if v.stage %}<div><dt>Stage</dt><dd>{{ v.stage }}{% if v.notes.stage %}<p class="field-editor-note"><em>Editor’s note.</em> {{ v.notes.stage|home_text_html }}</p>{% endif %}</dd></div>{% endif %}
+  <div><dt>Date</dt><dd>{% if chronology %}<time datetime="{{ chronology.date_iso }}">{{ chronology.date_display }}</time>{% if date_phrases.get(chronology.date_label) %}, {{ date_phrases[chronology.date_label] }}{% endif %}{% else %}Not established{% endif %}</dd></div>
+  <div><dt>Kind</dt><dd><a href="../guide.html#kinds">{{ kind_labels[r.category] }}</a></dd></div>
+</dl>
+<article class="record-fields-body">
+  <section class="record-references" aria-labelledby="sources">
+    <h2 id="sources">Sources</h2>
+    <ol class="compact-sources">
+      {% for s in record_sources %}
+      {% set source_number = loop.index %}{% include "_record_source.html" %}
+      {% endfor %}
+    </ol>
+    {% if metadata_sources %}
+    <ol class="compact-sources" start="{{ record_sources|length + 1 }}">
+      {% for s in metadata_sources %}
+      <li><p><a href="{{ s.url }}" rel="noopener">{{ s.citation }}</a>{% if s.locator %} {{ s.locator }}{% endif %}</p></li>
+      {% endfor %}
+    </ol>
+    {% endif %}
+  </section>
+  {% include "_record_details.html" %}
+  <section class="record-cite" id="cite" aria-labelledby="cite-title">
+    <h2 id="cite-title">Cite this benefit</h2>
+    {% set cite_parts = record_citation.text.split(r.id, 1) %}<p class="cite-text" id="cite-text">{% if cite_parts|length == 2 %}{{ cite_parts[0] }}<span class="nowrap">{{ r.id }}</span>{{ cite_parts[1] }}{% else %}{{ record_citation.text }}{% endif %}</p>
+    <p class="cite-tools"><button type="button" class="textbtn" data-copy="cite-text">Copy</button> <a href="{{ r.id }}.bib" download>BibTeX</a> <a href="{{ r.id }}.json" download>Data</a> <a href="../fields.html">What the fields mean</a></p>
+    <p class="copy-status" data-copy-status role="status" aria-live="polite"></p>
+  </section>
+</article>
+{% endblock %}

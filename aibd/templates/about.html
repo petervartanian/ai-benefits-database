@@ -1,0 +1,142 @@
+{% extends "base.html" %}
+{% set page = 'about' %}
+{% set page_description = "Why the AI Benefits Database exists." %}
+{% block title %}About - {{ site.name }}{% endblock %}
+{% block styles %}
+<style>
+.about { --about-note-width: 17rem; --about-note-gap: 3rem; position: relative; max-width: 38rem; margin: 0 auto; padding: 24px 0 12px; }
+.about h1 { font-size: var(--t-h1); line-height: var(--l-h1); margin-bottom: 24px; }
+.about-purpose { font-family: var(--serif); font-size: var(--t-lede); line-height: var(--l-lede); color: var(--ink); }
+.about-description { margin-bottom: 32px; color: var(--ink-2); }
+.about-claims { position: relative; margin: 0; padding-left: 1.2em; }
+.about-claims li { padding-left: 0.25em; margin-bottom: 20px; color: var(--ink-2); }
+.about-claims li:last-child { margin-bottom: 0; }
+.about-claim, .about-note { min-width: 0; }
+.about-claims strong { color: var(--ink); font-weight: 500; }
+.about-note-anchor { white-space: nowrap; }
+.about-note-ref, .about-note-marker { box-sizing: border-box; width: 1rem; height: 1rem; border: var(--rule-width) solid var(--rule); border-radius: 50%; background-color: var(--paper-2); color: var(--ink); font: italic 0.6875rem/1 var(--serif); text-align: center; }
+.about-note-ref { position: relative; display: inline-flex; align-items: center; justify-content: center; margin-left: 0.22em; padding: 0; vertical-align: super; text-decoration: none; }
+.about-note-ref::after { content: ""; position: absolute; inset: -10px; }
+.about-note-ref:hover, .about-note-ref[aria-expanded="true"] { text-decoration: underline; text-decoration-color: var(--rule); text-decoration-thickness: var(--rule-width); text-underline-offset: 3px; }
+.about-note-ref:focus-visible { outline-offset: 5px; }
+.about-note-toggle { display: none; }
+.about[data-note-layout="inline"] .about-note-link { display: none; }
+.about[data-note-layout="inline"] .about-note-toggle { display: inline-flex; }
+.about-note { box-sizing: border-box; position: relative; margin: 18px 0 4px; padding: 6px 8px; border: var(--rule-width) solid var(--rule); border-radius: 8px 22px 16px 8px; background: var(--paper); color: var(--ink-2); font: 0.71875rem/1.35 var(--serif); scroll-margin-block: 24px; }
+.about-note::before { content: ""; position: absolute; left: var(--about-note-inline-x, 1.5rem); top: calc(-8px - var(--about-note-stem-height, 12px)); height: var(--about-note-stem-height, 12px); border-left: var(--rule-width) solid var(--rule); pointer-events: none; }
+.about-note::after { content: ""; box-sizing: border-box; position: absolute; left: calc(var(--about-note-inline-x, 1.5rem) - 0.35rem); top: -0.35rem; width: 0.7rem; height: 0.7rem; border-left: var(--rule-width) solid var(--rule); border-bottom: var(--rule-width) solid var(--rule); background: var(--paper); transform: rotate(135deg); pointer-events: none; }
+.about-note-body { display: grid; grid-template-columns: 1rem minmax(0, 1fr); gap: 0.5rem; }
+.about-note-marker { display: flex; align-items: center; justify-content: center; }
+.about-note-glyph { display: block; font-variation-settings: "opsz" 11; }
+.about-note-glyph[data-letter="b"] { transform: translate(-0.13px, 1.37px); }
+.about-note-glyph[data-letter="c"] { transform: translate(-0.19px, 0.03px); }
+.about-note-glyph[data-letter="d"] { transform: translate(-0.32px, 1.37px); }
+.about[data-note-shapes="sculpted"] .about-note { isolation: isolate; border-color: transparent; border-radius: 0; background: transparent; }
+.about[data-note-shapes="sculpted"] .about-note::after { display: none; }
+.about-note-outline { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; z-index: -1; }
+.about-note-outline path { fill: var(--paper); stroke: var(--rule); stroke-width: var(--rule-width); vector-effect: non-scaling-stroke; }
+.about-note-leaders { display: none; position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
+.about-note-leaders path { fill: none; stroke: var(--rule); stroke-width: var(--rule-width); vector-effect: non-scaling-stroke; }
+.about-note p { margin: 0; }
+.about-note p + p { margin-top: 8px; }
+.about-note a { overflow-wrap: anywhere; }
+@media (min-width: 1000px) {
+  .about { max-width: 58rem; }
+  .about-intro { max-width: 38rem; }
+  .about-claims { width: calc(100% - var(--about-note-width) - var(--about-note-gap)); }
+  .about-claim-row { display: grid; grid-template-columns: minmax(0, 1fr) var(--about-note-width); column-gap: var(--about-note-gap); align-items: start; width: calc(100% + var(--about-note-width) + var(--about-note-gap)); }
+  .about-note { margin: 0; }
+  .about-note::before { top: var(--about-note-leader-top, 20px); right: calc(100% + 0.5rem); left: auto; width: var(--about-note-leader-width, calc(var(--about-note-gap) - 1rem)); height: 0; border-left: 0; border-top: var(--rule-width) solid var(--rule); }
+  .about-note::after { top: calc(var(--about-note-leader-top, 20px) - 0.35rem); left: -0.35rem; transform: rotate(45deg); }
+  .about[data-note-layout="margin"] .about-claims { padding-bottom: var(--about-note-overflow, 0px); }
+  .about[data-note-layout="margin"] .about-claim-row { display: block; width: auto; }
+  .about[data-note-layout="margin"] .about-note { position: absolute; left: calc(100% + var(--about-note-gap)); width: var(--about-note-width); }
+  .about[data-note-layout="margin"] .about-note::before { display: none; }
+  .about[data-note-layout="margin"] .about-note-leaders { display: block; }
+}
+.about-signature { margin: 4px 0 0; }
+.about-signature img { display: block; width: 216px; max-width: 60%; height: auto; }
+.about-rule { max-width: 38rem; margin: 32px 0 28px; border: 0; border-top: var(--rule-width) solid var(--rule); }
+@media (max-width: 700px) { .about { padding: 8px 0 4px; } }
+@media print {
+  .about, .about-intro { max-width: none; padding: 0; }
+  .about .about-claims { width: auto; padding-bottom: 0 !important; }
+  .about .about-claim-row { display: block; width: auto; }
+  .about-claims li { break-inside: avoid; padding-top: 0 !important; }
+  .about .about-note-link { display: inline-flex !important; }
+  .about .about-note-toggle { display: none !important; }
+  .about .about-note { display: block !important; position: static !important; width: auto !important; margin: 12px 0 0; padding: 0; border: 0; background: transparent; font-size: 10pt; }
+  .about .about-note::before, .about .about-note::after { display: none; }
+  .about-note-outline, .about .about-note-leaders { display: none; }
+}
+</style>
+{% endblock %}
+{% block scripts %}
+<script src="{{ root }}about.js?v={{ asset_versions['about.js'] }}"></script>
+{% endblock %}
+{% block main %}
+<article class="about" aria-labelledby="about-title">
+  <div class="about-intro">
+  <h1 id="about-title">About</h1>
+  <p class="about-purpose">I’m <a href="https://petervartanian.xyz/">Peter H. Vartanian</a>. I want more people to benefit from AI that has already helped someone else.</p>
+  <p class="about-description">Therefore, I have undertaken to build this database so that others can judge whether a similar use of AI could help them. I document AI’s benefits as carefully as others have documented its harms. In so doing, I do two things:</p>
+  <ol class="about-two" type="i"><li>trace each claim to its source</li><li>grade it by who made it</li></ol>
+  <p class="about-description">The database is the first work of <a href="https://www.linkedin.com/company/fruition">Fruition</a>, which gathers evidence of the good that artificial intelligence has done.</p>
+  <p class="about-description">I admit a benefit only when I can identify the AI system that contributed to it, even if the benefit is still only intended.</p>
+  <p class="about-description">Because I record benefits alone, the database has no denominator. From it one cannot infer how often AI succeeds, let alone whether its goods outweigh its harms. The number of benefits measures the diligence of reporters, mine included. A benefit that is absent from the database may simply be unrecorded.</p>
+  <p class="about-description">No one pays for this database. I build it myself.</p>
+  {% if site.contact %}<p class="about-description">Write to <a href="mailto:{{ site.contact }}">{{ site.contact }}</a>.</p>{% endif %}
+  <p class="about-signature"><img src="signature.png?v={{ asset_versions['signature.png'] }}" alt="Peter H. Vartanian" width="216" height="40"></p>
+  </div>
+  <hr class="about-rule">
+  <ol class="about-claims" start="0">
+    <li><div class="about-claim-row">
+      <div class="about-claim"><strong>Throughout my work, and at the United Nations in the autumn of 2024,</strong> where I served under the Chair of the General Assembly’s First Committee, the people that I worked with wanted to know more about AI’s benefits than about its harms.</div>
+    </div></li>
+    <li><div class="about-claim-row">
+      <div class="about-claim"><strong>In 2024, Airlie Hilliard, Emre Kazim and Stephan Ledain</strong> wrote in <em>AI and Ethics</em> that “there is a lack of an equivalent for positive outcomes” to the databases that document the harms of <span class="about-note-anchor">AI.<a class="about-note-ref about-note-link" href="#endnote-i" aria-label="Sidenote a"><span class="about-note-glyph" data-letter="a">a</span></a><button type="button" class="about-note-ref about-note-toggle" aria-label="Sidenote a" aria-controls="endnote-i" aria-expanded="false"><span class="about-note-glyph" data-letter="a">a</span></button></span></div>
+      <aside id="endnote-i" class="about-note" role="note" aria-label="Sidenote a" tabindex="-1">
+        <div class="about-note-body">
+        <span class="about-note-marker" aria-hidden="true"><span class="about-note-glyph" data-letter="a">a</span></span>
+        <div class="about-note-text">
+        <p>Airlie Hilliard et al., “Are the Robots Taking Over? On AI and Perceived Existential Risk,” <em>AI and Ethics</em> 5, no. 3 (2025): 2937, published online November 15, 2024, <a href="https://doi.org/10.1007/s43681-024-00600-9">https://doi.org/10.1007/s43681-024-00600-9</a>.</p>
+        </div>
+        </div>
+      </aside>
+    </div></li>
+    <li><div class="about-claim-row">
+      <div class="about-claim"><strong>That year, following a joint workshop, Amazon Web Services and Minerva Technology Policy Advisors</strong> recommended establishing a centralized “AI Success Database” to “document and share positive case studies of AI adoption in the public <span class="about-note-anchor">sector.”<a class="about-note-ref about-note-link" href="#endnote-ii" aria-label="Sidenote b"><span class="about-note-glyph" data-letter="b">b</span></a><button type="button" class="about-note-ref about-note-toggle" aria-label="Sidenote b" aria-controls="endnote-ii" aria-expanded="false"><span class="about-note-glyph" data-letter="b">b</span></button></span></div>
+      <aside id="endnote-ii" class="about-note" role="note" aria-label="Sidenote b" tabindex="-1">
+        <div class="about-note-body">
+        <span class="about-note-marker" aria-hidden="true"><span class="about-note-glyph" data-letter="b">b</span></span>
+        <div class="about-note-text">
+        <p>Amazon Web Services and Minerva Technology Policy Advisors, <em>AI, Everywhere, All at Once: A New Policy Agenda for AI Success Through Faster Adoption</em> (report on a workshop held in New York, November 20, 2024, n.d.), 12, <a href="https://adopt-ai.org/wp-content/uploads/2025/10/AIAI_0325_AI-Everywhere-All-At-Once_Updated-Final.pdf#page=36">https://adopt-ai.org/wp-content/uploads/2025/10/AIAI_0325_AI-Everywhere-All-At-Once_Updated-Final.pdf#page=36</a>.</p>
+        </div>
+        </div>
+      </aside>
+    </div></li>
+    <li><div class="about-claim-row">
+      <div class="about-claim"><strong>Meanwhile—this year—Valerie Wirtschafter of the Brookings Institution</strong> called for “documenting and sharing AI success stories and lessons learned” in her assessment of how the federal government adopts <span class="about-note-anchor">AI.<a class="about-note-ref about-note-link" href="#endnote-iii" aria-label="Sidenote c"><span class="about-note-glyph" data-letter="c">c</span></a><button type="button" class="about-note-ref about-note-toggle" aria-label="Sidenote c" aria-controls="endnote-iii" aria-expanded="false"><span class="about-note-glyph" data-letter="c">c</span></button></span></div>
+      <aside id="endnote-iii" class="about-note" role="note" aria-label="Sidenote c" tabindex="-1">
+        <div class="about-note-body">
+        <span class="about-note-marker" aria-hidden="true"><span class="about-note-glyph" data-letter="c">c</span></span>
+        <div class="about-note-text">
+        <p>Valerie Wirtschafter, “Assessing the State of AI Adoption Across the Federal Government,” Brookings, April 15, 2026, 21, <a href="https://www.brookings.edu/articles/assessing-the-state-of-ai-adoption-across-the-federal-government/">https://www.brookings.edu/articles/assessing-the-state-of-ai-adoption-across-the-federal-government/</a>.</p>
+        </div>
+        </div>
+      </aside>
+    </div></li>
+    <li><div class="about-claim-row">
+      <div class="about-claim"><strong>And, soon after, Ruben Laukkonen et al.</strong> argued that preventing harm alone is insufficient, calling for AI systems that “actively support human and ecological <span class="about-note-anchor">flourishing.”<a class="about-note-ref about-note-link" href="#endnote-iv" aria-label="Sidenote d"><span class="about-note-glyph" data-letter="d">d</span></a><button type="button" class="about-note-ref about-note-toggle" aria-label="Sidenote d" aria-controls="endnote-iv" aria-expanded="false"><span class="about-note-glyph" data-letter="d">d</span></button></span></div>
+      <aside id="endnote-iv" class="about-note" role="note" aria-label="Sidenote d" tabindex="-1">
+        <div class="about-note-body">
+        <span class="about-note-marker" aria-hidden="true"><span class="about-note-glyph" data-letter="d">d</span></span>
+        <div class="about-note-text">
+        <p>Ruben Laukkonen et al., “Positive Alignment: Artificial Intelligence for Human Flourishing” (preprint, version 3, revised June 19, 2026), abstract, <a href="https://arxiv.org/abs/2605.10310v3">https://arxiv.org/abs/2605.10310v3</a>.</p>
+        </div>
+        </div>
+      </aside>
+    </div></li>
+  </ol>
+</article>
+{% endblock %}

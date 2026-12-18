@@ -1,0 +1,1641 @@
+{
+  "case_id": "AIBD-2298",
+  "catalog_version": "1.0.0",
+  "source_fingerprint": "07e447f8d9c8b1c1cfb8d11b1391c6d10df89ad75ac7bc5a794ef94e5709057e",
+  "collection_refs": [
+    {
+      "collection_id": "aibd",
+      "version": "2026-11-11"
+    }
+  ],
+  "source_ids": [
+    "AIBD-2298-source-0001",
+    "AIBD-2298-source-0002",
+    "AIBD-2298-source-0003",
+    "AIBD-2298-source-0004",
+    "AIBD-2298-source-0005",
+    "AIBD-2298-source-0006",
+    "AIBD-2298-source-0007",
+    "AIBD-2298-source-0008",
+    "AIBD-2298-source-0009",
+    "AIBD-2298-source-0010",
+    "AIBD-2298-source-0011"
+  ],
+  "families": {
+    "strategic assessments": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established strategic assessments record for this case.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "record_ids": []
+    },
+    "evaluations": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established evaluations record for this case.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "record_ids": []
+    },
+    "monetary observations": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established monetary observations record for this case.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "record_ids": []
+    },
+    "institutional decisions": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established institutional decisions record for this case.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "record_ids": []
+    }
+  },
+  "fields": {
+    "actors[]": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "developer": "Penda Health, on OpenAI's GPT-4o",
+          "deployer": "Penda Health (16 primary care facilities in Nairobi and Kiambu counties)"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "developer",
+          "deployer"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "actors[].ownership_control": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "ai_contribution": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "ai_relationship": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "category": "aggregate result",
+          "ai_role": {
+            "status": "unassessed",
+            "statement": "The assistant reads what the clinical officer enters and returns advice with a green, yellow or red signal. The clinical officer decides on diagnosis, prescription and referral."
+          }
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "ai_role",
+          "category"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "assessments[].alternatives": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "assessments[].assessor_date": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "assessments[].depth": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "ratings": [
+            {
+              "group": "organizational",
+              "depth": 2,
+              "reason": "Clinical officers with the assistant wrote notes that experts rated as better on diagnosis, completeness and treatment plan."
+            },
+            {
+              "group": "personal",
+              "depth": null,
+              "reason": "Treatment failure within 14 days and patient satisfaction did not differ between the groups."
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "ratings"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "assessments[].display_confidence": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "confidence": "medium",
+          "evidence_word": "studied",
+          "claim_status": "Independently studied",
+          "basis": "Sources: one independent report, the makers' peer-reviewed study and the makers' preprint. For the benefit itself, the cited sources include no finding by an external body.",
+          "interpretation": "Existing display rule preserved; the richer outcome-specific confidence question still needs review."
+        }
+      },
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Derived from the existing case display properties; not a new evidentiary judgment.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "assessments[].rationale": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "ratings": [
+            {
+              "group": "organizational",
+              "depth": 2,
+              "reason": "Clinical officers with the assistant wrote notes that experts rated as better on diagnosis, completeness and treatment plan."
+            },
+            {
+              "group": "personal",
+              "depth": null,
+              "reason": "Treatment failure within 14 days and patient satisfaction did not differ between the groups."
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "ratings"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "assessments[].rubric_version": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "assessments[].status_basis": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "assessments[].target": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "ratings": [
+            {
+              "group": "organizational",
+              "depth": 2,
+              "reason": "Clinical officers with the assistant wrote notes that experts rated as better on diagnosis, completeness and treatment plan."
+            },
+            {
+              "group": "personal",
+              "depth": null,
+              "reason": "Treatment failure within 14 days and patient satisfaction did not differ between the groups."
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "ratings"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "availability": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "brief": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "case_kind": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "classification": "evaluation or study",
+          "answer": "An evaluation or a study. The source is a pragmatic cluster-randomized trial.",
+          "scope": "The period and activity described in the case."
+        }
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "record_fields": [
+          "account",
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-2298-source-0001"
+        ],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "An evaluation or a study. The source is a pragmatic cluster-randomized trial."
+      }
+    },
+    "case_links[]": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "claims[].evidence_links": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "claims[].evidence_strength": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "answer": "Independently studied. Sources: one independent report, the makers' peer-reviewed study and the makers' preprint. For the benefit itself, the cited sources include no finding by an external body.",
+          "evidence_word": "studied",
+          "claim_status": "Independently studied"
+        }
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "record_fields": [
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-2298-source-0001",
+          "AIBD-2298-source-0002",
+          "AIBD-2298-source-0003",
+          "AIBD-2298-source-0004",
+          "AIBD-2298-source-0005",
+          "AIBD-2298-source-0006",
+          "AIBD-2298-source-0007",
+          "AIBD-2298-source-0008",
+          "AIBD-2298-source-0009",
+          "AIBD-2298-source-0010",
+          "AIBD-2298-source-0011"
+        ],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Independently studied. Sources: one independent report, the makers' peer-reviewed study and the makers' preprint. For the benefit itself, the cited sources include no finding by an external body."
+      }
+    },
+    "claims[].missingness": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "claims[].proposition": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "cross_border_flows[]": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "decisions[].action_outcome": {
+      "state": "unresolved",
+      "family": "institutional decisions",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "decisions[].grounds": {
+      "state": "unresolved",
+      "family": "institutional decisions",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "decisions[].institution_task": {
+      "state": "unresolved",
+      "family": "institutional decisions",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "decisions[].success_criterion": {
+      "state": "unresolved",
+      "family": "institutional decisions",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "deployment_stage": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "classification": "routine use",
+          "answer": "The system was in routine use. The assistant runs inside the electronic medical record of the clinic network.",
+          "scope": "The period and activity described in the case."
+        }
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "record_fields": [
+          "account",
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-2298-source-0001"
+        ],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "The system was in routine use. The assistant runs inside the electronic medical record of the clinic network."
+      }
+    },
+    "economics[].amount": {
+      "state": "unresolved",
+      "family": "monetary observations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "economics[].costs[]": {
+      "state": "unresolved",
+      "family": "monetary observations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "economics[].counterfactual": {
+      "state": "unresolved",
+      "family": "monetary observations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "economics[].currency_price_basis": {
+      "state": "unresolved",
+      "family": "monetary observations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "economics[].gross_net": {
+      "state": "unresolved",
+      "family": "monetary observations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "economics[].measure_type": {
+      "state": "unresolved",
+      "family": "monetary observations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "economics[].period_unit": {
+      "state": "unresolved",
+      "family": "monetary observations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "economics[].realization": {
+      "state": "unresolved",
+      "family": "monetary observations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "economics[].recipient_payer": {
+      "state": "unresolved",
+      "family": "monetary observations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "economics[].return_payback": {
+      "state": "unresolved",
+      "family": "monetary observations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "economics[].valuation_method": {
+      "state": "unresolved",
+      "family": "monetary observations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "editorial.capture_quality": {
+      "state": "not_assessed",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "editorial.inclusion_decision": {
+      "state": "not_assessed",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "editorial.information_gaps": {
+      "state": "not_assessed",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "editorial.review_state": {
+      "state": "not_assessed",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].ai_uplift": {
+      "state": "unresolved",
+      "family": "evaluations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].comparator": {
+      "state": "unresolved",
+      "family": "evaluations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].design": {
+      "state": "unresolved",
+      "family": "evaluations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].effect": {
+      "state": "unresolved",
+      "family": "evaluations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].exposure": {
+      "state": "unresolved",
+      "family": "evaluations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].id": {
+      "state": "unresolved",
+      "family": "evaluations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].measurement_method": {
+      "state": "unresolved",
+      "family": "evaluations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].metric": {
+      "state": "unresolved",
+      "family": "evaluations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].reproduction_materials": {
+      "state": "unresolved",
+      "family": "evaluations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].setting_sample": {
+      "state": "unresolved",
+      "family": "evaluations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].uncertainty_limitations": {
+      "state": "unresolved",
+      "family": "evaluations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "external_references[]": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "registry_ids": {
+            "pactr": "PACTR202502499779176"
+          }
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "registry_ids"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "follow_up[]": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "later": {
+            "status": "unknown",
+            "date": null,
+            "note": "A PubMed search on November 11, 2026, found no later report of the trial's outcomes, no correction and no retraction.",
+            "quote": null,
+            "url": null
+          }
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "later"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "human_oversight": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "id": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "id": "AIBD-2298"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "id"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "infrastructure_dependencies[]": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "outcomes[].beneficiaries": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "outcomes[].beneficiary_count": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "outcomes[].benefit_type": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "benefit_type": "Improved Task Accuracy"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "benefit_type"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "outcomes[].claim": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "account": "Clinical officers deliver most primary care in Kenya, often without a senior colleague to consult. Penda Health, a network of clinics in Nairobi and Kiambu counties, built AI Consult into its electronic medical record. The assistant passes what the clinical officer enters to a large language model, GPT-4o, and returns advice on diagnosis and treatment with a green, yellow, or red signal. An earlier quality improvement study by Penda Health and OpenAI across 39,849 visits reported 16% fewer diagnostic errors and 13% fewer treatment errors with the assistant. A pragmatic cluster-randomized trial assigned 103 clinical officers at 16 Penda Health facilities to the electronic medical record with or without the assistant from April to July 2025. The trial enrolled 9,691 patients. Treatment failure within 14 days, the primary outcome, occurred in 2.2% of patients in the assistant group and in 2.0% of the control group, and the difference was not reliable. Among 2,000 encounters that experts reviewed, clinical officers with the assistant were more likely to record an appropriate diagnosis, a complete note, and an appropriate treatment plan, with adjusted odds ratios of 1.74, 1.68 and 1.71. Patient satisfaction did not differ. The authors conclude that the assistant was safe and that any benefit for treatment failure is probably modest. The Gates Foundation funded the trial, PATH sponsored it, and two authors own stock options in Penda Health.",
+          "benefit_type": "Improved Task Accuracy"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "account",
+          "benefit_type"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "outcomes[].distribution": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "outcomes[].duration": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "outcomes[].id": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "outcomes[].stakeholder_group": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "ratings": [
+            {
+              "group": "organizational",
+              "depth": 2,
+              "reason": "Clinical officers with the assistant wrote notes that experts rated as better on diagnosis, completeness and treatment plan."
+            },
+            {
+              "group": "personal",
+              "depth": null,
+              "reason": "Treatment failure within 14 days and patient satisfaction did not differ between the groups."
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "ratings"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "outcomes[].status": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "benefit_status": "mixed"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "benefit_status"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "outcomes[].tradeoffs": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "outcomes[].unexpected": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "unexpected": false,
+          "purpose": "Penda Health wanted to raise the quality of care that clinical officers deliver without access to senior consultation."
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "unexpected",
+          "purpose"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "places[]": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "location": "Nairobi and Kiambu counties, Kenya",
+          "developer_country": "Kenya",
+          "deployer_country": "Kenya"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "location",
+          "developer_country",
+          "deployer_country"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "publication_terms": {
+      "state": "not_assessed",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "purpose": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "purpose": "Penda Health wanted to raise the quality of care that clinical officers deliver without access to senior consultation."
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "purpose"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "record_dates": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "date_observed": "2025-04-22",
+          "date_basis": "event",
+          "date_precision": "day",
+          "revisions": [
+            {
+              "date": "2026-11-11",
+              "change": "Added the benefit from its own sources.",
+              "source": "https://doi.org/10.1038/s41591-026-04503-6",
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-12",
+              "change": "Dated the benefit by the day, month or year that its own text gives for the event.",
+              "source": "Editor's review",
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-12-13",
+              "change": "Rewrote the headline and the description for a reader who knows none of the names in them. The facts and figures are unchanged.",
+              "source": null,
+              "editor": "AIBD"
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "date_observed",
+          "date_basis",
+          "date_precision",
+          "revisions"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "replication.attempts[]": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "replication.conditions": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "replication": {
+            "produced_by": [
+              "A large language model that reads the encounter as the clinical officer enters it",
+              "A green, yellow or red signal that draws attention to critical concerns",
+              "Clinical officers who remain free to accept or disregard the advice"
+            ],
+            "must_hold": [
+              "The advice must fit national treatment guidelines",
+              "The trial showed better notes and no fewer treatment failures",
+              "Clinical officers followed the advice on critical alerts in full in about one fifth of reviewed encounters"
+            ],
+            "echoes": []
+          }
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "replication"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "revision_history[]": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "revisions": [
+            {
+              "date": "2026-11-11",
+              "change": "Added the benefit from its own sources.",
+              "source": "https://doi.org/10.1038/s41591-026-04503-6",
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-12",
+              "change": "Dated the benefit by the day, month or year that its own text gives for the event.",
+              "source": "Editor's review",
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-12-13",
+              "change": "Rewrote the headline and the description for a reader who knows none of the names in them. The facts and figures are unchanged.",
+              "source": null,
+              "editor": "AIBD"
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "revisions"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "sector": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "domain": "Primary care (clinical decision support)"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "domain"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "sources[].access_version": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "sources[].citation_locator": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "evidence": [
+            {
+              "kind": "peer-reviewed study",
+              "citation": "Agweyu A, Mwaniki P, Menon V, et al. A pragmatic, cluster-randomized trial in primary care. Nature Medicine, 26 June 2026. doi:10.1038/s41591-026-04503-6. The trial ran at Penda Health in Kenya, which built the assistant with in-kind support from OpenAI. Two authors own stock options in Penda Health. The Gates Foundation funded the trial, and PATH sponsored it.",
+              "title": "Generative AI-enabled clinical decision support system in primary care: a pragmatic, cluster-randomized trial",
+              "url": "https://doi.org/10.1038/s41591-026-04503-6",
+              "date": "2026-06-26",
+              "written_by": "makers",
+              "quote": "Compared to the control arm, they were more likely to record an appropriate diagnosis (aOR 1.74, 95% CI 1.28 to 2.36, P < 0.001), a comprehensive clinical note (aOR 1.68, 95% CI 1.24 to 2.27, P < 0.001) and an appropriate treatment plan (aOR 1.71, 95% CI 1.25 to 2.34, P < 0.001)."
+            },
+            {
+              "kind": "peer-reviewed study",
+              "citation": "Agweyu A, Mwaniki P, Menon V, et al. A pragmatic, cluster-randomized trial in primary care. Nature Medicine, 26 June 2026. doi:10.1038/s41591-026-04503-6. The trial ran at Penda Health in Kenya, which built the assistant with in-kind support from OpenAI. Two authors own stock options in Penda Health. The Gates Foundation funded the trial, and PATH sponsored it.",
+              "title": "Generative AI-enabled clinical decision support system in primary care: a pragmatic, cluster-randomized trial",
+              "url": "https://doi.org/10.1038/s41591-026-04503-6",
+              "date": "2026-06-26",
+              "written_by": "makers",
+              "quote": "Among the 2,000 encounters reviewed for documentation quality, clinical officers using LLM assistance produced higher-quality notes across all domains"
+            },
+            {
+              "kind": "peer-reviewed study",
+              "citation": "Agweyu A, Mwaniki P, Menon V, et al. A pragmatic, cluster-randomized trial in primary care. Nature Medicine, 26 June 2026. doi:10.1038/s41591-026-04503-6. The trial ran at Penda Health in Kenya, which built the assistant with in-kind support from OpenAI. Two authors own stock options in Penda Health. The Gates Foundation funded the trial, and PATH sponsored it.",
+              "title": "Generative AI-enabled clinical decision support system in primary care: a pragmatic, cluster-randomized trial",
+              "url": "https://doi.org/10.1038/s41591-026-04503-6",
+              "date": "2026-06-26",
+              "written_by": "makers",
+              "quote": "Between 22 April and 16 July 2025, 9,691 patients were enrolled, overseen by 103 clinical officers (52 in the LLM-assisted arm and 51 in the control arm)."
+            },
+            {
+              "kind": "peer-reviewed study",
+              "citation": "Agweyu A, Mwaniki P, Menon V, et al. A pragmatic, cluster-randomized trial in primary care. Nature Medicine, 26 June 2026. doi:10.1038/s41591-026-04503-6. The trial ran at Penda Health in Kenya, which built the assistant with in-kind support from OpenAI. Two authors own stock options in Penda Health. The Gates Foundation funded the trial, and PATH sponsored it.",
+              "title": "Generative AI-enabled clinical decision support system in primary care: a pragmatic, cluster-randomized trial",
+              "url": "https://doi.org/10.1038/s41591-026-04503-6",
+              "date": "2026-06-26",
+              "written_by": "makers",
+              "quote": "Here we conducted a pragmatic, cluster-randomized trial in 16 primary care facilities in Kenya."
+            },
+            {
+              "kind": "peer-reviewed study",
+              "citation": "Agweyu A, Mwaniki P, Menon V, et al. A pragmatic, cluster-randomized trial in primary care. Nature Medicine, 26 June 2026. doi:10.1038/s41591-026-04503-6. The trial ran at Penda Health in Kenya, which built the assistant with in-kind support from OpenAI. Two authors own stock options in Penda Health. The Gates Foundation funded the trial, and PATH sponsored it.",
+              "title": "Generative AI-enabled clinical decision support system in primary care: a pragmatic, cluster-randomized trial",
+              "url": "https://doi.org/10.1038/s41591-026-04503-6",
+              "date": "2026-06-26",
+              "written_by": "makers",
+              "quote": "Treatment failure occurred in 102/4,693 patients (2.2%) in the intervention arm and 94/4,654 (2.0%) in the control arm (adjusted odds ratio 0.77, 95% confidence interval 0.55 to 1.08, P = 0.13).",
+              "supports_benefit": false
+            },
+            {
+              "kind": "peer-reviewed study",
+              "citation": "Agweyu A, Mwaniki P, Menon V, et al. A pragmatic, cluster-randomized trial in primary care. Nature Medicine, 26 June 2026. doi:10.1038/s41591-026-04503-6. The trial ran at Penda Health in Kenya, which built the assistant with in-kind support from OpenAI. Two authors own stock options in Penda Health. The Gates Foundation funded the trial, and PATH sponsored it.",
+              "title": "Generative AI-enabled clinical decision support system in primary care: a pragmatic, cluster-randomized trial",
+              "url": "https://doi.org/10.1038/s41591-026-04503-6",
+              "date": "2026-06-26",
+              "written_by": "makers",
+              "quote": "In this trial, LLM assistance was safe but did not reduce treatment failure within 14 days and any benefit, if present, is probably modest.",
+              "supports_benefit": false
+            },
+            {
+              "kind": "peer-reviewed study",
+              "citation": "Agweyu A, Mwaniki P, Menon V, et al. A pragmatic, cluster-randomized trial in primary care. Nature Medicine, 26 June 2026. doi:10.1038/s41591-026-04503-6. The trial ran at Penda Health in Kenya, which built the assistant with in-kind support from OpenAI. Two authors own stock options in Penda Health. The Gates Foundation funded the trial, and PATH sponsored it.",
+              "title": "Generative AI-enabled clinical decision support system in primary care: a pragmatic, cluster-randomized trial",
+              "url": "https://doi.org/10.1038/s41591-026-04503-6",
+              "date": "2026-06-26",
+              "written_by": "makers",
+              "quote": "The likelihood of reporting high satisfaction was similar in both groups (aOR 1.02, 95% CI 0.70 to 1.49, P > 0.9).",
+              "supports_benefit": false
+            },
+            {
+              "kind": "peer-reviewed study",
+              "citation": "Agweyu A, Mwaniki P, Menon V, et al. A pragmatic, cluster-randomized trial in primary care. Nature Medicine, 26 June 2026. doi:10.1038/s41591-026-04503-6. The trial ran at Penda Health in Kenya, which built the assistant with in-kind support from OpenAI. Two authors own stock options in Penda Health. The Gates Foundation funded the trial, and PATH sponsored it.",
+              "title": "Generative AI-enabled clinical decision support system in primary care: a pragmatic, cluster-randomized trial",
+              "url": "https://doi.org/10.1038/s41591-026-04503-6",
+              "date": "2026-06-26",
+              "written_by": "makers",
+              "quote": "R.K. and S.K. hold stock options in Penda Health, the healthcare organization in which the trial was conducted.",
+              "supports_benefit": false
+            },
+            {
+              "kind": "preprint",
+              "citation": "Korom R, Kiptinness S, Adan N, et al. AI-based Clinical Decision Support for Primary Care: A Real-World Study. arXiv:2507.16947, 22 July 2025. A preprint by staff of Penda Health and OpenAI on the earlier quality improvement study.",
+              "title": "AI-based Clinical Decision Support for Primary Care: A Real-World Study",
+              "url": "https://arxiv.org/abs/2507.16947",
+              "date": "2025-07-22",
+              "written_by": "makers",
+              "quote": "We conducted a quality improvement study, comparing outcomes for 39,849 patient visits performed by clinicians with or without access to AI Consult across 15 clinics."
+            },
+            {
+              "kind": "preprint",
+              "citation": "Korom R, Kiptinness S, Adan N, et al. AI-based Clinical Decision Support for Primary Care: A Real-World Study. arXiv:2507.16947, 22 July 2025. A preprint by staff of Penda Health and OpenAI on the earlier quality improvement study.",
+              "title": "AI-based Clinical Decision Support for Primary Care: A Real-World Study",
+              "url": "https://arxiv.org/abs/2507.16947",
+              "date": "2025-07-22",
+              "written_by": "makers",
+              "quote": "Clinicians with access to AI Consult made relatively fewer errors: 16% fewer diagnostic errors and 13% fewer treatment errors."
+            },
+            {
+              "kind": "report",
+              "citation": "World Bank. 2026. World Development Report 2026: The Promise of Artificial Intelligence. Washington, DC: World Bank. doi:10.1596/978-1-4648-2331-2. Page 162. The sentence carries the report's note 20, which cites the trial (Agweyu and others 2026) and the earlier study (Korom and others 2025). The Bank neither built, funded nor ran the assistant.",
+              "title": "World Development Report 2026: The Promise of Artificial Intelligence",
+              "url": "https://openknowledge.worldbank.org/server/api/core/bitstreams/d563aa51-5111-4b9a-b664-552eb0c4ba86/content",
+              "date": "2026-08-04",
+              "written_by": "independent",
+              "quote": "In a clinical trial in Kenya, an LLM that created alerts and gave feedback to providers improved patient documentation and adherence to guidelines, such as those for drug choice or dosage, but did not significantly improve clinical outcomes."
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "evidence"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "sources[].id": {
+      "state": "value_present",
+      "value": {
+        "kind": "identifiers",
+        "identifiers": [
+          "AIBD-2298-source-0001",
+          "AIBD-2298-source-0002",
+          "AIBD-2298-source-0003",
+          "AIBD-2298-source-0004",
+          "AIBD-2298-source-0005",
+          "AIBD-2298-source-0006",
+          "AIBD-2298-source-0007",
+          "AIBD-2298-source-0008",
+          "AIBD-2298-source-0009",
+          "AIBD-2298-source-0010",
+          "AIBD-2298-source-0011"
+        ],
+        "role": "Existing evidence items, in their original order"
+      },
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Stable within the fingerprinted record version; no source content or source review has been added.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "complete"
+    },
+    "sources[].language": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "sources[].relationship": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "evidence": [
+            {
+              "kind": "peer-reviewed study",
+              "citation": "Agweyu A, Mwaniki P, Menon V, et al. A pragmatic, cluster-randomized trial in primary care. Nature Medicine, 26 June 2026. doi:10.1038/s41591-026-04503-6. The trial ran at Penda Health in Kenya, which built the assistant with in-kind support from OpenAI. Two authors own stock options in Penda Health. The Gates Foundation funded the trial, and PATH sponsored it.",
+              "title": "Generative AI-enabled clinical decision support system in primary care: a pragmatic, cluster-randomized trial",
+              "url": "https://doi.org/10.1038/s41591-026-04503-6",
+              "date": "2026-06-26",
+              "written_by": "makers",
+              "quote": "Compared to the control arm, they were more likely to record an appropriate diagnosis (aOR 1.74, 95% CI 1.28 to 2.36, P < 0.001), a comprehensive clinical note (aOR 1.68, 95% CI 1.24 to 2.27, P < 0.001) and an appropriate treatment plan (aOR 1.71, 95% CI 1.25 to 2.34, P < 0.001)."
+            },
+            {
+              "kind": "peer-reviewed study",
+              "citation": "Agweyu A, Mwaniki P, Menon V, et al. A pragmatic, cluster-randomized trial in primary care. Nature Medicine, 26 June 2026. doi:10.1038/s41591-026-04503-6. The trial ran at Penda Health in Kenya, which built the assistant with in-kind support from OpenAI. Two authors own stock options in Penda Health. The Gates Foundation funded the trial, and PATH sponsored it.",
+              "title": "Generative AI-enabled clinical decision support system in primary care: a pragmatic, cluster-randomized trial",
+              "url": "https://doi.org/10.1038/s41591-026-04503-6",
+              "date": "2026-06-26",
+              "written_by": "makers",
+              "quote": "Among the 2,000 encounters reviewed for documentation quality, clinical officers using LLM assistance produced higher-quality notes across all domains"
+            },
+            {
+              "kind": "peer-reviewed study",
+              "citation": "Agweyu A, Mwaniki P, Menon V, et al. A pragmatic, cluster-randomized trial in primary care. Nature Medicine, 26 June 2026. doi:10.1038/s41591-026-04503-6. The trial ran at Penda Health in Kenya, which built the assistant with in-kind support from OpenAI. Two authors own stock options in Penda Health. The Gates Foundation funded the trial, and PATH sponsored it.",
+              "title": "Generative AI-enabled clinical decision support system in primary care: a pragmatic, cluster-randomized trial",
+              "url": "https://doi.org/10.1038/s41591-026-04503-6",
+              "date": "2026-06-26",
+              "written_by": "makers",
+              "quote": "Between 22 April and 16 July 2025, 9,691 patients were enrolled, overseen by 103 clinical officers (52 in the LLM-assisted arm and 51 in the control arm)."
+            },
+            {
+              "kind": "peer-reviewed study",
+              "citation": "Agweyu A, Mwaniki P, Menon V, et al. A pragmatic, cluster-randomized trial in primary care. Nature Medicine, 26 June 2026. doi:10.1038/s41591-026-04503-6. The trial ran at Penda Health in Kenya, which built the assistant with in-kind support from OpenAI. Two authors own stock options in Penda Health. The Gates Foundation funded the trial, and PATH sponsored it.",
+              "title": "Generative AI-enabled clinical decision support system in primary care: a pragmatic, cluster-randomized trial",
+              "url": "https://doi.org/10.1038/s41591-026-04503-6",
+              "date": "2026-06-26",
+              "written_by": "makers",
+              "quote": "Here we conducted a pragmatic, cluster-randomized trial in 16 primary care facilities in Kenya."
+            },
+            {
+              "kind": "peer-reviewed study",
+              "citation": "Agweyu A, Mwaniki P, Menon V, et al. A pragmatic, cluster-randomized trial in primary care. Nature Medicine, 26 June 2026. doi:10.1038/s41591-026-04503-6. The trial ran at Penda Health in Kenya, which built the assistant with in-kind support from OpenAI. Two authors own stock options in Penda Health. The Gates Foundation funded the trial, and PATH sponsored it.",
+              "title": "Generative AI-enabled clinical decision support system in primary care: a pragmatic, cluster-randomized trial",
+              "url": "https://doi.org/10.1038/s41591-026-04503-6",
+              "date": "2026-06-26",
+              "written_by": "makers",
+              "quote": "Treatment failure occurred in 102/4,693 patients (2.2%) in the intervention arm and 94/4,654 (2.0%) in the control arm (adjusted odds ratio 0.77, 95% confidence interval 0.55 to 1.08, P = 0.13).",
+              "supports_benefit": false
+            },
+            {
+              "kind": "peer-reviewed study",
+              "citation": "Agweyu A, Mwaniki P, Menon V, et al. A pragmatic, cluster-randomized trial in primary care. Nature Medicine, 26 June 2026. doi:10.1038/s41591-026-04503-6. The trial ran at Penda Health in Kenya, which built the assistant with in-kind support from OpenAI. Two authors own stock options in Penda Health. The Gates Foundation funded the trial, and PATH sponsored it.",
+              "title": "Generative AI-enabled clinical decision support system in primary care: a pragmatic, cluster-randomized trial",
+              "url": "https://doi.org/10.1038/s41591-026-04503-6",
+              "date": "2026-06-26",
+              "written_by": "makers",
+              "quote": "In this trial, LLM assistance was safe but did not reduce treatment failure within 14 days and any benefit, if present, is probably modest.",
+              "supports_benefit": false
+            },
+            {
+              "kind": "peer-reviewed study",
+              "citation": "Agweyu A, Mwaniki P, Menon V, et al. A pragmatic, cluster-randomized trial in primary care. Nature Medicine, 26 June 2026. doi:10.1038/s41591-026-04503-6. The trial ran at Penda Health in Kenya, which built the assistant with in-kind support from OpenAI. Two authors own stock options in Penda Health. The Gates Foundation funded the trial, and PATH sponsored it.",
+              "title": "Generative AI-enabled clinical decision support system in primary care: a pragmatic, cluster-randomized trial",
+              "url": "https://doi.org/10.1038/s41591-026-04503-6",
+              "date": "2026-06-26",
+              "written_by": "makers",
+              "quote": "The likelihood of reporting high satisfaction was similar in both groups (aOR 1.02, 95% CI 0.70 to 1.49, P > 0.9).",
+              "supports_benefit": false
+            },
+            {
+              "kind": "peer-reviewed study",
+              "citation": "Agweyu A, Mwaniki P, Menon V, et al. A pragmatic, cluster-randomized trial in primary care. Nature Medicine, 26 June 2026. doi:10.1038/s41591-026-04503-6. The trial ran at Penda Health in Kenya, which built the assistant with in-kind support from OpenAI. Two authors own stock options in Penda Health. The Gates Foundation funded the trial, and PATH sponsored it.",
+              "title": "Generative AI-enabled clinical decision support system in primary care: a pragmatic, cluster-randomized trial",
+              "url": "https://doi.org/10.1038/s41591-026-04503-6",
+              "date": "2026-06-26",
+              "written_by": "makers",
+              "quote": "R.K. and S.K. hold stock options in Penda Health, the healthcare organization in which the trial was conducted.",
+              "supports_benefit": false
+            },
+            {
+              "kind": "preprint",
+              "citation": "Korom R, Kiptinness S, Adan N, et al. AI-based Clinical Decision Support for Primary Care: A Real-World Study. arXiv:2507.16947, 22 July 2025. A preprint by staff of Penda Health and OpenAI on the earlier quality improvement study.",
+              "title": "AI-based Clinical Decision Support for Primary Care: A Real-World Study",
+              "url": "https://arxiv.org/abs/2507.16947",
+              "date": "2025-07-22",
+              "written_by": "makers",
+              "quote": "We conducted a quality improvement study, comparing outcomes for 39,849 patient visits performed by clinicians with or without access to AI Consult across 15 clinics."
+            },
+            {
+              "kind": "preprint",
+              "citation": "Korom R, Kiptinness S, Adan N, et al. AI-based Clinical Decision Support for Primary Care: A Real-World Study. arXiv:2507.16947, 22 July 2025. A preprint by staff of Penda Health and OpenAI on the earlier quality improvement study.",
+              "title": "AI-based Clinical Decision Support for Primary Care: A Real-World Study",
+              "url": "https://arxiv.org/abs/2507.16947",
+              "date": "2025-07-22",
+              "written_by": "makers",
+              "quote": "Clinicians with access to AI Consult made relatively fewer errors: 16% fewer diagnostic errors and 13% fewer treatment errors."
+            },
+            {
+              "kind": "report",
+              "citation": "World Bank. 2026. World Development Report 2026: The Promise of Artificial Intelligence. Washington, DC: World Bank. doi:10.1596/978-1-4648-2331-2. Page 162. The sentence carries the report's note 20, which cites the trial (Agweyu and others 2026) and the earlier study (Korom and others 2025). The Bank neither built, funded nor ran the assistant.",
+              "title": "World Development Report 2026: The Promise of Artificial Intelligence",
+              "url": "https://openknowledge.worldbank.org/server/api/core/bitstreams/d563aa51-5111-4b9a-b664-552eb0c4ba86/content",
+              "date": "2026-08-04",
+              "written_by": "independent",
+              "quote": "In a clinical trial in Kenya, an LLM that created alerts and gave feedback to providers improved patient documentation and adherence to guidelines, such as those for drug choice or dosage, but did not significantly improve clinical outcomes."
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "evidence"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "sources[].upstream_sources": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "strategic_assessments[]": {
+      "state": "unresolved",
+      "family": "strategic assessments",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "summary": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "summary": "In a trial with 9,691 patients at 16 clinics of the Kenyan network Penda Health, clinical officers who used AI Consult (an assistant that advises on diagnosis and treatment) wrote better notes. Treatment failure within 14 days did not differ.",
+          "account": "Clinical officers deliver most primary care in Kenya, often without a senior colleague to consult. Penda Health, a network of clinics in Nairobi and Kiambu counties, built AI Consult into its electronic medical record. The assistant passes what the clinical officer enters to a large language model, GPT-4o, and returns advice on diagnosis and treatment with a green, yellow, or red signal. An earlier quality improvement study by Penda Health and OpenAI across 39,849 visits reported 16% fewer diagnostic errors and 13% fewer treatment errors with the assistant. A pragmatic cluster-randomized trial assigned 103 clinical officers at 16 Penda Health facilities to the electronic medical record with or without the assistant from April to July 2025. The trial enrolled 9,691 patients. Treatment failure within 14 days, the primary outcome, occurred in 2.2% of patients in the assistant group and in 2.0% of the control group, and the difference was not reliable. Among 2,000 encounters that experts reviewed, clinical officers with the assistant were more likely to record an appropriate diagnosis, a complete note, and an appropriate treatment plan, with adjusted odds ratios of 1.74, 1.68 and 1.71. Patient satisfaction did not differ. The authors conclude that the assistant was safe and that any benefit for treatment failure is probably modest. The Gates Foundation funded the trial, PATH sponsored it, and two authors own stock options in Penda Health."
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "summary",
+          "account"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "systems[].autonomy_permissions": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "systems[].component_role": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "systems[].deployment_configuration": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "systems[].inputs_outputs": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "systems[].model_name": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "systems[].model_version": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "systems[].product_name": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "system": "AI Consult"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "system"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "systems[].provider": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "taxonomy_crosswalks[]": {
+      "state": "not_assessed",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "title": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "title": "Generative AI-enabled clinical decision support system in primary care: a pragmatic, cluster-randomized trial",
+          "headline": "An AI assistant improves clinic notes in Kenya without better outcomes"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "title",
+          "headline"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "version": {
+      "state": "value_present",
+      "value": {
+        "kind": "identifiers",
+        "identifiers": [
+          "07e447f8d9c8b1c1cfb8d11b1391c6d10df89ad75ac7bc5a794ef94e5709057e"
+        ],
+        "role": "SHA-256 of normalized original case data"
+      },
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Deterministic content version assigned by the local migration.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "complete"
+    },
+    "workflow": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "account": "Clinical officers deliver most primary care in Kenya, often without a senior colleague to consult. Penda Health, a network of clinics in Nairobi and Kiambu counties, built AI Consult into its electronic medical record. The assistant passes what the clinical officer enters to a large language model, GPT-4o, and returns advice on diagnosis and treatment with a green, yellow, or red signal. An earlier quality improvement study by Penda Health and OpenAI across 39,849 visits reported 16% fewer diagnostic errors and 13% fewer treatment errors with the assistant. A pragmatic cluster-randomized trial assigned 103 clinical officers at 16 Penda Health facilities to the electronic medical record with or without the assistant from April to July 2025. The trial enrolled 9,691 patients. Treatment failure within 14 days, the primary outcome, occurred in 2.2% of patients in the assistant group and in 2.0% of the control group, and the difference was not reliable. Among 2,000 encounters that experts reviewed, clinical officers with the assistant were more likely to record an appropriate diagnosis, a complete note, and an appropriate treatment plan, with adjusted odds ratios of 1.74, 1.68 and 1.71. Patient satisfaction did not differ. The authors conclude that the assistant was safe and that any benefit for treatment failure is probably modest. The Gates Foundation funded the trial, PATH sponsored it, and two authors own stock options in Penda Health.",
+          "replication": {
+            "produced_by": [
+              "A large language model that reads the encounter as the clinical officer enters it",
+              "A green, yellow or red signal that draws attention to critical concerns",
+              "Clinical officers who remain free to accept or disregard the advice"
+            ],
+            "must_hold": [
+              "The advice must fit national treatment guidelines",
+              "The trial showed better notes and no fewer treatment failures",
+              "Clinical officers followed the advice on critical alerts in full in about one fifth of reviewed encounters"
+            ],
+            "echoes": []
+          }
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "account",
+          "replication"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    }
+  },
+  "curation_complete": false
+}

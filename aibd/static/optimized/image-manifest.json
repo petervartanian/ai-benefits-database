@@ -1,0 +1,1692 @@
+{
+  "recipe": {
+    "version": 1,
+    "painting_widths": [
+      960,
+      1600,
+      2500
+    ],
+    "painting_formats": {
+      "avif": {
+        "quality": 50,
+        "speed": 6,
+        "max_threads": 1,
+        "codec": "aom",
+        "subsampling": "4:2:0"
+      },
+      "webp": {
+        "quality": 80,
+        "method": 6
+      },
+      "jpg": {
+        "quality": 82,
+        "optimize": true,
+        "progressive": true
+      }
+    },
+    "logo_max_dimension": 192,
+    "logo_webp_candidates": {
+      "lossless": {
+        "lossless": true,
+        "method": 6,
+        "exact": true
+      },
+      "quality90": {
+        "quality": 90,
+        "method": 6,
+        "alpha_quality": 100,
+        "exact": true
+      }
+    },
+    "resampling": "LANCZOS"
+  },
+  "encoders": {
+    "pillow": "12.3.0",
+    "webp": "1.6.0",
+    "avif": "1.4.2"
+  },
+  "sources": [
+    {
+      "file": "marble-fructus.jpg",
+      "sha256": "fb2481601449f0e8ce2d6c72daeb53ac9db17c7323a8c270a2ebadb55dac75b2",
+      "bytes": 1779046,
+      "width": 2500,
+      "height": 2484
+    },
+    {
+      "file": "logos/510.png",
+      "sha256": "ef813ba0a4cb7dfa2e7dad00bab70f9e59f3dd51a0f091018a1afde95949b454",
+      "bytes": 36090,
+      "width": 412,
+      "height": 344
+    },
+    {
+      "file": "logos/agenzia-delle-entrate.png",
+      "sha256": "78463b185b5c12fc873fe6917acb4fee1b459a54738220686f9177cac4e72e3d",
+      "bytes": 182485,
+      "width": 1006,
+      "height": 888
+    },
+    {
+      "file": "logos/alertcalifornia.png",
+      "sha256": "ba6c3b076cfd370149424db09dce62342b037fff4a714685e2d33d2d5c791ea3",
+      "bytes": 16147,
+      "width": 197,
+      "height": 197
+    },
+    {
+      "file": "logos/anthropic.png",
+      "sha256": "910f4084a6ee9a16eff5882295f177a98f71d753355e6c077767de8c48e53439",
+      "bytes": 2323,
+      "width": 177,
+      "height": 125
+    },
+    {
+      "file": "logos/apple.png",
+      "sha256": "93a4ffa69847d67d948d27831f150bc168bc25c88960897581dd3eefd00f9b95",
+      "bytes": 51516,
+      "width": 857,
+      "height": 1054
+    },
+    {
+      "file": "logos/australian-taxation-office.png",
+      "sha256": "5ce43c133426446504b996d9f9b18031c3e78e336d1ebcccf3a4026cc401236e",
+      "bytes": 65699,
+      "width": 409,
+      "height": 396
+    },
+    {
+      "file": "logos/bank-f.png",
+      "sha256": "ab047e935e0357fe31c6f8e93f35a05f43d168c66a9103b3b15a66cab98e1600",
+      "bytes": 4585,
+      "width": 47,
+      "height": 47
+    },
+    {
+      "file": "logos/be-my-eyes.png",
+      "sha256": "70a70815241f80ba2315bba2eb78b784ca518ca9ae94f50a3fb1f03885dbc045",
+      "bytes": 15217,
+      "width": 197,
+      "height": 197
+    },
+    {
+      "file": "logos/benioff-ocean-science-laboratory.png",
+      "sha256": "2408a242713ee92ff1c5ba3da6de64a575e6cf31747652e6d7df648b41b7d43d",
+      "bytes": 88121,
+      "width": 289,
+      "height": 412
+    },
+    {
+      "file": "logos/braingate-consortium.png",
+      "sha256": "878a7046dd0d8824ef02fdee6c4bffa9d4eda3206f6de77cfcbc4b4b0281e04e",
+      "bytes": 13908,
+      "width": 412,
+      "height": 98
+    },
+    {
+      "file": "logos/california-department-of-forestry-and-fire-protection.png",
+      "sha256": "2c3ff8816157ca4d42bae7d3b0a031debdf52bc69ae771cd2e02fe096f645124",
+      "bytes": 305854,
+      "width": 815,
+      "height": 1054
+    },
+    {
+      "file": "logos/center-for-bionics-and-pain-research.png",
+      "sha256": "bc239f26ae92aacba11d8e005bb26f4a9306f534a26261e2973f75442907c7f4",
+      "bytes": 83353,
+      "width": 306,
+      "height": 378
+    },
+    {
+      "file": "logos/cerebral-inc.png",
+      "sha256": "027214da0e42adcbedbc15103e10d2a549acc5a0a314b074b26fb3b210dd6f41",
+      "bytes": 38012,
+      "width": 412,
+      "height": 412
+    },
+    {
+      "file": "logos/chalmers-university-of-technology.png",
+      "sha256": "00cdb3498ea686dcd7b9f43f3a3529cba8620096aedae2817b81ac18bd9a409d",
+      "bytes": 65746,
+      "width": 1054,
+      "height": 210
+    },
+    {
+      "file": "logos/china-medical-university-hospital.png",
+      "sha256": "9d1a6d5e54f326785ae5994085f6497b663e10dd93d1ade9f560656031faa29c",
+      "bytes": 167390,
+      "width": 379,
+      "height": 404
+    },
+    {
+      "file": "logos/chongqing-bio-intelligent-manufacturing-research-institute.png",
+      "sha256": "7f643c45c68071a9808868d97bcfdd8ad09c4f4bf771af131aa50fee42ec9a6b",
+      "bytes": 92258,
+      "width": 425,
+      "height": 425
+    },
+    {
+      "file": "logos/code-intelligence-gmbh.png",
+      "sha256": "cd354c80807dcc30b2af70c15cccbfaabdf37b480125a745b278d52a7256d6e2",
+      "bytes": 25163,
+      "width": 412,
+      "height": 412
+    },
+    {
+      "file": "logos/columbia-university.png",
+      "sha256": "44217a55e78f31070af2bbe89a24779c0b7d362ff93bc1cec85cf490206a2e28",
+      "bytes": 107834,
+      "width": 953,
+      "height": 1054
+    },
+    {
+      "file": "logos/controladoria-geral-da-uniao.png",
+      "sha256": "114e6b7304750e076a1ae1f54f994aaa90c0f6050a45664ea532c20c1ef807c1",
+      "bytes": 24951,
+      "width": 451,
+      "height": 223
+    },
+    {
+      "file": "logos/corte-constitucional-de-colombia.png",
+      "sha256": "9b6df8d7d7495c98a103b9098f348c2bb363a6e5671ab460791f34ad4c080e66",
+      "bytes": 695871,
+      "width": 861,
+      "height": 893
+    },
+    {
+      "file": "logos/delhi-police.png",
+      "sha256": "7a16f4cfcb79728d7b8dec78aac29ef24a81b2af82fc80009bd96853539dc787",
+      "bytes": 134293,
+      "width": 329,
+      "height": 329
+    },
+    {
+      "file": "logos/department-for-work-pensions.png",
+      "sha256": "db21a2a8f619914829953de2f6b86d3d1a6c8223b25d199842a266b80dc05310",
+      "bytes": 12365,
+      "width": 263,
+      "height": 263
+    },
+    {
+      "file": "logos/department-of-telecommunications.png",
+      "sha256": "af0faf43272737dbdbbf1695ba3072fe68bc9e73dc586a49b9f88b4803a0aa5e",
+      "bytes": 98434,
+      "width": 412,
+      "height": 412
+    },
+    {
+      "file": "logos/direction-generale-des-finances-publiques.png",
+      "sha256": "c1dec5f312db8b57fcfeb12c1eff70688f67f1f4361243d776d8fc0d7544624c",
+      "bytes": 51913,
+      "width": 412,
+      "height": 412
+    },
+    {
+      "file": "logos/ecmwf.png",
+      "sha256": "0b66a66b93f1f95f4456d5678a2e28adea9e205dc790a69b7aa3e2c550d6dc52",
+      "bytes": 6051,
+      "width": 236,
+      "height": 41
+    },
+    {
+      "file": "logos/educational-initiatives.png",
+      "sha256": "83966494dd457d0e628885c58702b0003294540d93739bd9e709a9f168cd0238",
+      "bytes": 1141,
+      "width": 49,
+      "height": 49
+    },
+    {
+      "file": "logos/fdna.png",
+      "sha256": "0d36b20d570a238e0cfea220d818e0120855efb00066a8eb1ceb9ff50792258a",
+      "bytes": 1895,
+      "width": 170,
+      "height": 263
+    },
+    {
+      "file": "logos/fitbit.png",
+      "sha256": "ab4f73d0c77c54734641b8c9a1fb6a053088018bacf7fa69d50ada060c9845bc",
+      "bytes": 55200,
+      "width": 1054,
+      "height": 275
+    },
+    {
+      "file": "logos/gazi-university.png",
+      "sha256": "fec621effdfa361f8d932c9f30eead47c9709ab547c1054ff51a9fb07cb4b01e",
+      "bytes": 180776,
+      "width": 960,
+      "height": 959
+    },
+    {
+      "file": "logos/generate-biomedicines.png",
+      "sha256": "4a8f5962a76c872f07c3e9674528601821f33c72139f361ae3c622e44cc00578",
+      "bytes": 9318,
+      "width": 185,
+      "height": 185
+    },
+    {
+      "file": "logos/givedirectly.png",
+      "sha256": "86e0d89283476f10c469b500c1ad4808faebef5bde7681b8d903a34f572b67c7",
+      "bytes": 3731,
+      "width": 146,
+      "height": 80
+    },
+    {
+      "file": "logos/google-deepmind.png",
+      "sha256": "43af7b4668c346ef4f4c65fbe6ba06aecb9623c29489fc236b49a063436eeead",
+      "bytes": 7814,
+      "width": 166,
+      "height": 166
+    },
+    {
+      "file": "logos/google.png",
+      "sha256": "0b7def8295abcdac177601ed40d3f4249547651eb9b96b8888b419124007c425",
+      "bytes": 85737,
+      "width": 1034,
+      "height": 1054
+    },
+    {
+      "file": "logos/harvard-university.png",
+      "sha256": "20f587d2a307879f6854bdf629d4bf01c0dbd1a6348792d28db6c66338ea186f",
+      "bytes": 211086,
+      "width": 887,
+      "height": 1054
+    },
+    {
+      "file": "logos/identiflight.png",
+      "sha256": "6e729b4e7b56e72a4ffbb0b60f346c1e0644c5fa97d230b846d06aaf54337e4d",
+      "bytes": 10514,
+      "width": 103,
+      "height": 103
+    },
+    {
+      "file": "logos/insilico-medicine.png",
+      "sha256": "3dd485b62e02df48aa90652eb70e92cc6de116e18d0f5b71063c5d6b76c57f52",
+      "bytes": 15148,
+      "width": 152,
+      "height": 151
+    },
+    {
+      "file": "logos/internal-revenue-service.png",
+      "sha256": "141063f314ddec3ee8cf67364b4f45b81fb7219e742b30de35587e9d468c4d26",
+      "bytes": 181763,
+      "width": 1054,
+      "height": 943
+    },
+    {
+      "file": "logos/istanbul-police-department.png",
+      "sha256": "193c22d2fda067060490f18ef5cd7aef992651027a09b2691bf46561e9a7e7fd",
+      "bytes": 65835,
+      "width": 263,
+      "height": 263
+    },
+    {
+      "file": "logos/jacaranda-health.png",
+      "sha256": "8e1054248d82ce63b7e20b19d305edbca7dca455abe861632bf44e95914c8447",
+      "bytes": 28375,
+      "width": 309,
+      "height": 260
+    },
+    {
+      "file": "logos/johns-hopkins-university.png",
+      "sha256": "4955f6cd26c1a8257a565ab1a9bce3e16e893de1d2c84d26c099d98fabdb52b7",
+      "bytes": 9375,
+      "width": 141,
+      "height": 150
+    },
+    {
+      "file": "logos/karadeniz-technical-university.png",
+      "sha256": "2b5ce2af0d6491ca2c17e44073ee64df47b0276370bf010faa786b95f8cb8670",
+      "bytes": 70025,
+      "width": 1054,
+      "height": 471
+    },
+    {
+      "file": "logos/karnataka-examinations-authority.png",
+      "sha256": "9efda9bb0b6f909abef8ce84663135be986b07f4587e037b04ed6d4ab26844ca",
+      "bytes": 69426,
+      "width": 338,
+      "height": 254
+    },
+    {
+      "file": "logos/kunshan-public-security-bureau.png",
+      "sha256": "0897e4c88fbdcf65d183acd0f49b5ef7cc89698317296d50396a258e24db5a40",
+      "bytes": 1662668,
+      "width": 1010,
+      "height": 1054
+    },
+    {
+      "file": "logos/lendingclub.png",
+      "sha256": "831afa5787547b2188b4f1313db340d2cb42f417336bb856f845ba7d8b24b278",
+      "bytes": 44509,
+      "width": 1054,
+      "height": 154
+    },
+    {
+      "file": "logos/lime.png",
+      "sha256": "c9b7183c82b3c5277145d82df0ffe0532a6cfdbab2c18622bd64f6691ec6b863",
+      "bytes": 90528,
+      "width": 1054,
+      "height": 382
+    },
+    {
+      "file": "logos/lmu-munich.png",
+      "sha256": "50aeaa9e2eeadbc54f38bd88ad4f45db19ec8c57204df6093e8c60f83eefa429",
+      "bytes": 1372,
+      "width": 49,
+      "height": 49
+    },
+    {
+      "file": "logos/lunit-inc.png",
+      "sha256": "1338112136655128e53009c1727ef8df2cc7b3ad4a7b7f1c3ff45b6eb62706f3",
+      "bytes": 1665,
+      "width": 196,
+      "height": 197
+    },
+    {
+      "file": "logos/mayo-clinic.png",
+      "sha256": "3047056879ef02053af3ed2525b759a084bffa12b15b285a041031824e872f04",
+      "bytes": 97547,
+      "width": 854,
+      "height": 1054
+    },
+    {
+      "file": "logos/meta-platforms.png",
+      "sha256": "bbd3d105fcd170dbcf9b42679f029a9cdcd2b0d1bf14455248fc00757b68de93",
+      "bytes": 99030,
+      "width": 1054,
+      "height": 701
+    },
+    {
+      "file": "logos/metropolitan-police-service.png",
+      "sha256": "390476754f9c6b07ae630675304ba28354788d92469b15d17fcbd68d96094cc2",
+      "bytes": 528493,
+      "width": 970,
+      "height": 1054
+    },
+    {
+      "file": "logos/microsoft.png",
+      "sha256": "5b1fadb5fab7633ad466838ba6749252adb787cfb560ea102ec80590082610e3",
+      "bytes": 434,
+      "width": 131,
+      "height": 131
+    },
+    {
+      "file": "logos/nio.png",
+      "sha256": "27abc0141073d32bc87044be3965d7b62bffd94bdec709513cbb3b19e7e069ab",
+      "bytes": 39289,
+      "width": 1040,
+      "height": 959
+    },
+    {
+      "file": "logos/noaa-national-hurricane-center.png",
+      "sha256": "4a97166014c2ef6f2a4fbd11b2ebd6206625ff98c3abdcd3c9cf221584901cc2",
+      "bytes": 329891,
+      "width": 1054,
+      "height": 1053
+    },
+    {
+      "file": "logos/odakyu-electric-railway.png",
+      "sha256": "4c19928ce920039f887db4547f17427d9b92dac7244ffd87604383a60235e1d1",
+      "bytes": 43019,
+      "width": 1054,
+      "height": 1054
+    },
+    {
+      "file": "logos/openai.png",
+      "sha256": "764797494e874e8ee20534b1013aae6ddbc443b9fd7723b4a5d577552ada842d",
+      "bytes": 137532,
+      "width": 1054,
+      "height": 1045
+    },
+    {
+      "file": "logos/pano-ai.png",
+      "sha256": "4069f6cfef21a0d634efcef0a5de6ac8d6141c3cf1abcb9deff5afc2f4aac819",
+      "bytes": 4790,
+      "width": 263,
+      "height": 263
+    },
+    {
+      "file": "logos/pindrop.png",
+      "sha256": "86f89df7cc13cca24d07c12d08b53b43cfadb61b3b1ac81112aefbe7efe02180",
+      "bytes": 6488,
+      "width": 389,
+      "height": 527
+    },
+    {
+      "file": "logos/plantvillage.png",
+      "sha256": "51669062ef320a4a02ba8ab8ac592ee3dfad82e716c9efaf0c68f81536ce3c67",
+      "bytes": 60105,
+      "width": 412,
+      "height": 412
+    },
+    {
+      "file": "logos/qualcomm.png",
+      "sha256": "ebb6b3f23a8d89b8cdb6ad7e5f7986bdd6b7e5cd0bec34f3b8faff19bf6a4eb7",
+      "bytes": 35375,
+      "width": 412,
+      "height": 412
+    },
+    {
+      "file": "logos/rafael-advanced-defense-systems.png",
+      "sha256": "137e11fcbe6b1d2fad81f44c59f1928e13362ce01b6892b1c8a6ca2be518e384",
+      "bytes": 63592,
+      "width": 413,
+      "height": 99
+    },
+    {
+      "file": "logos/rete-ferroviaria-italiana.png",
+      "sha256": "79eeec3cb27bdb3c7cde07865fdb02ad6c31747831dc5541291b22ad609a79e0",
+      "bytes": 99039,
+      "width": 1054,
+      "height": 276
+    },
+    {
+      "file": "logos/rijksmuseum.png",
+      "sha256": "c97dcaa86d1bebbef44719589b8c871658a6beb1ea96bdd3917ae23fd56e0a4a",
+      "bytes": 2547,
+      "width": 185,
+      "height": 185
+    },
+    {
+      "file": "logos/rising-academies.png",
+      "sha256": "0ea33774736ba49e68035fb2b3759bb4343d1de97b6371909077b075d1339169",
+      "bytes": 5172,
+      "width": 81,
+      "height": 59
+    },
+    {
+      "file": "logos/samsung-electronics.png",
+      "sha256": "63d02d70b2301f20d25e0309ac5b4e4136bf8c94724fe2b24f13726f7cd01147",
+      "bytes": 54377,
+      "width": 1054,
+      "height": 162
+    },
+    {
+      "file": "logos/saronic-technologies.png",
+      "sha256": "2218d7b36212f5631839afbdaa96500846cbdf4586b1bf0eda5e6d6438269627",
+      "bytes": 3771,
+      "width": 240,
+      "height": 320
+    },
+    {
+      "file": "logos/selina-wamucii.png",
+      "sha256": "4054e565f25c884119ea6ec3decca0d95488ac6a51d7b84bc72e11a13d613ec8",
+      "bytes": 52312,
+      "width": 276,
+      "height": 277
+    },
+    {
+      "file": "logos/southern-nevada-health-district.png",
+      "sha256": "43386489c89b06e711e6370a2e3e5f40a7490d3ed767549818742f5a622e052d",
+      "bytes": 63589,
+      "width": 412,
+      "height": 233
+    },
+    {
+      "file": "logos/stanford-university.png",
+      "sha256": "7998af5c372b3b2421fd5e22e58478b765f5704415c2a338b9e593cb43aaecf9",
+      "bytes": 868752,
+      "width": 1054,
+      "height": 1054
+    },
+    {
+      "file": "logos/supreme-court-of-india.png",
+      "sha256": "f4779cc3ed10ab50c659f9e450a0c2e1e45fde1178ce5069ea50eabf40b237f2",
+      "bytes": 50984,
+      "width": 197,
+      "height": 197
+    },
+    {
+      "file": "logos/supremo-tribunal-federal.png",
+      "sha256": "703156843756e9631fe33b05f4bba2242e822a163689dbd928ec4625002cfd1d",
+      "bytes": 49941,
+      "width": 412,
+      "height": 412
+    },
+    {
+      "file": "logos/tangdu-hospital.png",
+      "sha256": "c1820f092cd7a103816dfececbdbd279bdae59c5e5dc4b18f4aee4e950b44aaf",
+      "bytes": 222009,
+      "width": 552,
+      "height": 552
+    },
+    {
+      "file": "logos/te-hiku-media.png",
+      "sha256": "45bd52207b0d26e35f361edc600d6355e9a2d0cdb759731bef4a2d9a212a5e0d",
+      "bytes": 3009,
+      "width": 164,
+      "height": 135
+    },
+    {
+      "file": "logos/telangana-state-police.png",
+      "sha256": "4595196720c34d962b07f54347ec4f8d4cfc22ef2116844ae1724d608aef0e03",
+      "bytes": 408240,
+      "width": 865,
+      "height": 884
+    },
+    {
+      "file": "logos/tesla.png",
+      "sha256": "4a587b0c13114e9806ae01eecf4f12b0ebc726bcffe8e5c17173e8ac1c8eeb01",
+      "bytes": 84346,
+      "width": 1054,
+      "height": 1049
+    },
+    {
+      "file": "logos/the-halo-trust.png",
+      "sha256": "d1711a762c2b6c892b1e81dbf8d5a6d6671d1473f345fd637736857f39dfe086",
+      "bytes": 261862,
+      "width": 1054,
+      "height": 758
+    },
+    {
+      "file": "logos/transport-for-nsw.png",
+      "sha256": "18ec7c69b1df62d6b23be62043cfef3ffbc08bc529630579aea7d7ae97d7bb4d",
+      "bytes": 5197,
+      "width": 166,
+      "height": 98
+    },
+    {
+      "file": "logos/tribunal-de-contas-da-uni-o.png",
+      "sha256": "da4c6c93e3fd93c6fe6d7e96e0c90d36a140489c86c32883ffbdc98a07e50dec",
+      "bytes": 65755,
+      "width": 382,
+      "height": 312
+    },
+    {
+      "file": "logos/u-s-customs-and-border-protection.png",
+      "sha256": "eb5b224b6960e1491b6a11cc49791dd214671cb9f0025d311f2d78f38f8cbe82",
+      "bytes": 621808,
+      "width": 1054,
+      "height": 1054
+    },
+    {
+      "file": "logos/u-s-department-of-justice.png",
+      "sha256": "3d79609ee22581ea05fea8d4bf253b903bd1e8115ad9dd53d2edb5e6dbc41cde",
+      "bytes": 1023732,
+      "width": 1054,
+      "height": 1054
+    },
+    {
+      "file": "logos/u-s-department-of-the-treasury.png",
+      "sha256": "d6593be6d6c3dd088f22e48d30fb2387e82223cbb0eed50d19e1c7021a6fc12d",
+      "bytes": 517136,
+      "width": 1054,
+      "height": 1053
+    },
+    {
+      "file": "logos/u-s-food-and-drug-administration.png",
+      "sha256": "d36afb9d6b1d702b59570594e397a549ea4cde7fddf1a5fe8000dc4dda7c32c3",
+      "bytes": 66023,
+      "width": 1054,
+      "height": 220
+    },
+    {
+      "file": "logos/ucsf-chang-lab.png",
+      "sha256": "54b02cd1bbee6b752af796ff520ba118aea69328bcc346fcdb21b4a58d118d40",
+      "bytes": 18207,
+      "width": 309,
+      "height": 309
+    },
+    {
+      "file": "logos/ukrainian-defense-forces.png",
+      "sha256": "9bb5bb003595ea8c8f0864eb01c94aff2fcb00acfbbe7499c01422e5572f9c0e",
+      "bytes": 219353,
+      "width": 1054,
+      "height": 1054
+    },
+    {
+      "file": "logos/unep-international-methane-emissions-observatory.png",
+      "sha256": "427deb552d9429af2a39bfbc0eebd8a81ece93dd60922b1021e8efeba9868fa6",
+      "bytes": 234756,
+      "width": 1054,
+      "height": 891
+    },
+    {
+      "file": "logos/university-medical-center-utrecht.png",
+      "sha256": "a5fa89ad5b8d6bc84179919c91c14df1ef1eaaa2d6f640606d2ec121765d5d82",
+      "bytes": 50886,
+      "width": 525,
+      "height": 525
+    },
+    {
+      "file": "logos/university-of-groningen.png",
+      "sha256": "ee7e2ff54ed1a10eb61cb78ef480042cc5e3eee1176d765ba830d83215e3abdd",
+      "bytes": 7954,
+      "width": 141,
+      "height": 95
+    },
+    {
+      "file": "logos/university-of-messina.png",
+      "sha256": "038313d3be881a873abb08208649a8e7a20177384c329452e4a4d454de5d253e",
+      "bytes": 114775,
+      "width": 406,
+      "height": 404
+    },
+    {
+      "file": "logos/university-of-texas-at-austin.png",
+      "sha256": "9d5fa4918e9bd8da4a87f418393f7c25493894e5cef4494036f941539e8d90a2",
+      "bytes": 49276,
+      "width": 297,
+      "height": 439
+    },
+    {
+      "file": "logos/upstart-network.png",
+      "sha256": "376b9a7c80662294cfdbe773c6554b55835e560e3e4f26612a4c7f2185bc9a2a",
+      "bytes": 1695,
+      "width": 121,
+      "height": 82
+    },
+    {
+      "file": "logos/us-navy-task-force-59.png",
+      "sha256": "ce479f6d646c7d25a326620e97e69c3aafb19bb248c5a170a01949717cc441e8",
+      "bytes": 65622,
+      "width": 192,
+      "height": 192
+    },
+    {
+      "file": "logos/viz-ai.png",
+      "sha256": "aaaae52664ce53d76e7663b28d3e063cf6e19194fe9991b9eb2ab636c896062c",
+      "bytes": 14226,
+      "width": 179,
+      "height": 142
+    },
+    {
+      "file": "logos/waymo-llc.png",
+      "sha256": "a5f0e3f3c12d40944f69e0a821b1e4f223215cc51905db602ca518f4a529961b",
+      "bytes": 116079,
+      "width": 1054,
+      "height": 897
+    },
+    {
+      "file": "logos/woods-hole-oceanographic-institution.png",
+      "sha256": "4ecfef8bb2906bd16403faa43e96d45fd2e607b98b515870e506200d2137d349",
+      "bytes": 81603,
+      "width": 383,
+      "height": 383
+    },
+    {
+      "file": "logos/xai.png",
+      "sha256": "0996a26d631d11cc241a43b8818a560fdbe785aa6e8411a48863229699fcffbe",
+      "bytes": 27730,
+      "width": 688,
+      "height": 754
+    },
+    {
+      "file": "logos/xcel-energy.png",
+      "sha256": "e39fe5bdcfec134e6db3d1563d70e7832ade34e7fee8be62ae8e54dc408a7fcd",
+      "bytes": 64213,
+      "width": 1054,
+      "height": 206
+    },
+    {
+      "file": "logos/xiangya-hospital.png",
+      "sha256": "4589c9e9df1603026f2ed6708c7bac7f8dc0183c4727eff045eaef4c0672e6ff",
+      "bytes": 186646,
+      "width": 412,
+      "height": 412
+    },
+    {
+      "file": "logos/xuanwu-hospital.png",
+      "sha256": "31537422074e17fee973d4c4f5a4a01cb17d416c8dc1047d929647b418a590f9",
+      "bytes": 545213,
+      "width": 659,
+      "height": 659
+    },
+    {
+      "file": "logos/zeroeyes.png",
+      "sha256": "778a0d121bcd43d2f387182c48ee395980f9f32d89588110636b739a3f54535c",
+      "bytes": 21561,
+      "width": 412,
+      "height": 412
+    }
+  ],
+  "painting": [
+    {
+      "file": "optimized/fructus-960.avif",
+      "sha256": "15e085a51ecfcc6fa6ec5d100c150cd70dd78a74db943fd3c5fc09e68a896e9d",
+      "bytes": 107153,
+      "width": 960,
+      "height": 954
+    },
+    {
+      "file": "optimized/fructus-960.webp",
+      "sha256": "23e2710e9e8e8c73e02e4ec025d0f744d2d6f7b706301b701e6dceea15a099d4",
+      "bytes": 226302,
+      "width": 960,
+      "height": 954
+    },
+    {
+      "file": "optimized/fructus-960.jpg",
+      "sha256": "13200738fdc748365b75d94fc749dfa0803621703691a7f2e674a602b8f74634",
+      "bytes": 252443,
+      "width": 960,
+      "height": 954
+    },
+    {
+      "file": "optimized/fructus-1600.avif",
+      "sha256": "2dd94b2e3ef13426b1c6ec7813e8e4ededa304842dd72363ce1c3f33776613c8",
+      "bytes": 296089,
+      "width": 1600,
+      "height": 1590
+    },
+    {
+      "file": "optimized/fructus-1600.webp",
+      "sha256": "775bce95c1aa804a2d9c10075058a4707d86b2a8b347304f2758c68573b9bbe5",
+      "bytes": 587470,
+      "width": 1600,
+      "height": 1590
+    },
+    {
+      "file": "optimized/fructus-1600.jpg",
+      "sha256": "95b425423b04a49542270eb3947a43faedf634dc9743a4cf9e071766be01443f",
+      "bytes": 678369,
+      "width": 1600,
+      "height": 1590
+    },
+    {
+      "file": "optimized/fructus-2500.avif",
+      "sha256": "725ca49de1d8b763b62309261f5c396503cb63ca8ede2aea1ed788d611b3eb03",
+      "bytes": 624699,
+      "width": 2500,
+      "height": 2484
+    },
+    {
+      "file": "optimized/fructus-2500.webp",
+      "sha256": "453cb84820d557a9bddf1378d0e58500a9174c1380ffb5014510fcd8be20eb4c",
+      "bytes": 1128856,
+      "width": 2500,
+      "height": 2484
+    },
+    {
+      "file": "optimized/fructus-2500.jpg",
+      "sha256": "eb9e0747d72659ffd730ec9a0b9e4d2d8e324afa06f90a2247194b86bf7a8999",
+      "bytes": 1547947,
+      "width": 2500,
+      "height": 2484
+    }
+  ],
+  "logos": [
+    {
+      "file": "logos/thumbs/510.webp",
+      "sha256": "9f9d61488ad21e02986ca7d43739644c77dc88ffac75252eb3662f0a81612f79",
+      "bytes": 10426,
+      "width": 192,
+      "height": 160,
+      "encoding": "quality90",
+      "source": "logos/510.png"
+    },
+    {
+      "file": "logos/thumbs/agenzia-delle-entrate.webp",
+      "sha256": "b52edc8a7e94f19cdad3f375e56234620771939ad01a2133f5247fd16c60a432",
+      "bytes": 11626,
+      "width": 192,
+      "height": 169,
+      "encoding": "quality90",
+      "source": "logos/agenzia-delle-entrate.png"
+    },
+    {
+      "file": "logos/thumbs/alertcalifornia.webp",
+      "sha256": "66b7ebbff8626b345b416d4b947f00880496292d2bc3b2b56e6d451f5607fbaa",
+      "bytes": 9702,
+      "width": 192,
+      "height": 192,
+      "encoding": "quality90",
+      "source": "logos/alertcalifornia.png"
+    },
+    {
+      "file": "logos/thumbs/anthropic.webp",
+      "sha256": "81d0a18d028e617bc49b2ae0c00962642cf1a140332f317439bbf1963da869fc",
+      "bytes": 856,
+      "width": 177,
+      "height": 125,
+      "encoding": "lossless",
+      "source": "logos/anthropic.png"
+    },
+    {
+      "file": "logos/thumbs/apple.webp",
+      "sha256": "bd0274d866409e4a4b7cb4d38327a1d24ada157106ca32cd83b4adcf134ecb6a",
+      "bytes": 3398,
+      "width": 156,
+      "height": 192,
+      "encoding": "lossless",
+      "source": "logos/apple.png"
+    },
+    {
+      "file": "logos/thumbs/australian-taxation-office.webp",
+      "sha256": "7b56100e58a4015d0310193b1ecf6a6f7274b59d3a4d922533c46aead6283b8b",
+      "bytes": 13380,
+      "width": 192,
+      "height": 186,
+      "encoding": "quality90",
+      "source": "logos/australian-taxation-office.png"
+    },
+    {
+      "file": "logos/thumbs/bank-f.webp",
+      "sha256": "0d9ac89cc6a160b7e96038331e3f584e2e26a034b677031875136f130087031e",
+      "bytes": 1552,
+      "width": 47,
+      "height": 47,
+      "encoding": "quality90",
+      "source": "logos/bank-f.png"
+    },
+    {
+      "file": "logos/thumbs/be-my-eyes.webp",
+      "sha256": "05b314b4b9dcadc25476d2ab3c662a924602b3d04de98137bda97979874a8ca1",
+      "bytes": 11630,
+      "width": 192,
+      "height": 192,
+      "encoding": "quality90",
+      "source": "logos/be-my-eyes.png"
+    },
+    {
+      "file": "logos/thumbs/benioff-ocean-science-laboratory.webp",
+      "sha256": "605611da6fda85acfd0bf60107caa70bcdcea1f67a322030edb8367544acadd2",
+      "bytes": 22926,
+      "width": 135,
+      "height": 192,
+      "encoding": "quality90",
+      "source": "logos/benioff-ocean-science-laboratory.png"
+    },
+    {
+      "file": "logos/thumbs/braingate-consortium.webp",
+      "sha256": "e93ef94befcac1f9028a520f24f21f4d71fd614449ddb9b07f5f9804dccc1b22",
+      "bytes": 6196,
+      "width": 192,
+      "height": 46,
+      "encoding": "lossless",
+      "source": "logos/braingate-consortium.png"
+    },
+    {
+      "file": "logos/thumbs/california-department-of-forestry-and-fire-protection.webp",
+      "sha256": "c614c701dc24720171fdc431a4488a9c76a1c1a646bdfe700d7b921fca936d02",
+      "bytes": 16790,
+      "width": 148,
+      "height": 192,
+      "encoding": "quality90",
+      "source": "logos/california-department-of-forestry-and-fire-protection.png"
+    },
+    {
+      "file": "logos/thumbs/center-for-bionics-and-pain-research.webp",
+      "sha256": "d81a84b1b3b5192dd554f6d82f1972b99d8458f9b2efd28eb8ec31698cb5b303",
+      "bytes": 11146,
+      "width": 155,
+      "height": 192,
+      "encoding": "quality90",
+      "source": "logos/center-for-bionics-and-pain-research.png"
+    },
+    {
+      "file": "logos/thumbs/cerebral-inc.webp",
+      "sha256": "a5d0dc5e5317b9f1cd7e7a4aa8c68a885154b6673ce9cf7f524823ba4af71f90",
+      "bytes": 6082,
+      "width": 192,
+      "height": 192,
+      "encoding": "quality90",
+      "source": "logos/cerebral-inc.png"
+    },
+    {
+      "file": "logos/thumbs/chalmers-university-of-technology.webp",
+      "sha256": "69322a7acd54a0e55f7c391c402e4077d913c071245063cd53e6eb01a192f9a5",
+      "bytes": 5896,
+      "width": 192,
+      "height": 38,
+      "encoding": "lossless",
+      "source": "logos/chalmers-university-of-technology.png"
+    },
+    {
+      "file": "logos/thumbs/china-medical-university-hospital.webp",
+      "sha256": "a0897fdbb2b998d859b85e5d2482b9ca4725539d553707304eae241114c2e24a",
+      "bytes": 28950,
+      "width": 180,
+      "height": 192,
+      "encoding": "quality90",
+      "source": "logos/china-medical-university-hospital.png"
+    },
+    {
+      "file": "logos/thumbs/chongqing-bio-intelligent-manufacturing-research-institute.webp",
+      "sha256": "6af30d24aa724fa8d89c08590a38a6b01d17b61c1a6732594cd12c2fa81f52d8",
+      "bytes": 33138,
+      "width": 192,
+      "height": 192,
+      "encoding": "quality90",
+      "source": "logos/chongqing-bio-intelligent-manufacturing-research-institute.png"
+    },
+    {
+      "file": "logos/thumbs/code-intelligence-gmbh.webp",
+      "sha256": "067a8334de7390d24b636496ff9e2b086c4e1296ba9ed3a3fad6685077bd9fdc",
+      "bytes": 6688,
+      "width": 192,
+      "height": 192,
+      "encoding": "lossless",
+      "source": "logos/code-intelligence-gmbh.png"
+    },
+    {
+      "file": "logos/thumbs/columbia-university.webp",
+      "sha256": "429c6600e3c748dd2b23f07005dc266a039fc485b04120bc1306aca250bc675a",
+      "bytes": 5752,
+      "width": 174,
+      "height": 192,
+      "encoding": "quality90",
+      "source": "logos/columbia-university.png"
+    },
+    {
+      "file": "logos/thumbs/controladoria-geral-da-uniao.webp",
+      "sha256": "72b0823883a68f2d4f9557eb5daec8612d1faf8a47eb27fd8cf0aa7e6be3d9f4",
+      "bytes": 11468,
+      "width": 192,
+      "height": 95,
+      "encoding": "quality90",
+      "source": "logos/controladoria-geral-da-uniao.png"
+    },
+    {
+      "file": "logos/thumbs/corte-constitucional-de-colombia.webp",
+      "sha256": "e42badc46e56cff5cd57926ef793cfc268004a4a675a52dc7eea8b9b69dcd564",
+      "bytes": 25012,
+      "width": 185,
+      "height": 192,
+      "encoding": "quality90",
+      "source": "logos/corte-constitucional-de-colombia.png"
+    },
+    {
+      "file": "logos/thumbs/delhi-police.webp",
+      "sha256": "e236dd9303f0a7d57692f8288091fd434bc3cee135111c71e711b6e898c639a1",
+      "bytes": 25846,
+      "width": 192,
+      "height": 192,
+      "encoding": "quality90",
+      "source": "logos/delhi-police.png"
+    },
+    {
+      "file": "logos/thumbs/department-for-work-pensions.webp",
+      "sha256": "bb6ea46c2153b6f7d49893696fc02b7f66e8bdfa5bd8a7110295ae792694103a",
+      "bytes": 13028,
+      "width": 192,
+      "height": 192,
+      "encoding": "quality90",
+      "source": "logos/department-for-work-pensions.png"
+    },
+    {
+      "file": "logos/thumbs/department-of-telecommunications.webp",
+      "sha256": "73745efb465d8469d2ab8c616cdb086a62b631572b5c8e8644e1a9b460e72379",
+      "bytes": 24834,
+      "width": 192,
+      "height": 192,
+      "encoding": "quality90",
+      "source": "logos/department-of-telecommunications.png"
+    },
+    {
+      "file": "logos/thumbs/direction-generale-des-finances-publiques.webp",
+      "sha256": "670cd837fb08d96338058c5967091fce759396753c827cbce4e38f29c8667a29",
+      "bytes": 11220,
+      "width": 192,
+      "height": 192,
+      "encoding": "quality90",
+      "source": "logos/direction-generale-des-finances-publiques.png"
+    },
+    {
+      "file": "logos/thumbs/ecmwf.webp",
+      "sha256": "09a5b7da76c5cff5aaab297f882b3c819b1ffcff2a1f32028b0538d788b6455d",
+      "bytes": 6712,
+      "width": 192,
+      "height": 33,
+      "encoding": "quality90",
+      "source": "logos/ecmwf.png"
+    },
+    {
+      "file": "logos/thumbs/educational-initiatives.webp",
+      "sha256": "f49541a7448d4033629cfea8397b515765c7a72013d049bd71aa3ac2b18c0120",
+      "bytes": 492,
+      "width": 49,
+      "height": 49,
+      "encoding": "lossless",
+      "source": "logos/educational-initiatives.png"
+    },
+    {
+      "file": "logos/thumbs/fdna.webp",
+      "sha256": "5fbd2a3928793cc3601726d2445f85e36df7b104edf6d062cf01da07e2ab611e",
+      "bytes": 1738,
+      "width": 124,
+      "height": 192,
+      "encoding": "lossless",
+      "source": "logos/fdna.png"
+    },
+    {
+      "file": "logos/thumbs/fitbit.webp",
+      "sha256": "2dd6f44fc4e4432ac364f13bef65731ef8207316b825d62d99a93109fe6e2932",
+      "bytes": 5994,
+      "width": 192,
+      "height": 50,
+      "encoding": "lossless",
+      "source": "logos/fitbit.png"
+    },
+    {
+      "file": "logos/thumbs/gazi-university.webp",
+      "sha256": "0ec10c8752d952194172c3c30662b02d59de2276ce1e016e37a9c47a99382924",
+      "bytes": 22954,
+      "width": 192,
+      "height": 192,
+      "encoding": "quality90",
+      "source": "logos/gazi-university.png"
+    },
+    {
+      "file": "logos/thumbs/generate-biomedicines.webp",
+      "sha256": "5dbaa2f1e01449d81363060ffc4b49189e52958217f5d2ab599d7c4861652af5",
+      "bytes": 3908,
+      "width": 185,
+      "height": 185,
+      "encoding": "lossless",
+      "source": "logos/generate-biomedicines.png"
+    },
+    {
+      "file": "logos/thumbs/givedirectly.webp",
+      "sha256": "849e452b57b5750202fd4de187852ddea76e7902768f75432b0a778a581e4215",
+      "bytes": 1222,
+      "width": 146,
+      "height": 80,
+      "encoding": "lossless",
+      "source": "logos/givedirectly.png"
+    },
+    {
+      "file": "logos/thumbs/google-deepmind.webp",
+      "sha256": "dc0b0f737aecf3208ed2f9e7715e5f30cec13b37ebde0ecc3612e3f87644982c",
+      "bytes": 4288,
+      "width": 166,
+      "height": 166,
+      "encoding": "lossless",
+      "source": "logos/google-deepmind.png"
+    },
+    {
+      "file": "logos/thumbs/google.webp",
+      "sha256": "b977418f87767d898fa7fcabda02e689fc0f5d64cd005a3e31b769cbee5dfffb",
+      "bytes": 9056,
+      "width": 188,
+      "height": 192,
+      "encoding": "lossless",
+      "source": "logos/google.png"
+    },
+    {
+      "file": "logos/thumbs/harvard-university.webp",
+      "sha256": "b97185990ecedc41632d7af5fbcd97c6663ea99d2de8786cd687ac2164555f67",
+      "bytes": 14590,
+      "width": 162,
+      "height": 192,
+      "encoding": "quality90",
+      "source": "logos/harvard-university.png"
+    },
+    {
+      "file": "logos/thumbs/identiflight.webp",
+      "sha256": "9d71011161c4c7c90877c401603cc4ddf409aa7d61a8f798682e1011dbacbdc1",
+      "bytes": 6032,
+      "width": 103,
+      "height": 103,
+      "encoding": "quality90",
+      "source": "logos/identiflight.png"
+    },
+    {
+      "file": "logos/thumbs/insilico-medicine.webp",
+      "sha256": "47ebca55bac666259b3a15d442020978ecc448a26472dc9a8f82b961b46243b7",
+      "bytes": 6268,
+      "width": 152,
+      "height": 151,
+      "encoding": "lossless",
+      "source": "logos/insilico-medicine.png"
+    },
+    {
+      "file": "logos/thumbs/internal-revenue-service.webp",
+      "sha256": "537243c19f2b7272b6fa9a01018cd7032d38f114f46f50fcc3ada1a33b83924f",
+      "bytes": 12260,
+      "width": 192,
+      "height": 172,
+      "encoding": "lossless",
+      "source": "logos/internal-revenue-service.png"
+    },
+    {
+      "file": "logos/thumbs/istanbul-police-department.webp",
+      "sha256": "581b14945c7d3c2718dcbb6573ed9f5092f2df1fdc93b8a07a92267cebb34a7a",
+      "bytes": 27032,
+      "width": 192,
+      "height": 192,
+      "encoding": "quality90",
+      "source": "logos/istanbul-police-department.png"
+    },
+    {
+      "file": "logos/thumbs/jacaranda-health.webp",
+      "sha256": "5259ef53008b997bc7e3f182a932464cdcd87f9e5c3a6664949b976b7b907247",
+      "bytes": 14694,
+      "width": 192,
+      "height": 162,
+      "encoding": "quality90",
+      "source": "logos/jacaranda-health.png"
+    },
+    {
+      "file": "logos/thumbs/johns-hopkins-university.webp",
+      "sha256": "23be0cac9a3d25147b38173ed898c753f85964d02a5c3d3e0cd957fb91cfbdf7",
+      "bytes": 3256,
+      "width": 141,
+      "height": 150,
+      "encoding": "lossless",
+      "source": "logos/johns-hopkins-university.png"
+    },
+    {
+      "file": "logos/thumbs/karadeniz-technical-university.webp",
+      "sha256": "a7e23d5dae504c2eb48ef99d215b4f05df0d7f644db31dc7bc60608b44e17ed8",
+      "bytes": 6700,
+      "width": 192,
+      "height": 86,
+      "encoding": "lossless",
+      "source": "logos/karadeniz-technical-university.png"
+    },
+    {
+      "file": "logos/thumbs/karnataka-examinations-authority.webp",
+      "sha256": "2681bbd1acc5e0402084c6078d38d427e326c62c4972a9e2c205b4b174ced568",
+      "bytes": 19420,
+      "width": 192,
+      "height": 144,
+      "encoding": "quality90",
+      "source": "logos/karnataka-examinations-authority.png"
+    },
+    {
+      "file": "logos/thumbs/kunshan-public-security-bureau.webp",
+      "sha256": "546bf514f71f0225db33cfa5e0a68a73a749bbee2c1996a8b03b1c1045796b77",
+      "bytes": 26004,
+      "width": 184,
+      "height": 192,
+      "encoding": "quality90",
+      "source": "logos/kunshan-public-security-bureau.png"
+    },
+    {
+      "file": "logos/thumbs/lendingclub.webp",
+      "sha256": "c78f2143938a4b691e015d1671dc920bc71253ede4b7c7b20d1a5fe5f7d5b409",
+      "bytes": 5362,
+      "width": 192,
+      "height": 28,
+      "encoding": "quality90",
+      "source": "logos/lendingclub.png"
+    },
+    {
+      "file": "logos/thumbs/lime.webp",
+      "sha256": "f653f48aaec4501deab9b3a05271f53c60e54e2fbf4d4bcf704f20872ef8b173",
+      "bytes": 8138,
+      "width": 192,
+      "height": 70,
+      "encoding": "lossless",
+      "source": "logos/lime.png"
+    },
+    {
+      "file": "logos/thumbs/lmu-munich.webp",
+      "sha256": "767d474480145b55c5dd2fd67b602d0000e1a14c5f96f0388cd373632b52560b",
+      "bytes": 652,
+      "width": 49,
+      "height": 49,
+      "encoding": "lossless",
+      "source": "logos/lmu-munich.png"
+    },
+    {
+      "file": "logos/thumbs/lunit-inc.webp",
+      "sha256": "17fa284051377045280a4437bcbe8e56c08a2c01cb3c3896e33ca13f70f8382d",
+      "bytes": 3420,
+      "width": 191,
+      "height": 192,
+      "encoding": "quality90",
+      "source": "logos/lunit-inc.png"
+    },
+    {
+      "file": "logos/thumbs/mayo-clinic.webp",
+      "sha256": "ca36a7c73b35f5a3e90ecf0698c64035eda590b3abd811895d77fdf4920536e8",
+      "bytes": 7586,
+      "width": 156,
+      "height": 192,
+      "encoding": "lossless",
+      "source": "logos/mayo-clinic.png"
+    },
+    {
+      "file": "logos/thumbs/meta-platforms.webp",
+      "sha256": "ad705e4665bb78dd62a20be4b3f3171034cfd5e2356082ebd3daa137ec715030",
+      "bytes": 10036,
+      "width": 192,
+      "height": 128,
+      "encoding": "lossless",
+      "source": "logos/meta-platforms.png"
+    },
+    {
+      "file": "logos/thumbs/metropolitan-police-service.webp",
+      "sha256": "8ee4be40739c2a24a394a25f94419ef2b2b5f82b84f1fb570c47830c1380d94b",
+      "bytes": 22756,
+      "width": 177,
+      "height": 192,
+      "encoding": "quality90",
+      "source": "logos/metropolitan-police-service.png"
+    },
+    {
+      "file": "logos/thumbs/microsoft.webp",
+      "sha256": "734d2fe997ef63a0676ceafda564f563da14f6be2cfa3fd6f22b7ea12f71f556",
+      "bytes": 106,
+      "width": 131,
+      "height": 131,
+      "encoding": "lossless",
+      "source": "logos/microsoft.png"
+    },
+    {
+      "file": "logos/thumbs/nio.webp",
+      "sha256": "b2fd997b836ddeccaeaebe1ea2a381872174986586f772ed5de14d1cb3c599d4",
+      "bytes": 3618,
+      "width": 192,
+      "height": 177,
+      "encoding": "lossless",
+      "source": "logos/nio.png"
+    },
+    {
+      "file": "logos/thumbs/noaa-national-hurricane-center.webp",
+      "sha256": "23d83bb01dd81caf97c5ffa7ea955550fea6a9cf620b333eb68099aa56faffc5",
+      "bytes": 21576,
+      "width": 192,
+      "height": 192,
+      "encoding": "quality90",
+      "source": "logos/noaa-national-hurricane-center.png"
+    },
+    {
+      "file": "logos/thumbs/odakyu-electric-railway.webp",
+      "sha256": "a6685db0453c26aef9f813b76b2488c44150cfc925d77bd2929cdb47ce4cdd03",
+      "bytes": 4054,
+      "width": 192,
+      "height": 192,
+      "encoding": "lossless",
+      "source": "logos/odakyu-electric-railway.png"
+    },
+    {
+      "file": "logos/thumbs/openai.webp",
+      "sha256": "2170b8298c75975876c1521290ab4cbe4f44544542b6660dc83c1d5f68d8dbb9",
+      "bytes": 8306,
+      "width": 192,
+      "height": 190,
+      "encoding": "lossless",
+      "source": "logos/openai.png"
+    },
+    {
+      "file": "logos/thumbs/pano-ai.webp",
+      "sha256": "1693c37da69eeadddbf63ae57c94c0f55f480fbf31c6b0998feec670579748c0",
+      "bytes": 3450,
+      "width": 192,
+      "height": 192,
+      "encoding": "quality90",
+      "source": "logos/pano-ai.png"
+    },
+    {
+      "file": "logos/thumbs/pindrop.webp",
+      "sha256": "817a542346a9085791e71ac7a5f9ed0151bc9b545fd825f536dbd2b4c8b6c956",
+      "bytes": 2842,
+      "width": 142,
+      "height": 192,
+      "encoding": "lossless",
+      "source": "logos/pindrop.png"
+    },
+    {
+      "file": "logos/thumbs/plantvillage.webp",
+      "sha256": "4af62983b22958b89d3e60216d735e6d9121214d5c765fa855d42b13f627cd81",
+      "bytes": 7686,
+      "width": 192,
+      "height": 192,
+      "encoding": "quality90",
+      "source": "logos/plantvillage.png"
+    },
+    {
+      "file": "logos/thumbs/qualcomm.webp",
+      "sha256": "c833f767b475cc5bd9c1e3e3a5b3f730095d5fc3b9e3e4b99c0c32068b2003d8",
+      "bytes": 7232,
+      "width": 192,
+      "height": 192,
+      "encoding": "quality90",
+      "source": "logos/qualcomm.png"
+    },
+    {
+      "file": "logos/thumbs/rafael-advanced-defense-systems.webp",
+      "sha256": "e79332446cf84a82e89c9193ac71c03047f7d68da801e77f40613f70e956d5a1",
+      "bytes": 13902,
+      "width": 192,
+      "height": 46,
+      "encoding": "quality90",
+      "source": "logos/rafael-advanced-defense-systems.png"
+    },
+    {
+      "file": "logos/thumbs/rete-ferroviaria-italiana.webp",
+      "sha256": "b7951b48c05739d3a5272339b31abe26f812a43714870a67357d0b4c05450b6e",
+      "bytes": 7508,
+      "width": 192,
+      "height": 50,
+      "encoding": "lossless",
+      "source": "logos/rete-ferroviaria-italiana.png"
+    },
+    {
+      "file": "logos/thumbs/rijksmuseum.webp",
+      "sha256": "104420f3f0501f5545f87542802113c83a2d32bcc76d304419b7e39f25cf925d",
+      "bytes": 732,
+      "width": 185,
+      "height": 185,
+      "encoding": "lossless",
+      "source": "logos/rijksmuseum.png"
+    },
+    {
+      "file": "logos/thumbs/rising-academies.webp",
+      "sha256": "d9dc072a22d50de678380f46809d86dd6980f9e496105d72c2f1138c31ace219",
+      "bytes": 1522,
+      "width": 81,
+      "height": 59,
+      "encoding": "quality90",
+      "source": "logos/rising-academies.png"
+    },
+    {
+      "file": "logos/thumbs/samsung-electronics.webp",
+      "sha256": "45c629eba371b586332a8f2b067e2a6b32a1f2550dee8717e50ad4de98f55598",
+      "bytes": 5802,
+      "width": 192,
+      "height": 30,
+      "encoding": "quality90",
+      "source": "logos/samsung-electronics.png"
+    },
+    {
+      "file": "logos/thumbs/saronic-technologies.webp",
+      "sha256": "0fd6eb8b7db910b86055b4244f639e6c45b4896ac7ee81b4e1643c2a3d4e8d27",
+      "bytes": 2720,
+      "width": 144,
+      "height": 192,
+      "encoding": "lossless",
+      "source": "logos/saronic-technologies.png"
+    },
+    {
+      "file": "logos/thumbs/selina-wamucii.webp",
+      "sha256": "2408fd84b394b77a0148f5adcc32582228fca88349fa1d2727f457ef37aaee38",
+      "bytes": 20380,
+      "width": 191,
+      "height": 192,
+      "encoding": "quality90",
+      "source": "logos/selina-wamucii.png"
+    },
+    {
+      "file": "logos/thumbs/southern-nevada-health-district.webp",
+      "sha256": "eb00f87bbc92fe19640c5f4c70746d3f3b989f0701201c65db388149eed2542e",
+      "bytes": 15162,
+      "width": 192,
+      "height": 109,
+      "encoding": "quality90",
+      "source": "logos/southern-nevada-health-district.png"
+    },
+    {
+      "file": "logos/thumbs/stanford-university.webp",
+      "sha256": "aef53461ac40d7cd03076f71a3c01045e47266a0af05dcff40810009870a4685",
+      "bytes": 40274,
+      "width": 192,
+      "height": 192,
+      "encoding": "quality90",
+      "source": "logos/stanford-university.png"
+    },
+    {
+      "file": "logos/thumbs/supreme-court-of-india.webp",
+      "sha256": "4c5e9c592bd222eca35be8f4414d7a130c0c3c3cbe50fd1dd0b56ef97f9fd363",
+      "bytes": 35670,
+      "width": 192,
+      "height": 192,
+      "encoding": "quality90",
+      "source": "logos/supreme-court-of-india.png"
+    },
+    {
+      "file": "logos/thumbs/supremo-tribunal-federal.webp",
+      "sha256": "bae0f0af604a6535b130c5dd32aca13b59b5a4ccfa5c951322b03f184a702a33",
+      "bytes": 10762,
+      "width": 192,
+      "height": 192,
+      "encoding": "quality90",
+      "source": "logos/supremo-tribunal-federal.png"
+    },
+    {
+      "file": "logos/thumbs/tangdu-hospital.webp",
+      "sha256": "870fbf47edb85ed529746da733d5439a66951da64f1d9b2264cf2f198c405506",
+      "bytes": 23460,
+      "width": 192,
+      "height": 192,
+      "encoding": "quality90",
+      "source": "logos/tangdu-hospital.png"
+    },
+    {
+      "file": "logos/thumbs/te-hiku-media.webp",
+      "sha256": "356e4f06f1fe56c6ec7f04708c2ee4c2039643a0046d4a2b73635e03d3c7848b",
+      "bytes": 986,
+      "width": 164,
+      "height": 135,
+      "encoding": "lossless",
+      "source": "logos/te-hiku-media.png"
+    },
+    {
+      "file": "logos/thumbs/telangana-state-police.webp",
+      "sha256": "a9544dd0e02b9041c5bf2a097c1ea4d99c279f69b9d7c075b0029cedc3c8a233",
+      "bytes": 33652,
+      "width": 188,
+      "height": 192,
+      "encoding": "quality90",
+      "source": "logos/telangana-state-police.png"
+    },
+    {
+      "file": "logos/thumbs/tesla.webp",
+      "sha256": "ea04e9c88297cafc9ae1a284a6449f726800a648a9a0e2319e70c298c80c828d",
+      "bytes": 7730,
+      "width": 192,
+      "height": 191,
+      "encoding": "lossless",
+      "source": "logos/tesla.png"
+    },
+    {
+      "file": "logos/thumbs/the-halo-trust.webp",
+      "sha256": "3024b8976f020a504db31c645685092ffd3b709ce3e82a3ac0a0a0a9b79734e3",
+      "bytes": 15100,
+      "width": 192,
+      "height": 138,
+      "encoding": "quality90",
+      "source": "logos/the-halo-trust.png"
+    },
+    {
+      "file": "logos/thumbs/transport-for-nsw.webp",
+      "sha256": "4dc560d36f419f563f65cd47bc9680f2c449eb71e33f80d72bd0444e2a79af97",
+      "bytes": 2004,
+      "width": 166,
+      "height": 98,
+      "encoding": "lossless",
+      "source": "logos/transport-for-nsw.png"
+    },
+    {
+      "file": "logos/thumbs/tribunal-de-contas-da-uni-o.webp",
+      "sha256": "af975af04df833656c62b326f2fbb97d7c306c63a5fedeca3c62e20f9f494f25",
+      "bytes": 12972,
+      "width": 192,
+      "height": 157,
+      "encoding": "quality90",
+      "source": "logos/tribunal-de-contas-da-uni-o.png"
+    },
+    {
+      "file": "logos/thumbs/u-s-customs-and-border-protection.webp",
+      "sha256": "02f3fde640b3de8adfad9a600f77655fc2cc28b53e93a319486e73326ba890cb",
+      "bytes": 35336,
+      "width": 192,
+      "height": 192,
+      "encoding": "quality90",
+      "source": "logos/u-s-customs-and-border-protection.png"
+    },
+    {
+      "file": "logos/thumbs/u-s-department-of-justice.webp",
+      "sha256": "920175ca41d60fe29b558ad8e99b99095825b9ba2f2f09673f6fc1c1d8734874",
+      "bytes": 22358,
+      "width": 192,
+      "height": 192,
+      "encoding": "quality90",
+      "source": "logos/u-s-department-of-justice.png"
+    },
+    {
+      "file": "logos/thumbs/u-s-department-of-the-treasury.webp",
+      "sha256": "5b31d9c94ee4660fecd1d1871e958a813b101b4148f1f4222519f565db097620",
+      "bytes": 24860,
+      "width": 192,
+      "height": 192,
+      "encoding": "quality90",
+      "source": "logos/u-s-department-of-the-treasury.png"
+    },
+    {
+      "file": "logos/thumbs/u-s-food-and-drug-administration.webp",
+      "sha256": "6c9665e3da90e1127c4e065fd3164c6832c4337273ad52497e5b839ea051c832",
+      "bytes": 6700,
+      "width": 192,
+      "height": 40,
+      "encoding": "lossless",
+      "source": "logos/u-s-food-and-drug-administration.png"
+    },
+    {
+      "file": "logos/thumbs/ucsf-chang-lab.webp",
+      "sha256": "3c886dc95931f23e89cc9d8e3c15891fb5e60ae2e23a78bdd23a30da22bf496e",
+      "bytes": 3716,
+      "width": 192,
+      "height": 192,
+      "encoding": "quality90",
+      "source": "logos/ucsf-chang-lab.png"
+    },
+    {
+      "file": "logos/thumbs/ukrainian-defense-forces.webp",
+      "sha256": "b1b4e6b198aada4215b143b97eb27eb58c136c33481dce24f87adaad9f3a9429",
+      "bytes": 9424,
+      "width": 192,
+      "height": 192,
+      "encoding": "quality90",
+      "source": "logos/ukrainian-defense-forces.png"
+    },
+    {
+      "file": "logos/thumbs/unep-international-methane-emissions-observatory.webp",
+      "sha256": "79c9f9267a1015bd7ee5d4fc76ec6b3a59cb38cfb6bbc599cf38b10e52499f5d",
+      "bytes": 19480,
+      "width": 192,
+      "height": 162,
+      "encoding": "lossless",
+      "source": "logos/unep-international-methane-emissions-observatory.png"
+    },
+    {
+      "file": "logos/thumbs/university-medical-center-utrecht.webp",
+      "sha256": "cca57804650a7946b6b525d3d1ff3e40ab3da5439d638b9007ec77eb1fab82a8",
+      "bytes": 18814,
+      "width": 192,
+      "height": 192,
+      "encoding": "lossless",
+      "source": "logos/university-medical-center-utrecht.png"
+    },
+    {
+      "file": "logos/thumbs/university-of-groningen.webp",
+      "sha256": "accfd47d233e742623777dc9a3da175a079783c84d45f1792f7803500f1afde7",
+      "bytes": 2622,
+      "width": 141,
+      "height": 95,
+      "encoding": "lossless",
+      "source": "logos/university-of-groningen.png"
+    },
+    {
+      "file": "logos/thumbs/university-of-messina.webp",
+      "sha256": "f4a811ad4bbaf00274bb170dd7292f351c7d9a674c277ba82b33b27ba892051d",
+      "bytes": 40452,
+      "width": 192,
+      "height": 191,
+      "encoding": "lossless",
+      "source": "logos/university-of-messina.png"
+    },
+    {
+      "file": "logos/thumbs/university-of-texas-at-austin.webp",
+      "sha256": "d682d946cd892b44e416b86a8640bb2c54c14c9d347aaab349bb88dfcf240c11",
+      "bytes": 22772,
+      "width": 130,
+      "height": 192,
+      "encoding": "quality90",
+      "source": "logos/university-of-texas-at-austin.png"
+    },
+    {
+      "file": "logos/thumbs/upstart-network.webp",
+      "sha256": "4b3b78eff1ede998e52b2e074dc35f469367bb1cb3c3822fde7f095c3eec6ca8",
+      "bytes": 632,
+      "width": 121,
+      "height": 82,
+      "encoding": "lossless",
+      "source": "logos/upstart-network.png"
+    },
+    {
+      "file": "logos/thumbs/us-navy-task-force-59.webp",
+      "sha256": "5c1ba425f38848e134b2c1d6895583d7129e5d4795db368621cd85e00b80423a",
+      "bytes": 13700,
+      "width": 192,
+      "height": 192,
+      "encoding": "quality90",
+      "source": "logos/us-navy-task-force-59.png"
+    },
+    {
+      "file": "logos/thumbs/viz-ai.webp",
+      "sha256": "284f17507f07f1f4c7f95367fc5468bc729e9ea23c1f02e408db596417ffa2c9",
+      "bytes": 5552,
+      "width": 179,
+      "height": 142,
+      "encoding": "quality90",
+      "source": "logos/viz-ai.png"
+    },
+    {
+      "file": "logos/thumbs/waymo-llc.webp",
+      "sha256": "62157700b13f989074612f6c4bdb7310e7e06541d9c0372d808a5afb4fa0e0bb",
+      "bytes": 11882,
+      "width": 192,
+      "height": 163,
+      "encoding": "lossless",
+      "source": "logos/waymo-llc.png"
+    },
+    {
+      "file": "logos/thumbs/woods-hole-oceanographic-institution.webp",
+      "sha256": "f2c03ec3558e77781fc3a4cfc74288c8ab532eda3b6d38cdf3de3f686ee11bc1",
+      "bytes": 15382,
+      "width": 192,
+      "height": 192,
+      "encoding": "quality90",
+      "source": "logos/woods-hole-oceanographic-institution.png"
+    },
+    {
+      "file": "logos/thumbs/xai.webp",
+      "sha256": "cde524a4dfdc5e52c537b8ee73bc89d6d8f3f1343dbf307732e9be4f2d25f44a",
+      "bytes": 4758,
+      "width": 175,
+      "height": 192,
+      "encoding": "lossless",
+      "source": "logos/xai.png"
+    },
+    {
+      "file": "logos/thumbs/xcel-energy.webp",
+      "sha256": "e7c804693ca9b11aff95633c9f2a602e1273932a814e7f6355364effe8fd514b",
+      "bytes": 4880,
+      "width": 192,
+      "height": 38,
+      "encoding": "lossless",
+      "source": "logos/xcel-energy.png"
+    },
+    {
+      "file": "logos/thumbs/xiangya-hospital.webp",
+      "sha256": "884e44848b4e57841802933edc2f37ba97dec5186af3ddd627699e897770de24",
+      "bytes": 33836,
+      "width": 192,
+      "height": 192,
+      "encoding": "quality90",
+      "source": "logos/xiangya-hospital.png"
+    },
+    {
+      "file": "logos/thumbs/xuanwu-hospital.webp",
+      "sha256": "2cc32778c4f9f58b866d2e3f3d552eecae534f00f8be1cd50fee7a3295d7ec7f",
+      "bytes": 31552,
+      "width": 192,
+      "height": 192,
+      "encoding": "quality90",
+      "source": "logos/xuanwu-hospital.png"
+    },
+    {
+      "file": "logos/thumbs/zeroeyes.webp",
+      "sha256": "8c2fbf871d715d5ad6560c4ce8634382ba66443f4df2e7b7fb0f7167fc474d1b",
+      "bytes": 5616,
+      "width": 192,
+      "height": 192,
+      "encoding": "quality90",
+      "source": "logos/zeroeyes.png"
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{% extends "base.html" %}
+{% set page = collection.slug %}
+{% set dataset_page = true %}
+{% set evidence_names = {'found': 'Found by a body with authority', 'studied': 'Independently studied', 'reported': 'Independently reported', 'claimed': 'Claimed by the parties'} %}
+{% set benefit_names = {'reported': 'Realized benefit', 'tested': 'Tested benefit', 'intended': 'Intended benefit', 'mixed': 'Partly realized benefit', 'unclear': 'Status unclear'} %}
+{% set evidence_options = collection.records|map(attribute='evidence_word')|unique|list %}
+{% set presentation = collection.presentation %}
+{% from "_case_metadata.html" import identity, countries, country, case_date, review_dates with context %}
+{% block title %}{{ collection.name }}: {{ collection.subtitle }} - {{ site.name }}{% endblock %}
+{% block bodyclass %}collection-page collection-{{ collection.slug }}{% endblock %}
+{% block mainclass %}stack{% endblock %}
+{% block styles %}<link rel="stylesheet" href="{{ root }}datasets.css?v={{ asset_versions['datasets.css'] }}">
+<link rel="stylesheet" href="{{ root }}collections.css?v={{ asset_versions['collections.css'] }}">
+<link rel="stylesheet" href="{{ root }}collection-art.css?v={{ asset_versions['collection-art.css'] }}">{% endblock %}
+{% block scripts %}<script src="{{ root }}collections.js?v={{ asset_versions['collections.js'] }}" defer></script>{% endblock %}
+{% block main %}
+<div class="collection" data-collection{% if collection_full|default(false) %} data-collection-all{% endif %}{% if data_versions is defined %} data-search-worker="search-worker.js?v={{ asset_versions['search-worker.js'] }}&amp;s={{ asset_versions['search.js'] }}&amp;main={{ data_versions['search-main.json'] }}&amp;more={{ data_versions['search-more.json'] }}"{% endif %} aria-labelledby="collection-title">
+  <div class="collection-opening">
+    <header class="collection-head sheet">
+      <p class="collection-subtitle">{{ collection.name }}</p>
+      <div class="collection-titleline"><h1 id="collection-title"><span>{{ collection.subtitle }}</span></h1>{% include "_collection_emblem.html" %}</div>
+      <p class="collection-opening-count"><span data-collection-banner>{{ collection.count }} benefits</span>{% if collection.slug == 'chanticleer' %} across {{ presentation.groups|length }} domains{% endif %}</p>
+    </header>
+    {% if collection.slug == 'viator' %}
+    <div class="viator-atlas sheet">
+      {% include "_collection_geography.html" %}
+      <div class="viator-atlas-key"><span><strong data-collection-stat="distinct" data-field="origin">{{ presentation.origin_count }}</strong> jurisdictions with a headquarters</span><span><strong data-collection-stat="distinct" data-field="destination">{{ presentation.jurisdiction_count }}</strong> jurisdictions with a benefit</span></div>
+    </div>
+    {% else %}<div class="collection-window" aria-hidden="true"></div>{% endif %}
+  </div>
+
+  <section class="collection-workspace" aria-label="Explore {{ collection.name }}">
+    <div class="collection-controls sheet">
+    <form class="collection-filters" data-collection-filters hidden role="search" aria-label="Search {{ collection.name }}" action="{{ root }}{{ collection.slug }}.html" method="get">
+      <label class="collection-search"><span class="visually-hidden">Search {{ collection.name }}</span><input type="search" name="q" placeholder="Search this collection" autocomplete="off" aria-controls="collection-results"></label>
+      {% if collection.slug == 'chanticleer' %}{% set geography = collection.filters|selectattr('key', 'equalto', 'jurisdiction')|first %}<label class="chanticleer-country">Jurisdiction <select name="jurisdiction" data-collection-filter aria-controls="collection-results"><option value="">All</option>{% for option in geography.options %}<option value="{{ option.value }}">{{ option.label }}</option>{% endfor %}</select></label>{% endif %}
+      {% if collection.slug == 'viator' %}
+      <div class="viator-jurisdictions">
+        {% for filter in collection.filters %}<label><span>{{ filter.label }}</span><select name="{{ filter.key }}" data-collection-filter aria-controls="collection-results"><option value="">All jurisdictions</option>{% for option in filter.options %}<option value="{{ option.value }}">{{ option.label }}</option>{% endfor %}</select></label>{% if loop.first %}<button type="button" class="textbtn" data-collection-swap aria-label="Swap the two jurisdictions" aria-describedby="viator-swap-note">Swap</button>{% endif %}{% endfor %}
+        <p id="viator-swap-note" class="viator-swap-note" data-collection-swap-note hidden role="status"></p>
+      </div>
+      {% endif %}
+      <button type="button" class="independent-switch" role="switch" aria-checked="false" data-collection-independent data-collection-enhance hidden title="On: only benefits that an independent source supports. Off: every benefit."><span class="light-switch" aria-hidden="true"><svg viewBox="0 0 22 34" width="22" height="34"><rect class="ls-plate" x="0.75" y="0.75" width="20.5" height="32.5" rx="2"/><rect class="ls-well" x="5" y="5" width="12" height="24" rx="1"/><path class="ls-top" d="M5.75 5.75h10.5v11.25H5.75z"/><path class="ls-bottom" d="M5.75 17h10.5v11.25H5.75z"/><path class="ls-on" d="M11 8.6v5"/><circle class="ls-off" cx="11" cy="22.6" r="2.2"/></svg></span><span>Independent evidence</span></button>
+      <details class="collection-refine"><summary>Filters</summary><div>
+        {% for filter in collection.filters if collection.slug != 'viator' and not (collection.slug == 'chanticleer' and filter.key == 'jurisdiction') %}
+        <label>{{ filter.label }} <select name="{{ filter.key }}" data-collection-filter aria-controls="collection-results"><option value="">All</option>{% for option in filter.options %}<option value="{{ option.value }}">{{ option.label }}</option>{% endfor %}</select></label>
+        {% endfor %}
+        {% if evidence_options|length > 1 %}<label>Evidence <select name="evidence" aria-controls="collection-results"><option value="">All sources</option>{% for key in ['found', 'studied', 'reported', 'claimed'] if key in evidence_options %}<option value="{{ key }}">{{ evidence_names[key] }}</option>{% endfor %}</select></label>{% endif %}
+        <label>Order <select name="order" aria-controls="collection-results"><option value="">Evidence, then depth</option><option value="evidence">Evidence, then date</option><option value="newest">Date: latest first</option><option value="title">Title</option></select></label>
+      </div></details>
+      <button type="submit" class="visually-hidden" tabindex="-1">Search</button>
+    </form>
+
+    {% if collection.slug != 'viator' %}
+    {% set primary_filter = collection.filters[0] %}
+    <div class="collection-choices" data-collection-enhance hidden role="group" aria-label="{{ primary_filter.label }}">
+      <button type="button" data-collection-choice data-filter="{{ primary_filter.key }}" data-value="" aria-pressed="true"><span>All benefits</span><span data-collection-choice-count>{{ collection.count }}</span></button>
+      {% for group in presentation.groups %}<button type="button" data-collection-choice data-filter="{{ primary_filter.key }}" data-value="{{ group.label }}" aria-pressed="false"><span>{{ group.label }}</span><span data-collection-choice-count>{{ group.count }}</span></button>{% endfor %}
+    </div>
+    {% endif %}
+
+    {% if collection.slug == 'adyt' %}<div class="adyt-comparison-choices" data-collection-enhance hidden role="group" aria-label="Basis of the comparison"><span>Comparison</span><button type="button" data-collection-choice data-filter="comparison" data-value="" aria-pressed="true">Any <span data-collection-choice-count>{{ collection.count }}</span></button>{% for comparison in presentation.comparisons %}<button type="button" data-collection-choice data-filter="comparison" data-value="{{ comparison.key }}" aria-pressed="false">{{ comparison.label }} <span data-collection-choice-count>{{ comparison.count }}</span></button>{% endfor %}</div>{% endif %}
+
+    {% if collection.slug == 'adyt' %}<p class="collection-reading-note">A protective response is an action taken against a harm. Only evidence that a particular harm was avoided shows prevention.</p>{% elif collection.slug == 'querist' %}<p class="collection-reading-note">An official document may record any stage of scrutiny, even an allegation.</p>{% endif %}
+    <div class="collection-list-head">
+      <span data-collection-count role="status" aria-live="polite" aria-atomic="true">{{ collection.count }} benefits</span>
+      <a href="{{ root }}benefits.html?open=shelf" data-shelf-link>Compare</a>
+      <button type="button" class="benefit-key-open" data-legend-trigger aria-controls="benefit-legend" aria-haspopup="dialog"><span class="benefit-info" aria-hidden="true">i</span> Marks</button>
+      <button type="button" class="textbtn" data-collection-reset hidden>Clear filters</button>
+    </div>
+    </div>
+    <div id="collection-results" class="collection-groups">
+    {% set paging = namespace(remaining=collection.count if collection_full|default(false) else 40) %}
+    {% for group in presentation.groups %}
+      {% set visible_count = [paging.remaining, group.record_ids|length]|min %}
+      {% set paging.remaining = paging.remaining - visible_count %}
+      <section class="collection-group sheet" data-collection-group aria-labelledby="group-{{ group.key }}"{% if not visible_count %} hidden{% endif %}>
+        <header class="collection-group-head"><h2 id="group-{{ group.key }}">{{ group.label }}</h2><span data-collection-group-count>{{ group.count }} benefit{{ 's' if group.count != 1 }}</span></header>
+        <ol class="collection-results" data-collection-results>
+        {% for record_id in group.record_ids[:visible_count] %}
+          {% set r = records_by_id[record_id] %}
+          {% set entry = collection.entries[record_id] %}
+          {% set item = entry.presentation %}
+          {% include "_collection_case.html" %}
+        {% endfor %}
+        </ol>
+        {% if visible_count < group.record_ids|length %}<template data-collection-remaining>
+        {% for record_id in group.record_ids[visible_count:] %}
+          {% set r = records_by_id[record_id] %}
+          {% set entry = collection.entries[record_id] %}
+          {% set item = entry.presentation %}
+          {% include "_collection_case.html" %}
+        {% endfor %}
+        </template>{% endif %}
+      </section>
+    {% endfor %}
+    </div>
+    <div class="collection-pagination sheet" data-collection-pagination hidden><button type="button" class="textbtn" data-collection-more aria-controls="collection-results"></button><button type="button" class="textbtn" data-collection-show-all aria-controls="collection-results"></button><span data-collection-shown role="status" aria-live="polite"></span></div>
+    {% if not collection_full|default(false) and collection.count > 40 %}<noscript><p class="sheet"><a href="{{ root }}all-{{ collection.slug }}.html">Read all {{ collection.count }} benefits</a></p></noscript>{% endif %}
+    <p class="collection-empty sheet ink3" data-collection-empty{% if collection.records %} hidden{% endif %}>No matching benefits.</p>
+
+    <details class="collection-data sheet">
+      <summary>Data</summary>
+      {% if collection.note %}<p>{{ collection.note }}</p>{% endif %}
+      <p class="collection-downloads"><a href="{{ archive_file(collection.slug ~ '.json') }}">JSON</a> <a href="{{ archive_file(collection.slug ~ '.csv') }}">CSV</a> <a href="{{ root }}fields.html#collection-{{ collection.slug }}">How the collection is assembled</a></p>
+      {% set artwork = collection_artwork[collection.slug] %}
+      <p class="collection-art-credit">{{ artwork.artist }}, <a href="{{ artwork.source_url }}"><cite>{{ artwork.title }}</cite></a>, {{ artwork.date }}. {{ artwork.credit }}. {{ artwork.license }}.</p>
+    </details>
+  </section>
+</div>
+{% include "_benefit_legend.html" %}
+{% endblock %}

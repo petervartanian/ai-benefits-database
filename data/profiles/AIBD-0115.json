@@ -1,0 +1,2577 @@
+{
+  "case_id": "AIBD-0115",
+  "catalog_version": "1.0.0",
+  "source_fingerprint": "d25ffd1f3d9ce94fcd0f9b61a0f2cfc70e256d1cbbfcc87d17ce453dacd8c3be",
+  "collection_refs": [
+    {
+      "collection_id": "aibd",
+      "version": "snapshot-8bf7cfec9cb185aa"
+    }
+  ],
+  "source_ids": [
+    "AIBD-0115-source-0001",
+    "AIBD-0115-source-0002",
+    "AIBD-0115-source-0003",
+    "AIBD-0115-source-0004",
+    "AIBD-0115-source-0005"
+  ],
+  "families": {
+    "strategic assessments": {
+      "state": "unresolved",
+      "reason": "The retained profile does not establish whether this case has a relevant record in the strategic assessments category.",
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Explicit unresolved assignment from the retained structured material. No new source inspection or substantive field review is claimed.",
+        "source_refs": [
+          "AIBD-0115-source-0002",
+          "AIBD-0115-source-0003",
+          "AIBD-0115-source-0004",
+          "AIBD-0115-source-0001",
+          "AIBD-0115-source-0005"
+        ],
+        "record_fields": [],
+        "follow_up": "Establish whether a relevant strategic assessments record exists, identify its source and scope, and assess the individual questions."
+      },
+      "record_ids": []
+    },
+    "evaluations": {
+      "state": "unresolved",
+      "reason": "The retained profile does not establish whether this case has a relevant record in the evaluations category.",
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Explicit unresolved assignment from the retained structured material. No new source inspection or substantive field review is claimed.",
+        "source_refs": [
+          "AIBD-0115-source-0002",
+          "AIBD-0115-source-0003",
+          "AIBD-0115-source-0004",
+          "AIBD-0115-source-0001",
+          "AIBD-0115-source-0005"
+        ],
+        "record_fields": [],
+        "follow_up": "Establish whether a relevant evaluations record exists, identify its source and scope, and assess the individual questions."
+      },
+      "record_ids": []
+    },
+    "monetary observations": {
+      "state": "unresolved",
+      "reason": "The retained profile does not establish whether this case has a relevant record in the monetary observations category.",
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Explicit unresolved assignment from the retained structured material. No new source inspection or substantive field review is claimed.",
+        "source_refs": [
+          "AIBD-0115-source-0002",
+          "AIBD-0115-source-0003",
+          "AIBD-0115-source-0004",
+          "AIBD-0115-source-0001",
+          "AIBD-0115-source-0005"
+        ],
+        "record_fields": [],
+        "follow_up": "Establish whether a relevant monetary observations record exists, identify its source and scope, and assess the individual questions."
+      },
+      "record_ids": []
+    },
+    "institutional decisions": {
+      "state": "unresolved",
+      "reason": "The retained profile does not establish whether this case has a relevant record in the institutional decisions category.",
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Explicit unresolved assignment from the retained structured material. No new source inspection or substantive field review is claimed.",
+        "source_refs": [
+          "AIBD-0115-source-0002",
+          "AIBD-0115-source-0003",
+          "AIBD-0115-source-0004",
+          "AIBD-0115-source-0001",
+          "AIBD-0115-source-0005"
+        ],
+        "record_fields": [],
+        "follow_up": "Establish whether a relevant institutional decisions record exists, identify its source and scope, and assess the individual questions."
+      },
+      "record_ids": []
+    }
+  },
+  "fields": {
+    "actors[]": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "developer": "China Medical University Hospital (中國醫藥大學附設醫院人工智慧中心), director 許凱程",
+          "deployer": "China Medical University Hospital, Division of Cardiology (心臟血管系), Taichung"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "developer",
+          "deployer"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "actors[].ownership_control": {
+      "state": "unresolved",
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "reason": "Ownership and control for China Medical University Hospital (中國醫藥大學附設醫院人工智慧中心), director 許凱程 are not separately documented. A dated registry or organizational source is needed where control is material; headquarters alone does not establish ownership, nationality, or state control.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Not yet checked against the sources.",
+        "record_fields": [
+          "summary"
+        ],
+        "source_refs": [],
+        "follow_up": "Dated corporate, registry, or institutional documents are needed where ownership or control matters to this case."
+      }
+    },
+    "ai_contribution": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "ai_role": {
+            "status": "assessed",
+            "statement": "The model took in the signals and report features of the exercise ECG. It returned a 72% probability of severe narrowing of the coronary arteries, a higher risk than the moderate one from the manual reading and the risk score. On that basis the cardiologist ordered angiography, which showed the 99% stenosis, and he stented it. What would have happened otherwise rests on the treating cardiologist's statement, which three outlets and the hospital's release carry. He said that the manual reading would have led to drug treatment and follow-up only. The hospital that says so also built the model. The dates of the reading and of the procedure are not reported. The published model has a specificity of 0.60, so such flags are often false positives."
+          }
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "ai_role"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "ai_relationship": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "ai_role": {
+            "status": "assessed",
+            "statement": "The model took in the signals and report features of the exercise ECG. It returned a 72% probability of severe narrowing of the coronary arteries, a higher risk than the moderate one from the manual reading and the risk score. On that basis the cardiologist ordered angiography, which showed the 99% stenosis, and he stented it. What would have happened otherwise rests on the treating cardiologist's statement, which three outlets and the hospital's release carry. He said that the manual reading would have led to drug treatment and follow-up only. The hospital that says so also built the model. The dates of the reading and of the procedure are not reported. The published model has a specificity of 0.60, so such flags are often false positives."
+          },
+          "category": "harm prevented"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "ai_role",
+          "category"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "assessments[].alternatives": {
+      "state": "unresolved",
+      "reason": "No documented set of alternative ratings or interpretations has been assigned for this case. Ratings for different stakeholder groups are not automatically alternatives to one another.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [
+          "ratings"
+        ],
+        "source_refs": [],
+        "follow_up": "Other ratings and disagreements are recorded only where a source documents them."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "Alternative ratings have not been established."
+      }
+    },
+    "assessments[].assessor_date": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "documented_field_review_events": [
+            {
+              "target_field": "outcomes[].status",
+              "reviewed_on": "2026-10-27",
+              "recorded_reviewer": "The editor",
+              "reviewer_attribution": "Explicitly named in the retained basis.",
+              "method": "curatorial",
+              "basis": "The editor reviewed this entry’s retained account, AI-role statement, and evidence excerpts. This is a partial curatorial review of retained material, not a fresh external source verification or independent human approval.",
+              "source_refs": [
+                "AIBD-0115-source-0002",
+                "AIBD-0115-source-0003",
+                "AIBD-0115-source-0004",
+                "AIBD-0115-source-0001",
+                "AIBD-0115-source-0005"
+              ],
+              "review_coverage": "partial"
+            },
+            {
+              "target_field": "claims[].missingness",
+              "reviewed_on": "2026-10-27",
+              "recorded_reviewer": "The editor",
+              "reviewer_attribution": "Explicitly named in the retained basis.",
+              "method": "curatorial",
+              "basis": "The editor reviewed this entry’s retained account, AI-role statement, and evidence excerpts. This is a partial curatorial review of retained material, not a fresh external source verification or independent human approval.",
+              "source_refs": [
+                "AIBD-0115-source-0002",
+                "AIBD-0115-source-0003",
+                "AIBD-0115-source-0004",
+                "AIBD-0115-source-0001",
+                "AIBD-0115-source-0005"
+              ],
+              "review_coverage": "partial"
+            }
+          ],
+          "scope": "These are the existing dated reviews of the named fields. They do not identify an original legacy rating assessor or date unless the event expressly does so.",
+          "human_approval_inferred": false
+        }
+      },
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Mapped from dated review provenance already stored on the named case fields. This mapping performs no new review and does not infer human approval or original rating authorship.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0115-source-0002",
+          "AIBD-0115-source-0003",
+          "AIBD-0115-source-0004",
+          "AIBD-0115-source-0001",
+          "AIBD-0115-source-0005"
+        ]
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial",
+      "display": {
+        "answer": "Dated reviews of the listed case fields are recorded. Each event retains its target, method, and any explicitly named reviewer; original legacy-rating attribution remains unresolved where it was not recorded."
+      }
+    },
+    "assessments[].depth": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "ratings": [
+            {
+              "group": "personal",
+              "depth": 3,
+              "reason": "A man with a 99 percent stenosis of the left anterior descending artery had it stented after the software flagged a 72 percent probability of severe narrowing. The manual reading of his exercise electrocardiogram had rated his risk moderate and would have left him to drug treatment and follow-up. The cardiologist put his chance of an acute infarction at 8 in 10. He said that the stent removed the risk of sudden death. The man left hospital, and his symptoms improved markedly. The hospital calls the case life-saving in its headlines. But the harm lay in the future, and the only account comes from the hospital that built the model, so no source shows that a life was saved."
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 6 November 2026.",
+        "record_fields": [
+          "ratings"
+        ],
+        "source_refs": [
+          "AIBD-0115-source-0001",
+          "AIBD-0115-source-0002",
+          "AIBD-0115-source-0003",
+          "AIBD-0115-source-0004",
+          "AIBD-0115-source-0005"
+        ],
+        "reviewed_on": "2026-11-06"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "People: 3."
+      }
+    },
+    "assessments[].display_confidence": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "confidence": "low",
+          "evidence_word": "claimed",
+          "claim_status": "The makers' claim",
+          "basis": "Sources: the makers' peer-reviewed study, three news reports from the makers and the makers' press release. The cited evidence includes no independent source and no finding by an external body.",
+          "interpretation": "Existing display rule preserved; the richer outcome-specific confidence question still needs review."
+        }
+      },
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Derived from the existing case display properties; not a new evidentiary judgment.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "assessments[].rationale": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "ratings": [
+            {
+              "group": "personal",
+              "depth": 3,
+              "reason": "A man with a 99 percent stenosis of the left anterior descending artery had it stented after the software flagged a 72 percent probability of severe narrowing. The manual reading of his exercise electrocardiogram had rated his risk moderate and would have left him to drug treatment and follow-up. The cardiologist put his chance of an acute infarction at 8 in 10. He said that the stent removed the risk of sudden death. The man left hospital, and his symptoms improved markedly. The hospital calls the case life-saving in its headlines. But the harm lay in the future, and the only account comes from the hospital that built the model, so no source shows that a life was saved."
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "ratings"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "assessments[].rubric_version": {
+      "state": "unresolved",
+      "reason": "The version of the depth rubric under which the retained assessments were made has not been recorded. The current field-catalog version does not establish that historical rubric.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [
+          "ratings"
+        ],
+        "source_refs": [],
+        "follow_up": "The version of the rating scale that was used at the time is not yet known."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The version of the assessment rubric is unknown."
+      }
+    },
+    "assessments[].status_basis": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "case_benefit_status": "reported",
+          "answer": "Angiography, stenting, and symptom relief are reported, while the AI probability must not be mistaken for measured blockage or deaths prevented.",
+          "scope": "Case-level category; individual outcome status retains its existing qualifications."
+        }
+      },
+      "display": {
+        "answer": "Angiography, stenting, and symptom relief are reported, while the AI probability must not be mistaken for measured blockage or deaths prevented."
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Curatorial interpretation of existing reviewed assessments, with the retained title/account used where needed; no original source was freshly reopened for this assignment pass. Supporting retained fields: AIBD-0115:outcomes[].status, AIBD-0115:claims[].missingness, AIBD-0115:sources[].upstream_sources.",
+        "source_refs": [
+          "AIBD-0115-source-0002",
+          "AIBD-0115-source-0003",
+          "AIBD-0115-source-0004",
+          "AIBD-0115-source-0001",
+          "AIBD-0115-source-0005"
+        ],
+        "record_fields": [
+          "benefit_status"
+        ]
+      }
+    },
+    "assessments[].target": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "ratings": [
+            {
+              "group": "personal",
+              "depth": 3,
+              "reason": "A man with a 99 percent stenosis of the left anterior descending artery had it stented after the software flagged a 72 percent probability of severe narrowing. The manual reading of his exercise electrocardiogram had rated his risk moderate and would have left him to drug treatment and follow-up. The cardiologist put his chance of an acute infarction at 8 in 10. He said that the stent removed the risk of sudden death. The man left hospital, and his symptoms improved markedly. The hospital calls the case life-saving in its headlines. But the harm lay in the future, and the only account comes from the hospital that built the model, so no source shows that a life was saved."
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "ratings"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "availability": {
+      "state": "value_present",
+      "review_state": "reviewed",
+      "coverage": "partial",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Account and replication: local deployment and start month.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0115-source-0003",
+          "AIBD-0115-source-0001"
+        ],
+        "reviewed_on": "2026-10-27"
+      },
+      "display": {
+        "answer": "The retained sources cover use at China Medical University Hospital from May 2022."
+      },
+      "value": {
+        "kind": "text",
+        "text": "The retained sources cover use at China Medical University Hospital from May 2022."
+      }
+    },
+    "brief": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "answer": "CMUH's exercise-ECG AI put severe-blockage odds at 72% where manual reading said follow-up; angiography found a 99% LAD stenosis, stented.\n\nThe 72% figure is a probability of severe narrowing, not a measured percentage of blockage. Angiography established 99% stenosis. The single case and the hospital’s counterfactual statement do not establish deaths prevented, while the later model study reports substantial false-positive risk.",
+          "source_refs": [
+            "AIBD-0115-source-0002",
+            "AIBD-0115-source-0003",
+            "AIBD-0115-source-0004",
+            "AIBD-0115-source-0001",
+            "AIBD-0115-source-0005"
+          ],
+          "scope": "A presentation of the retained summary and available qualifications, not new evidence review or a complete synthesis of every claim."
+        }
+      },
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Curatorial presentation of the retained case summary and existing qualifications. No external source was opened and no new evidentiary judgment was made for this brief.",
+        "record_fields": [
+          "summary",
+          "title"
+        ],
+        "source_refs": [
+          "AIBD-0115-source-0002",
+          "AIBD-0115-source-0003",
+          "AIBD-0115-source-0004",
+          "AIBD-0115-source-0001",
+          "AIBD-0115-source-0005"
+        ]
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial",
+      "display": {
+        "answer": "CMUH's exercise-ECG AI put severe-blockage odds at 72% where manual reading said follow-up; angiography found a 99% LAD stenosis, stented.\n\nThe 72% figure is a probability of severe narrowing, not a measured percentage of blockage. Angiography established 99% stenosis. The single case and the hospital’s counterfactual statement do not establish deaths prevented, while the later model study reports substantial false-positive risk."
+      }
+    },
+    "case_kind": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "classification": "individual experience",
+          "answer": "The record concerns the diagnosis and treatment of one patient, described by the hospital that treated him.",
+          "scope": "The period and activity described in the case."
+        }
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "record_fields": [
+          "account",
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0115-source-0001"
+        ],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "The record concerns the diagnosis and treatment of one patient, described by the hospital that treated him."
+      }
+    },
+    "case_links[]": {
+      "state": "unresolved",
+      "reason": "No related case is recorded.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "The record links no related case.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "claims[].evidence_links": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "retained_statement_links": [
+            {
+              "statement": "同步AI輔助判讀卻發現有嚴重心肌梗塞風險",
+              "source_ref": "AIBD-0115-source-0002",
+              "url": "https://health.ltn.com.tw/article/breakingnews/4168516",
+              "citation": "蔡淑媛 (2022). 胸悶、心悸以為胃食道逆流 竟慢性心肌梗塞99％ [Chest tightness and palpitations taken for reflux turn out to be chronic myocardial infarction, 99% blocked]. 自由健康網 (Liberty Times Health), Taichung, 28 December 2022; print edition 29 December 2022 as 以為胃食道逆流 AI判讀竟是慢性心肌梗塞, https://health.ltn.com.tw/article/paper/1559692.",
+              "relationship": "The existing record attributes this quotation to this source. Its support for the case-level outcome or AI contribution has not been separately classified."
+            },
+            {
+              "statement": "運動心電圖檢查後，傳統人工判讀，認為追蹤即可",
+              "source_ref": "AIBD-0115-source-0003",
+              "url": "https://tw.news.yahoo.com/75%E6%AD%B2%E7%94%B7%E8%B5%B7%E5%BA%8A%E8%83%B8%E6%82%B6%E5%BF%83%E6%82%B8-%E4%B8%AD%E5%9C%8B%E9%99%84%E9%86%AB%E9%81%8B%E5%8B%95%E5%BF%83%E9%9B%BB%E5%9C%96ai%E8%BC%94%E5%8A%A9%E5%88%A4%E8%AE%80%E7%B3%BB%E7%B5%B1%E5%8F%8A%E6%99%82%E6%95%91%E5%91%BD-083734634.html",
+              "citation": "寇世菁, 中廣新聞網 (BCC News) (2022). 75歲男起床胸悶心悸 中國附醫運動心電圖AI輔助判讀系統及時救命 [75-year-old man wakes with chest tightness and palpitations; CMUH exercise-ECG AI-assisted interpretation system saves his life in time]. Syndicated on Yahoo奇摩新聞, 28 December 2022.",
+              "relationship": "The existing record attributes this quotation to this source. Its support for the case-level outcome or AI contribution has not been separately classified."
+            },
+            {
+              "statement": "AI報告顯示：[患者]的冠狀動脈血管嚴重阻塞機率已高達72%",
+              "source_ref": "AIBD-0115-source-0004",
+              "url": "https://tw.news.yahoo.com/%E7%94%B7%E5%AD%90%E4%BB%A5%E7%82%BA%E8%83%83%E9%A3%9F%E9%81%93%E9%80%86%E6%B5%81-ai%E5%8F%8A%E6%99%82%E5%88%A4%E6%96%B7-%E8%A1%80%E7%AE%A1%E5%A0%B5%E5%A1%9E72-%E9%80%83%E9%81%8E%E7%8C%9D%E6%AD%BB-083151068.html",
+              "citation": "張雅淳, 周刊王CTWANT (2022). 男子以為胃食道逆流 AI及時判斷「血管堵塞72%」逃過猝死 [Man thought it was reflux; AI judged '72% vessel blockage' in time and he escaped sudden death]. Syndicated on Yahoo奇摩新聞, 28 December 2022.",
+              "relationship": "The existing record attributes this quotation to this source. Its support for the case-level outcome or AI contribution has not been separately classified."
+            },
+            {
+              "statement": "結果顯示，[患者]左前降支狹窄竟已高達99%",
+              "source_ref": "AIBD-0115-source-0001",
+              "url": "https://www.cmuh.cmu.edu.tw/NewsInfo/NewsArticle?no=8228",
+              "citation": "China Medical University Hospital, Public Relations Office 公關室 (2022). 75歲阿伯起床胸悶心悸，冠動脈阻塞高達99％！「運動心電圖AI輔助判讀系統」及時介入治療倖免於難 [75-year-old wakes with chest tightness and palpitations, coronary artery 99% blocked; exercise-ECG AI-assisted interpretation system intervenes in time]. CMUH news no. 8228, 29 December 2022.",
+              "relationship": "The existing record attributes this quotation to this source. Its support for the case-level outcome or AI contribution has not been separately classified."
+            },
+            {
+              "statement": "We retrospectively collected 818 patients who underwent both ExECG and coronary angiography (CAG) within 6 months.",
+              "source_ref": "AIBD-0115-source-0005",
+              "url": "https://doi.org/10.3389/frai.2025.1496109",
+              "citation": "Liang, H.-Y., Hsu, K.-C., Chien, S.-Y., Yeh, C.-Y., Sun, T.-H., Liu, M.-H., & Ng, K. K. (2025). Deep learning analysis of exercise stress electrocardiography for identification of significant coronary artery disease. Frontiers in Artificial Intelligence, 8, 1496109. PMID 40166362; PMC11955648.",
+              "relationship": "The existing record attributes this quotation to this source. Its support for the case-level outcome or AI contribution has not been separately classified."
+            }
+          ],
+          "scope": "Partial attribution of retained quotations only; not a complete claim-to-evidence map and not fresh source verification."
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Mapped from the retained case or existing profile metadata. This assignment performs no new source review or evidentiary assessment.",
+        "record_fields": [
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0115-source-0002",
+          "AIBD-0115-source-0003",
+          "AIBD-0115-source-0004",
+          "AIBD-0115-source-0001",
+          "AIBD-0115-source-0005"
+        ]
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial",
+      "display": {
+        "answer": "The record attributes 5 retained quotations to their cited sources. Their support for the particular benefit and AI-contribution claims remains unclassified."
+      }
+    },
+    "claims[].evidence_strength": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "answer": "The makers' claim. Sources: the makers' peer-reviewed study, three news reports from the makers and the makers' press release. The cited evidence includes no independent source and no finding by an external body.",
+          "evidence_word": "claimed",
+          "claim_status": "The makers' claim"
+        }
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 6 November 2026.",
+        "record_fields": [
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0115-source-0001",
+          "AIBD-0115-source-0002",
+          "AIBD-0115-source-0003",
+          "AIBD-0115-source-0004",
+          "AIBD-0115-source-0005"
+        ],
+        "reviewed_on": "2026-11-06"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "The makers' claim. Sources: the makers' peer-reviewed study, three news reports from the makers and the makers' press release. The cited evidence includes no independent source and no finding by an external body."
+      }
+    },
+    "claims[].missingness": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "The figure of 72% is a probability of severe narrowing. It does not measure how much of the artery was blocked, and angiography found 99% stenosis. One case and the hospital's own statement of what would otherwise have happened are not enough to show that a death was prevented. In the later study of the model, the authors report a high rate of false positives."
+      },
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "The editor reviewed this entry’s retained account, AI-role statement, and evidence excerpts. This is a partial curatorial review of retained material, not a fresh external source verification or independent human approval.",
+        "source_refs": [
+          "AIBD-0115-source-0002",
+          "AIBD-0115-source-0003",
+          "AIBD-0115-source-0004",
+          "AIBD-0115-source-0001",
+          "AIBD-0115-source-0005"
+        ],
+        "reviewed_on": "2026-10-27"
+      },
+      "review_state": "reviewed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The figure of 72% is a probability of severe narrowing. It does not measure how much of the artery was blocked, and angiography found 99% stenosis. One case and the hospital's own statement of what would otherwise have happened are not enough to show that a death was prevented. In the later study of the model, the authors report a high rate of false positives."
+      }
+    },
+    "claims[].proposition": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "retained_case_account": "A 75-year-old man with controlled hypertension woke one day with chest tightness and palpitations first taken for reflux. Liberty Times puts the onset in 2021. At China Medical University Hospital (CMUH), Taichung, his exercise electrocardiogram (ECG) was read manually with a risk score. That gave about 50% blockage, moderate risk, follow-up only. The hospital's own Exercise ECG AI-Assisted Interpretation System, in use since May 2022, put the probability of severe (over 70%) narrowing at 72%. So cardiologist 吳宏彬 ordered angiography, found a 99% stenosis of the left anterior descending artery and stented it at once. He went home, chest tightness resolved. The hospital presented it on 28 December 2022. Test and procedure dates are not reported.",
+          "retained_ai_contribution_statement": {
+            "status": "assessed",
+            "statement": "The model read the exercise-ECG signals and report features. It returned a 72% probability of severe coronary narrowing, above the moderate-risk verdict of the manual reading and risk score. On that basis the cardiologist ordered angiography, which showed the 99% stenosis, and he stented it. The counterfactual rests on the treating cardiologist's statement, carried by three outlets and the hospital's release. He said the manual reading would have led to drug treatment and follow-up only. The hospital that says so also built the model. The dates of the reading and procedure are not reported. The published model's specificity of 0.60 means such flags are often false positives."
+          },
+          "retained_source_statements": [
+            {
+              "source_ref": "AIBD-0115-source-0002",
+              "statement": "同步AI輔助判讀卻發現有嚴重心肌梗塞風險",
+              "attribution": "Quotation retained in the existing record; not freshly checked."
+            },
+            {
+              "source_ref": "AIBD-0115-source-0003",
+              "statement": "運動心電圖檢查後，傳統人工判讀，認為追蹤即可",
+              "attribution": "Quotation retained in the existing record; not freshly checked."
+            },
+            {
+              "source_ref": "AIBD-0115-source-0004",
+              "statement": "AI報告顯示：[患者]的冠狀動脈血管嚴重阻塞機率已高達72%",
+              "attribution": "Quotation retained in the existing record; not freshly checked."
+            },
+            {
+              "source_ref": "AIBD-0115-source-0001",
+              "statement": "結果顯示，[患者]左前降支狹窄竟已高達99%",
+              "attribution": "Quotation retained in the existing record; not freshly checked."
+            },
+            {
+              "source_ref": "AIBD-0115-source-0005",
+              "statement": "We retrospectively collected 818 patients who underwent both ExECG and coronary angiography (CAG) within 6 months.",
+              "attribution": "Quotation retained in the existing record; not freshly checked."
+            }
+          ],
+          "scope": "Existing assertions are preserved as a case-level bundle. They have not been separated into atomic claims or independently verified by this assignment."
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Mapped from the retained case or existing profile metadata. This assignment performs no new source review or evidentiary assessment.",
+        "record_fields": [
+          "account",
+          "ai_role",
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0115-source-0002",
+          "AIBD-0115-source-0003",
+          "AIBD-0115-source-0004",
+          "AIBD-0115-source-0001",
+          "AIBD-0115-source-0005"
+        ]
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial",
+      "display": {
+        "answer": "CMUH's exercise-ECG AI put severe-blockage odds at 72% where manual reading said follow-up; angiography found a 99% LAD stenosis, stented."
+      }
+    },
+    "cross_border_flows[]": {
+      "state": "unresolved",
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "reason": "Cross-border flows associated with 運動心電圖AI輔助判讀系統 (Exercise ECG AI-Assisted Interpretation System), China Medical University Hospital have not been assessed. The locations of the participants alone do not establish a flow.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Not yet checked against the sources.",
+        "record_fields": [
+          "summary"
+        ],
+        "source_refs": [],
+        "follow_up": "Each cross-border flow needs a source that establishes its route."
+      }
+    },
+    "decisions[].action_outcome": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established institutional decisions record for this case. Applicability of action and observed consequence remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0115-source-0002",
+          "AIBD-0115-source-0003",
+          "AIBD-0115-source-0004",
+          "AIBD-0115-source-0001",
+          "AIBD-0115-source-0005"
+        ],
+        "follow_up": "First establish whether a relevant institutional decisions record exists. Then identify its source and assign action and observed consequence without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The result of an institutional decision is not established."
+      },
+      "family": "institutional decisions"
+    },
+    "decisions[].grounds": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established institutional decisions record for this case. Applicability of decision grounds and alternatives remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0115-source-0002",
+          "AIBD-0115-source-0003",
+          "AIBD-0115-source-0004",
+          "AIBD-0115-source-0001",
+          "AIBD-0115-source-0005"
+        ],
+        "follow_up": "First establish whether a relevant institutional decisions record exists. Then identify its source and assign decision grounds and alternatives without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The grounds for an institutional decision are unclear."
+      },
+      "family": "institutional decisions"
+    },
+    "decisions[].institution_task": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established institutional decisions record for this case. Applicability of institution and decision remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0115-source-0002",
+          "AIBD-0115-source-0003",
+          "AIBD-0115-source-0004",
+          "AIBD-0115-source-0001",
+          "AIBD-0115-source-0005"
+        ],
+        "follow_up": "First establish whether a relevant institutional decisions record exists. Then identify its source and assign institution and decision without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "A relevant institutional decision has not been established."
+      },
+      "family": "institutional decisions"
+    },
+    "decisions[].success_criterion": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established institutional decisions record for this case. Applicability of what would show success remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0115-source-0002",
+          "AIBD-0115-source-0003",
+          "AIBD-0115-source-0004",
+          "AIBD-0115-source-0001",
+          "AIBD-0115-source-0005"
+        ],
+        "follow_up": "First establish whether a relevant institutional decisions record exists. Then identify its source and assign what would show success without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The criterion for a successful institutional decision is unclear."
+      },
+      "family": "institutional decisions"
+    },
+    "deployment_stage": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "classification": "routine use",
+          "answer": "The system was in routine use. The hospital says that it had rolled out the system in May 2022 and that the treating cardiologist ran it alongside the manual reading of this patient's test.",
+          "scope": "The period and activity described in the case."
+        }
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "record_fields": [
+          "account",
+          "evidence"
+        ],
+        "source_refs": [
+          "https://web.archive.org/web/2026/https://www.cmuh.cmu.edu.tw/NewsInfo/NewsArticle?no=8228"
+        ],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "The system was in routine use. The hospital says that it had rolled out the system in May 2022 and that the treating cardiologist ran it alongside the manual reading of this patient's test."
+      }
+    },
+    "economics[].amount": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established monetary observations record for this case. Applicability of amount remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0115-source-0002",
+          "AIBD-0115-source-0003",
+          "AIBD-0115-source-0004",
+          "AIBD-0115-source-0001",
+          "AIBD-0115-source-0005"
+        ],
+        "follow_up": "First establish whether a relevant monetary observations record exists. Then identify its source and assign amount without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The monetary value is not established."
+      },
+      "family": "monetary observations"
+    },
+    "economics[].costs[]": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established monetary observations record for this case. Applicability of cost components remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0115-source-0002",
+          "AIBD-0115-source-0003",
+          "AIBD-0115-source-0004",
+          "AIBD-0115-source-0001",
+          "AIBD-0115-source-0005"
+        ],
+        "follow_up": "First establish whether a relevant monetary observations record exists. Then identify its source and assign cost components without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The costs included in the estimate are unclear."
+      },
+      "family": "monetary observations"
+    },
+    "economics[].counterfactual": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established monetary observations record for this case. Applicability of economic comparator remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0115-source-0002",
+          "AIBD-0115-source-0003",
+          "AIBD-0115-source-0004",
+          "AIBD-0115-source-0001",
+          "AIBD-0115-source-0005"
+        ],
+        "follow_up": "First establish whether a relevant monetary observations record exists. Then identify its source and assign economic comparator without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The financial comparison is not established."
+      },
+      "family": "monetary observations"
+    },
+    "economics[].currency_price_basis": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established monetary observations record for this case. Applicability of currency and price basis remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0115-source-0002",
+          "AIBD-0115-source-0003",
+          "AIBD-0115-source-0004",
+          "AIBD-0115-source-0001",
+          "AIBD-0115-source-0005"
+        ],
+        "follow_up": "First establish whether a relevant monetary observations record exists. Then identify its source and assign currency and price basis without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The currency and price basis are unclear."
+      },
+      "family": "monetary observations"
+    },
+    "economics[].gross_net": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established monetary observations record for this case. Applicability of gross or net remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0115-source-0002",
+          "AIBD-0115-source-0003",
+          "AIBD-0115-source-0004",
+          "AIBD-0115-source-0001",
+          "AIBD-0115-source-0005"
+        ],
+        "follow_up": "First establish whether a relevant monetary observations record exists. Then identify its source and assign gross or net without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "Whether the monetary figure includes costs is unclear."
+      },
+      "family": "monetary observations"
+    },
+    "economics[].measure_type": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established monetary observations record for this case. Applicability of kind of monetary value remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0115-source-0002",
+          "AIBD-0115-source-0003",
+          "AIBD-0115-source-0004",
+          "AIBD-0115-source-0001",
+          "AIBD-0115-source-0005"
+        ],
+        "follow_up": "First establish whether a relevant monetary observations record exists. Then identify its source and assign kind of monetary value without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The kind of monetary value is unclear."
+      },
+      "family": "monetary observations"
+    },
+    "economics[].period_unit": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established monetary observations record for this case. Applicability of period and unit remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0115-source-0002",
+          "AIBD-0115-source-0003",
+          "AIBD-0115-source-0004",
+          "AIBD-0115-source-0001",
+          "AIBD-0115-source-0005"
+        ],
+        "follow_up": "First establish whether a relevant monetary observations record exists. Then identify its source and assign period and unit without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The period and unit of the monetary estimate are unclear."
+      },
+      "family": "monetary observations"
+    },
+    "economics[].realization": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established monetary observations record for this case. Applicability of realization and estimation status remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0115-source-0002",
+          "AIBD-0115-source-0003",
+          "AIBD-0115-source-0004",
+          "AIBD-0115-source-0001",
+          "AIBD-0115-source-0005"
+        ],
+        "follow_up": "First establish whether a relevant monetary observations record exists. Then identify its source and assign realization and estimation status without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "Whether the monetary value was realized is unclear."
+      },
+      "family": "monetary observations"
+    },
+    "economics[].recipient_payer": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established monetary observations record for this case. Applicability of who benefits and who pays remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0115-source-0002",
+          "AIBD-0115-source-0003",
+          "AIBD-0115-source-0004",
+          "AIBD-0115-source-0001",
+          "AIBD-0115-source-0005"
+        ],
+        "follow_up": "First establish whether a relevant monetary observations record exists. Then identify its source and assign who benefits and who pays without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The recipients and payers are unclear."
+      },
+      "family": "monetary observations"
+    },
+    "economics[].return_payback": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established monetary observations record for this case. Applicability of return or payback remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0115-source-0002",
+          "AIBD-0115-source-0003",
+          "AIBD-0115-source-0004",
+          "AIBD-0115-source-0001",
+          "AIBD-0115-source-0005"
+        ],
+        "follow_up": "First establish whether a relevant monetary observations record exists. Then identify its source and assign return or payback without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The return on investment or payback period is not established."
+      },
+      "family": "monetary observations"
+    },
+    "economics[].valuation_method": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established monetary observations record for this case. Applicability of calculation and assumptions remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0115-source-0002",
+          "AIBD-0115-source-0003",
+          "AIBD-0115-source-0004",
+          "AIBD-0115-source-0001",
+          "AIBD-0115-source-0005"
+        ],
+        "follow_up": "First establish whether a relevant monetary observations record exists. Then identify its source and assign calculation and assumptions without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The method used to calculate monetary value is unclear."
+      },
+      "family": "monetary observations"
+    },
+    "editorial.capture_quality": {
+      "state": "not_assessed",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "editorial.inclusion_decision": {
+      "state": "not_assessed",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "editorial.information_gaps": {
+      "state": "not_assessed",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "editorial.review_state": {
+      "state": "not_assessed",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].ai_uplift": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established evaluations record for this case. Applicability of increment attributable to ai remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0115-source-0002",
+          "AIBD-0115-source-0003",
+          "AIBD-0115-source-0004",
+          "AIBD-0115-source-0001",
+          "AIBD-0115-source-0005"
+        ],
+        "follow_up": "First establish whether a relevant evaluations record exists. Then identify its source and assign increment attributable to ai without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The improvement attributable to AI is not established."
+      },
+      "family": "evaluations"
+    },
+    "evaluations[].comparator": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established evaluations record for this case. Applicability of comparator and baseline remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0115-source-0002",
+          "AIBD-0115-source-0003",
+          "AIBD-0115-source-0004",
+          "AIBD-0115-source-0001",
+          "AIBD-0115-source-0005"
+        ],
+        "follow_up": "First establish whether a relevant evaluations record exists. Then identify its source and assign comparator and baseline without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The comparison is not established."
+      },
+      "family": "evaluations"
+    },
+    "evaluations[].design": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established evaluations record for this case. Applicability of evaluation design remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0115-source-0002",
+          "AIBD-0115-source-0003",
+          "AIBD-0115-source-0004",
+          "AIBD-0115-source-0001",
+          "AIBD-0115-source-0005"
+        ],
+        "follow_up": "First establish whether a relevant evaluations record exists. Then identify its source and assign evaluation design without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The study design is unclear."
+      },
+      "family": "evaluations"
+    },
+    "evaluations[].effect": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established evaluations record for this case. Applicability of difference from the comparator remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0115-source-0002",
+          "AIBD-0115-source-0003",
+          "AIBD-0115-source-0004",
+          "AIBD-0115-source-0001",
+          "AIBD-0115-source-0005"
+        ],
+        "follow_up": "First establish whether a relevant evaluations record exists. Then identify its source and assign difference from the comparator without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "angiography found a 99% LAD stenosis, stented"
+      },
+      "family": "evaluations"
+    },
+    "evaluations[].exposure": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established evaluations record for this case. Applicability of exposure denominator remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0115-source-0002",
+          "AIBD-0115-source-0003",
+          "AIBD-0115-source-0004",
+          "AIBD-0115-source-0001",
+          "AIBD-0115-source-0005"
+        ],
+        "follow_up": "First establish whether a relevant evaluations record exists. Then identify its source and assign exposure denominator without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The number of people or uses exposed to the system is unclear."
+      },
+      "family": "evaluations"
+    },
+    "evaluations[].id": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established evaluations record for this case. Applicability of evaluation identifier remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0115-source-0002",
+          "AIBD-0115-source-0003",
+          "AIBD-0115-source-0004",
+          "AIBD-0115-source-0001",
+          "AIBD-0115-source-0005"
+        ],
+        "follow_up": "First establish whether a relevant evaluations record exists. Then identify its source and assign evaluation identifier without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "A specific evaluation has not been identified."
+      },
+      "family": "evaluations"
+    },
+    "evaluations[].measurement_method": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established evaluations record for this case. Applicability of measurement method remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0115-source-0002",
+          "AIBD-0115-source-0003",
+          "AIBD-0115-source-0004",
+          "AIBD-0115-source-0001",
+          "AIBD-0115-source-0005"
+        ],
+        "follow_up": "First establish whether a relevant evaluations record exists. Then identify its source and assign measurement method without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "How the result was measured is unclear."
+      },
+      "family": "evaluations"
+    },
+    "evaluations[].metric": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established evaluations record for this case. Applicability of measured outcome remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0115-source-0002",
+          "AIBD-0115-source-0003",
+          "AIBD-0115-source-0004",
+          "AIBD-0115-source-0001",
+          "AIBD-0115-source-0005"
+        ],
+        "follow_up": "First establish whether a relevant evaluations record exists. Then identify its source and assign measured outcome without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "angiography found a 99% LAD stenosis, stented"
+      },
+      "family": "evaluations"
+    },
+    "evaluations[].reproduction_materials": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established evaluations record for this case. Applicability of reproduction materials remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0115-source-0002",
+          "AIBD-0115-source-0003",
+          "AIBD-0115-source-0004",
+          "AIBD-0115-source-0001",
+          "AIBD-0115-source-0005"
+        ],
+        "follow_up": "First establish whether a relevant evaluations record exists. Then identify its source and assign reproduction materials without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The availability of materials for replication is unclear."
+      },
+      "family": "evaluations"
+    },
+    "evaluations[].setting_sample": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established evaluations record for this case. Applicability of setting and sample remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0115-source-0002",
+          "AIBD-0115-source-0003",
+          "AIBD-0115-source-0004",
+          "AIBD-0115-source-0001",
+          "AIBD-0115-source-0005"
+        ],
+        "follow_up": "First establish whether a relevant evaluations record exists. Then identify its source and assign setting and sample without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The evaluation setting and sample are unclear."
+      },
+      "family": "evaluations"
+    },
+    "evaluations[].uncertainty_limitations": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established evaluations record for this case. Applicability of uncertainty and limitations remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0115-source-0002",
+          "AIBD-0115-source-0003",
+          "AIBD-0115-source-0004",
+          "AIBD-0115-source-0001",
+          "AIBD-0115-source-0005"
+        ],
+        "follow_up": "First establish whether a relevant evaluations record exists. Then identify its source and assign uncertainty and limitations without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The uncertainty around the result is not established."
+      },
+      "family": "evaluations"
+    },
+    "external_references[]": {
+      "state": "unresolved",
+      "reason": "The revised record no longer states this information.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "The record revision removed the mapped value.",
+        "record_fields": [
+          "registry_ids",
+          "source_collection",
+          "source_entry",
+          "paired_incident"
+        ],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "follow_up[]": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "later": {
+            "status": "persisted",
+            "date": "2025-03-17",
+            "note": "The hospital's cardiology group published the algorithm in Frontiers in Artificial Intelligence in March 2025. They validated it externally on their own patients from after February 2022 and at Asia University Hospital.",
+            "quote": "Our study provides an efficient and accurate tool to identify patients with significant CAD by the AI-enhanced ExECG algorithm, which achieved an AUC of 0.83, a sensitivity of 0.89, and a specificity of 0.60, within 1 min.",
+            "url": "https://doi.org/10.3389/frai.2025.1496109"
+          }
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "later"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "human_oversight": {
+      "state": "value_present",
+      "review_state": "reviewed",
+      "coverage": "partial",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Account: physician decision, angiographic finding, and immediate intervention.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0115-source-0002",
+          "AIBD-0115-source-0003",
+          "AIBD-0115-source-0001"
+        ],
+        "reviewed_on": "2026-10-27"
+      },
+      "display": {
+        "answer": "The cardiologist ordered angiography after considering the higher-risk AI result. Angiography found a 99% LAD narrowing, which he treated with a stent."
+      },
+      "value": {
+        "kind": "text",
+        "text": "The cardiologist ordered angiography after considering the higher-risk AI result. Angiography found a 99% LAD narrowing, which he treated with a stent."
+      }
+    },
+    "id": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "id": "AIBD-0115"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "id"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "infrastructure_dependencies[]": {
+      "state": "unresolved",
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "reason": "The infrastructure needed for 運動心電圖AI輔助判讀系統 (Exercise ECG AI-Assisted Interpretation System), China Medical University Hospital has not been assessed.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Not yet checked against the sources.",
+        "record_fields": [
+          "summary"
+        ],
+        "source_refs": [],
+        "follow_up": "Documentation of the infrastructure needed for this deployment is required."
+      }
+    },
+    "outcomes[].beneficiaries": {
+      "state": "unresolved",
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "reason": "The record has personal assessments, but the actual beneficiaries have not been separately extracted into this field. Their identities or defined populations, and the distinction between actual and intended beneficiaries, need confirmation.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Not yet checked against the sources.",
+        "record_fields": [
+          "summary"
+        ],
+        "source_refs": [],
+        "follow_up": "The recipients need to be named or defined as a population, distinguishing actual from intended beneficiaries."
+      }
+    },
+    "outcomes[].beneficiary_count": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "One patient, a 75-year-old man, is reported to have benefited."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "record_fields": [
+          "account",
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0115-source-0001",
+          "AIBD-0115-source-0002",
+          "AIBD-0115-source-0003",
+          "AIBD-0115-source-0004",
+          "AIBD-0115-source-0005"
+        ],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "partial",
+      "display": {
+        "answer": "One patient, a 75-year-old man, is reported to have benefited."
+      }
+    },
+    "outcomes[].benefit_type": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "benefit_type": "Improved Physical Health"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "benefit_type"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "outcomes[].claim": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "account": "A 75-year-old man with controlled hypertension woke one day with chest tightness. He had palpitations. Both symptoms were first taken for reflux. Liberty Times puts the onset in 2021. At China Medical University Hospital in Taichung, his exercise electrocardiogram was read manually. It was scored with the Duke Treadmill Score. That reading put him at moderate risk with about 50 percent narrowing. It called for follow-up only. The hospital's own Exercise ECG AI-Assisted Interpretation System, in use since May 2022, put the probability of severe narrowing (over 70 percent) at 72 percent. Cardiologist 吳宏彬 then ordered angiography. It found a 99 percent stenosis of the left anterior descending artery, which he stented at once. He said that the manual reading would have led to drug treatment. He said that it would have led to follow-up only. He put the man's chance of an acute infarction at 8 in 10. The man went home. His chest tightness improved markedly. The hospital presented the case on December 28, 2022. The date of the test is not reported. No date is given for the procedure. In three news reports of December 28, 2022, reporters carry the account of the hospital's doctors and quote no one outside the hospital.",
+          "benefit_type": "Improved Physical Health"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "account",
+          "benefit_type"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "outcomes[].distribution": {
+      "state": "unresolved",
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "reason": "The distribution of the personal benefits has not been assessed.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Not yet checked against the sources.",
+        "record_fields": [
+          "summary"
+        ],
+        "source_refs": [],
+        "follow_up": "Subgroup outcome or access evidence is needed; geographical presence alone does not establish distributional benefit."
+      }
+    },
+    "outcomes[].duration": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "The man went home, and his chest tightness resolved. The sources include no later follow-up of his health. The hospital's cardiology group published the model in March 2025."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "record_fields": [
+          "account",
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0115-source-0001",
+          "AIBD-0115-source-0002",
+          "AIBD-0115-source-0003",
+          "AIBD-0115-source-0004",
+          "AIBD-0115-source-0005"
+        ],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The man went home, and his chest tightness resolved. The sources include no later follow-up of his health. The hospital's cardiology group published the model in March 2025."
+      }
+    },
+    "outcomes[].id": {
+      "state": "unresolved",
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "reason": "The case has not been divided into separately identified stakeholder-specific outcomes. Its case identifier names the entry, not an enumerated benefit; outcome boundaries and stable identifiers need an explicit editorial decision.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Not yet checked against the sources.",
+        "record_fields": [
+          "summary"
+        ],
+        "source_refs": [],
+        "follow_up": "An editorial decision is needed that delineates distinct outcomes before assigning identifiers; case and stakeholder counts are not outcome counts."
+      }
+    },
+    "outcomes[].stakeholder_group": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "ratings": [
+            {
+              "group": "personal",
+              "depth": 3,
+              "reason": "A man with a 99 percent stenosis of the left anterior descending artery had it stented after the software flagged a 72 percent probability of severe narrowing. The manual reading of his exercise electrocardiogram had rated his risk moderate and would have left him to drug treatment and follow-up. The cardiologist put his chance of an acute infarction at 8 in 10. He said that the stent removed the risk of sudden death. The man left hospital, and his symptoms improved markedly. The hospital calls the case life-saving in its headlines. But the harm lay in the future, and the only account comes from the hospital that built the model, so no source shows that a life was saved."
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "ratings"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "outcomes[].status": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "The hospital reports that the man had angiography and a stent and that his symptoms eased."
+      },
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "The editor reviewed this entry’s retained account, AI-role statement, and evidence excerpts. This is a partial curatorial review of retained material, not a fresh external source verification or independent human approval.",
+        "source_refs": [
+          "AIBD-0115-source-0002",
+          "AIBD-0115-source-0003",
+          "AIBD-0115-source-0004",
+          "AIBD-0115-source-0001",
+          "AIBD-0115-source-0005"
+        ],
+        "reviewed_on": "2026-10-27"
+      },
+      "review_state": "reviewed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The hospital reports that the man had angiography and a stent and that his symptoms eased."
+      }
+    },
+    "outcomes[].tradeoffs": {
+      "state": "unresolved",
+      "review_state": "reviewed",
+      "coverage": "partial",
+      "reason": "The model's reported specificity was 0.60, and its recommendation changed this patient's diagnostic pathway. A useful true-positive case does not remove the false-positive burden of the same policy.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "ai_role and replication: specificity of 0.60 and angiography prompted by the AI probability.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0115-source-0005"
+        ],
+        "reviewed_on": "2026-10-27"
+      },
+      "display": {
+        "answer": "A lower threshold for invasive testing probably finds some lesions that a manual assessment misses while also exposing more patients without severe disease to angiography.",
+        "editor_note": "The model's reported specificity was 0.60, and its recommendation changed this patient's diagnostic pathway. A useful true-positive case does not remove the false-positive burden of the same policy.",
+        "inferred": true
+      }
+    },
+    "outcomes[].unexpected": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "unexpected": false,
+          "purpose": "The hospital's AI Center built the system to estimate from an exercise electrocardiogram whether a patient's coronary arteries are severely narrowed (over 70%). The hospital says that manual reading of a dozen tracings is slow and only 40–50% accurate."
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "unexpected",
+          "purpose"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "places[]": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "location": "Taichung, Taiwan",
+          "developer_country": "Taiwan",
+          "deployer_country": "Taiwan"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "location",
+          "developer_country",
+          "deployer_country"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "publication_terms": {
+      "state": "not_assessed",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "purpose": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "purpose": "The hospital's AI Center built the system to estimate from an exercise electrocardiogram whether a patient's coronary arteries are severely narrowed (over 70%). The hospital says that manual reading of a dozen tracings is slow and only 40–50% accurate."
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "purpose"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "record_dates": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "date_observed": "2022-12-28",
+          "date_basis": "source publication",
+          "date_precision": "day"
+        }
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "record_fields": [
+          "date_observed",
+          "date_basis",
+          "date_precision"
+        ],
+        "source_refs": [
+          "https://web.archive.org/web/2026/https://www.cmuh.cmu.edu.tw/NewsInfo/NewsArticle?no=8228"
+        ],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Source published December 28, 2022. No source gives the date of the exercise test, the AI reading or the stent. The hospital says only that the system went into use in May 2022, so the reading came between May and December 28, 2022, when the hospital presented the case and the first reports appeared."
+      }
+    },
+    "replication.attempts[]": {
+      "state": "unresolved",
+      "reason": "The current replication list contains no recorded attempt. This does not establish that no replication or failed attempt exists.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [
+          "replication"
+        ],
+        "source_refs": [
+          "AIBD-0115-source-0002",
+          "AIBD-0115-source-0003",
+          "AIBD-0115-source-0004",
+          "AIBD-0115-source-0001",
+          "AIBD-0115-source-0005"
+        ],
+        "follow_up": "Later studies or uses of the system are not yet recorded."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "Whether others have replicated the result is unclear."
+      }
+    },
+    "replication.conditions": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "replication": {
+            "produced_by": [
+              "A patient with atypical symptoms has an exercise ECG at a hospital that runs the AI model alongside the manual reading",
+              "The model's probability of severe (over 70%) stenosis exceeds what the manual reading and risk score suggest. The cardiologist acts on it by ordering angiography",
+              "Angiography confirms a severe stenosis that can be treated at once by stenting"
+            ],
+            "must_hold": [
+              "The model is run in addition to, not instead of, the clinician's reading. The hospital calls it assisted interpretation and a clinician made every decision",
+              "The clinician is willing to send a patient to invasive angiography on an AI probability score. With the published model's specificity of 0.60, some such patients will have no severe lesion",
+              "The patient is seen at a hospital that has the system. The sources describe it only at CMUH, in use from May 2022"
+            ],
+            "echoes": []
+          }
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "replication"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "revision_history[]": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "revisions": [
+            {
+              "date": "2026-10-20",
+              "change": "Record drafted from the cited sources.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-10-21",
+              "change": "Benefit type set to Improved Physical Health under Trustible's full taxonomy of 23 types; it was Improved Knowledge Discovery among the six first used.",
+              "source": "https://trustible.ai/post/a-framework-for-measuring-the-benefits-of-ai/",
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-10-21",
+              "change": "Added what happened since from the cited sources.",
+              "source": "https://doi.org/10.3389/frai.2025.1496109",
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-10-21",
+              "change": "Country of the developer and the deployer added from the organization's own site or a registry.",
+              "source": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9C%8B%E9%86%AB%E8%97%A5%E5%A4%A7%E5%AD%B8%E9%99%84%E8%A8%AD%E9%86%AB%E9%99%A2; https://en.wikipedia.org/wiki/China_Medical_University_(Taiwan)",
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-10-21",
+              "change": "Rewrote a rating reason, the account, the purpose, the replication conditions and the statement of the system's part in shorter sentences, with abbreviations expanded; facts, figures and quotations unchanged.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-10-22",
+              "change": "Organization name standardized to China Medical University Hospital.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-10-29",
+              "change": "Corrected the details of three cited sources; dated the record to 28 December 2022 (source published); recorded what the benefit is measured against.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-10-29",
+              "change": "Edited the title, headline, summary, metric, account of events, purpose for accuracy and clarity; revised the depth ratings; restated earlier revision notes.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-10-30",
+              "change": "Rewrote the prose in plain sentences, with its facts, figures and quotations unchanged.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-10-31",
+              "change": "Removed the references to other databases.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-10-31",
+              "change": "Linked the record to its broad benefits, the O*NET work activities that the AI performed.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-10-31",
+              "change": "Rewrote the prose in plain sentences, with its facts, figures and quotations unchanged.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-01",
+              "change": "Placed the benefit under its broad categories and recorded its reach, duration, distribution and frequency from its sources.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-02",
+              "change": "Added English translations of 4 quotations in other languages.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-02",
+              "change": "Withheld the names of private individuals. Square brackets mark each change inside a quotation.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-03",
+              "change": "Reworded the account in the house style. No fact changed.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-06",
+              "change": "Corrected the outcome to what the hospital reports: his chest tightness improved markedly.",
+              "source": null,
+              "editor": "AIBD"
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "revisions"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "sector": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "domain": "Healthcare: cardiology diagnostics (exercise stress ECG)",
+          "segment": "Hospital cardiology; in-house clinical AI"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "domain",
+          "segment"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "sources[].access_version": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "reviewed_on": "2026-10-27",
+          "latest_inspections": [
+            {
+              "url": "https://www.cmuh.cmu.edu.tw/NewsInfo/NewsArticle?no=8228",
+              "source_refs": [
+                "AIBD-0115-source-0001"
+              ],
+              "title": "hospital original announcement",
+              "relationship": "hospital original announcement",
+              "contribution": "Hospital announcement identifies the 75-year-old patient, 99% coronary stenosis, and AI-assisted exercise-ECG escalation.",
+              "locator": "December 28, 2022 patient account",
+              "access_status": "Initial page retrieved; repeated body requests timed out, with substantive indexed passages inspected"
+            }
+          ],
+          "latest_limitations": "Full announcement could not be reliably extracted in this pass. No patient record or measured counterfactual outcome obtained."
+        }
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "record_fields": [
+          "account",
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0115-source-0001",
+          "AIBD-0115-source-0002",
+          "AIBD-0115-source-0003",
+          "AIBD-0115-source-0004",
+          "AIBD-0115-source-0005"
+        ],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The hospital's press release is cited at its own page and at an archived copy. Its passages on the manual reading and the 99% stenosis are quoted. No patient record or measured counterfactual outcome is available."
+      }
+    },
+    "sources[].citation_locator": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "evidence": [
+            {
+              "kind": "press release",
+              "citation": "China Medical University Hospital, Public Relations Office 公關室 (2022). 75歲阿伯起床胸悶心悸，冠動脈阻塞高達99％！「運動心電圖AI輔助判讀系統」及時介入治療倖免於難 [75-year-old wakes with chest tightness and palpitations, coronary artery 99% blocked. Exercise-ECG AI-assisted interpretation system intervenes in time]. CMUH news no. 8228, 29 December 2022.",
+              "title": "75歲阿伯起床胸悶心悸，冠動脈阻塞高達99％！「運動心電圖AI輔助判讀系統」 及時介入治療倖免於難",
+              "url": "https://www.cmuh.cmu.edu.tw/NewsInfo/NewsArticle?no=8228",
+              "date": "2022-12-29",
+              "written_by": "makers",
+              "quote": "結果顯示，[患者]左前降支狹窄竟已高達99%",
+              "quote_translation": "The results showed that the stenosis of [the patient]'s left anterior descending artery had astonishingly reached as high as 99%"
+            },
+            {
+              "kind": "news report",
+              "citation": "蔡淑媛 (2022). 胸悶、心悸以為胃食道逆流 竟慢性心肌梗塞99％ [Chest tightness and palpitations taken for reflux turn out to be chronic myocardial infarction, 99% blocked]. 自由健康網 (Liberty Times Health), Taichung, 28 December 2022. Print edition 29 December 2022 as 以為胃食道逆流 AI判讀竟是慢性心肌梗塞, https://health.ltn.com.tw/article/paper/1559692.",
+              "title": "胸悶、心悸以為胃食道逆流 竟慢性心肌梗塞99％",
+              "url": "https://health.ltn.com.tw/article/breakingnews/4168516",
+              "date": "2022-12-28",
+              "written_by": "makers",
+              "quote": "同步AI輔助判讀卻發現有嚴重心肌梗塞風險",
+              "quote_translation": "but the simultaneous AI-assisted interpretation found a risk of severe myocardial infarction"
+            },
+            {
+              "kind": "news report",
+              "citation": "寇世菁, 中廣新聞網 (BCC News) (2022). 75歲男起床胸悶心悸 中國附醫運動心電圖AI輔助判讀系統及時救命 [75-year-old man wakes with chest tightness and palpitations. CMUH exercise-ECG AI-assisted interpretation system saves his life in time]. Syndicated on Yahoo奇摩新聞, 28 December 2022.",
+              "title": "75歲男起床胸悶心悸 中國附醫運動心電圖AI輔助判讀系統及時救命",
+              "url": "https://tw.news.yahoo.com/75%E6%AD%B2%E7%94%B7%E8%B5%B7%E5%BA%8A%E8%83%B8%E6%82%B6%E5%BF%83%E6%82%B8-%E4%B8%AD%E5%9C%8B%E9%99%84%E9%86%AB%E9%81%8B%E5%8B%95%E5%BF%83%E9%9B%BB%E5%9C%96ai%E8%BC%94%E5%8A%A9%E5%88%A4%E8%AE%80%E7%B3%BB%E7%B5%B1%E5%8F%8A%E6%99%82%E6%95%91%E5%91%BD-083734634.html",
+              "date": "2022-12-28",
+              "written_by": "makers",
+              "quote": "運動心電圖檢查後，傳統人工判讀，認為追蹤即可",
+              "quote_translation": "After the exercise ECG test, the traditional manual interpretation held that follow-up would suffice"
+            },
+            {
+              "kind": "news report",
+              "citation": "張雅淳, 周刊王CTWANT (2022). 男子以為胃食道逆流 AI及時判斷「血管堵塞72%」逃過猝死 [Man thought that it was reflux, but AI judged “72% vessel blockage” in time and he escaped sudden death]. Syndicated on Yahoo奇摩新聞, 28 December 2022.",
+              "title": "男子以為胃食道逆流 AI及時判斷「血管堵塞72%」逃過猝死",
+              "url": "https://tw.news.yahoo.com/%E7%94%B7%E5%AD%90%E4%BB%A5%E7%82%BA%E8%83%83%E9%A3%9F%E9%81%93%E9%80%86%E6%B5%81-ai%E5%8F%8A%E6%99%82%E5%88%A4%E6%96%B7-%E8%A1%80%E7%AE%A1%E5%A0%B5%E5%A1%9E72-%E9%80%83%E9%81%8E%E7%8C%9D%E6%AD%BB-083151068.html",
+              "date": "2022-12-28",
+              "written_by": "makers",
+              "quote": "AI報告顯示：[患者]的冠狀動脈血管嚴重阻塞機率已高達72%",
+              "quote_translation": "The AI report showed: The probability of severe blockage of [the patient]'s coronary arteries had reached as high as 72%"
+            },
+            {
+              "kind": "peer-reviewed study",
+              "citation": "Liang, H.-Y., Hsu, K.-C., Chien, S.-Y., Yeh, C.-Y., Sun, T.-H., Liu, M.-H., & Ng, K. K. (2025). Deep learning analysis of exercise stress electrocardiography for identification of significant coronary artery disease. Frontiers in Artificial Intelligence, 8, 1496109. PMID 40166362, PMC11955648.",
+              "title": "Deep learning analysis of exercise stress electrocardiography for identification of significant coronary artery disease",
+              "url": "https://doi.org/10.3389/frai.2025.1496109",
+              "date": "2025-03-17",
+              "written_by": "makers",
+              "quote": "We retrospectively collected 818 patients who underwent both ExECG and coronary angiography (CAG) within 6 months."
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "evidence"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "sources[].id": {
+      "state": "value_present",
+      "value": {
+        "kind": "identifiers",
+        "identifiers": [
+          "AIBD-0115-source-0001",
+          "AIBD-0115-source-0002",
+          "AIBD-0115-source-0003",
+          "AIBD-0115-source-0004",
+          "AIBD-0115-source-0005"
+        ],
+        "role": "Existing evidence items, in their original order"
+      },
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Stable within the fingerprinted record version; no source content or source review has been added.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "complete"
+    },
+    "sources[].language": {
+      "state": "unresolved",
+      "reason": "Original-language and translation metadata have not been assigned for the 5 retained source entries. Titles and excerpts alone do not establish the language or translation history of every original.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0115-source-0002",
+          "AIBD-0115-source-0003",
+          "AIBD-0115-source-0004",
+          "AIBD-0115-source-0001",
+          "AIBD-0115-source-0005"
+        ],
+        "follow_up": "The language of each source, and any translation, is not yet recorded."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The source languages and any translation history are unclear."
+      }
+    },
+    "sources[].relationship": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "evidence": [
+            {
+              "kind": "press release",
+              "citation": "China Medical University Hospital, Public Relations Office 公關室 (2022). 75歲阿伯起床胸悶心悸，冠動脈阻塞高達99％！「運動心電圖AI輔助判讀系統」及時介入治療倖免於難 [75-year-old wakes with chest tightness and palpitations, coronary artery 99% blocked. Exercise-ECG AI-assisted interpretation system intervenes in time]. CMUH news no. 8228, 29 December 2022.",
+              "title": "75歲阿伯起床胸悶心悸，冠動脈阻塞高達99％！「運動心電圖AI輔助判讀系統」 及時介入治療倖免於難",
+              "url": "https://www.cmuh.cmu.edu.tw/NewsInfo/NewsArticle?no=8228",
+              "date": "2022-12-29",
+              "written_by": "makers",
+              "quote": "結果顯示，[患者]左前降支狹窄竟已高達99%",
+              "quote_translation": "The results showed that the stenosis of [the patient]'s left anterior descending artery had astonishingly reached as high as 99%"
+            },
+            {
+              "kind": "news report",
+              "citation": "蔡淑媛 (2022). 胸悶、心悸以為胃食道逆流 竟慢性心肌梗塞99％ [Chest tightness and palpitations taken for reflux turn out to be chronic myocardial infarction, 99% blocked]. 自由健康網 (Liberty Times Health), Taichung, 28 December 2022. Print edition 29 December 2022 as 以為胃食道逆流 AI判讀竟是慢性心肌梗塞, https://health.ltn.com.tw/article/paper/1559692.",
+              "title": "胸悶、心悸以為胃食道逆流 竟慢性心肌梗塞99％",
+              "url": "https://health.ltn.com.tw/article/breakingnews/4168516",
+              "date": "2022-12-28",
+              "written_by": "makers",
+              "quote": "同步AI輔助判讀卻發現有嚴重心肌梗塞風險",
+              "quote_translation": "but the simultaneous AI-assisted interpretation found a risk of severe myocardial infarction"
+            },
+            {
+              "kind": "news report",
+              "citation": "寇世菁, 中廣新聞網 (BCC News) (2022). 75歲男起床胸悶心悸 中國附醫運動心電圖AI輔助判讀系統及時救命 [75-year-old man wakes with chest tightness and palpitations. CMUH exercise-ECG AI-assisted interpretation system saves his life in time]. Syndicated on Yahoo奇摩新聞, 28 December 2022.",
+              "title": "75歲男起床胸悶心悸 中國附醫運動心電圖AI輔助判讀系統及時救命",
+              "url": "https://tw.news.yahoo.com/75%E6%AD%B2%E7%94%B7%E8%B5%B7%E5%BA%8A%E8%83%B8%E6%82%B6%E5%BF%83%E6%82%B8-%E4%B8%AD%E5%9C%8B%E9%99%84%E9%86%AB%E9%81%8B%E5%8B%95%E5%BF%83%E9%9B%BB%E5%9C%96ai%E8%BC%94%E5%8A%A9%E5%88%A4%E8%AE%80%E7%B3%BB%E7%B5%B1%E5%8F%8A%E6%99%82%E6%95%91%E5%91%BD-083734634.html",
+              "date": "2022-12-28",
+              "written_by": "makers",
+              "quote": "運動心電圖檢查後，傳統人工判讀，認為追蹤即可",
+              "quote_translation": "After the exercise ECG test, the traditional manual interpretation held that follow-up would suffice"
+            },
+            {
+              "kind": "news report",
+              "citation": "張雅淳, 周刊王CTWANT (2022). 男子以為胃食道逆流 AI及時判斷「血管堵塞72%」逃過猝死 [Man thought that it was reflux, but AI judged “72% vessel blockage” in time and he escaped sudden death]. Syndicated on Yahoo奇摩新聞, 28 December 2022.",
+              "title": "男子以為胃食道逆流 AI及時判斷「血管堵塞72%」逃過猝死",
+              "url": "https://tw.news.yahoo.com/%E7%94%B7%E5%AD%90%E4%BB%A5%E7%82%BA%E8%83%83%E9%A3%9F%E9%81%93%E9%80%86%E6%B5%81-ai%E5%8F%8A%E6%99%82%E5%88%A4%E6%96%B7-%E8%A1%80%E7%AE%A1%E5%A0%B5%E5%A1%9E72-%E9%80%83%E9%81%8E%E7%8C%9D%E6%AD%BB-083151068.html",
+              "date": "2022-12-28",
+              "written_by": "makers",
+              "quote": "AI報告顯示：[患者]的冠狀動脈血管嚴重阻塞機率已高達72%",
+              "quote_translation": "The AI report showed: The probability of severe blockage of [the patient]'s coronary arteries had reached as high as 72%"
+            },
+            {
+              "kind": "peer-reviewed study",
+              "citation": "Liang, H.-Y., Hsu, K.-C., Chien, S.-Y., Yeh, C.-Y., Sun, T.-H., Liu, M.-H., & Ng, K. K. (2025). Deep learning analysis of exercise stress electrocardiography for identification of significant coronary artery disease. Frontiers in Artificial Intelligence, 8, 1496109. PMID 40166362, PMC11955648.",
+              "title": "Deep learning analysis of exercise stress electrocardiography for identification of significant coronary artery disease",
+              "url": "https://doi.org/10.3389/frai.2025.1496109",
+              "date": "2025-03-17",
+              "written_by": "makers",
+              "quote": "We retrospectively collected 818 patients who underwent both ExECG and coronary angiography (CAG) within 6 months."
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "evidence"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "sources[].upstream_sources": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "origins": [
+            {
+              "url": "https://www.cmuh.cmu.edu.tw/NewsInfo/NewsArticle?no=8228",
+              "source_refs": [
+                "AIBD-0115-source-0001"
+              ],
+              "title": "hospital original announcement",
+              "relationship": "hospital original announcement",
+              "contribution": "Hospital announcement identifies the 75-year-old patient, 99% coronary stenosis, and AI-assisted exercise-ECG escalation.",
+              "locator": "December 28, 2022 patient account",
+              "access_status": "Initial page retrieved; repeated body requests timed out, with substantive indexed passages inspected"
+            }
+          ],
+          "latest_review": {
+            "reviewed_on": "2026-10-27",
+            "status": "partial_original",
+            "source_inspections": [
+              {
+                "url": "https://www.cmuh.cmu.edu.tw/NewsInfo/NewsArticle?no=8228",
+                "source_refs": [
+                  "AIBD-0115-source-0001"
+                ],
+                "title": "hospital original announcement",
+                "relationship": "hospital original announcement",
+                "contribution": "Hospital announcement identifies the 75-year-old patient, 99% coronary stenosis, and AI-assisted exercise-ECG escalation.",
+                "locator": "December 28, 2022 patient account",
+                "access_status": "Initial page retrieved; repeated body requests timed out, with substantive indexed passages inspected"
+              }
+            ],
+            "limitations": "Full announcement could not be reliably extracted in this pass. No patient record or measured counterfactual outcome obtained.",
+            "origin_chain": "News reports trace to the hospital announcement; its original URL and indexed content were inspected, but full body retrieval was unstable."
+          },
+          "reviewed_on": "2026-10-27",
+          "scope": "The listed original sources or intermediaries were inspected for the identified claims. Access limits remain explicit.",
+          "lead_source_ref": "AIBD-0115-source-0001",
+          "retained_source_order": [
+            "AIBD-0115-source-0001",
+            "AIBD-0115-source-0002",
+            "AIBD-0115-source-0003",
+            "AIBD-0115-source-0004",
+            "AIBD-0115-source-0005"
+          ],
+          "ordering_basis": "The inspected original directly supports or materially qualifies the central case account. Earlier citations remain attached to their existing claims.",
+          "chronology_source": {
+            "url": "https://health.ltn.com.tw/article/breakingnews/4168516",
+            "title": "胸悶、心悸以為胃食道逆流 竟慢性心肌梗塞99％",
+            "published_on": "2022-12-28"
+          }
+        }
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "record_fields": [
+          "account",
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0115-source-0001",
+          "AIBD-0115-source-0002",
+          "AIBD-0115-source-0003",
+          "AIBD-0115-source-0004",
+          "AIBD-0115-source-0005"
+        ],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The hospital's press release and the three news reports of December 28, 2022, carry the hospital doctors' account and quote no one outside the hospital. The 2025 paper in Frontiers in Artificial Intelligence comes from the hospital's own cardiology group."
+      }
+    },
+    "strategic_assessments[]": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established strategic assessments record for this case. Applicability of geopolitical interpretation remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0115-source-0002",
+          "AIBD-0115-source-0003",
+          "AIBD-0115-source-0004",
+          "AIBD-0115-source-0001",
+          "AIBD-0115-source-0005"
+        ],
+        "follow_up": "First establish whether a relevant strategic assessments record exists. Then identify its source and assign geopolitical interpretation without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The geopolitical implications are unclear."
+      },
+      "family": "strategic assessments"
+    },
+    "summary": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "summary": "China Medical University Hospital’s Exercise ECG AI-Assisted Interpretation System gave a man a 72 percent chance of severe narrowing. Angiography found a 99 percent stenosis.",
+          "account": "A 75-year-old man with controlled hypertension woke one day with chest tightness. He had palpitations. Both symptoms were first taken for reflux. Liberty Times puts the onset in 2021. At China Medical University Hospital in Taichung, his exercise electrocardiogram was read manually. It was scored with the Duke Treadmill Score. That reading put him at moderate risk with about 50 percent narrowing. It called for follow-up only. The hospital's own Exercise ECG AI-Assisted Interpretation System, in use since May 2022, put the probability of severe narrowing (over 70 percent) at 72 percent. Cardiologist 吳宏彬 then ordered angiography. It found a 99 percent stenosis of the left anterior descending artery, which he stented at once. He said that the manual reading would have led to drug treatment. He said that it would have led to follow-up only. He put the man's chance of an acute infarction at 8 in 10. The man went home. His chest tightness improved markedly. The hospital presented the case on December 28, 2022. The date of the test is not reported. No date is given for the procedure. In three news reports of December 28, 2022, reporters carry the account of the hospital's doctors and quote no one outside the hospital."
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "summary",
+          "account"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "systems[].autonomy_permissions": {
+      "state": "unresolved",
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "reason": "The limits on autonomous action by 運動心電圖AI輔助判讀系統 (Exercise ECG AI-Assisted Interpretation System), China Medical University Hospital remain unconfirmed.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Not yet checked against the sources.",
+        "record_fields": [
+          "summary"
+        ],
+        "source_refs": [],
+        "follow_up": "Documentation of the system’s operating limits is needed."
+      }
+    },
+    "systems[].component_role": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "The model estimated the probability of coronary narrowing from exercise ECGs and clinical features."
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Restated the mechanical task already described in the existing system and AI-role fields. No new source review is claimed.",
+        "record_fields": [
+          "system",
+          "ai_role"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "systems[].deployment_configuration": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "The model combined exercise ECG recordings from three time points with 12 measured or derived clinical features."
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Separated the model, software, hardware, or operation already described in the existing record. No new source review is claimed.",
+        "record_fields": [
+          "model_version",
+          "system",
+          "ai_role"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "systems[].inputs_outputs": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "The system analyzed exercise-ECG signals and report features and estimated a 72% probability of severe coronary narrowing."
+      },
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Account and ai_role: model inputs and probability output.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0115-source-0002",
+          "AIBD-0115-source-0001",
+          "AIBD-0115-source-0005"
+        ],
+        "reviewed_on": "2026-10-27"
+      },
+      "review_state": "reviewed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The system analyzed exercise-ECG signals and report features and estimated a 72% probability of severe coronary narrowing."
+      }
+    },
+    "systems[].model_name": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "A deep-learning model that processes exercise ECG recordings and clinical features."
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Separated the model, software, hardware, or operation already described in the existing record. No new source review is claimed.",
+        "record_fields": [
+          "model_version",
+          "system",
+          "ai_role"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "systems[].model_version": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "model_version": "Not reported. The hospital describes a deep-learning model that takes exercise-ECG signals at three time points plus 10 measured and 2 derived features (such as history and maximum workload), trained on nearly 1,000 exercise ECGs matched to catheterization data, accuracy about 80%, sensitivity 88%, in clinical use since May 2022; the authors' 2025 paper describes a convolutional recurrent network with three ECG slices and 12 features, AUC 0.83, sensitivity 0.89, specificity 0.60."
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "model_version"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial",
+      "display": {
+        "answer": "Exact release not established.",
+        "editor_note": ""
+      }
+    },
+    "systems[].product_name": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "system": "運動心電圖AI輔助判讀系統 (Exercise ECG AI-Assisted Interpretation System), China Medical University Hospital"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "system"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "systems[].provider": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "application_developer": "China Medical University Hospital (中國醫藥大學附設醫院人工智慧中心), director 許凱程"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Mapped from the existing case description without a new external source review.",
+        "record_fields": [
+          "developer"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "taxonomy_crosswalks[]": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "mapping": [
+            {
+              "taxonomy": "Trustible AI Benefits Framework",
+              "version": "2024-05-01",
+              "dimension": "Benefit type",
+              "category": "Improved Physical Health",
+              "relationship": "exact retained category",
+              "inferred": false,
+              "source_url": "https://trustible.ai/ai-benefits/improved-physical-health/",
+              "basis_field": "benefit_type"
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "derivation",
+        "basis": "The retained benefit category is linked to its published definition. OECD task correspondences are qualified inferences from the stated system and purpose, with their textual basis retained.",
+        "record_fields": [
+          "benefit_type",
+          "system",
+          "purpose",
+          "ai_role"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial",
+      "display": {
+        "answer": "The benefit falls under Trustible’s “Improved Physical Health” category.",
+        "inferred": false
+      }
+    },
+    "title": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "title": "Software at China Medical University Hospital in Taichung flags a severe blockage of a heart artery that a manual reading rated moderate",
+          "headline": "Software flags a severe artery blockage that a manual reading underrated"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "title",
+          "headline"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "version": {
+      "state": "value_present",
+      "value": {
+        "kind": "identifiers",
+        "identifiers": [
+          "d25ffd1f3d9ce94fcd0f9b61a0f2cfc70e256d1cbbfcc87d17ce453dacd8c3be"
+        ],
+        "role": "SHA-256 of normalized case data"
+      },
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Deterministic content version assigned by the local migration.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "complete"
+    },
+    "workflow": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "account": "A 75-year-old man with controlled hypertension woke one day with chest tightness. He had palpitations. Both symptoms were first taken for reflux. Liberty Times puts the onset in 2021. At China Medical University Hospital in Taichung, his exercise electrocardiogram was read manually. It was scored with the Duke Treadmill Score. That reading put him at moderate risk with about 50 percent narrowing. It called for follow-up only. The hospital's own Exercise ECG AI-Assisted Interpretation System, in use since May 2022, put the probability of severe narrowing (over 70 percent) at 72 percent. Cardiologist 吳宏彬 then ordered angiography. It found a 99 percent stenosis of the left anterior descending artery, which he stented at once. He said that the manual reading would have led to drug treatment. He said that it would have led to follow-up only. He put the man's chance of an acute infarction at 8 in 10. The man went home. His chest tightness improved markedly. The hospital presented the case on December 28, 2022. The date of the test is not reported. No date is given for the procedure. In three news reports of December 28, 2022, reporters carry the account of the hospital's doctors and quote no one outside the hospital.",
+          "replication": {
+            "produced_by": [
+              "A patient with atypical symptoms has an exercise ECG at a hospital that runs the AI model alongside the manual reading",
+              "The model's probability of severe (over 70%) stenosis exceeds what the manual reading and risk score suggest. The cardiologist acts on it by ordering angiography",
+              "Angiography confirms a severe stenosis that can be treated at once by stenting"
+            ],
+            "must_hold": [
+              "The model is run in addition to, not instead of, the clinician's reading. The hospital calls it assisted interpretation and a clinician made every decision",
+              "The clinician is willing to send a patient to invasive angiography on an AI probability score. With the published model's specificity of 0.60, some such patients will have no severe lesion",
+              "The patient is seen at a hospital that has the system. The sources describe it only at CMUH, in use from May 2022"
+            ],
+            "echoes": []
+          }
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "account",
+          "replication"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    }
+  },
+  "curation_complete": false
+}

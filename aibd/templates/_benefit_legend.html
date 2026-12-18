@@ -1,0 +1,54 @@
+<dialog class="benefit-legend" id="benefit-legend" aria-labelledby="benefit-legend-title">
+  <div class="benefit-legend-head"><h2 id="benefit-legend-title" tabindex="-1" autofocus>What the marks mean</h2><button type="button" class="textbtn" data-legend-close>Close</button></div>
+  <div class="door-key-body benefit-legend-body">
+    <section class="benefit-legend-depths" aria-labelledby="benefit-depth-title">
+      <h3 id="benefit-depth-title">Depth</h3>
+      <p>Each mark holds a number from 1 to 5, which is the depth of the benefit. Each depth has its own color.</p>
+      <ol role="list">
+        {% for description in ['A small gain.', 'A measurable improvement.', 'A change that lasts.', 'A serious harm averted in time.', 'Survival.'] %}
+        <li><span class="benefit-depth-mark" aria-hidden="true">{{ mark('personal', loop.index, 'high', 20) }}<span>{{ loop.index }}</span></span><span><span class="visually-hidden">Depth {{ loop.index }}. </span>{{ description }}</span></li>
+        {% endfor %}
+      </ol>
+      <p class="benefit-legend-gray"><span aria-hidden="true">{{ mark('personal', none, 'high', 20) }}</span><span>Gray: the sources do not show how far it helped.</span></p>
+    </section>
+    <div class="benefit-legend-details">
+      <section aria-labelledby="benefit-shape-title">
+        <h3 id="benefit-shape-title">Beneficiary</h3>
+        <ul class="benefit-legend-shapes" role="list">
+          <li><span aria-hidden="true">{{ mark('personal', 3, 'high', 20) }}</span><span>Circle: a person</span></li>
+          <li><span aria-hidden="true">{{ mark('organizational', 3, 'high', 20) }}</span><span>Square: an organization</span></li>
+          <li><span aria-hidden="true">{{ mark('societal', 3, 'high', 20) }}</span><span>Triangle: society</span></li>
+        </ul>
+      </section>
+      <section aria-labelledby="benefit-evidence-title">
+        <h3 id="benefit-evidence-title">Evidence</h3>
+        <ul class="benefit-legend-fills" role="list">
+          <li><span aria-hidden="true">{{ mark('personal', 3, 'found', 24) }}</span><p><b>Found.</b> A body with authority confirmed it.</p></li>
+          <li><span aria-hidden="true">{{ mark('personal', 3, 'studied', 24) }}</span><p><b>Studied.</b> Independent researchers measured it.</p></li>
+          <li><span aria-hidden="true">{{ mark('personal', 3, 'reported', 24) }}</span><p><b>Reported.</b> An independent outlet reported it from its own inquiries.</p></li>
+          <li><span aria-hidden="true">{{ mark('personal', 3, 'claimed', 24) }}</span><p><b>Claimed.</b> Only the parties to the benefit say so.</p></li>
+        </ul>
+      </section>
+      <section aria-labelledby="benefit-certainty-title">
+        <h3 id="benefit-certainty-title">Certainty</h3>
+        <p>Bars after the evidence show how sure one can be that the AI made the gain, in the four levels of GRADE, the scale that medicine uses to rate certainty.</p>
+        <ul class="benefit-legend-certainty" role="list">
+          {% for k, word, description in [(4, 'High', 'The real gain is very likely close to the one measured.'), (3, 'Moderate', 'The real gain is probably close to the one measured.'), (2, 'Low', 'The real gain may be far from the one measured.'), (1, 'Very low', 'Nothing firm shows what would have happened without the AI.')] %}
+          <li><span class="meta-certainty" aria-hidden="true"><i class="cert-{{ k }}"></i></span><p><b>{{ word }}.</b> {{ description }}</p></li>
+          {% endfor %}
+        </ul>
+
+      </section>
+      <section aria-labelledby="benefit-place-title">
+        <h3 id="benefit-place-title">Place</h3>
+        <ul class="benefit-legend-places" role="list">
+          <li><span aria-hidden="true"><img class="flag" src="{{ root }}flags/brazil.png" alt="" width="18" height="12"></span><p><b>A flag in color.</b> The country in which the system was used.</p></li>
+          <li><span class="meta-seat" aria-hidden="true"><img class="flag" src="{{ root }}flags/brazil.png" alt="" width="18" height="12"></span><p><b>A flag in gray, a name in blue.</b> The country in which the user, the maker or the authors sit. The sources name no place of use.</p></li>
+          <li><span aria-hidden="true"><img class="region-map" src="{{ root }}regions/africa.png" alt="" width="24" height="11"></span><p><b>A map.</b> The region in which the system was used, in black.</p></li>
+          <li><span aria-hidden="true"><svg class="ic" focusable="false"><use href="#i-dash-circle-dotted"/></svg></span><p><b>A dotted circle.</b> The sources name no place.</p></li>
+        </ul>
+      </section>
+    </div>
+    <p class="benefit-legend-method"><a href="{{ root }}guide.html">How benefits are assessed</a></p>
+  </div>
+</dialog>

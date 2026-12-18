@@ -1,0 +1,2753 @@
+{
+  "case_id": "AIBD-0298",
+  "catalog_version": "1.0.0",
+  "source_fingerprint": "f15bdb8e8a10e04e1ae4f8fd7642284e6301d5df2b4fe7383ba99826e351ada3",
+  "collection_refs": [
+    {
+      "collection_id": "aibd",
+      "version": "snapshot-8bf7cfec9cb185aa"
+    }
+  ],
+  "source_ids": [
+    "AIBD-0298-source-0001",
+    "AIBD-0298-source-0002",
+    "AIBD-0298-source-0003",
+    "AIBD-0298-source-0004",
+    "AIBD-0298-source-0005",
+    "AIBD-0298-source-0006",
+    "AIBD-0298-source-0007"
+  ],
+  "families": {
+    "strategic assessments": {
+      "state": "unresolved",
+      "reason": "The retained profile does not establish whether this case has a relevant record in the strategic assessments category.",
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Explicit unresolved assignment from the retained structured material. No new source inspection or substantive field review is claimed.",
+        "source_refs": [
+          "AIBD-0298-source-0001",
+          "AIBD-0298-source-0002",
+          "AIBD-0298-source-0003",
+          "AIBD-0298-source-0004",
+          "AIBD-0298-source-0005",
+          "AIBD-0298-source-0006"
+        ],
+        "record_fields": [],
+        "follow_up": "Establish whether a relevant strategic assessments record exists, identify its source and scope, and assess the individual questions."
+      },
+      "record_ids": []
+    },
+    "evaluations": {
+      "state": "unresolved",
+      "reason": "The retained profile does not establish whether this case has a relevant record in the evaluations category.",
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Explicit unresolved assignment from the retained structured material. No new source inspection or substantive field review is claimed.",
+        "source_refs": [
+          "AIBD-0298-source-0001",
+          "AIBD-0298-source-0002",
+          "AIBD-0298-source-0003",
+          "AIBD-0298-source-0004",
+          "AIBD-0298-source-0005",
+          "AIBD-0298-source-0006"
+        ],
+        "record_fields": [],
+        "follow_up": "Establish whether a relevant evaluations record exists, identify its source and scope, and assess the individual questions."
+      },
+      "record_ids": []
+    },
+    "monetary observations": {
+      "state": "unresolved",
+      "reason": "The retained profile does not establish whether this case has a relevant record in the monetary observations category.",
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Explicit unresolved assignment from the retained structured material. No new source inspection or substantive field review is claimed.",
+        "source_refs": [
+          "AIBD-0298-source-0001",
+          "AIBD-0298-source-0002",
+          "AIBD-0298-source-0003",
+          "AIBD-0298-source-0004",
+          "AIBD-0298-source-0005",
+          "AIBD-0298-source-0006"
+        ],
+        "record_fields": [],
+        "follow_up": "Establish whether a relevant monetary observations record exists, identify its source and scope, and assess the individual questions."
+      },
+      "record_ids": []
+    },
+    "institutional decisions": {
+      "state": "unresolved",
+      "reason": "The retained profile does not establish whether this case has a relevant record in the institutional decisions category.",
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Explicit unresolved assignment from the retained structured material. No new source inspection or substantive field review is claimed.",
+        "source_refs": [
+          "AIBD-0298-source-0001",
+          "AIBD-0298-source-0002",
+          "AIBD-0298-source-0003",
+          "AIBD-0298-source-0004",
+          "AIBD-0298-source-0005",
+          "AIBD-0298-source-0006"
+        ],
+        "record_fields": [],
+        "follow_up": "Establish whether a relevant institutional decisions record exists, identify its source and scope, and assess the individual questions."
+      },
+      "record_ids": []
+    }
+  },
+  "fields": {
+    "actors[]": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "developer": "DETECT program, Radboud University Medical Center, with Corsano Health, The Hague (device and algorithm processing)",
+          "deployer": "Radboud University Medical Center (DETECT-3 study)"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "developer",
+          "deployer"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "actors[].ownership_control": {
+      "state": "unresolved",
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "reason": "Ownership and control for DETECT program, Radboud University Medical Center, with Corsano Health, The Hague (device and algorithm processing) are not separately documented. A dated registry or organizational source is needed where control is material; headquarters alone does not establish ownership, nationality, or state control.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Not yet checked against the sources.",
+        "record_fields": [
+          "summary"
+        ],
+        "source_refs": [],
+        "follow_up": "Dated corporate, registry, or institutional documents are needed where ownership or control matters to this case."
+      }
+    },
+    "ai_contribution": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "ai_role": {
+            "status": "assessed",
+            "statement": "The pulse-loss detector was run afterwards on exported data by a blinded Corsano data scientist. It flagged the loss of pulse, and the fall detector flagged the collapse. Neither ran live or sent an alert, and the ICD shock restored circulation. The group describes its pulse detector as rule-based. In their DETECT-2 paper, the authors describe a machine-learning fall detector, though in the case report they do not name the fall model that they used. The developers' own papers are the only full sources, and an independent editorial restates the case without new data."
+          }
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Mapped from the revised AIBD record; see its revision history for the sources of the revision.",
+        "record_fields": [
+          "ai_role"
+        ],
+        "source_refs": [
+          "AIBD-0298-source-0001",
+          "AIBD-0298-source-0002",
+          "AIBD-0298-source-0003",
+          "AIBD-0298-source-0004",
+          "AIBD-0298-source-0005",
+          "AIBD-0298-source-0006",
+          "AIBD-0298-source-0007"
+        ]
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "ai_relationship": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "ai_role": {
+            "status": "assessed",
+            "statement": "The pulse-loss detector was run afterwards on exported data by a blinded Corsano data scientist. It flagged the loss of pulse, and the fall detector flagged the collapse. Neither ran live or sent an alert, and the ICD shock restored circulation. The group describes its pulse detector as rule-based. In their DETECT-2 paper, the authors describe a machine-learning fall detector, though in the case report they do not name the fall model that they used. The developers' own papers are the only full sources, and an independent editorial restates the case without new data."
+          },
+          "category": "program"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "ai_role",
+          "category"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "assessments[].alternatives": {
+      "state": "unresolved",
+      "reason": "No documented set of alternative ratings or interpretations has been assigned for this case. Ratings for different stakeholder groups are not automatically alternatives to one another.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [
+          "ratings"
+        ],
+        "source_refs": [],
+        "follow_up": "Other ratings and disagreements are recorded only where a source documents them."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "Alternative ratings have not been established."
+      }
+    },
+    "assessments[].assessor_date": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "documented_field_review_events": [
+            {
+              "target_field": "outcomes[].status",
+              "reviewed_on": "2026-10-27",
+              "recorded_reviewer": "The editor",
+              "reviewer_attribution": "Explicitly named in the retained basis.",
+              "method": "source_review",
+              "basis": "The editor individually compared the retained account, AI-role statement, source descriptions, and available quoted passages for this case on 2026-10-27. The retrieved case summary expressly attributes termination to the ICD and recognition by the wristband to post-processing. External access in this pass: Read the first 3,000 extracted characters, including highlights, case summary, and discussion; full data and companion papers were not read.",
+              "source_refs": [
+                "AIBD-0298-source-0001",
+                "AIBD-0298-source-0002",
+                "AIBD-0298-source-0003"
+              ],
+              "review_coverage": "partial"
+            },
+            {
+              "target_field": "claims[].missingness",
+              "reviewed_on": "2026-10-27",
+              "recorded_reviewer": "The editor",
+              "reviewer_attribution": "Explicitly named in the retained basis.",
+              "method": "source_review",
+              "basis": "The editor individually compared the retained account, AI-role statement, source descriptions, and available quoted passages for this case on 2026-10-27. The retrieved case summary expressly attributes termination to the ICD and recognition by the wristband to post-processing. External access in this pass: Read the first 3,000 extracted characters, including highlights, case summary, and discussion; full data and companion papers were not read.",
+              "source_refs": [
+                "AIBD-0298-source-0001",
+                "AIBD-0298-source-0002",
+                "AIBD-0298-source-0003"
+              ],
+              "review_coverage": "partial"
+            }
+          ],
+          "scope": "These are the existing dated reviews of the named fields. They do not identify an original legacy rating assessor or date unless the event expressly does so.",
+          "human_approval_inferred": false
+        }
+      },
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Mapped from dated review provenance already stored on the named case fields. This mapping performs no new review and does not infer human approval or original rating authorship.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0298-source-0001",
+          "AIBD-0298-source-0002",
+          "AIBD-0298-source-0003"
+        ]
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial",
+      "display": {
+        "answer": "Dated reviews of the listed case fields are recorded. Each event retains its target, method, and any explicitly named reviewer; original legacy-rating attribution remains unresolved where it was not recorded."
+      }
+    },
+    "assessments[].depth": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "No depth is assigned. The patient's ICD ended the arrest and the wristband's detection was made afterwards with no alert, so no group received a realized benefit from it."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 6 November 2026.",
+        "record_fields": [
+          "ratings"
+        ],
+        "source_refs": [
+          "AIBD-0298-source-0001",
+          "AIBD-0298-source-0002",
+          "AIBD-0298-source-0003",
+          "AIBD-0298-source-0004",
+          "AIBD-0298-source-0005",
+          "AIBD-0298-source-0006",
+          "AIBD-0298-source-0007"
+        ],
+        "reviewed_on": "2026-11-06"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "No depth is assigned. The patient's ICD ended the arrest and the wristband's detection was made afterwards with no alert, so no group received a realized benefit from it."
+      }
+    },
+    "assessments[].display_confidence": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "confidence": "low",
+          "evidence_word": "claimed",
+          "claim_status": "The makers' claim",
+          "basis": "Sources: one other independent source, three peer-reviewed studies from the makers and the makers' case report. For the benefit itself, the cited sources include no independent study or research report and no finding by an external body.",
+          "interpretation": "Existing display rule preserved; the richer outcome-specific confidence question still needs review."
+        }
+      },
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Derived from the existing case display properties; not a new evidentiary judgment.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "assessments[].rationale": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "ratings": [
+            {
+              "group": "personal",
+              "depth": null,
+              "reason": "The patient was saved by his ICD. The wristband's detection was retrospective and produced no alert or treatment."
+            },
+            {
+              "group": "societal",
+              "depth": null,
+              "reason": "The authors argue that a live system could act as a first witness for unwitnessed arrests. No deployment outcome exists yet."
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "ratings"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "assessments[].rubric_version": {
+      "state": "unresolved",
+      "reason": "The version of the depth rubric under which the retained assessments were made has not been recorded. The current field-catalog version does not establish that historical rubric.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [
+          "ratings"
+        ],
+        "source_refs": [],
+        "follow_up": "The version of the rating scale that was used at the time is not yet known."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The version of the assessment rubric is unknown."
+      }
+    },
+    "assessments[].status_basis": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "Tested. The algorithm detected the arrest only afterwards on exported data, a test result with no alert, so no one received the benefit, as in the twin HEART-SAFE benefit marked tested."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "record_fields": [
+          "benefit_status"
+        ],
+        "source_refs": [],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Tested. The algorithm detected the arrest only afterwards on exported data, a test result with no alert, so no one received the benefit, as in the twin HEART-SAFE benefit marked tested."
+      }
+    },
+    "assessments[].target": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "ratings": [
+            {
+              "group": "personal",
+              "depth": null,
+              "reason": "The patient was saved by his ICD. The wristband's detection was retrospective and produced no alert or treatment."
+            },
+            {
+              "group": "societal",
+              "depth": null,
+              "reason": "The authors argue that a live system could act as a first witness for unwitnessed arrests. No deployment outcome exists yet."
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "ratings"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "availability": {
+      "state": "unresolved",
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "reason": "Access to Corsano CardioWatch 287-2 with the DETECT photoplethysmography cardiac-arrest detection and accelerometry fall-detection algorithms has not been established for a stated date. A published demonstration does not establish public availability.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Not yet checked against the sources.",
+        "record_fields": [
+          "summary"
+        ],
+        "source_refs": [],
+        "follow_up": "A dated source establishing the terms of access is needed."
+      }
+    },
+    "brief": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "answer": "Radboudumc DETECT-3 case: a 64-year-old's VF arrest while cycling was ended by his ICD; the CardioWatch PPG algorithm later detected pulselessness at 09:50:17 and the fall; no live alert was sent.\n\nThe wristband classified the arrest only after the event and did not trigger treatment. The ICD terminated the arrhythmia. This is evidence of retrospective detection feasibility, not a life saved by the wristband. False alarms and the detector's AI classification remain separate unresolved issues.",
+          "source_refs": [
+            "AIBD-0298-source-0001",
+            "AIBD-0298-source-0002",
+            "AIBD-0298-source-0003",
+            "AIBD-0298-source-0004",
+            "AIBD-0298-source-0005",
+            "AIBD-0298-source-0006"
+          ],
+          "scope": "A presentation of the retained summary and available qualifications, not new evidence review or a complete synthesis of every claim."
+        }
+      },
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Curatorial presentation of the retained case summary and existing qualifications. No external source was opened and no new evidentiary judgment was made for this brief.",
+        "record_fields": [
+          "summary",
+          "title"
+        ],
+        "source_refs": [
+          "AIBD-0298-source-0001",
+          "AIBD-0298-source-0002",
+          "AIBD-0298-source-0003",
+          "AIBD-0298-source-0004",
+          "AIBD-0298-source-0005",
+          "AIBD-0298-source-0006"
+        ]
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial",
+      "display": {
+        "answer": "Radboudumc DETECT-3 case: a 64-year-old's VF arrest while cycling was ended by his ICD; the CardioWatch PPG algorithm later detected pulselessness at 09:50:17 and the fall; no live alert was sent.\n\nThe wristband classified the arrest only after the event and did not trigger treatment. The ICD terminated the arrhythmia. This is evidence of retrospective detection feasibility, not a life saved by the wristband. False alarms and the detector's AI classification remain separate unresolved issues."
+      }
+    },
+    "case_kind": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "classification": "individual experience",
+          "answer": "The record describes one patient's cardiac arrest and the wristband's detection of it, reported as a case report.",
+          "scope": "The period and activity described in the case."
+        }
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "record_fields": [
+          "account",
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0298-source-0001"
+        ],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "The record describes one patient's cardiac arrest and the wristband's detection of it, reported as a case report."
+      }
+    },
+    "case_links[]": {
+      "state": "unresolved",
+      "reason": "No related case is recorded.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "The record links no related case.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "claims[].evidence_links": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "retained_statement_links": [
+            {
+              "statement": "The cardiac arrest detection algorithm of the CardioWatch correctly recognized the cardiac arrest event and subsequent collapse based on photoplethysmography and accelerometry data during post-processing.",
+              "source_ref": "AIBD-0298-source-0001",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12914388/",
+              "citation": "Edgar R, Jansen CE, Pol LR, Pisters R, van Royen N, Bonnes JL (2026). Out-of-hospital cardiac arrest detection by a wearable: the first real-life case. Resuscitation Plus 28:101245 (PMC12914388). Authors are the DETECT algorithm's developers.",
+              "relationship": "The existing record attributes this quotation to this source. Its support for the case-level outcome or AI contribution has not been separately classified."
+            },
+            {
+              "statement": "While cycling, the patient experienced a ventricular fibrillation cardiac arrest that was successfully terminated by the ICD.",
+              "source_ref": "AIBD-0298-source-0002",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12914388/",
+              "citation": "Edgar et al. (2026), Resusc Plus 28:101245, case description.",
+              "relationship": "The existing record attributes this quotation to this source. Its support for the case-level outcome or AI contribution has not been separately classified."
+            },
+            {
+              "statement": "A data scientist at Corsano Health, who was blinded to the cardiac arrest event, ran the data through the photoplethysmography-based cardiac arrest detection algorithm.",
+              "source_ref": "AIBD-0298-source-0003",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12914388/",
+              "citation": "Edgar et al. (2026), Resusc Plus 28:101245, on who ran the algorithm.",
+              "relationship": "The existing record attributes this quotation to this source. Its support for the case-level outcome or AI contribution has not been separately classified."
+            },
+            {
+              "statement": "The previously developed rule-based algorithm was refined using two training cohorts and evaluated in a separate test cohort.",
+              "source_ref": "AIBD-0298-source-0004",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13427576/",
+              "citation": "Edgar R, Jansen CE, Pol LR, Ebrahimkheil K, van Kaam RC, Ronner E, Brouwer MA, Beukema RJ, Cetinyurek-Yavuz A, Stas PC, Boersma E, Hoedemaekers CWE, van Royen N, Bonnes JL (2026). Automated cardiac arrest detection using wrist-derived photoplethysmography during withdrawal of life-sustaining treatment: a prospective clinical validation study. The Lancet Regional Health - Europe 67:101791 (PMC13427576). Corsano Health co-authors.",
+              "relationship": "The existing record attributes this quotation to this source. Its support for the case-level outcome or AI contribution has not been separately classified."
+            },
+            {
+              "statement": "In the DETECT-1a study, we developed a wrist-derived photoplethysmography (PPG) algorithm for cardiac arrest detection using patient data from induced short‑lasting circulatory arrests, achieving 98% sensitivity.",
+              "source_ref": "AIBD-0298-source-0005",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13182813/",
+              "citation": "Edgar R, Scholte NTB, Ebrahimkheil K, et al. (2026). Automated Cardiac Arrest Detection Using Wrist-Worn Photoplethysmography: External Validation in Patients With Induced Shockable Cardiac Arrest (DETECT-1b). Circulation: Arrhythmia and Electrophysiology 19(5):e014708 (PMC13182813). Corsano Health co-authors.",
+              "relationship": "The existing record attributes this quotation to this source. Its support for the case-level outcome or AI contribution has not been separately classified."
+            }
+          ],
+          "scope": "Partial attribution of retained quotations only; not a complete claim-to-evidence map and not fresh source verification."
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Mapped from the retained case or existing profile metadata. This assignment performs no new source review or evidentiary assessment.",
+        "record_fields": [
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0298-source-0001",
+          "AIBD-0298-source-0002",
+          "AIBD-0298-source-0003",
+          "AIBD-0298-source-0004",
+          "AIBD-0298-source-0005"
+        ]
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial",
+      "display": {
+        "answer": "The record attributes 5 retained quotations to their cited sources. Their support for the particular benefit and AI-contribution claims remains unclassified."
+      }
+    },
+    "claims[].evidence_strength": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "answer": "The makers' claim. Sources: one other independent source, three peer-reviewed studies from the makers and the makers' case report. For the benefit itself, the cited sources include no independent study or research report and no finding by an external body.",
+          "evidence_word": "claimed",
+          "claim_status": "The makers' claim"
+        }
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "record_fields": [
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0298-source-0001",
+          "AIBD-0298-source-0002",
+          "AIBD-0298-source-0003",
+          "AIBD-0298-source-0004",
+          "AIBD-0298-source-0005",
+          "AIBD-0298-source-0006",
+          "AIBD-0298-source-0007"
+        ],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "The makers' claim. Sources: one other independent source, three peer-reviewed studies from the makers and the makers' case report. For the benefit itself, the cited sources include no independent study or research report and no finding by an external body."
+      }
+    },
+    "claims[].missingness": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "The wristband's algorithm classified the arrest only after the event and triggered no treatment. The implantable defibrillator ended the arrhythmia. The group describes its pulse detector as rule-based, and the authors of the case report do not name the fall model that they used. DETECT-3 is still measuring false-positive rates for a future live system."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "record_fields": [
+          "account",
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0298-source-0001",
+          "AIBD-0298-source-0002",
+          "AIBD-0298-source-0003",
+          "AIBD-0298-source-0004",
+          "AIBD-0298-source-0005",
+          "AIBD-0298-source-0006",
+          "AIBD-0298-source-0007"
+        ],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The wristband's algorithm classified the arrest only after the event and triggered no treatment. The implantable defibrillator ended the arrhythmia. The group describes its pulse detector as rule-based, and the authors of the case report do not name the fall model that they used. DETECT-3 is still measuring false-positive rates for a future live system."
+      }
+    },
+    "claims[].proposition": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "retained_case_account": "Edgar, Jansen, Pol, Pisters, van Royen and Bonnes of Radboud University Medical Center (with Rijnstate Hospital) reported in Resuscitation Plus on 29 January 2026. The paper gives no calendar date for the event. They report the first real-life cardiac arrest captured by a wristband with cardiac-arrest detection. A 64-year-old man with heart failure, permanent atrial fibrillation and a secondary-prevention Biotronik ICD was wearing the CE-certified CardioWatch 287–2 (Corsano Health, The Hague). He wore it in the DETECT-3 study. After three weeks, while cycling alone, he developed monomorphic ventricular tachycardia (VT). It accelerated to ventricular fibrillation (VF) after an antitachycardia pacing burst. The ICD delivered a 40 J shock. He regained consciousness, cycled home, and was admitted for rhythm observation with a good recovery. The wristband's 32 Hz photoplethysmography and accelerometry data were exported afterwards. A Corsano Health data scientist blinded to the event ran them through the DETECT photoplethysmography algorithm. It detected cardiac arrest at 09:50:17 after loss of pulse. It ended the alert at 09:50:57 when pulsations returned. The group's fall-detection algorithm flagged the fall about 8–10 seconds after pulselessness. The authors state the detection was retrospective. They state that the study collects data to measure false-positive rates for a future live system. Companion papers from the same program report 98% sensitivity in induced circulatory arrests (DETECT-1a). They report external validation in 50 patients with induced VT/VF (DETECT-1b, April 2026). They report 100% sensitivity (23 of 23) with one false positive in true non-shockable arrests after withdrawal of life-sustaining treatment. That paper (Lancet Regional Health Europe, July 2026) describes the algorithm as rule-based. The patient's survival is attributable to the ICD. The wristband changed nothing for him.",
+          "retained_ai_contribution_statement": {
+            "status": "assessed",
+            "statement": "The algorithm was run afterwards on exported data by a blinded Corsano data scientist. It correctly flagged the loss of pulse and the fall. It was not running live and sent no alert. The ICD shock is what restored circulation. The developers' own papers are the only full sources. They describe a rule-based detector of absent pulsations by signal amplitude and waveform morphology rather than a machine-learning model."
+          },
+          "retained_source_statements": [
+            {
+              "source_ref": "AIBD-0298-source-0001",
+              "statement": "The cardiac arrest detection algorithm of the CardioWatch correctly recognized the cardiac arrest event and subsequent collapse based on photoplethysmography and accelerometry data during post-processing.",
+              "attribution": "Quotation retained in the existing record; not freshly checked."
+            },
+            {
+              "source_ref": "AIBD-0298-source-0002",
+              "statement": "While cycling, the patient experienced a ventricular fibrillation cardiac arrest that was successfully terminated by the ICD.",
+              "attribution": "Quotation retained in the existing record; not freshly checked."
+            },
+            {
+              "source_ref": "AIBD-0298-source-0003",
+              "statement": "A data scientist at Corsano Health, who was blinded to the cardiac arrest event, ran the data through the photoplethysmography-based cardiac arrest detection algorithm.",
+              "attribution": "Quotation retained in the existing record; not freshly checked."
+            },
+            {
+              "source_ref": "AIBD-0298-source-0004",
+              "statement": "The previously developed rule-based algorithm was refined using two training cohorts and evaluated in a separate test cohort.",
+              "attribution": "Quotation retained in the existing record; not freshly checked."
+            },
+            {
+              "source_ref": "AIBD-0298-source-0005",
+              "statement": "In the DETECT-1a study, we developed a wrist-derived photoplethysmography (PPG) algorithm for cardiac arrest detection using patient data from induced short‑lasting circulatory arrests, achieving 98% sensitivity.",
+              "attribution": "Quotation retained in the existing record; not freshly checked."
+            }
+          ],
+          "scope": "Existing assertions are preserved as a case-level bundle. They have not been separated into atomic claims or independently verified by this assignment."
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Mapped from the retained case or existing profile metadata. This assignment performs no new source review or evidentiary assessment.",
+        "record_fields": [
+          "account",
+          "ai_role",
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0298-source-0001",
+          "AIBD-0298-source-0002",
+          "AIBD-0298-source-0003",
+          "AIBD-0298-source-0004",
+          "AIBD-0298-source-0005",
+          "AIBD-0298-source-0006"
+        ]
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial",
+      "display": {
+        "answer": "Radboudumc DETECT-3 case: a 64-year-old's VF arrest while cycling was ended by his ICD; the CardioWatch PPG algorithm later detected pulselessness at 09:50:17 and the fall; no live alert was sent."
+      }
+    },
+    "cross_border_flows[]": {
+      "state": "unresolved",
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "reason": "Cross-border flows associated with Corsano CardioWatch 287-2 with the DETECT photoplethysmography cardiac-arrest detection and accelerometry fall-detection algorithms have not been assessed. The locations of the participants alone do not establish a flow.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Not yet checked against the sources.",
+        "record_fields": [
+          "summary"
+        ],
+        "source_refs": [],
+        "follow_up": "Each cross-border flow needs a source that establishes its route."
+      }
+    },
+    "decisions[].action_outcome": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established institutional decisions record for this case. Applicability of action and observed consequence remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0298-source-0001",
+          "AIBD-0298-source-0002",
+          "AIBD-0298-source-0003",
+          "AIBD-0298-source-0004",
+          "AIBD-0298-source-0005",
+          "AIBD-0298-source-0006"
+        ],
+        "follow_up": "First establish whether a relevant institutional decisions record exists. Then identify its source and assign action and observed consequence without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The result of an institutional decision is not established."
+      },
+      "family": "institutional decisions"
+    },
+    "decisions[].grounds": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established institutional decisions record for this case. Applicability of decision grounds and alternatives remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0298-source-0001",
+          "AIBD-0298-source-0002",
+          "AIBD-0298-source-0003",
+          "AIBD-0298-source-0004",
+          "AIBD-0298-source-0005",
+          "AIBD-0298-source-0006"
+        ],
+        "follow_up": "First establish whether a relevant institutional decisions record exists. Then identify its source and assign decision grounds and alternatives without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The grounds for an institutional decision are unclear."
+      },
+      "family": "institutional decisions"
+    },
+    "decisions[].institution_task": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established institutional decisions record for this case. Applicability of institution and decision remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0298-source-0001",
+          "AIBD-0298-source-0002",
+          "AIBD-0298-source-0003",
+          "AIBD-0298-source-0004",
+          "AIBD-0298-source-0005",
+          "AIBD-0298-source-0006"
+        ],
+        "follow_up": "First establish whether a relevant institutional decisions record exists. Then identify its source and assign institution and decision without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "A relevant institutional decision has not been established."
+      },
+      "family": "institutional decisions"
+    },
+    "decisions[].success_criterion": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established institutional decisions record for this case. Applicability of what would show success remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0298-source-0001",
+          "AIBD-0298-source-0002",
+          "AIBD-0298-source-0003",
+          "AIBD-0298-source-0004",
+          "AIBD-0298-source-0005",
+          "AIBD-0298-source-0006"
+        ],
+        "follow_up": "First establish whether a relevant institutional decisions record exists. Then identify its source and assign what would show success without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The criterion for a successful institutional decision is unclear."
+      },
+      "family": "institutional decisions"
+    },
+    "deployment_stage": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "classification": "pilot",
+          "answer": "The system was used in a pilot. The wristband was worn in daily life inside the DETECT-3 study, but the detection algorithm did not run live; the study stores the data for analysis after it ends.",
+          "scope": "The period and activity described in the case."
+        }
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "record_fields": [
+          "account",
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0298-source-0001"
+        ],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "The system was used in a pilot. The wristband was worn in daily life inside the DETECT-3 study, but the detection algorithm did not run live; the study stores the data for analysis after it ends."
+      }
+    },
+    "economics[].amount": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established monetary observations record for this case. Applicability of amount remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0298-source-0001",
+          "AIBD-0298-source-0002",
+          "AIBD-0298-source-0003",
+          "AIBD-0298-source-0004",
+          "AIBD-0298-source-0005",
+          "AIBD-0298-source-0006"
+        ],
+        "follow_up": "First establish whether a relevant monetary observations record exists. Then identify its source and assign amount without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The monetary value is not established."
+      },
+      "family": "monetary observations"
+    },
+    "economics[].costs[]": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established monetary observations record for this case. Applicability of cost components remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0298-source-0001",
+          "AIBD-0298-source-0002",
+          "AIBD-0298-source-0003",
+          "AIBD-0298-source-0004",
+          "AIBD-0298-source-0005",
+          "AIBD-0298-source-0006"
+        ],
+        "follow_up": "First establish whether a relevant monetary observations record exists. Then identify its source and assign cost components without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The costs included in the estimate are unclear."
+      },
+      "family": "monetary observations"
+    },
+    "economics[].counterfactual": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established monetary observations record for this case. Applicability of economic comparator remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0298-source-0001",
+          "AIBD-0298-source-0002",
+          "AIBD-0298-source-0003",
+          "AIBD-0298-source-0004",
+          "AIBD-0298-source-0005",
+          "AIBD-0298-source-0006"
+        ],
+        "follow_up": "First establish whether a relevant monetary observations record exists. Then identify its source and assign economic comparator without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The financial comparison is not established."
+      },
+      "family": "monetary observations"
+    },
+    "economics[].currency_price_basis": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established monetary observations record for this case. Applicability of currency and price basis remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0298-source-0001",
+          "AIBD-0298-source-0002",
+          "AIBD-0298-source-0003",
+          "AIBD-0298-source-0004",
+          "AIBD-0298-source-0005",
+          "AIBD-0298-source-0006"
+        ],
+        "follow_up": "First establish whether a relevant monetary observations record exists. Then identify its source and assign currency and price basis without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The currency and price basis are unclear."
+      },
+      "family": "monetary observations"
+    },
+    "economics[].gross_net": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established monetary observations record for this case. Applicability of gross or net remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0298-source-0001",
+          "AIBD-0298-source-0002",
+          "AIBD-0298-source-0003",
+          "AIBD-0298-source-0004",
+          "AIBD-0298-source-0005",
+          "AIBD-0298-source-0006"
+        ],
+        "follow_up": "First establish whether a relevant monetary observations record exists. Then identify its source and assign gross or net without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "Whether the monetary figure includes costs is unclear."
+      },
+      "family": "monetary observations"
+    },
+    "economics[].measure_type": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established monetary observations record for this case. Applicability of kind of monetary value remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0298-source-0001",
+          "AIBD-0298-source-0002",
+          "AIBD-0298-source-0003",
+          "AIBD-0298-source-0004",
+          "AIBD-0298-source-0005",
+          "AIBD-0298-source-0006"
+        ],
+        "follow_up": "First establish whether a relevant monetary observations record exists. Then identify its source and assign kind of monetary value without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The kind of monetary value is unclear."
+      },
+      "family": "monetary observations"
+    },
+    "economics[].period_unit": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established monetary observations record for this case. Applicability of period and unit remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0298-source-0001",
+          "AIBD-0298-source-0002",
+          "AIBD-0298-source-0003",
+          "AIBD-0298-source-0004",
+          "AIBD-0298-source-0005",
+          "AIBD-0298-source-0006"
+        ],
+        "follow_up": "First establish whether a relevant monetary observations record exists. Then identify its source and assign period and unit without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The period and unit of the monetary estimate are unclear."
+      },
+      "family": "monetary observations"
+    },
+    "economics[].realization": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established monetary observations record for this case. Applicability of realization and estimation status remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0298-source-0001",
+          "AIBD-0298-source-0002",
+          "AIBD-0298-source-0003",
+          "AIBD-0298-source-0004",
+          "AIBD-0298-source-0005",
+          "AIBD-0298-source-0006"
+        ],
+        "follow_up": "First establish whether a relevant monetary observations record exists. Then identify its source and assign realization and estimation status without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "Whether the monetary value was realized is unclear."
+      },
+      "family": "monetary observations"
+    },
+    "economics[].recipient_payer": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established monetary observations record for this case. Applicability of who benefits and who pays remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0298-source-0001",
+          "AIBD-0298-source-0002",
+          "AIBD-0298-source-0003",
+          "AIBD-0298-source-0004",
+          "AIBD-0298-source-0005",
+          "AIBD-0298-source-0006"
+        ],
+        "follow_up": "First establish whether a relevant monetary observations record exists. Then identify its source and assign who benefits and who pays without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The recipients and payers are unclear."
+      },
+      "family": "monetary observations"
+    },
+    "economics[].return_payback": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established monetary observations record for this case. Applicability of return or payback remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0298-source-0001",
+          "AIBD-0298-source-0002",
+          "AIBD-0298-source-0003",
+          "AIBD-0298-source-0004",
+          "AIBD-0298-source-0005",
+          "AIBD-0298-source-0006"
+        ],
+        "follow_up": "First establish whether a relevant monetary observations record exists. Then identify its source and assign return or payback without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The return on investment or payback period is not established."
+      },
+      "family": "monetary observations"
+    },
+    "economics[].valuation_method": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established monetary observations record for this case. Applicability of calculation and assumptions remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0298-source-0001",
+          "AIBD-0298-source-0002",
+          "AIBD-0298-source-0003",
+          "AIBD-0298-source-0004",
+          "AIBD-0298-source-0005",
+          "AIBD-0298-source-0006"
+        ],
+        "follow_up": "First establish whether a relevant monetary observations record exists. Then identify its source and assign calculation and assumptions without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The method used to calculate monetary value is unclear."
+      },
+      "family": "monetary observations"
+    },
+    "editorial.capture_quality": {
+      "state": "not_assessed",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "editorial.inclusion_decision": {
+      "state": "not_assessed",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "editorial.information_gaps": {
+      "state": "not_assessed",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "editorial.review_state": {
+      "state": "not_assessed",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].ai_uplift": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established evaluations record for this case. Applicability of increment attributable to ai remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0298-source-0001",
+          "AIBD-0298-source-0002",
+          "AIBD-0298-source-0003",
+          "AIBD-0298-source-0004",
+          "AIBD-0298-source-0005",
+          "AIBD-0298-source-0006"
+        ],
+        "follow_up": "First establish whether a relevant evaluations record exists. Then identify its source and assign increment attributable to ai without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The improvement attributable to AI is not established."
+      },
+      "family": "evaluations"
+    },
+    "evaluations[].comparator": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established evaluations record for this case. Applicability of comparator and baseline remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0298-source-0001",
+          "AIBD-0298-source-0002",
+          "AIBD-0298-source-0003",
+          "AIBD-0298-source-0004",
+          "AIBD-0298-source-0005",
+          "AIBD-0298-source-0006"
+        ],
+        "follow_up": "First establish whether a relevant evaluations record exists. Then identify its source and assign comparator and baseline without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "the ICD's electrograms and the confirmed time of collapse (velocity 0 km/h), reviewed in post-processing"
+      },
+      "family": "evaluations"
+    },
+    "evaluations[].design": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established evaluations record for this case. Applicability of evaluation design remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0298-source-0001",
+          "AIBD-0298-source-0002",
+          "AIBD-0298-source-0003",
+          "AIBD-0298-source-0004",
+          "AIBD-0298-source-0005",
+          "AIBD-0298-source-0006"
+        ],
+        "follow_up": "First establish whether a relevant evaluations record exists. Then identify its source and assign evaluation design without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The study design is unclear."
+      },
+      "family": "evaluations"
+    },
+    "evaluations[].effect": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established evaluations record for this case. Applicability of difference from the comparator remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0298-source-0001",
+          "AIBD-0298-source-0002",
+          "AIBD-0298-source-0003",
+          "AIBD-0298-source-0004",
+          "AIBD-0298-source-0005",
+          "AIBD-0298-source-0006"
+        ],
+        "follow_up": "First establish whether a relevant evaluations record exists. Then identify its source and assign difference from the comparator without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "Result: Cardiac arrest was detected at 09:50:17, after a loss of pulse in the photoplethysmography signal."
+      },
+      "family": "evaluations"
+    },
+    "evaluations[].exposure": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established evaluations record for this case. Applicability of exposure denominator remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0298-source-0001",
+          "AIBD-0298-source-0002",
+          "AIBD-0298-source-0003",
+          "AIBD-0298-source-0004",
+          "AIBD-0298-source-0005",
+          "AIBD-0298-source-0006"
+        ],
+        "follow_up": "First establish whether a relevant evaluations record exists. Then identify its source and assign exposure denominator without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The number of people or uses exposed to the system is unclear."
+      },
+      "family": "evaluations"
+    },
+    "evaluations[].id": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established evaluations record for this case. Applicability of evaluation identifier remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0298-source-0001",
+          "AIBD-0298-source-0002",
+          "AIBD-0298-source-0003",
+          "AIBD-0298-source-0004",
+          "AIBD-0298-source-0005",
+          "AIBD-0298-source-0006"
+        ],
+        "follow_up": "First establish whether a relevant evaluations record exists. Then identify its source and assign evaluation identifier without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "A specific evaluation has not been identified."
+      },
+      "family": "evaluations"
+    },
+    "evaluations[].measurement_method": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established evaluations record for this case. Applicability of measurement method remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0298-source-0001",
+          "AIBD-0298-source-0002",
+          "AIBD-0298-source-0003",
+          "AIBD-0298-source-0004",
+          "AIBD-0298-source-0005",
+          "AIBD-0298-source-0006"
+        ],
+        "follow_up": "First establish whether a relevant evaluations record exists. Then identify its source and assign measurement method without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "How the result was measured is unclear."
+      },
+      "family": "evaluations"
+    },
+    "evaluations[].metric": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established evaluations record for this case. Applicability of measured outcome remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0298-source-0001",
+          "AIBD-0298-source-0002",
+          "AIBD-0298-source-0003",
+          "AIBD-0298-source-0004",
+          "AIBD-0298-source-0005",
+          "AIBD-0298-source-0006"
+        ],
+        "follow_up": "First establish whether a relevant evaluations record exists. Then identify its source and assign measured outcome without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "detected cardiac arrest at 09:50:17 after loss of pulse"
+      },
+      "family": "evaluations"
+    },
+    "evaluations[].reproduction_materials": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established evaluations record for this case. Applicability of reproduction materials remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0298-source-0001",
+          "AIBD-0298-source-0002",
+          "AIBD-0298-source-0003",
+          "AIBD-0298-source-0004",
+          "AIBD-0298-source-0005",
+          "AIBD-0298-source-0006"
+        ],
+        "follow_up": "First establish whether a relevant evaluations record exists. Then identify its source and assign reproduction materials without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The availability of materials for replication is unclear."
+      },
+      "family": "evaluations"
+    },
+    "evaluations[].setting_sample": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established evaluations record for this case. Applicability of setting and sample remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0298-source-0001",
+          "AIBD-0298-source-0002",
+          "AIBD-0298-source-0003",
+          "AIBD-0298-source-0004",
+          "AIBD-0298-source-0005",
+          "AIBD-0298-source-0006"
+        ],
+        "follow_up": "First establish whether a relevant evaluations record exists. Then identify its source and assign setting and sample without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The evaluation setting and sample are unclear."
+      },
+      "family": "evaluations"
+    },
+    "evaluations[].uncertainty_limitations": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established evaluations record for this case. Applicability of uncertainty and limitations remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0298-source-0001",
+          "AIBD-0298-source-0002",
+          "AIBD-0298-source-0003",
+          "AIBD-0298-source-0004",
+          "AIBD-0298-source-0005",
+          "AIBD-0298-source-0006"
+        ],
+        "follow_up": "First establish whether a relevant evaluations record exists. Then identify its source and assign uncertainty and limitations without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The uncertainty around the result is not established."
+      },
+      "family": "evaluations"
+    },
+    "external_references[]": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "references": [
+            {
+              "kind": "retained_study_reference",
+              "source_ref": "AIBD-0298-source-0001",
+              "title": "Out-of-hospital cardiac arrest detection by a wearable: the first real-life case",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12914388/",
+              "scope": "This is an existing evidence reference, not an asserted equivalent case or independent replication."
+            },
+            {
+              "kind": "retained_study_reference",
+              "source_ref": "AIBD-0298-source-0002",
+              "title": "Out-of-hospital cardiac arrest detection by a wearable: the first real-life case",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12914388/",
+              "scope": "This is an existing evidence reference, not an asserted equivalent case or independent replication."
+            },
+            {
+              "kind": "retained_study_reference",
+              "source_ref": "AIBD-0298-source-0003",
+              "title": "Out-of-hospital cardiac arrest detection by a wearable: the first real-life case",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12914388/",
+              "scope": "This is an existing evidence reference, not an asserted equivalent case or independent replication."
+            },
+            {
+              "kind": "retained_study_reference",
+              "source_ref": "AIBD-0298-source-0004",
+              "title": "Automated cardiac arrest detection using wrist-derived photoplethysmography during withdrawal of life-sustaining treatment: a prospective clinical validation study",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13427576/",
+              "scope": "This is an existing evidence reference, not an asserted equivalent case or independent replication."
+            },
+            {
+              "kind": "retained_study_reference",
+              "source_ref": "AIBD-0298-source-0005",
+              "title": "Automated Cardiac Arrest Detection Using Wrist-Worn Photoplethysmography: External Validation in Patients With Induced Shockable Cardiac Arrest (DETECT-1b)",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13182813/",
+              "scope": "This is an existing evidence reference, not an asserted equivalent case or independent replication."
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Mapped from the retained case or existing profile metadata. This assignment performs no new source review or evidentiary assessment.",
+        "record_fields": [
+          "registry_ids",
+          "source_collection",
+          "source_entry",
+          "paired_incident",
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0298-source-0001",
+          "AIBD-0298-source-0002",
+          "AIBD-0298-source-0003",
+          "AIBD-0298-source-0004",
+          "AIBD-0298-source-0005",
+          "AIBD-0298-source-0006"
+        ]
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial",
+      "display": {
+        "answer": "The existing registry, collection, incident, or study references are retained with their stated relationships."
+      }
+    },
+    "follow_up[]": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "later": {
+            "status": "persisted",
+            "date": "2026-07-24",
+            "note": "The same group later validated the algorithm prospectively in ICU patients with non-shockable arrest after withdrawal of life-sustaining treatment. They reported 100% sensitivity in the 23-patient test set with one false positive. In DETECT-1b (April 2026) they validated it externally in 50 induced shockable arrests. No live alerting has been reported.",
+            "quote": "In the test set, sensitivity was 100% (23/23; 95% CI 82–100%), with one false positive alert.",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13427576/"
+          }
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "later"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "human_oversight": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "A Corsano Health data scientist who was blinded to the event ran the exported data through the algorithm after the arrest. The algorithms did not run live and sent no alert. The patient's implantable defibrillator ended the arrest."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "record_fields": [
+          "account",
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0298-source-0001",
+          "AIBD-0298-source-0002",
+          "AIBD-0298-source-0003",
+          "AIBD-0298-source-0004",
+          "AIBD-0298-source-0005",
+          "AIBD-0298-source-0006",
+          "AIBD-0298-source-0007"
+        ],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "partial",
+      "display": {
+        "answer": "A Corsano Health data scientist who was blinded to the event ran the exported data through the algorithm after the arrest. The algorithms did not run live and sent no alert. The patient's implantable defibrillator ended the arrest."
+      }
+    },
+    "id": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "id": "AIBD-0298"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "id"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "infrastructure_dependencies[]": {
+      "state": "value_present",
+      "review_state": "reviewed",
+      "coverage": "partial",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Original paper, DETECT-3 protocol paragraph.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0298-source-0001"
+        ],
+        "reviewed_on": "2026-10-27"
+      },
+      "display": {
+        "answer": "The wristband continuously sent sensor data to a protected study portal for later analysis."
+      },
+      "value": {
+        "kind": "text",
+        "text": "The wristband continuously sent sensor data to a protected study portal for later analysis."
+      }
+    },
+    "outcomes[].beneficiaries": {
+      "state": "unresolved",
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "reason": "The record has personal, societal assessments, but the actual beneficiaries have not been separately extracted into this field. Their identities or defined populations, and the distinction between actual and intended beneficiaries, need confirmation.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Not yet checked against the sources.",
+        "record_fields": [
+          "summary"
+        ],
+        "source_refs": [],
+        "follow_up": "The recipients need to be named or defined as a population, distinguishing actual from intended beneficiaries."
+      }
+    },
+    "outcomes[].beneficiary_count": {
+      "state": "unresolved",
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "reason": "A beneficiary count is not separately established. Any number in the account must be distinguished as actually benefiting, exposed, eligible, or intended, with its unit, period, and overlap limits. The retained metric is: detected cardiac arrest at 09:50:17 after loss of pulse",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Not yet checked against the sources.",
+        "record_fields": [
+          "summary"
+        ],
+        "source_refs": [],
+        "follow_up": "The numerator, denominator, unit, observation period, and overlap need confirmation; study exposure or audience reach cannot be assumed to count beneficiaries."
+      }
+    },
+    "outcomes[].benefit_type": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "benefit_type": "Improved Task Accuracy",
+          "taxonomy_note": "A post-hoc detection on one case is read as task performance. Nothing changed for the patient."
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "benefit_type",
+          "taxonomy_note"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "outcomes[].claim": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "account": "The arrest took place before December 16, 2025, when Resuscitation Plus received the case report. The authors give no calendar date for the event. A 64-year-old man had heart failure. He had permanent atrial fibrillation. He had a Biotronik implantable cardioverter-defibrillator (ICD) for secondary prevention. He was wearing the CE-certified CardioWatch 287-2 (Corsano Health, The Hague). He wore it in the DETECT-3 study. After three weeks, while cycling alone, he developed monomorphic ventricular tachycardia (VT). It accelerated to ventricular fibrillation (VF) after an antitachycardia pacing burst. The ICD delivered a 40 J shock. He regained consciousness. He cycled home. He was admitted for rhythm observation with a good recovery. The wristband's 32 Hz photoplethysmography data were exported afterwards with its accelerometry data. A Corsano Health data scientist blinded to the event ran them through the DETECT photoplethysmography algorithm. It detected cardiac arrest at 09:50:17 after loss of pulse. It ended the alert at 09:50:57 when pulsations returned. The group's fall-detection algorithm marked the fall about 8–10 seconds after pulselessness. Edgar, Jansen, Pol, Pisters, van Royen and Bonnes of Radboud University Medical Center (with Rijnstate Hospital) reported the case in Resuscitation Plus on January 29, 2026. They report that it is the first real-life cardiac arrest captured by a wristband with cardiac-arrest detection. The authors state that the detection was retrospective. They state that the study collects data to measure false-positive rates for a future live system. The patient's survival is attributable to the ICD. The wristband changed nothing for him. In an accompanying editorial, Veigl and Billig, clinicians in St. Poelten and Aachen with no declared tie to the device, called the case the first real-world proof of concept. They add no data on the event. In its earlier DETECT-1a study the group reported 98% sensitivity in induced circulatory arrests. In the DETECT-2 study, published on March 7, 2026, the group describes a machine-learning fall detector built from healthy volunteers' simulated falls. In the case report, the authors do not name the fall model that they used. In April 2026 the group reported external validation in 50 patients with induced VT or VF (DETECT-1b). In July 2026 the group reported in The Lancet Regional Health - Europe on true non-shockable arrests after withdrawal of life-sustaining treatment. They found 100% sensitivity (23 of 23) with one false positive. In that paper they describe the algorithm as rule-based. No main results of DETECT-3 had been published by October 2026. Live alerting had not been reported.",
+          "benefit_type": "Improved Task Accuracy"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "account",
+          "benefit_type"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "outcomes[].distribution": {
+      "state": "unresolved",
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "reason": "The distribution of the personal, societal benefits has not been assessed.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Not yet checked against the sources.",
+        "record_fields": [
+          "summary"
+        ],
+        "source_refs": [],
+        "follow_up": "Subgroup outcome or access evidence is needed; geographical presence alone does not establish distributional benefit."
+      }
+    },
+    "outcomes[].duration": {
+      "state": "unresolved",
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "reason": "The duration of the claimed benefit is not separately established. Dated follow-up on the same outcome is needed to distinguish a one-time result from recurring or sustained benefit; later work on another system or population does not establish persistence here. The recorded follow-up says: The same group's later prospective validation in ICU patients with non-shockable arrest after withdrawal of life-sustaining treatment reported 100% sensitivity in the 23-patient test set with one false positive, and DETECT-1b (April 2026) externally validated the algorithm in 50 induced shockable arrests; no live alerting has been reported.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Not yet checked against the sources.",
+        "record_fields": [
+          "summary"
+        ],
+        "source_refs": [],
+        "follow_up": "Dated observation of the same outcome and population is needed to establish persistence or recurrence."
+      }
+    },
+    "outcomes[].id": {
+      "state": "unresolved",
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "reason": "The case has not been divided into separately identified stakeholder-specific outcomes. Its case identifier names the entry, not an enumerated benefit; outcome boundaries and stable identifiers need an explicit editorial decision.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Not yet checked against the sources.",
+        "record_fields": [
+          "summary"
+        ],
+        "source_refs": [],
+        "follow_up": "An editorial decision is needed that delineates distinct outcomes before assigning identifiers; case and stakeholder counts are not outcome counts."
+      }
+    },
+    "outcomes[].stakeholder_group": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "ratings": [
+            {
+              "group": "personal",
+              "depth": null,
+              "reason": "The patient was saved by his ICD. The wristband's detection was retrospective and produced no alert or treatment."
+            },
+            {
+              "group": "societal",
+              "depth": null,
+              "reason": "The authors argue that a live system could act as a first witness for unwitnessed arrests. No deployment outcome exists yet."
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "ratings"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "outcomes[].status": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "Tested. The algorithm detected the arrest only afterwards on exported data, a test result with no alert, so no one received the benefit, as in the twin HEART-SAFE benefit marked tested."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "record_fields": [
+          "benefit_status"
+        ],
+        "source_refs": [],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Tested. The algorithm detected the arrest only afterwards on exported data, a test result with no alert, so no one received the benefit, as in the twin HEART-SAFE benefit marked tested."
+      }
+    },
+    "outcomes[].tradeoffs": {
+      "state": "value_present",
+      "review_state": "reviewed",
+      "coverage": "partial",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Original paper, Discussion and protocol.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0298-source-0001"
+        ],
+        "reviewed_on": "2026-10-27"
+      },
+      "display": {
+        "answer": "The authors show feasibility for one event, and false alarms during daily activity remained to be measured."
+      },
+      "value": {
+        "kind": "text",
+        "text": "The authors show feasibility for one event, and false alarms during daily activity remained to be measured."
+      }
+    },
+    "outcomes[].unexpected": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "unexpected": false,
+          "purpose": "Radboud researchers and Corsano Health built the algorithm to detect cardiac arrest outside hospital from wrist photoplethysmography and accelerometry and, in future, to alert emergency services. This retrospective detection tested the first half of that purpose."
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "unexpected",
+          "purpose"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "places[]": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "location": "Netherlands (DETECT-3 study, Nijmegen; the cycling incident's location is not named)",
+          "developer_country": "Netherlands",
+          "deployer_country": "Netherlands"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "location",
+          "developer_country",
+          "deployer_country"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "publication_terms": {
+      "state": "not_assessed",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "purpose": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "purpose": "Radboud researchers and Corsano Health built the algorithm to detect cardiac arrest outside hospital from wrist photoplethysmography and accelerometry and, in future, to alert emergency services. This retrospective detection tested the first half of that purpose."
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "purpose"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "record_dates": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "date_observed": "2026-01-29",
+          "date_basis": "source publication",
+          "date_precision": "day"
+        }
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "record_fields": [
+          "date_observed",
+          "date_basis",
+          "date_precision"
+        ],
+        "source_refs": [
+          "AIBD-0298-source-0001"
+        ],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Source published January 29, 2026. The case report gives no calendar date for the arrest. It says that the shock came three weeks into the patient's study participation, and the journal received the manuscript on December 16, 2025, so the event happened before that day."
+      }
+    },
+    "replication.attempts[]": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "replication": {
+            "produced_by": [
+              "Continuous wristband wear with 32 Hz photoplethysmography and accelerometry uploaded to a study cloud",
+              "A shockable arrest with clear loss of pulsations during cycling, in a patient whose ICD provided the reference and the rescue",
+              "Blinded after-the-fact processing by the developers' data scientist"
+            ],
+            "must_hold": [
+              "Adequate photoplethysmography quality during motion (the authors note it is typically disturbed by motion)",
+              "A live implementation with acceptable false-positive rates, which DETECT-3 is still measuring",
+              "An alerting chain to emergency services, which does not yet exist for this device"
+            ],
+            "echoes": [
+              {
+                "date": "2026-07-24",
+                "setting": "Radboudumc ICU, 44 patients with planned withdrawal of life-sustaining treatment, all non-shockable arrests; test cohort of 23",
+                "model_version": "CardioWatch with the refined rule-based DETECT algorithm",
+                "outcome": "recurred",
+                "source": "Edgar et al. (2026) Lancet Reg Health Eur 67:101791 (quote: 'In the test set, sensitivity was 100% (23/23; 95% CI 82–100%), with one false positive alert.')"
+              },
+              {
+                "date": "2026-04-14",
+                "setting": "Multicentre DETECT-1b, 50 adults with induced pulseless VT or VF during ablation or S-ICD implantation, Netherlands",
+                "model_version": "CardioWatch, DETECT-1a algorithm with a 10-second window",
+                "outcome": "recurred",
+                "source": "Edgar et al. (2026) Circ Arrhythm Electrophysiol 19(5):e014708, https://pmc.ncbi.nlm.nih.gov/articles/PMC13182813/"
+              }
+            ]
+          }
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "replication"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "replication.conditions": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "replication": {
+            "produced_by": [
+              "Continuous wristband wear with 32 Hz photoplethysmography and accelerometry uploaded to a study cloud",
+              "A shockable arrest with clear loss of pulsations during cycling, in a patient whose ICD provided the reference and the rescue",
+              "Blinded after-the-fact processing by the developers' data scientist"
+            ],
+            "must_hold": [
+              "Adequate photoplethysmography quality during motion (the authors note it is typically disturbed by motion)",
+              "A live implementation with acceptable false-positive rates, which DETECT-3 is still measuring",
+              "An alerting chain to emergency services, which does not yet exist for this device"
+            ],
+            "echoes": [
+              {
+                "date": "2026-07-24",
+                "setting": "Radboudumc ICU, 44 patients with planned withdrawal of life-sustaining treatment, all non-shockable arrests; test cohort of 23",
+                "model_version": "CardioWatch with the refined rule-based DETECT algorithm",
+                "outcome": "recurred",
+                "source": "Edgar et al. (2026) Lancet Reg Health Eur 67:101791 (quote: 'In the test set, sensitivity was 100% (23/23; 95% CI 82–100%), with one false positive alert.')"
+              },
+              {
+                "date": "2026-04-14",
+                "setting": "Multicentre DETECT-1b, 50 adults with induced pulseless VT or VF during ablation or S-ICD implantation, Netherlands",
+                "model_version": "CardioWatch, DETECT-1a algorithm with a 10-second window",
+                "outcome": "recurred",
+                "source": "Edgar et al. (2026) Circ Arrhythm Electrophysiol 19(5):e014708, https://pmc.ncbi.nlm.nih.gov/articles/PMC13182813/"
+              }
+            ]
+          }
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "replication"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "revision_history[]": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "revisions": [
+            {
+              "date": "2026-10-20",
+              "change": "Record drafted from the cited sources.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-10-21",
+              "change": "Benefit type set to Improved Task Accuracy under Trustible's full taxonomy of 23 types; it was Improved Knowledge Discovery among the six first used.",
+              "source": "https://trustible.ai/post/a-framework-for-measuring-the-benefits-of-ai/",
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-10-21",
+              "change": "Added what the benefit is measured against, what happened since from the cited sources.",
+              "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12914388/; https://pmc.ncbi.nlm.nih.gov/articles/PMC13427576/",
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-10-21",
+              "change": "Country of the developer and the deployer added from the organization's own site or a registry.",
+              "source": "https://clinicaltrials.gov/api/v2/studies/NCT06692374?fields=NCTId,BriefTitle,OfficialTitle,Acronym,LeadSponsorName,CollaboratorName,LocationFacility,LocationCity,LocationCountry,BriefSummary; https://en.wikipedia.org/wiki/Radboud_University_Medical_Center",
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-10-21",
+              "change": "Rewrote a rating reason, the account, the purpose, the replication conditions and the statement of the system's part in shorter sentences, with abbreviations expanded; facts, figures and quotations unchanged.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-10-29",
+              "change": "Linked a comparable incident.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-10-29",
+              "change": "Added one source; corrected the details of two cited sources; dated the record to 29 January 2026 (source published); revised the account of the AI's contribution.",
+              "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13001639/",
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-10-29",
+              "change": "Edited the title, headline, summary, account of events for accuracy and clarity; revised the depth ratings; restated earlier revision notes.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-10-29",
+              "change": "Classified the record as a program, described as a whole without a single event or a measured result.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-10-31",
+              "change": "Rewrote the prose in plain sentences, with its facts, figures and quotations unchanged.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-10-31",
+              "change": "Removed the references to other databases.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-10-31",
+              "change": "Linked the record to its broad benefits, the O*NET work activities that the AI performed.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-01",
+              "change": "Split sentences that were joined by semicolons.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-01",
+              "change": "Placed the benefit under its broad categories.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-03",
+              "change": "Reworded the account in the house style. No fact changed.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-03",
+              "change": "Corrected the hyphens in the model name CardioWatch 287-2, which a punctuation pass had turned into en dashes.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-03",
+              "change": "Reworded the title and account in the house style. No fact changed.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-06",
+              "change": "Changed the benefit status from intended to tested.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-11",
+              "change": "Recorded the size inputs from the benefit's own sources.",
+              "source": null,
+              "editor": "AIBD"
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "revisions"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "sector": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "domain": "Emergency medicine / resuscitation",
+          "segment": "Research wristband for automated cardiac-arrest detection"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "domain",
+          "segment"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "sources[].access_version": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "reviewed_on": "2026-10-27",
+          "latest_inspections": [
+            {
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12914388/",
+              "source_refs": [
+                "AIBD-0298-source-0001",
+                "AIBD-0298-source-0002",
+                "AIBD-0298-source-0003"
+              ],
+              "title": "original",
+              "relationship": "original",
+              "contribution": "Data streamed to a protected study portal; analysis was after the event; ICD shock restored circulation.",
+              "locator": "Case description; Discussion",
+              "access_status": "Original PMC full text retrieved; case, protocol and post-processing sections inspected."
+            }
+          ],
+          "latest_limitations": "One event; future live alerting and false-positive work not established."
+        }
+      },
+      "display": {
+        "answer": "One event; future live alerting and false-positive work not established."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Access results recorded for the specific sources and passages listed in the lineage assessment.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0298-source-0001",
+          "AIBD-0298-source-0002",
+          "AIBD-0298-source-0003"
+        ],
+        "reviewed_on": "2026-10-27"
+      },
+      "review_state": "reviewed",
+      "coverage": "partial"
+    },
+    "sources[].citation_locator": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "evidence": [
+            {
+              "kind": "case report",
+              "citation": "Edgar R, Jansen CE, Pol LR, Pisters R, van Royen N, Bonnes JL (2026). Out-of-hospital cardiac arrest detection by a wearable: the first real-life case. Resuscitation Plus 28:101245 (PMC12914388). Authors are the DETECT algorithm's developers.",
+              "title": "Out-of-hospital cardiac arrest detection by a wearable: the first real-life case",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12914388/",
+              "date": "2026-01-29",
+              "written_by": "makers",
+              "quote": "The cardiac arrest detection algorithm of the CardioWatch correctly recognized the cardiac arrest event and subsequent collapse based on photoplethysmography and accelerometry data during post-processing."
+            },
+            {
+              "kind": "case report",
+              "citation": "Edgar et al. (2026), Resusc Plus 28:101245, case description.",
+              "title": "Out-of-hospital cardiac arrest detection by a wearable: the first real-life case",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12914388/",
+              "date": "2026-01-29",
+              "written_by": "makers",
+              "quote": "While cycling, the patient experienced a ventricular fibrillation cardiac arrest that was successfully terminated by the ICD."
+            },
+            {
+              "kind": "case report",
+              "citation": "Edgar et al. (2026), Resusc Plus 28:101245, on who ran the algorithm.",
+              "title": "Out-of-hospital cardiac arrest detection by a wearable: the first real-life case",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12914388/",
+              "date": "2026-01-29",
+              "written_by": "makers",
+              "quote": "A data scientist at Corsano Health, who was blinded to the cardiac arrest event, ran the data through the photoplethysmography-based cardiac arrest detection algorithm."
+            },
+            {
+              "kind": "peer-reviewed study",
+              "citation": "Edgar R, Jansen CE, Pol LR, Ebrahimkheil K, van Kaam RC, Ronner E, Brouwer MA, Beukema RJ, Cetinyurek-Yavuz A, Stas PC, Boersma E, Hoedemaekers CWE, van Royen N, Bonnes JL (2026). Automated cardiac arrest detection using wrist-derived photoplethysmography during withdrawal of life-sustaining treatment: a prospective clinical validation study. The Lancet Regional Health - Europe 67:101791 (PMC13427576). Corsano Health co-authors.",
+              "title": "Automated cardiac arrest detection using wrist-derived photoplethysmography during withdrawal of life-sustaining treatment: a prospective clinical validation study",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13427576/",
+              "date": "2026-07-24",
+              "written_by": "makers",
+              "quote": "The previously developed rule-based algorithm was refined using two training cohorts and evaluated in a separate test cohort."
+            },
+            {
+              "kind": "peer-reviewed study",
+              "citation": "Edgar R, Scholte NTB, Ebrahimkheil K, et al. (2026). Automated Cardiac Arrest Detection Using Wrist-Worn Photoplethysmography: External Validation in Patients With Induced Shockable Cardiac Arrest (DETECT-1b). Circulation: Arrhythmia and Electrophysiology 19(5):e014708 (PMC13182813). Corsano Health co-authors.",
+              "title": "Automated Cardiac Arrest Detection Using Wrist-Worn Photoplethysmography: External Validation in Patients With Induced Shockable Cardiac Arrest (DETECT-1b)",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13182813/",
+              "date": "2026-04-14",
+              "written_by": "makers",
+              "quote": "In the DETECT-1a study, we developed a wrist-derived photoplethysmography (PPG) algorithm for cardiac arrest detection using patient data from induced short‑lasting circulatory arrests, achieving 98% sensitivity."
+            },
+            {
+              "kind": "other",
+              "citation": "Veigl C, Billig S (2026). A digital witness for cardiac arrest: are wearables ready for real-world use? Resuscitation Plus 28:101246 (PMC12914390). Editorial by clinicians at University Clinic of St. Poelten and RWTH Aachen University with no declared tie to Corsano or Radboudumc. The authors restate the case report and add no new data on the event.",
+              "title": "A digital witness for cardiac arrest: are wearables ready for real-world use?",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12914390/",
+              "date": "2026-01-29",
+              "written_by": "independent",
+              "quote": "Edgar and colleagues present the first real-world proof-of-concept for this technology in daily life."
+            },
+            {
+              "kind": "peer-reviewed study",
+              "citation": "Edgar R, Ebrahimkheil K, Meeuwsen D, et al. (2026). A machine learning model to detect falls mimicking cardiac arrest-related collapse based on wrist-derived accelerometry: the DETECT-2 study. European Heart Journal - Digital Health 7(3):ztag043, 7 March 2026 (PMC13001639). The authors are the DETECT group with Corsano Health staff. They describe the machine-learning fall detector that the group built from healthy volunteers' simulated falls.",
+              "title": "A machine learning model to detect falls mimicking cardiac arrest-related collapse based on wrist-derived accelerometry: the DETECT-2 study",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13001639/",
+              "date": "2026-03-07",
+              "written_by": "makers",
+              "quote": "We conducted the DETECT-2 study to develop an accelerometer-based machine learning model for the detection of cardiac arrest-related collapse",
+              "supports_benefit": false
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "evidence"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "sources[].id": {
+      "state": "value_present",
+      "value": {
+        "kind": "identifiers",
+        "identifiers": [
+          "AIBD-0298-source-0001",
+          "AIBD-0298-source-0002",
+          "AIBD-0298-source-0003",
+          "AIBD-0298-source-0004",
+          "AIBD-0298-source-0005",
+          "AIBD-0298-source-0006",
+          "AIBD-0298-source-0007"
+        ],
+        "role": "Existing evidence items, in their original order"
+      },
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Stable within the fingerprinted record version; no source content or source review has been added.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "complete"
+    },
+    "sources[].language": {
+      "state": "unresolved",
+      "reason": "Original-language and translation metadata have not been assigned for the 6 retained source entries. Titles and excerpts alone do not establish the language or translation history of every original.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0298-source-0001",
+          "AIBD-0298-source-0002",
+          "AIBD-0298-source-0003",
+          "AIBD-0298-source-0004",
+          "AIBD-0298-source-0005",
+          "AIBD-0298-source-0006"
+        ],
+        "follow_up": "The language of each source, and any translation, is not yet recorded."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The source languages and any translation history are unclear."
+      }
+    },
+    "sources[].relationship": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "evidence": [
+            {
+              "kind": "case report",
+              "citation": "Edgar R, Jansen CE, Pol LR, Pisters R, van Royen N, Bonnes JL (2026). Out-of-hospital cardiac arrest detection by a wearable: the first real-life case. Resuscitation Plus 28:101245 (PMC12914388). Authors are the DETECT algorithm's developers.",
+              "title": "Out-of-hospital cardiac arrest detection by a wearable: the first real-life case",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12914388/",
+              "date": "2026-01-29",
+              "written_by": "makers",
+              "quote": "The cardiac arrest detection algorithm of the CardioWatch correctly recognized the cardiac arrest event and subsequent collapse based on photoplethysmography and accelerometry data during post-processing."
+            },
+            {
+              "kind": "case report",
+              "citation": "Edgar et al. (2026), Resusc Plus 28:101245, case description.",
+              "title": "Out-of-hospital cardiac arrest detection by a wearable: the first real-life case",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12914388/",
+              "date": "2026-01-29",
+              "written_by": "makers",
+              "quote": "While cycling, the patient experienced a ventricular fibrillation cardiac arrest that was successfully terminated by the ICD."
+            },
+            {
+              "kind": "case report",
+              "citation": "Edgar et al. (2026), Resusc Plus 28:101245, on who ran the algorithm.",
+              "title": "Out-of-hospital cardiac arrest detection by a wearable: the first real-life case",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12914388/",
+              "date": "2026-01-29",
+              "written_by": "makers",
+              "quote": "A data scientist at Corsano Health, who was blinded to the cardiac arrest event, ran the data through the photoplethysmography-based cardiac arrest detection algorithm."
+            },
+            {
+              "kind": "peer-reviewed study",
+              "citation": "Edgar R, Jansen CE, Pol LR, Ebrahimkheil K, van Kaam RC, Ronner E, Brouwer MA, Beukema RJ, Cetinyurek-Yavuz A, Stas PC, Boersma E, Hoedemaekers CWE, van Royen N, Bonnes JL (2026). Automated cardiac arrest detection using wrist-derived photoplethysmography during withdrawal of life-sustaining treatment: a prospective clinical validation study. The Lancet Regional Health - Europe 67:101791 (PMC13427576). Corsano Health co-authors.",
+              "title": "Automated cardiac arrest detection using wrist-derived photoplethysmography during withdrawal of life-sustaining treatment: a prospective clinical validation study",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13427576/",
+              "date": "2026-07-24",
+              "written_by": "makers",
+              "quote": "The previously developed rule-based algorithm was refined using two training cohorts and evaluated in a separate test cohort."
+            },
+            {
+              "kind": "peer-reviewed study",
+              "citation": "Edgar R, Scholte NTB, Ebrahimkheil K, et al. (2026). Automated Cardiac Arrest Detection Using Wrist-Worn Photoplethysmography: External Validation in Patients With Induced Shockable Cardiac Arrest (DETECT-1b). Circulation: Arrhythmia and Electrophysiology 19(5):e014708 (PMC13182813). Corsano Health co-authors.",
+              "title": "Automated Cardiac Arrest Detection Using Wrist-Worn Photoplethysmography: External Validation in Patients With Induced Shockable Cardiac Arrest (DETECT-1b)",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13182813/",
+              "date": "2026-04-14",
+              "written_by": "makers",
+              "quote": "In the DETECT-1a study, we developed a wrist-derived photoplethysmography (PPG) algorithm for cardiac arrest detection using patient data from induced short‑lasting circulatory arrests, achieving 98% sensitivity."
+            },
+            {
+              "kind": "other",
+              "citation": "Veigl C, Billig S (2026). A digital witness for cardiac arrest: are wearables ready for real-world use? Resuscitation Plus 28:101246 (PMC12914390). Editorial by clinicians at University Clinic of St. Poelten and RWTH Aachen University with no declared tie to Corsano or Radboudumc. The authors restate the case report and add no new data on the event.",
+              "title": "A digital witness for cardiac arrest: are wearables ready for real-world use?",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12914390/",
+              "date": "2026-01-29",
+              "written_by": "independent",
+              "quote": "Edgar and colleagues present the first real-world proof-of-concept for this technology in daily life."
+            },
+            {
+              "kind": "peer-reviewed study",
+              "citation": "Edgar R, Ebrahimkheil K, Meeuwsen D, et al. (2026). A machine learning model to detect falls mimicking cardiac arrest-related collapse based on wrist-derived accelerometry: the DETECT-2 study. European Heart Journal - Digital Health 7(3):ztag043, 7 March 2026 (PMC13001639). The authors are the DETECT group with Corsano Health staff. They describe the machine-learning fall detector that the group built from healthy volunteers' simulated falls.",
+              "title": "A machine learning model to detect falls mimicking cardiac arrest-related collapse based on wrist-derived accelerometry: the DETECT-2 study",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13001639/",
+              "date": "2026-03-07",
+              "written_by": "makers",
+              "quote": "We conducted the DETECT-2 study to develop an accelerometer-based machine learning model for the detection of cardiac arrest-related collapse",
+              "supports_benefit": false
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "evidence"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "sources[].upstream_sources": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "origins": [
+            {
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12914388/",
+              "source_refs": [
+                "AIBD-0298-source-0001",
+                "AIBD-0298-source-0002",
+                "AIBD-0298-source-0003"
+              ],
+              "title": "original",
+              "relationship": "original",
+              "contribution": "Data streamed to a protected study portal; analysis was after the event; ICD shock restored circulation.",
+              "locator": "Case description; Discussion",
+              "access_status": "Original PMC full text retrieved; case, protocol and post-processing sections inspected."
+            }
+          ],
+          "latest_review": {
+            "reviewed_on": "2026-10-27",
+            "status": "original_read",
+            "source_inspections": [
+              {
+                "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12914388/",
+                "source_refs": [
+                  "AIBD-0298-source-0001",
+                  "AIBD-0298-source-0002",
+                  "AIBD-0298-source-0003"
+                ],
+                "title": "original",
+                "relationship": "original",
+                "contribution": "Data streamed to a protected study portal; analysis was after the event; ICD shock restored circulation.",
+                "locator": "Case description; Discussion",
+                "access_status": "Original PMC full text retrieved; case, protocol and post-processing sections inspected."
+              }
+            ],
+            "limitations": "One event; future live alerting and false-positive work not established.",
+            "origin_chain": "Clinical research authors -> Resuscitation Plus -> PMC."
+          },
+          "reviewed_on": "2026-10-27",
+          "scope": "The listed original sources or intermediaries were inspected for the identified claims. Access limits remain explicit.",
+          "lead_source_ref": "AIBD-0298-source-0001",
+          "retained_source_order": [
+            "AIBD-0298-source-0001",
+            "AIBD-0298-source-0002",
+            "AIBD-0298-source-0003",
+            "AIBD-0298-source-0004",
+            "AIBD-0298-source-0005",
+            "AIBD-0298-source-0006",
+            "AIBD-0298-source-0007"
+          ],
+          "ordering_basis": "The existing lead supports the central case account. Additional material records the original evidence and its qualifications; source independence is assessed separately."
+        }
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "record_fields": [
+          "account",
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0298-source-0001",
+          "AIBD-0298-source-0002",
+          "AIBD-0298-source-0003",
+          "AIBD-0298-source-0004",
+          "AIBD-0298-source-0005",
+          "AIBD-0298-source-0006",
+          "AIBD-0298-source-0007"
+        ],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The case report and the DETECT-1b, DETECT-2 and withdrawal-of-treatment studies come from the DETECT group, and the three studies have Corsano Health co-authors. The only independent source is an editorial that restates the case and adds no new data on the event."
+      }
+    },
+    "strategic_assessments[]": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established strategic assessments record for this case. Applicability of geopolitical interpretation remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0298-source-0001",
+          "AIBD-0298-source-0002",
+          "AIBD-0298-source-0003",
+          "AIBD-0298-source-0004",
+          "AIBD-0298-source-0005",
+          "AIBD-0298-source-0006"
+        ],
+        "follow_up": "First establish whether a relevant strategic assessments record exists. Then identify its source and assign geopolitical interpretation without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The geopolitical implications are unclear."
+      },
+      "family": "strategic assessments"
+    },
+    "summary": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "summary": "In post-processing, the CardioWatch photoplethysmography algorithm detected cardiac arrest at 09:50:17 after loss of pulse in a cyclist. His implanted defibrillator ended it. No alert was sent.",
+          "account": "The arrest took place before December 16, 2025, when Resuscitation Plus received the case report. The authors give no calendar date for the event. A 64-year-old man had heart failure. He had permanent atrial fibrillation. He had a Biotronik implantable cardioverter-defibrillator (ICD) for secondary prevention. He was wearing the CE-certified CardioWatch 287-2 (Corsano Health, The Hague). He wore it in the DETECT-3 study. After three weeks, while cycling alone, he developed monomorphic ventricular tachycardia (VT). It accelerated to ventricular fibrillation (VF) after an antitachycardia pacing burst. The ICD delivered a 40 J shock. He regained consciousness. He cycled home. He was admitted for rhythm observation with a good recovery. The wristband's 32 Hz photoplethysmography data were exported afterwards with its accelerometry data. A Corsano Health data scientist blinded to the event ran them through the DETECT photoplethysmography algorithm. It detected cardiac arrest at 09:50:17 after loss of pulse. It ended the alert at 09:50:57 when pulsations returned. The group's fall-detection algorithm marked the fall about 8–10 seconds after pulselessness. Edgar, Jansen, Pol, Pisters, van Royen and Bonnes of Radboud University Medical Center (with Rijnstate Hospital) reported the case in Resuscitation Plus on January 29, 2026. They report that it is the first real-life cardiac arrest captured by a wristband with cardiac-arrest detection. The authors state that the detection was retrospective. They state that the study collects data to measure false-positive rates for a future live system. The patient's survival is attributable to the ICD. The wristband changed nothing for him. In an accompanying editorial, Veigl and Billig, clinicians in St. Poelten and Aachen with no declared tie to the device, called the case the first real-world proof of concept. They add no data on the event. In its earlier DETECT-1a study the group reported 98% sensitivity in induced circulatory arrests. In the DETECT-2 study, published on March 7, 2026, the group describes a machine-learning fall detector built from healthy volunteers' simulated falls. In the case report, the authors do not name the fall model that they used. In April 2026 the group reported external validation in 50 patients with induced VT or VF (DETECT-1b). In July 2026 the group reported in The Lancet Regional Health - Europe on true non-shockable arrests after withdrawal of life-sustaining treatment. They found 100% sensitivity (23 of 23) with one false positive. In that paper they describe the algorithm as rule-based. No main results of DETECT-3 had been published by October 2026. Live alerting had not been reported."
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "summary",
+          "account"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "systems[].autonomy_permissions": {
+      "state": "value_present",
+      "review_state": "reviewed",
+      "coverage": "partial",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Original paper, Case description.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0298-source-0001"
+        ],
+        "reviewed_on": "2026-10-27"
+      },
+      "display": {
+        "answer": "The wristband sent no live alert. The patient’s implanted defibrillator terminated the arrhythmia."
+      },
+      "value": {
+        "kind": "text",
+        "text": "The wristband sent no live alert. The patient’s implanted defibrillator terminated the arrhythmia."
+      }
+    },
+    "systems[].component_role": {
+      "state": "unresolved",
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "reason": "The role of each component in Corsano CardioWatch 287-2 with the DETECT photoplethysmography cardiac-arrest detection and accelerometry fall-detection algorithms remains unassessed.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Not yet checked against the sources.",
+        "record_fields": [
+          "summary"
+        ],
+        "source_refs": [],
+        "follow_up": "Documentation is needed that explains each component’s role."
+      }
+    },
+    "systems[].deployment_configuration": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "Researchers applied DETECT after the event to data from a CardioWatch 287-2. The algorithm did not run live or send an alert."
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Separated the model, software, hardware, or operation already described in the existing record. No new source review is claimed.",
+        "record_fields": [
+          "model_version",
+          "system",
+          "ai_role"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "systems[].inputs_outputs": {
+      "state": "value_present",
+      "review_state": "reviewed",
+      "coverage": "partial",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Original paper, Case description and post-processing.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0298-source-0001"
+        ],
+        "reviewed_on": "2026-10-27"
+      },
+      "display": {
+        "answer": "Stored pulse and movement signals were analyzed after the event to detect circulatory arrest and collapse."
+      },
+      "value": {
+        "kind": "text",
+        "text": "Stored pulse and movement signals were analyzed after the event to detect circulatory arrest and collapse."
+      }
+    },
+    "systems[].model_name": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "DETECT, a rule-based algorithm that detects absent pulsations."
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Separated the model, software, hardware, or operation already described in the existing record. No new source review is claimed.",
+        "record_fields": [
+          "model_version",
+          "system",
+          "ai_role"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "systems[].model_version": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "model_version": "CardioWatch 287-2 (CE-certified); DETECT algorithm as developed in DETECT-1a"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "model_version"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial",
+      "display": {
+        "answer": "Exact release not established.",
+        "editor_note": ""
+      }
+    },
+    "systems[].product_name": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "system": "Corsano CardioWatch 287-2 with the DETECT photoplethysmography cardiac-arrest detection and accelerometry fall-detection algorithms"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "system"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "systems[].provider": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "application_developer": "DETECT program, Radboud University Medical Center, with Corsano Health, The Hague (device and algorithm processing)"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Mapped from the existing case description without a new external source review.",
+        "record_fields": [
+          "developer"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "taxonomy_crosswalks[]": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "mapping": [
+            {
+              "taxonomy": "Trustible AI Benefits Framework",
+              "version": "2024-05-01",
+              "dimension": "Benefit type",
+              "category": "Improved Task Accuracy",
+              "relationship": "exact retained category",
+              "inferred": false,
+              "source_url": "https://trustible.ai/ai-benefits/improved-task-accuracy/",
+              "basis_field": "benefit_type"
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "derivation",
+        "basis": "The retained benefit category is linked to its published definition. OECD task correspondences are qualified inferences from the stated system and purpose, with their textual basis retained.",
+        "record_fields": [
+          "benefit_type",
+          "system",
+          "purpose",
+          "ai_role"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial",
+      "display": {
+        "answer": "The benefit falls under Trustible’s “Improved Task Accuracy” category.",
+        "inferred": false
+      }
+    },
+    "title": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "title": "Corsano CardioWatch 287-2 algorithm recognizes in post-processing a real-life ventricular-fibrillation arrest that the patient's implanted defibrillator ended, with no alert from the wristband",
+          "headline": "Corsano CardioWatch detects a cardiac arrest in post-processing"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "title",
+          "headline"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "version": {
+      "state": "value_present",
+      "value": {
+        "kind": "identifiers",
+        "identifiers": [
+          "f15bdb8e8a10e04e1ae4f8fd7642284e6301d5df2b4fe7383ba99826e351ada3"
+        ],
+        "role": "SHA-256 of normalized original case data"
+      },
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Deterministic content version assigned by the local migration.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "complete"
+    },
+    "workflow": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "account": "The arrest took place before December 16, 2025, when Resuscitation Plus received the case report. The authors give no calendar date for the event. A 64-year-old man had heart failure. He had permanent atrial fibrillation. He had a Biotronik implantable cardioverter-defibrillator (ICD) for secondary prevention. He was wearing the CE-certified CardioWatch 287-2 (Corsano Health, The Hague). He wore it in the DETECT-3 study. After three weeks, while cycling alone, he developed monomorphic ventricular tachycardia (VT). It accelerated to ventricular fibrillation (VF) after an antitachycardia pacing burst. The ICD delivered a 40 J shock. He regained consciousness. He cycled home. He was admitted for rhythm observation with a good recovery. The wristband's 32 Hz photoplethysmography data were exported afterwards with its accelerometry data. A Corsano Health data scientist blinded to the event ran them through the DETECT photoplethysmography algorithm. It detected cardiac arrest at 09:50:17 after loss of pulse. It ended the alert at 09:50:57 when pulsations returned. The group's fall-detection algorithm marked the fall about 8–10 seconds after pulselessness. Edgar, Jansen, Pol, Pisters, van Royen and Bonnes of Radboud University Medical Center (with Rijnstate Hospital) reported the case in Resuscitation Plus on January 29, 2026. They report that it is the first real-life cardiac arrest captured by a wristband with cardiac-arrest detection. The authors state that the detection was retrospective. They state that the study collects data to measure false-positive rates for a future live system. The patient's survival is attributable to the ICD. The wristband changed nothing for him. In an accompanying editorial, Veigl and Billig, clinicians in St. Poelten and Aachen with no declared tie to the device, called the case the first real-world proof of concept. They add no data on the event. In its earlier DETECT-1a study the group reported 98% sensitivity in induced circulatory arrests. In the DETECT-2 study, published on March 7, 2026, the group describes a machine-learning fall detector built from healthy volunteers' simulated falls. In the case report, the authors do not name the fall model that they used. In April 2026 the group reported external validation in 50 patients with induced VT or VF (DETECT-1b). In July 2026 the group reported in The Lancet Regional Health - Europe on true non-shockable arrests after withdrawal of life-sustaining treatment. They found 100% sensitivity (23 of 23) with one false positive. In that paper they describe the algorithm as rule-based. No main results of DETECT-3 had been published by October 2026. Live alerting had not been reported.",
+          "replication": {
+            "produced_by": [
+              "Continuous wristband wear with 32 Hz photoplethysmography and accelerometry uploaded to a study cloud",
+              "A shockable arrest with clear loss of pulsations during cycling, in a patient whose ICD provided the reference and the rescue",
+              "Blinded after-the-fact processing by the developers' data scientist"
+            ],
+            "must_hold": [
+              "Adequate photoplethysmography quality during motion (the authors note it is typically disturbed by motion)",
+              "A live implementation with acceptable false-positive rates, which DETECT-3 is still measuring",
+              "An alerting chain to emergency services, which does not yet exist for this device"
+            ],
+            "echoes": [
+              {
+                "date": "2026-07-24",
+                "setting": "Radboudumc ICU, 44 patients with planned withdrawal of life-sustaining treatment, all non-shockable arrests; test cohort of 23",
+                "model_version": "CardioWatch with the refined rule-based DETECT algorithm",
+                "outcome": "recurred",
+                "source": "Edgar et al. (2026) Lancet Reg Health Eur 67:101791 (quote: 'In the test set, sensitivity was 100% (23/23; 95% CI 82–100%), with one false positive alert.')"
+              },
+              {
+                "date": "2026-04-14",
+                "setting": "Multicentre DETECT-1b, 50 adults with induced pulseless VT or VF during ablation or S-ICD implantation, Netherlands",
+                "model_version": "CardioWatch, DETECT-1a algorithm with a 10-second window",
+                "outcome": "recurred",
+                "source": "Edgar et al. (2026) Circ Arrhythm Electrophysiol 19(5):e014708, https://pmc.ncbi.nlm.nih.gov/articles/PMC13182813/"
+              }
+            ]
+          }
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "account",
+          "replication"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    }
+  },
+  "curation_complete": false
+}

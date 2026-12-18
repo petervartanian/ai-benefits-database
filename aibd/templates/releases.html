@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+{% set page = 'releases' %}
+{% set page_description = 'Dated editions of the AI Benefits Database.' %}
+{% block title %}Editions of the dataset - {{ site.name }}{% endblock %}
+{% block main %}
+<article class="doc">
+  <h1>Editions of the dataset</h1>
+  <p>Each edition preserves the benefits as published, with their assessments.</p>
+  <p>An archived edition holds the data files with a manifest of their checksums. It also holds the page of every benefit as published. Its identifier is its date followed by the first 12 characters of a SHA-256 digest. The current one is {{ edition.id }}. The digest covers the checksums of the data files, written as one line of JSON. The keys are sorted. A space follows each separator. The pages of the benefits are outside that digest.</p>
+  <p><a href="benefits.html?open=data">Current data</a> <a href="releases/index.json">Index of editions as JSON</a></p>
+  <table class="compare editions">
+    <caption class="visually-hidden">Editions of the dataset, newest first</caption>
+    <thead><tr><th scope="col">Published</th><th scope="col">Benefits</th><th scope="col">Edition</th></tr></thead>
+    <tbody>{% for release in releases %}
+      <tr><th scope="row"><time datetime="{{ release.date }}">{{ release.date|fmt_date }}</time></th><td>{{ "{:,}".format(release.cases) if release.cases is number else release.cases }}</td><td><span class="mono">{{ release.id }}</span></td></tr>
+    {% endfor %}</tbody>
+  </table>
+  <p>The page of each benefit gives a citation with the DOI of the edition that holds it. The citation also gives the version. Its BibTeX adds the benefit’s own version. Editions are available under {{ site.license }}.</p>
+  {% if retired %}
+  <details class="retired">
+    <summary>{{ retired|length }} numbers retired</summary>
+    <ul>{% for entry in retired %}<li><a href="benefit/{{ entry.id }}.html">№ {{ entry.id[5:] }}</a>, {{ entry.date|fmt_date if entry.date is string and entry.date|length == 10 else entry.date }}. {% if entry.into %}Merged into <a href="benefit/{{ entry.into }}.html">№ {{ entry.into[5:] }}</a>. {% endif %}{{ entry.reason }}</li>{% endfor %}</ul>
+  </details>
+  {% endif %}
+  {% if edition %}
+  <h2>Citation</h2>
+  {% set given = site.author.split(' ')[:-1]|join(' ') %}
+  <p>{{ site.author.split(' ')[-1] }}, {{ given }}{% if not given.endswith('.') %}.{% endif %} {{ edition.date[:4] }}. <em>{{ site.name }}</em>, edition {{ edition.id }} ({{ edition.date|fmt_date }}). {{ site.license }}. {% set cite = edition.cite_doi or edition.doi %}{% if cite %}https://doi.org/{{ cite }}{% else %}{{ site.url }}releases.html{% endif %}</p>
+  <p><a href="CITATION.cff">The file CITATION.cff</a> <a href="croissant.json">Description of the dataset in Croissant</a></p>
+  {% endif %}
+</article>
+{% endblock %}

@@ -1,0 +1,1211 @@
+{
+  "schema_version": 1,
+  "audit_date": "2026-10-23",
+  "scope": "All 37 current Fructus monetary claims, matched to their AIBD cases. This audit assesses geographic and currency presentation, not causality, net benefit or independent verification of every amount.",
+  "inputs": {
+    "dividend.json": "65c258a5835e2be5cb1477b064a0daaf769091e6ac3cf20dab9b60c123ee092d",
+    "records.json": "119e63cc9fe48d6f35c153b390a055f16d139eed2b2f29648cfba0d4f0d2c506"
+  },
+  "currency_reference": {
+    "provider": "SIX Financial Information, ISO4217 maintenance agency",
+    "url": "https://www.six-group.com/dam/download/financial-information/data-center/iso-currrency/lists/list-one.xml",
+    "publication_date": "2026-09-17",
+    "retrieved_on": "2026-10-23",
+    "scope": "Current country-to-currency mapping only. No exchange rates, historical conversion, or purchasing-power adjustment."
+  },
+  "claims": [
+    {
+      "claim_id": "DIV-0001",
+      "case_id": "AIBD-0168",
+      "title": "NCAR's DICast wind forecasts cut Xcel Energy's forecast error to 10.8%; Xcel estimates US$49 million saved",
+      "jurisdictions": [
+        "United States"
+      ],
+      "jurisdiction_label": "United States",
+      "jurisdiction_currencies": [
+        "USD"
+      ],
+      "local_currency": "USD",
+      "currency_context": "Xcel customer savings in the United States.",
+      "source_basis": [
+        {
+          "kind": "case_location",
+          "url": "https://spectrum.ieee.org/taming-wind-power-with-better-forecasts",
+          "record_location": "United States",
+          "review_extent": "linked case and monetary-claim fields; original source not uniformly reopened"
+        }
+      ],
+      "preferred_amount_id": "primary",
+      "conversion_required": false,
+      "exceptions": [],
+      "source_currency": "USD",
+      "source_amount_text": "US $49 million",
+      "additional_source_currencies": [],
+      "jurisdiction_basis": "case_location",
+      "public_context": "The savings concern Xcel Energy customers in the United States and are reported in U.S. dollars."
+    },
+    {
+      "claim_id": "DIV-0002",
+      "case_id": "AIBD-0186",
+      "title": "CMS's Fraud Prevention System identifies or prevents $654.8 million in 2015, an $11.5-to-$1 return on investment",
+      "jurisdictions": [
+        "United States"
+      ],
+      "jurisdiction_label": "United States - Medicare",
+      "jurisdiction_currencies": [
+        "USD"
+      ],
+      "local_currency": "USD",
+      "currency_context": "The claim concerns the U.S. Medicare program and CMS, rather than an inferred customer residence.",
+      "source_basis": [
+        {
+          "kind": "national_program",
+          "url": "https://web.archive.org/web/20160824134124id_/https://www.cms.gov/about-cms/components/cpi/downloads/fraud-prevention-system-return-on-investment-fourth-implementation-year-2015.pdf",
+          "record_location": null,
+          "review_extent": "linked case and monetary-claim fields; original source not uniformly reopened"
+        }
+      ],
+      "preferred_amount_id": "primary",
+      "conversion_required": false,
+      "exceptions": [],
+      "source_currency": "USD",
+      "source_amount_text": "$654.8 million",
+      "additional_source_currencies": [],
+      "jurisdiction_basis": "national_program",
+      "public_context": "The amount concerns the U.S. Medicare program and is reported in U.S. dollars."
+    },
+    {
+      "claim_id": "DIV-0003",
+      "case_id": "AIBD-0196",
+      "title": "Global Fishing Watch data lets Kiribati fine a vessel US$1 million for fishing in the Phoenix Islands Protected Area",
+      "jurisdictions": [
+        "Kiribati"
+      ],
+      "jurisdiction_label": "Kiribati",
+      "jurisdiction_currencies": [
+        "AUD"
+      ],
+      "local_currency": "AUD",
+      "currency_context": "The fine is a payment to Kiribati concerning its Phoenix Islands Protected Area. Australian dollars are the local currency; the source reports U.S. dollars. The vessel flag does not determine the recipient currency.",
+      "source_basis": [
+        {
+          "kind": "case_location",
+          "url": "https://grist.org/science/this-new-digital-tool-could-help-fight-overfishing-around-the-world/",
+          "record_location": "Phoenix Islands Protected Area, Kiribati",
+          "review_extent": "linked case and monetary-claim fields; original source not uniformly reopened"
+        },
+        {
+          "url": "https://www.elibrary.imf.org/view/journals/002/2024/103/article-A002-en.xml",
+          "note": "IMF informational annex identifies Australian dollars as legal tender in Kiribati.",
+          "review_extent": "official source search result"
+        }
+      ],
+      "preferred_amount_id": "primary",
+      "conversion_required": true,
+      "exceptions": [
+        "local_conversion_or_sourced_equivalent_needed",
+        "monetary_role_unchanged"
+      ],
+      "source_currency": "USD",
+      "source_amount_text": "$1 million",
+      "additional_source_currencies": [],
+      "jurisdiction_basis": "case_location",
+      "public_context": "Kiribati uses Australian dollars. The fine paid to its government is reported in U.S. dollars."
+    },
+    {
+      "claim_id": "DIV-0004",
+      "case_id": "AIBD-0331",
+      "title": "TCU's Alice robot flags DNIT notices for BR-153 maintenance on stretches already under concession; TCU Acórdão 1116/2017 cancels the tender",
+      "jurisdictions": [
+        "Brazil"
+      ],
+      "jurisdiction_label": "Goiás, Brazil",
+      "jurisdiction_currencies": [
+        "BRL"
+      ],
+      "local_currency": "BRL",
+      "currency_context": "The claim concerns federal highway tenders in Goiás. The amount is tender face value, which does not become a realized benefit through currency presentation.",
+      "source_basis": [
+        {
+          "kind": "case_location",
+          "url": "https://web.archive.org/web/20240224093756/https://inforchannel.com.br/2017/09/27/tcu-cria-robo-para-varredura-diaria-de-irregularidades-em-editais/",
+          "record_location": "Goiás, Brazil (BR-153 highway)",
+          "review_extent": "linked case and monetary-claim fields; original source not uniformly reopened"
+        }
+      ],
+      "preferred_amount_id": "primary",
+      "conversion_required": false,
+      "exceptions": [
+        "monetary_role_unchanged"
+      ],
+      "source_currency": "BRL",
+      "source_amount_text": "R$ 39 milhões",
+      "additional_source_currencies": [],
+      "jurisdiction_basis": "case_location",
+      "public_context": "The tenders concern federal highway maintenance in Goiás, Brazil, with amounts reported in Brazilian reais.",
+      "amount_parsing_overrides": {
+        "primary": {
+          "source_text": "R$ 39 milhões",
+          "currency": "BRL",
+          "value": "39000000",
+          "lower": null,
+          "upper": null,
+          "qualifier": "exact",
+          "basis": "Portuguese milhões means millions: 39 × 1,000,000. The figure is the reported face value of two notices, not a newly established saving.",
+          "source_quote_sha256": "cfd5f79d306560169534914b9ed1ed1b8153ccf34ce2995e1bc1cb93b79aa141"
+        }
+      }
+    },
+    {
+      "claim_id": "DIV-0005",
+      "case_id": "AIBD-0105",
+      "title": "Monetized climate value of GLAD alerts",
+      "jurisdictions": [
+        "Multiple African countries",
+        "Global climate benefits"
+      ],
+      "jurisdiction_label": "Multiple African countries / global climate benefits",
+      "jurisdiction_currencies": [],
+      "local_currency": null,
+      "currency_context": "The amount values climate benefits from avoided African deforestation. It has no single national recipient currency and is not a cash payment. Preserve the source USD valuation rather than assign a national currency.",
+      "source_basis": [
+        {
+          "kind": "valuation_scope",
+          "url": "https://ageconsearch.umn.edu/record/304666/files/18339%20manuscript%20ABSTRACT%20ONLY.pdf",
+          "record_location": null,
+          "review_extent": "linked case and monetary-claim fields; original source not uniformly reopened"
+        }
+      ],
+      "preferred_amount_id": "primary",
+      "conversion_required": false,
+      "exceptions": [
+        "no_single_local_currency",
+        "multi_country_valuation",
+        "global_climate_benefit",
+        "national_breakdown_not_verified"
+      ],
+      "source_currency": "USD",
+      "source_amount_text": "US$149–696 million",
+      "additional_source_currencies": [],
+      "jurisdiction_basis": "valuation_scope",
+      "public_context": "The valuation concerns avoided deforestation across African countries and climate benefits worldwide. The source expresses the unallocated aggregate in U.S. dollars."
+    },
+    {
+      "claim_id": "DIV-0006",
+      "case_id": "AIBD-0193",
+      "title": "Avoided East African locust losses",
+      "jurisdictions": [
+        "Kenya",
+        "Ethiopia",
+        "Somalia"
+      ],
+      "jurisdiction_label": "Kenya, Ethiopia and Somalia",
+      "jurisdiction_currencies": [
+        "KES",
+        "ETB",
+        "SOS"
+      ],
+      "local_currency": null,
+      "currency_context": "The FAO figure aggregates avoided losses across three countries. No country-level allocation is reported. Preserve the source USD aggregate; a single national conversion would suggest an unsupported allocation.",
+      "source_basis": [
+        {
+          "kind": "fresh_source",
+          "url": "https://www.fao.org/newsroom/story/A-high-tech-response-is-helping-countries-win-the-battle-against-Desert-Locusts/en",
+          "record_location": null,
+          "review_extent": "linked case and monetary-claim fields; original source not uniformly reopened"
+        },
+        {
+          "url": "https://www.fao.org/newsroom/story/A-high-tech-response-is-helping-countries-win-the-battle-against-Desert-Locusts/en",
+          "note": "FAO identifies control operations in Ethiopia, Kenya and Somalia immediately before the USD 1.56 billion regional-loss estimate.",
+          "review_extent": "claim-level full text"
+        }
+      ],
+      "preferred_amount_id": "primary",
+      "conversion_required": false,
+      "exceptions": [
+        "no_single_local_currency",
+        "unallocated_regional_aggregate"
+      ],
+      "source_currency": "USD",
+      "source_amount_text": "US$1.56 billion",
+      "additional_source_currencies": [],
+      "jurisdiction_basis": "fresh_source",
+      "public_context": "The avoided-loss estimate covers Kenya, Ethiopia and Somalia together. It is reported as one U.S.-dollar amount without a country breakdown."
+    },
+    {
+      "claim_id": "DIV-0007",
+      "case_id": "AIBD-0337",
+      "title": "myTax prompts and estimated tax revenue",
+      "jurisdictions": [
+        "Australia"
+      ],
+      "jurisdiction_label": "Australia",
+      "jurisdiction_currencies": [
+        "AUD"
+      ],
+      "local_currency": "AUD",
+      "currency_context": "The Australian Taxation Office revenue claim concerns national myTax lodgment.",
+      "source_basis": [
+        {
+          "kind": "case_location",
+          "url": "https://www.ato.gov.au/api/public/content/0-55fbf5c1-cd9e-49b9-8c8a-42b607e83a36",
+          "record_location": "Australia (national, online myTax lodgment)",
+          "review_extent": "linked case and monetary-claim fields; original source not uniformly reopened"
+        }
+      ],
+      "preferred_amount_id": "primary",
+      "conversion_required": false,
+      "exceptions": [],
+      "source_currency": "AUD",
+      "source_amount_text": "About A$37 million",
+      "additional_source_currencies": [],
+      "jurisdiction_basis": "case_location",
+      "public_context": "The revenue estimate concerns the Australian Taxation Office and is reported in Australian dollars."
+    },
+    {
+      "claim_id": "DIV-0008",
+      "case_id": "AIBD-0082",
+      "title": "CGU, supported by ALICE, cuts R$2.38 million from a 2021 Hospital Federal de Ipanema glove tender and R$5.95 million from an undated INCA glove tender",
+      "jurisdictions": [
+        "Brazil"
+      ],
+      "jurisdiction_label": "Rio de Janeiro, Brazil",
+      "jurisdiction_currencies": [
+        "BRL"
+      ],
+      "local_currency": "BRL",
+      "currency_context": "The procurement claim concerns Brazilian federal hospitals and institutes in Rio de Janeiro.",
+      "source_basis": [
+        {
+          "kind": "case_location",
+          "url": "https://web.archive.org/web/20260412063523id_/https://www.gov.br/cgu/pt-br/assuntos/noticias/2023/10/cgu-atua-em-editais-de-licitacao-em-hospitais-federais-no-rio-de-janeiro-e-evita-desperdicio-de-cerca-de-r-8-33-mi",
+          "record_location": "Rio de Janeiro, Brazil",
+          "review_extent": "linked case and monetary-claim fields; original source not uniformly reopened"
+        }
+      ],
+      "preferred_amount_id": "primary",
+      "conversion_required": false,
+      "exceptions": [],
+      "source_currency": "BRL",
+      "source_amount_text": "R$ 8,33 milhões",
+      "additional_source_currencies": [],
+      "jurisdiction_basis": "case_location",
+      "public_context": "The procurement amount concerns federal hospitals in Rio de Janeiro, Brazil, and is reported in Brazilian reais."
+    },
+    {
+      "claim_id": "DIV-0009",
+      "case_id": "AIBD-0317",
+      "title": "Vyntra's (formerly NetGuardians) AI risk models may have blocked fraudulent payments at unnamed banks, including a USD 500,000 ATM scheme",
+      "jurisdictions": [
+        "Kenya"
+      ],
+      "jurisdiction_label": "Kenya",
+      "jurisdiction_currencies": [
+        "KES"
+      ],
+      "local_currency": "KES",
+      "currency_context": "The specific USD 500,000 ATM-fraud example is headed Kenya and has a source-stated KSh 58 million equivalent. Other countries and denominations elsewhere on the vendor page do not belong to this claim.",
+      "source_basis": [
+        {
+          "kind": "fresh_source",
+          "url": "https://vyntra.com/fraud-cases/",
+          "record_location": "Not stated; amounts are given in Swiss francs, euros, pounds, US dollars and Kenyan shillings",
+          "review_extent": "linked case and monetary-claim fields; original source not uniformly reopened"
+        },
+        {
+          "url": "https://vyntra.com/fraud-cases/",
+          "note": "The individual ATM-fraud example is headed Kenya and gives USD 500,000 with KSh 58 million.",
+          "review_extent": "claim-level full text"
+        }
+      ],
+      "preferred_amount_id": "kes-equivalent",
+      "conversion_required": false,
+      "exceptions": [
+        "source_stated_local_equivalent",
+        "record_geography_is_broader_than_claim"
+      ],
+      "source_currency": "USD",
+      "source_amount_text": "USD 500,000",
+      "additional_source_currencies": [
+        "KES"
+      ],
+      "jurisdiction_basis": "fresh_source",
+      "public_context": "The bank-fraud example is identified as Kenyan. The source reports the same amount as KSh 58 million and US$500,000."
+    },
+    {
+      "claim_id": "DIV-0010",
+      "case_id": "AIBD-0031",
+      "title": "Lower household medical spending after flood alerts",
+      "jurisdictions": [
+        "India"
+      ],
+      "jurisdiction_label": "Bihar, India",
+      "jurisdiction_currencies": [
+        "INR"
+      ],
+      "local_currency": "INR",
+      "currency_context": "The claim concerns household illness spending in Bihar treatment communities.",
+      "source_basis": [
+        {
+          "kind": "case_location",
+          "url": "https://bpb-us-w2.wpmucdn.com/campuspress.yale.edu/dist/7/2986/files/2024/04/Google_Floods-bcdf49042e23059a.pdf",
+          "record_location": "Bihar (twelve flood-prone districts), India",
+          "review_extent": "linked case and monetary-claim fields; original source not uniformly reopened"
+        }
+      ],
+      "preferred_amount_id": "primary",
+      "conversion_required": false,
+      "exceptions": [],
+      "source_currency": "INR",
+      "source_amount_text": "About INR6,500 per household",
+      "additional_source_currencies": [],
+      "jurisdiction_basis": "case_location",
+      "public_context": "The household-spending estimate concerns Bihar, India, and is reported in Indian rupees."
+    },
+    {
+      "claim_id": "DIV-0011",
+      "case_id": "AIBD-0332",
+      "title": "TCE-MG's Alice audit of 2,297 August 2022 tenders detects 60 irregularities worth R$113.7 million; 53 alerts answered and notices worth R$91.7 million corrected",
+      "jurisdictions": [
+        "Brazil"
+      ],
+      "jurisdiction_label": "Minas Gerais, Brazil",
+      "jurisdiction_currencies": [
+        "BRL"
+      ],
+      "local_currency": "BRL",
+      "currency_context": "The amount concerns state and municipal tender corrections in Minas Gerais. It remains a tender-amount claim rather than automatically a realized cash saving.",
+      "source_basis": [
+        {
+          "kind": "case_location",
+          "url": "https://atricon.org.br/blog/tce-mg-apresenta-economia-feita-com-ajuda-de-robo-alice/",
+          "record_location": "Minas Gerais, Brazil",
+          "review_extent": "linked case and monetary-claim fields; original source not uniformly reopened"
+        }
+      ],
+      "preferred_amount_id": "primary",
+      "conversion_required": false,
+      "exceptions": [
+        "monetary_role_unchanged"
+      ],
+      "source_currency": "BRL",
+      "source_amount_text": "R$ 91.723.011,31",
+      "additional_source_currencies": [],
+      "jurisdiction_basis": "case_location",
+      "public_context": "The tender corrections concern state and municipal bodies in Minas Gerais, Brazil, and are reported in Brazilian reais.",
+      "amount_parsing_overrides": {
+        "primary": {
+          "source_text": "R$ 91.723.011,31",
+          "currency": "BRL",
+          "value": "91723011.31",
+          "lower": null,
+          "upper": null,
+          "qualifier": "exact",
+          "basis": "Brazilian notation uses periods as thousands separators and a comma for centavos: 91.723.011,31 = 91,723,011.31.",
+          "source_quote_sha256": "6b7c12855963a49fb61a26f60a175a5ac352919c0b3fea5bebe91c4d4b9fe923"
+        }
+      }
+    },
+    {
+      "claim_id": "DIV-0012",
+      "case_id": "AIBD-0116",
+      "title": "York student has a £60 parking fine withdrawn after sending an appeal letter drafted by ChatGPT",
+      "jurisdictions": [
+        "United Kingdom"
+      ],
+      "jurisdiction_label": "York, United Kingdom",
+      "jurisdiction_currencies": [
+        "GBP"
+      ],
+      "local_currency": "GBP",
+      "currency_context": "The withdrawn parking fine belongs to the York case and the named recipient.",
+      "source_basis": [
+        {
+          "kind": "case_location",
+          "url": "https://www.bbc.co.uk/news/uk-england-york-north-yorkshire-65126772",
+          "record_location": "York, United Kingdom",
+          "review_extent": "linked case and monetary-claim fields; original source not uniformly reopened"
+        }
+      ],
+      "preferred_amount_id": "primary",
+      "conversion_required": false,
+      "exceptions": [],
+      "source_currency": "GBP",
+      "source_amount_text": "£60",
+      "additional_source_currencies": [],
+      "jurisdiction_basis": "case_location",
+      "public_context": "The withdrawn parking fine concerns York, United Kingdom, and is reported in pounds sterling."
+    },
+    {
+      "claim_id": "DIV-0013",
+      "case_id": "AIBD-0338",
+      "title": "IRS applies AI and machine learning to select large partnerships for examination (IR-2023–166, 8 September 2023); two AI models prioritize partnership audits",
+      "jurisdictions": [
+        "United States"
+      ],
+      "jurisdiction_label": "United States - IRS",
+      "jurisdiction_currencies": [
+        "USD"
+      ],
+      "local_currency": "USD",
+      "currency_context": "The projected assessments concern the U.S. Internal Revenue Service and Treasury.",
+      "source_basis": [
+        {
+          "kind": "national_program",
+          "url": "https://www.oversight.gov/sites/default/files/documents/reports/2025-05/2025308022fr.pdf",
+          "record_location": "United States (national)",
+          "review_extent": "linked case and monetary-claim fields; original source not uniformly reopened"
+        }
+      ],
+      "preferred_amount_id": "primary",
+      "conversion_required": false,
+      "exceptions": [],
+      "source_currency": "USD",
+      "source_amount_text": "approximately $26.1 million",
+      "additional_source_currencies": [],
+      "jurisdiction_basis": "national_program",
+      "public_context": "The projected tax assessments concern the U.S. Internal Revenue Service and are reported in U.S. dollars."
+    },
+    {
+      "claim_id": "DIV-0014",
+      "case_id": "AIBD-0013",
+      "title": "Vesuvius Challenge grand prize",
+      "jurisdictions": [
+        "International"
+      ],
+      "jurisdiction_label": "International prize recipients",
+      "jurisdiction_currencies": [],
+      "local_currency": null,
+      "currency_context": "The prize is one undivided USD award to an international team. Winner affiliations include Berlin, Nebraska and ETH Zürich; the source does not establish payout jurisdictions or individual shares. Italy is the scroll location, not an award currency basis.",
+      "source_basis": [
+        {
+          "kind": "fresh_source",
+          "url": "https://scrollprize.org/grandprize",
+          "record_location": null,
+          "review_extent": "linked case and monetary-claim fields; original source not uniformly reopened"
+        },
+        {
+          "url": "https://scrollprize.org/grandprize",
+          "note": "The official prize page names three winners, gives an undivided USD 700,000 award, and describes different affiliations. It does not allocate the award by jurisdiction.",
+          "review_extent": "claim-level full text"
+        }
+      ],
+      "preferred_amount_id": "primary",
+      "conversion_required": false,
+      "exceptions": [
+        "no_single_local_currency",
+        "international_recipients",
+        "recipient_shares_unreported",
+        "affiliation_is_not_payment_jurisdiction",
+        "monetary_role_unchanged"
+      ],
+      "source_currency": "USD",
+      "source_amount_text": "US$700,000",
+      "additional_source_currencies": [],
+      "jurisdiction_basis": "fresh_source",
+      "public_context": "The international team received one U.S.-dollar prize. The source does not report a division by recipient or payment jurisdiction."
+    },
+    {
+      "claim_id": "DIV-0015",
+      "case_id": "AIBD-0335",
+      "title": "France's Foncier innovant aerial-image AI detects 140,000 undeclared pools and about €40 million in extra property tax by 20 March 2024; Dordogne alone 1,500 in 2023",
+      "jurisdictions": [
+        "France"
+      ],
+      "jurisdiction_label": "France",
+      "jurisdiction_currencies": [
+        "EUR"
+      ],
+      "local_currency": "EUR",
+      "currency_context": "The property-tax amount concerns French local authorities.",
+      "source_basis": [
+        {
+          "kind": "case_location",
+          "url": "https://rmc.bfmtv.com/actualites/economie/grace-a-l-ia-l-etat-decouvre-140-000-piscines-non-declarees-et-recupere-40-millions-d-euros_AV-202403210525.html",
+          "record_location": "France (national; Dordogne example)",
+          "review_extent": "linked case and monetary-claim fields; original source not uniformly reopened"
+        }
+      ],
+      "preferred_amount_id": "primary",
+      "conversion_required": false,
+      "exceptions": [],
+      "source_currency": "EUR",
+      "source_amount_text": "40 millions d’euros",
+      "additional_source_currencies": [],
+      "jurisdiction_basis": "case_location",
+      "public_context": "The property-tax amount concerns French local authorities and is reported in euros."
+    },
+    {
+      "claim_id": "DIV-0016",
+      "case_id": "AIBD-0232",
+      "title": "Cheshire Police facial recognition matches CCTV to an 18-year-old; county lines dealers jailed for over five years",
+      "jurisdictions": [
+        "United Kingdom"
+      ],
+      "jurisdiction_label": "Northwich, United Kingdom",
+      "jurisdiction_currencies": [
+        "GBP"
+      ],
+      "local_currency": "GBP",
+      "currency_context": "The reported street value concerns a local police seizure. Currency display does not turn the seized-drug valuation into a cash benefit.",
+      "source_basis": [
+        {
+          "kind": "case_location",
+          "url": "https://www.deeside.com/facial-recognition-technology-helps-to-identify-deeside-drug-dealer",
+          "record_location": "Northwich, United Kingdom",
+          "review_extent": "linked case and monetary-claim fields; original source not uniformly reopened"
+        }
+      ],
+      "preferred_amount_id": "primary",
+      "conversion_required": false,
+      "exceptions": [
+        "monetary_role_unchanged"
+      ],
+      "source_currency": "GBP",
+      "source_amount_text": "£990",
+      "additional_source_currencies": [],
+      "jurisdiction_basis": "case_location",
+      "public_context": "The seized-drug valuation concerns Northwich, United Kingdom, and is reported in pounds sterling.",
+      "amount_parsing_overrides": {
+        "primary": {
+          "source_text": "£990",
+          "currency": "GBP",
+          "value": "990",
+          "lower": null,
+          "upper": null,
+          "qualifier": "approximately",
+          "basis": "The explicit pound amount is 990. The stored source quotation describes its street value as approximately £990; preserve that qualifier.",
+          "source_quote_sha256": "c600d87257183972f6e0347b3c2ad5a5c4628784cdf3c74f459f91739ece2f9a"
+        }
+      }
+    },
+    {
+      "claim_id": "DIV-0017",
+      "case_id": "AIBD-0095",
+      "title": "Flood-triggered cash transfers in Nigeria",
+      "jurisdictions": [
+        "Nigeria"
+      ],
+      "jurisdiction_label": "Kogi, Nigeria",
+      "jurisdiction_currencies": [
+        "NGN"
+      ],
+      "local_currency": "NGN",
+      "currency_context": "The transfer benefits recipients in six Kogi wards. Nigerian naira is the local currency. Preserve the USD 105 source amount. A separately documented source equivalent can replace a derived conversion after it is added with its own citation.",
+      "source_basis": [
+        {
+          "kind": "fresh_source",
+          "url": "https://www.givedirectly.org/flood-forecast-ai",
+          "record_location": "Ibaji, Kogi State, Nigeria",
+          "review_extent": "linked case and monetary-claim fields; original source not uniformly reopened"
+        },
+        {
+          "url": "https://www.givedirectly.org/flood-forecast-ai",
+          "note": "GiveDirectly places the USD 105 transfer in Kogi, Nigeria, with first payments in August-October 2024.",
+          "review_extent": "claim-level full text"
+        }
+      ],
+      "preferred_amount_id": "ngn-equivalent",
+      "conversion_required": false,
+      "exceptions": [
+        "local_conversion_or_sourced_equivalent_needed",
+        "monetary_role_unchanged"
+      ],
+      "source_currency": "USD",
+      "source_amount_text": "US$105 per recipient",
+      "additional_source_currencies": [],
+      "jurisdiction_basis": "fresh_source",
+      "public_context": "The transfer concerns recipients in Kogi, Nigeria. Contemporary reporting gives the first payment as NGN 177,866, equivalent to US$105."
+    },
+    {
+      "claim_id": "DIV-0018",
+      "case_id": "AIBD-0144",
+      "title": "Blackpool road-maintenance savings",
+      "jurisdictions": [
+        "United Kingdom"
+      ],
+      "jurisdiction_label": "Blackpool, United Kingdom",
+      "jurisdiction_currencies": [
+        "GBP"
+      ],
+      "local_currency": "GBP",
+      "currency_context": "The maintenance claim concerns Blackpool Council.",
+      "source_basis": [
+        {
+          "kind": "case_location",
+          "url": "https://blackpoolunlimited.com/artificial-intelligence-boosts-road-maintenance-efficiency/",
+          "record_location": "Blackpool, United Kingdom",
+          "review_extent": "linked case and monetary-claim fields; original source not uniformly reopened"
+        }
+      ],
+      "preferred_amount_id": "primary",
+      "conversion_required": false,
+      "exceptions": [],
+      "source_currency": "GBP",
+      "source_amount_text": "Over £1 million",
+      "additional_source_currencies": [],
+      "jurisdiction_basis": "case_location",
+      "public_context": "The maintenance savings concern Blackpool Council, United Kingdom, and are reported in pounds sterling."
+    },
+    {
+      "claim_id": "DIV-0019",
+      "case_id": "AIBD-0173",
+      "title": "Treasury check-fraud recoveries",
+      "jurisdictions": [
+        "United States"
+      ],
+      "jurisdiction_label": "United States - Treasury",
+      "jurisdiction_currencies": [
+        "USD"
+      ],
+      "local_currency": "USD",
+      "currency_context": "The recovery claim concerns the U.S. Treasury and affected federal programs.",
+      "source_basis": [
+        {
+          "kind": "national_program",
+          "url": "https://home.treasury.gov/news/press-releases/jy2650",
+          "record_location": null,
+          "review_extent": "linked case and monetary-claim fields; original source not uniformly reopened"
+        }
+      ],
+      "preferred_amount_id": "primary",
+      "conversion_required": false,
+      "exceptions": [],
+      "source_currency": "USD",
+      "source_amount_text": "US$1 billion",
+      "additional_source_currencies": [],
+      "jurisdiction_basis": "national_program",
+      "public_context": "The recoveries concern the U.S. Treasury and federal programs and are reported in U.S. dollars."
+    },
+    {
+      "claim_id": "DIV-0020",
+      "case_id": "AIBD-0336",
+      "title": "Udbetaling Danmark's fraud-control models may have produced 135, 36 and 72 cases with benefits stopped or reduced in 2023",
+      "jurisdictions": [
+        "Denmark"
+      ],
+      "jurisdiction_label": "Denmark",
+      "jurisdiction_currencies": [
+        "DKK"
+      ],
+      "local_currency": "DKK",
+      "currency_context": "The source reports Danish kroner for Udbetaling Danmark and municipalities. The euro figure is a source-stated equivalent, not a reason to replace DKK as the local currency.",
+      "source_basis": [
+        {
+          "kind": "fresh_source",
+          "url": "https://algorithmwatch.org/en/udbetaling-danmark/",
+          "record_location": "Denmark (national)",
+          "review_extent": "linked case and monetary-claim fields; original source not uniformly reopened"
+        },
+        {
+          "url": "https://algorithmwatch.org/en/udbetaling-danmark/",
+          "note": "The source gives half a billion Danish crowns and approximately 70 million euros for the same control aggregate.",
+          "review_extent": "claim-level full text"
+        }
+      ],
+      "preferred_amount_id": "primary",
+      "conversion_required": false,
+      "exceptions": [
+        "source_stated_nonlocal_equivalent"
+      ],
+      "source_currency": "DKK",
+      "source_amount_text": "half a billion Danish crowns",
+      "additional_source_currencies": [
+        "EUR"
+      ],
+      "jurisdiction_basis": "fresh_source",
+      "public_context": "The control aggregate concerns Danish public funds. The source reports DKK 500 million and an approximate EUR 70 million equivalent."
+    },
+    {
+      "claim_id": "DIV-0021",
+      "case_id": "AIBD-0087",
+      "title": "CGU ALICE alert leads to a cut of about R$100 million in the reference value of a federal road-works tender (30 December 2024)",
+      "jurisdictions": [
+        "Brazil"
+      ],
+      "jurisdiction_label": "Brazil - federal procurement",
+      "jurisdiction_currencies": [
+        "BRL"
+      ],
+      "local_currency": "BRL",
+      "currency_context": "The claim concerns Brazilian federal engineering procurement audited by CGU. The contracting agency is unnamed, but the national public-funds context is explicit.",
+      "source_basis": [
+        {
+          "kind": "national_program",
+          "url": "https://web.archive.org/web/20260207114437id_/https://www.gov.br/cgu/pt-br/assuntos/noticias/2024/12/orgaos-federais-economizaram-em-2024-257-milhoes-de-reais-com-apoio-do-robo-alice-da-controladoria-geral-da-uniao",
+          "record_location": null,
+          "review_extent": "linked case and monetary-claim fields; original source not uniformly reopened"
+        }
+      ],
+      "preferred_amount_id": "primary",
+      "conversion_required": false,
+      "exceptions": [],
+      "source_currency": "BRL",
+      "source_amount_text": "cerca de R$ 100 milhões",
+      "additional_source_currencies": [],
+      "jurisdiction_basis": "national_program",
+      "public_context": "The engineering-procurement amount concerns Brazilian federal public funds and is reported in Brazilian reais."
+    },
+    {
+      "claim_id": "DIV-0022",
+      "case_id": "AIBD-0081",
+      "title": "CGU's ALICE robot flags overpricing in three 2024 Rio de Janeiro federal hospital tenders; one suspended, one revoked, one re-estimated",
+      "jurisdictions": [
+        "Brazil"
+      ],
+      "jurisdiction_label": "Rio de Janeiro, Brazil",
+      "jurisdiction_currencies": [
+        "BRL"
+      ],
+      "local_currency": "BRL",
+      "currency_context": "The tender correction concerns Hospital Federal de Ipanema and the Brazilian federal budget.",
+      "source_basis": [
+        {
+          "kind": "case_location",
+          "url": "https://web.archive.org/web/20250114172015id_/https://www.gov.br/cgu/pt-br/assuntos/noticias/2024/12/atuacao-do-robo-alice-segue-auxiliando-auditores-a-realizar-trabalhos-preventivos-que-ajudam-a-evitar-desperdicios-e-irregularidades/",
+          "record_location": "Rio de Janeiro (state), Brazil",
+          "review_extent": "linked case and monetary-claim fields; original source not uniformly reopened"
+        }
+      ],
+      "preferred_amount_id": "primary",
+      "conversion_required": false,
+      "exceptions": [],
+      "source_currency": "BRL",
+      "source_amount_text": "R$ 3.063.774,84",
+      "additional_source_currencies": [],
+      "jurisdiction_basis": "case_location",
+      "public_context": "The tender correction concerns Hospital Federal de Ipanema in Rio de Janeiro, Brazil, and is reported in Brazilian reais."
+    },
+    {
+      "claim_id": "DIV-0023",
+      "case_id": "AIBD-0126",
+      "title": "Delhi Police matched a CCTV frame to a prior arrest record with Israeli facial recognition software, arrested two men within about a day of a Rs 80 lakh armed robbery in Chandni Chowk and recovered Rs 79.5 lakh",
+      "jurisdictions": [
+        "India"
+      ],
+      "jurisdiction_label": "Delhi, India",
+      "jurisdiction_currencies": [
+        "INR"
+      ],
+      "local_currency": "INR",
+      "currency_context": "The recovered cash belongs to the Delhi robbery case. The technology supplier country does not determine the currency.",
+      "source_basis": [
+        {
+          "kind": "case_location",
+          "url": "https://www.rediff.com/news/report/israeli-tech-helps-delhi-police-crack-rs-80-lakh-robbery-2-held/20250319.htm",
+          "record_location": "Delhi, India",
+          "review_extent": "linked case and monetary-claim fields; original source not uniformly reopened"
+        }
+      ],
+      "preferred_amount_id": "primary",
+      "conversion_required": false,
+      "exceptions": [],
+      "source_currency": "INR",
+      "source_amount_text": "Rs 79.5 lakh",
+      "additional_source_currencies": [],
+      "jurisdiction_basis": "case_location",
+      "public_context": "The recovered cash concerns a Delhi robbery and is reported in Indian rupees."
+    },
+    {
+      "claim_id": "DIV-0025",
+      "case_id": "AIBD-0129",
+      "title": "Taoyuan's AI sound cameras locate a white BMW that had been roaring down Jieshou Road at night, within a day of residents' complaint",
+      "jurisdictions": [
+        "Taiwan"
+      ],
+      "jurisdiction_label": "Taoyuan, Taiwan",
+      "jurisdiction_currencies": [
+        "TWD"
+      ],
+      "local_currency": "TWD",
+      "currency_context": "The source reports the local fine ceiling. This remains a contextual maximum rather than a realized benefit.",
+      "source_basis": [
+        {
+          "kind": "case_location",
+          "url": "https://n.yam.com/Article/20250429841522",
+          "record_location": "Taoyuan, Taiwan",
+          "review_extent": "linked case and monetary-claim fields; original source not uniformly reopened"
+        }
+      ],
+      "preferred_amount_id": "primary",
+      "conversion_required": false,
+      "exceptions": [
+        "monetary_role_unchanged"
+      ],
+      "source_currency": "TWD",
+      "source_amount_text": "3,600元 (New Taiwan dollars)",
+      "additional_source_currencies": [],
+      "jurisdiction_basis": "case_location",
+      "public_context": "The fine ceiling concerns Taoyuan, Taiwan, and is reported in New Taiwan dollars.",
+      "amount_parsing_overrides": {
+        "primary": {
+          "source_text": "3,600元 (New Taiwan dollars)",
+          "currency": "TWD",
+          "value": "3600",
+          "lower": null,
+          "upper": null,
+          "qualifier": "up_to",
+          "basis": "The stored quotation says 最高可處3,600元, indicating a maximum penalty of 3,600. This is a ceiling, not an assessed or paid fine.",
+          "source_quote_sha256": "2335f38ce852b41c50b3a4641a7ee9acb30517ca0f329725df3aa1adc9e625e0"
+        }
+      }
+    },
+    {
+      "claim_id": "DIV-0026",
+      "case_id": "AIBD-0187",
+      "title": "Medicare payments withheld in Operation Gold Rush",
+      "jurisdictions": [
+        "United States"
+      ],
+      "jurisdiction_label": "United States - Medicare",
+      "jurisdiction_currencies": [
+        "USD"
+      ],
+      "local_currency": "USD",
+      "currency_context": "The claim concerns the U.S. Medicare trust fund and federal enforcement.",
+      "source_basis": [
+        {
+          "kind": "national_program",
+          "url": "https://www.justice.gov/opa/pr/national-health-care-fraud-takedown-results-324-defendants-charged-connection-over-146",
+          "record_location": null,
+          "review_extent": "linked case and monetary-claim fields; original source not uniformly reopened"
+        }
+      ],
+      "preferred_amount_id": "primary",
+      "conversion_required": false,
+      "exceptions": [],
+      "source_currency": "USD",
+      "source_amount_text": "US$4.41 billion in escrow",
+      "additional_source_currencies": [],
+      "jurisdiction_basis": "national_program",
+      "public_context": "The amount concerns the U.S. Medicare trust fund and is reported in U.S. dollars."
+    },
+    {
+      "claim_id": "DIV-0027",
+      "case_id": "AIBD-0147",
+      "title": "Taichung EPB's AI smoke-recognition system catches a serial roadside waste burner in Dadu District",
+      "jurisdictions": [
+        "Taiwan"
+      ],
+      "jurisdiction_label": "Taichung, Taiwan",
+      "jurisdiction_currencies": [
+        "TWD"
+      ],
+      "local_currency": "TWD",
+      "currency_context": "The amount is a local fine ceiling. It remains contextual rather than a realized receipt.",
+      "source_basis": [
+        {
+          "kind": "case_location",
+          "url": "https://www.epb.taichung.gov.tw/3092215/post",
+          "record_location": "Taichung, Taiwan",
+          "review_extent": "linked case and monetary-claim fields; original source not uniformly reopened"
+        }
+      ],
+      "preferred_amount_id": "primary",
+      "conversion_required": false,
+      "exceptions": [
+        "monetary_role_unchanged"
+      ],
+      "source_currency": "TWD",
+      "source_amount_text": "新臺幣10萬元以下 (up to NT$100,000)",
+      "additional_source_currencies": [],
+      "jurisdiction_basis": "case_location",
+      "public_context": "The fine ceiling concerns Taichung, Taiwan, and is reported in New Taiwan dollars.",
+      "amount_parsing_overrides": {
+        "primary": {
+          "source_text": "新臺幣10萬元以下 (up to NT$100,000)",
+          "currency": "TWD",
+          "value": "100000",
+          "lower": null,
+          "upper": null,
+          "qualifier": "up_to",
+          "basis": "十萬 / 10萬 means 100,000 and 以下 means no more than. The English source expression also explicitly says up to NT$100,000. Preserve the ceiling despite the separate report of an actual penalty.",
+          "source_quote_sha256": "99835392d3abe97a91fe5e13d0739203c75a8ae4c40fd4575c41b6f0fb28cf74"
+        }
+      }
+    },
+    {
+      "claim_id": "DIV-0028",
+      "case_id": "AIBD-0238",
+      "title": "DARPA's AIxCC final: autonomous systems find 54 of 63 synthetic vulnerabilities, patch 43, and surface 18 real bugs in open-source code",
+      "jurisdictions": [
+        "United States"
+      ],
+      "jurisdiction_label": "United States - DARPA AIxCC",
+      "jurisdiction_currencies": [
+        "USD"
+      ],
+      "local_currency": "USD",
+      "currency_context": "The amount is a task cost in DARPA AIxCC, held in Las Vegas. It is a U.S. competition-cost context, not a sum assigned across competitors nationalities.",
+      "source_basis": [
+        {
+          "kind": "case_location",
+          "url": "https://www.darpa.mil/news/2025/aixcc-results",
+          "record_location": "Las Vegas, United States",
+          "review_extent": "linked case and monetary-claim fields; original source not uniformly reopened"
+        }
+      ],
+      "preferred_amount_id": "primary",
+      "conversion_required": false,
+      "exceptions": [
+        "monetary_role_unchanged"
+      ],
+      "source_currency": "USD",
+      "source_amount_text": "$152",
+      "additional_source_currencies": [],
+      "jurisdiction_basis": "case_location",
+      "public_context": "The task-cost figure concerns the U.S. DARPA AIxCC competition and is reported in U.S. dollars."
+    },
+    {
+      "claim_id": "DIV-0029",
+      "case_id": "AIBD-0207",
+      "title": "Sheng Siong's facial-recognition CCTV, given a shoplifter's face after a 10 September 2025 stock check at its Punggol Central outlet, matches her to six earlier wine thefts and alerts the manager's phone when she returns at noon the next day; staff stop her with three unscanned bottles, police arrest her, she repays the chain and is jailed eight days on 12 May 2026",
+      "jurisdictions": [
+        "Singapore"
+      ],
+      "jurisdiction_label": "Punggol, Singapore",
+      "jurisdiction_currencies": [
+        "SGD"
+      ],
+      "local_currency": "SGD",
+      "currency_context": "The restitution claim concerns Sheng Siong in Punggol.",
+      "source_basis": [
+        {
+          "kind": "case_location",
+          "url": "https://www.channelnewsasia.com/singapore/shoplifter-caught-sheng-siong-facial-recognition-tech-jail-6115421",
+          "record_location": "Punggol, Singapore",
+          "review_extent": "linked case and monetary-claim fields; original source not uniformly reopened"
+        }
+      ],
+      "preferred_amount_id": "primary",
+      "conversion_required": false,
+      "exceptions": [],
+      "source_currency": "SGD",
+      "source_amount_text": "about S$470",
+      "additional_source_currencies": [],
+      "jurisdiction_basis": "case_location",
+      "public_context": "The restitution concerns a Sheng Siong store in Punggol, Singapore, and is reported in Singapore dollars."
+    },
+    {
+      "claim_id": "DIV-0030",
+      "case_id": "AIBD-0150",
+      "title": "Lynn White of Long Beach, California, who lost an eviction jury trial with a lawyer, may have overturned the eviction on appeal with ChatGPT and Perplexity, which she used to find procedural errors and draft it, avoiding roughly $55,000 in penalties and over $18,000 in back rent",
+      "jurisdictions": [
+        "United States"
+      ],
+      "jurisdiction_label": "Long Beach, United States",
+      "jurisdiction_currencies": [
+        "USD"
+      ],
+      "local_currency": "USD",
+      "currency_context": "The avoided housing penalties concern a recipient in Long Beach, California.",
+      "source_basis": [
+        {
+          "kind": "case_location",
+          "url": "https://www.nbcnews.com/tech/innovation/ai-chatgpt-court-law-legal-lawyer-self-represent-pro-se-attorney-rcna230401",
+          "record_location": "Long Beach, United States",
+          "review_extent": "linked case and monetary-claim fields; original source not uniformly reopened"
+        }
+      ],
+      "preferred_amount_id": "primary",
+      "conversion_required": false,
+      "exceptions": [],
+      "source_currency": "USD",
+      "source_amount_text": "roughly $55,000",
+      "additional_source_currencies": [],
+      "jurisdiction_basis": "case_location",
+      "public_context": "The avoided penalties concern a tenant in Long Beach, California, and are reported in U.S. dollars."
+    },
+    {
+      "claim_id": "DIV-0031",
+      "case_id": "AIBD-0184",
+      "title": "Estimated Universal Credit overpayments avoided",
+      "jurisdictions": [
+        "United Kingdom"
+      ],
+      "jurisdiction_label": "United Kingdom - DWP benefits program",
+      "jurisdiction_currencies": [
+        "GBP"
+      ],
+      "local_currency": "GBP",
+      "currency_context": "The avoided-payment claim concerns the U.K. DWP benefits program. This does not assert that every U.K. territory is covered by the intervention.",
+      "source_basis": [
+        {
+          "kind": "national_program",
+          "url": "https://www.nao.org.uk/wp-content/uploads/2025/10/Tackling-benefit-overpayments-due-to-fraud-and-error.pdf",
+          "record_location": null,
+          "review_extent": "linked case and monetary-claim fields; original source not uniformly reopened"
+        }
+      ],
+      "preferred_amount_id": "primary",
+      "conversion_required": false,
+      "exceptions": [],
+      "source_currency": "GBP",
+      "source_amount_text": "Estimated £4.4 million",
+      "additional_source_currencies": [],
+      "jurisdiction_basis": "national_program",
+      "public_context": "The avoided-payment estimate concerns the U.K. Department for Work and Pensions and is reported in pounds sterling."
+    },
+    {
+      "claim_id": "DIV-0032",
+      "case_id": "AIBD-0163",
+      "title": "Quartz Solar annual imbalance-cost estimate",
+      "jurisdictions": [
+        "United Kingdom"
+      ],
+      "jurisdiction_label": "Great Britain electricity system",
+      "jurisdiction_currencies": [
+        "GBP"
+      ],
+      "local_currency": "GBP",
+      "currency_context": "The estimate concerns Great Britain electricity-system imbalance costs. The scope should not be expanded to all U.K. electricity markets.",
+      "source_basis": [
+        {
+          "kind": "case_location",
+          "url": "https://www.openclimatefix.org/insights/neso-adopts-ai-solar-forecasting-control-room",
+          "record_location": "United Kingdom",
+          "review_extent": "linked case and monetary-claim fields; original source not uniformly reopened"
+        }
+      ],
+      "preferred_amount_id": "primary",
+      "conversion_required": false,
+      "exceptions": [],
+      "source_currency": "GBP",
+      "source_amount_text": "At least £30 million per year",
+      "additional_source_currencies": [],
+      "jurisdiction_basis": "case_location",
+      "public_context": "The estimate concerns the Great Britain electricity system and is reported in pounds sterling."
+    },
+    {
+      "claim_id": "DIV-0033",
+      "case_id": "AIBD-0181",
+      "title": "Ghana Revenue Authority launches Publican AI trade analytics, which may have recovered GH¢15 million",
+      "jurisdictions": [
+        "Ghana"
+      ],
+      "jurisdiction_label": "Tema, Ghana",
+      "jurisdiction_currencies": [
+        "GHS"
+      ],
+      "local_currency": "GHS",
+      "currency_context": "The import-revenue recovery concerns Ghana Revenue Authority and Tema. The technology developer country does not set the currency.",
+      "source_basis": [
+        {
+          "kind": "case_location",
+          "url": "https://oecd.ai/en/incidents/2026-01-16-e77d",
+          "record_location": "Tema, Ghana",
+          "review_extent": "linked case and monetary-claim fields; original source not uniformly reopened"
+        }
+      ],
+      "preferred_amount_id": "primary",
+      "conversion_required": false,
+      "exceptions": [],
+      "source_currency": "GHS",
+      "source_amount_text": "GH¢15 million",
+      "additional_source_currencies": [],
+      "jurisdiction_basis": "case_location",
+      "public_context": "The recovered import revenue concerns Ghana Revenue Authority in Tema and is reported in Ghanaian cedis."
+    },
+    {
+      "claim_id": "DIV-0034",
+      "case_id": "AIBD-0202",
+      "title": "Gyeonggi ARES AI pig-weighing pilot cuts shipping age 5.6 days and lifts income per head 18% on six farms",
+      "jurisdictions": [
+        "South Korea"
+      ],
+      "jurisdiction_label": "Anseong, Pocheon and Yeoju, South Korea",
+      "jurisdiction_currencies": [
+        "KRW"
+      ],
+      "local_currency": "KRW",
+      "currency_context": "The income level concerns six South Korean pilot pig farms. It is not automatically an incremental gain.",
+      "source_basis": [
+        {
+          "kind": "case_location",
+          "url": "https://news.tf.co.kr/read/national/2299220.htm",
+          "record_location": "Anseong, Pocheon and Yeoju, South Korea",
+          "review_extent": "linked case and monetary-claim fields; original source not uniformly reopened"
+        }
+      ],
+      "preferred_amount_id": "primary",
+      "conversion_required": false,
+      "exceptions": [],
+      "source_currency": "KRW",
+      "source_amount_text": "KRW118,000 per pig (reported level)",
+      "additional_source_currencies": [],
+      "jurisdiction_basis": "case_location",
+      "public_context": "The income figure concerns pilot pig farms in Anseong, Pocheon and Yeoju, South Korea, and is reported in South Korean won."
+    },
+    {
+      "claim_id": "DIV-0035",
+      "case_id": "AIBD-0210",
+      "title": "Retirement holdings in TIAA’s reported scam intervention",
+      "jurisdictions": [
+        "United States"
+      ],
+      "jurisdiction_label": "U.S. retirement-account context - residence unreported",
+      "jurisdiction_currencies": [
+        "USD"
+      ],
+      "local_currency": "USD",
+      "currency_context": "USD is retained for the reported TIAA retirement-account amount. The U.S. financial context is narrower than a finding that the participant lived in the United States; the case does not report the participant location. No residence is inferred from headquarters.",
+      "source_basis": [
+        {
+          "kind": "financial_context",
+          "url": "https://fortune.com/2026/06/22/tiaa-ceo-thasunda-brown-duckett-retirement-crisis-annuity-income-america/",
+          "record_location": null,
+          "review_extent": "Original interview transcript read."
+        }
+      ],
+      "preferred_amount_id": "primary",
+      "conversion_required": false,
+      "exceptions": [
+        "beneficiary_residence_unreported",
+        "financial_context_only"
+      ],
+      "source_currency": "USD",
+      "source_amount_text": "over $3 million",
+      "additional_source_currencies": [],
+      "jurisdiction_basis": "financial_context",
+      "public_context": "The reported retirement-account amount is in U.S. dollars. The TIAA participant's place of residence is not reported."
+    },
+    {
+      "claim_id": "DIV-0037",
+      "case_id": "AIBD-0359",
+      "title": "VTTI/VDOT thermal-camera AI wildlife detection pilot on Route 460 near Grundy, Virginia: 97% detection accuracy and a 3 mph average speed drop at activated signs",
+      "jurisdictions": [
+        "United States"
+      ],
+      "jurisdiction_label": "Virginia, United States",
+      "jurisdiction_currencies": [
+        "USD"
+      ],
+      "local_currency": "USD",
+      "currency_context": "The reference is a societal valuation for a Virginia highway project, using Virginia crash valuations and a severity mix from five other states. It is not an AI saving.",
+      "source_basis": [
+        {
+          "kind": "case_location",
+          "url": "https://news.vt.edu/articles/2026/10/vtti-elk-live-driver-warning-detection-virginia.html",
+          "record_location": "Route 460 (Corridor Q) near Grundy, Buchanan County, Virginia, USA",
+          "review_extent": "Original institutional account read on 24 October 2026."
+        },
+        {
+          "kind": "case_location",
+          "url": "https://www.vdot.virginia.gov/media/vdotvirginiagov/projects/bristol/corridor-q-driver-safety-and-maintaining-habitat/VTRC-Evaluation-of-Wildlife-Crossing-Design-for-Corridor-Q-Final-Report_acc09032025_PM.pdf",
+          "record_location": "Corridor Q, Virginia, United States",
+          "review_extent": "Original analysis, pp. 41–42, table 12 and note c, read on 24 October 2026; Virginia valuation basis distinguished from five-state crash records."
+        }
+      ],
+      "preferred_amount_id": "primary",
+      "conversion_required": false,
+      "exceptions": [
+        "monetary_role_unchanged"
+      ],
+      "source_currency": "USD",
+      "source_amount_text": "$80,771.49 per elk crash",
+      "additional_source_currencies": [],
+      "jurisdiction_basis": "case_location",
+      "public_context": "The original analysis estimates $80,771.49 in comprehensive societal cost per elk crash for the Virginia project. This remains context only."
+    }
+  ]
+}

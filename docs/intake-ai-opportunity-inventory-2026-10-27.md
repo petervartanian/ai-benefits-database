@@ -1,0 +1,28 @@
+# AI Opportunity Inventory intake, October 27, 2026
+
+Added 16 records, taking AIBD from 584 to 600. Fifteen have external public sources. AIBD-0593 remains a submission-only, explicitly unverified proposal. Ten records concern intended benefits and six concern reported benefits. Benefit-depth scores remain unassessed.
+
+The original 584 records and their field profiles were preserved. New source notes distinguish original accounts, source relationships, access limits, and event versus publication or access dates.
+
+| ID | Case | Benefit status | Lead source |
+|---|---|---|---|
+| [AIBD-0585](https://petervartanian.xyz/aibd/records/AIBD-0585.html) | Cambium offers synthetic personas for market research | intended | [Introducing Chat with Personas](https://blog.cambium.ai/introducing-chat-with-personas) |
+| [AIBD-0586](https://petervartanian.xyz/aibd/records/AIBD-0586.html) | AI animated archival photographs for a historical film | reported | [Bringing Dorothea Lange’s Sealed Photographs to Life: Giovanni Abitante’s Runner-Up Mockumentary ‘I Am an American’](https://www.metamorph-award.com/post/bringing-dorothea-lange-s-sealed-photographs-to-life-giovanni-abitante-s-runner-up-mockumentary-i) |
+| [AIBD-0587](https://petervartanian.xyz/aibd/records/AIBD-0587.html) | KoBold used AI to characterize the Mingomba copper deposit | reported | [A First-Hand Perspective on Exploration, Part 2](https://www.pwc.com/zm/en/assets/pdf/zambia-mining-report-2024.pdf) |
+| [AIBD-0588](https://petervartanian.xyz/aibd/records/AIBD-0588.html) | KYield proposes AI-supported prevention of human-caused catastrophes | intended | [Kyield Releases the HumCat System for Prevention of Human-Caused Catastrophes](https://www.prnewswire.com/news-releases/kyield-releases-the-humcat-system-for-prevention-of-human-caused-catastrophes-300489916.html) |
+| [AIBD-0589](https://petervartanian.xyz/aibd/records/AIBD-0589.html) | XR Guild proposes an AI librarian for its ethics-resource collection | intended | [The Shifting Privacy Left Podcast: Building Safe AR / VR / MR / XR Technology with Avi Bar-Zeev](https://www.iheart.com/podcast/269-the-shifting-privacy-left-103595150/episode/s3e13-building-safe-ar-vr-187206230/) |
+| [AIBD-0590](https://petervartanian.xyz/aibd/records/AIBD-0590.html) | An AI interface connects users to library collections | reported | [The Library’s New Entryway](https://newsletter.dancohen.org/archive/the-librarys-new-entryway/) |
+| [AIBD-0591](https://petervartanian.xyz/aibd/records/AIBD-0591.html) | GrantRail demonstrates an AI-assisted education-grant portfolio concept | intended | [GrantRail - Measure conditions, not only outputs](https://grantrail.org/) |
+| [AIBD-0592](https://petervartanian.xyz/aibd/records/AIBD-0592.html) | BattlegroundAI reports advertising performance in school-board campaigns | reported | [BattlegroundAI: real-world results across every format](https://www.battlegroundai.com/) |
+| [AIBD-0593](https://petervartanian.xyz/aibd/records/AIBD-0593.html) | A proposal uses Copilot to combine records for homelessness support | intended | [AI Opportunity Inventory: Darkriderdesign proposal](https://docs.google.com/spreadsheets/d/1ZDVVXiGeMcKJlq4F3GvvZALDtLliGeJtdDV6Zhr_p-0/edit#gid=0) |
+| [AIBD-0594](https://petervartanian.xyz/aibd/records/AIBD-0594.html) | Open Data Labs reports fashion-preference prediction from consented data | reported | [Fortune 500 fashion brand](https://www.opendatalabs.com/case-studies/fortune-500-fashion-brand) |
+| [AIBD-0595](https://petervartanian.xyz/aibd/records/AIBD-0595.html) | VoteMate launches an AI assistant for ballot research | intended | [VoteMate Launches to Help Every American Vote with Confidence](https://www.globenewswire.com/news-release/2025/10/16/3167761/0/en/votemate-launches-to-help-every-american-vote-with-confidence.html) |
+| [AIBD-0596](https://petervartanian.xyz/aibd/records/AIBD-0596.html) | StratLoom describes AI-assisted curriculum development and literacy instruction | intended | [StratLoom Labs LLC - Instructional Systems and AI Education Consultancy](https://www.stratloomlabs.com/) |
+| [AIBD-0597](https://petervartanian.xyz/aibd/records/AIBD-0597.html) | Virginia pilots AI-assisted regulatory analysis, with savings attribution unresolved | intended | [Vulcan Technologies: AI Legal Cartography](https://www.ycombinator.com/companies/vulcan-technologies) |
+| [AIBD-0598](https://petervartanian.xyz/aibd/records/AIBD-0598.html) | Congressional caseworkers report easier reporting and case handling with Civic Revere | reported | [What Team Moulton Taught Us About Building GovTech Right](https://get-civic.com/articles/what-team-moulton-taught-us-about-building-govtech-right) |
+| [AIBD-0599](https://petervartanian.xyz/aibd/records/AIBD-0599.html) | AI generates property images for design discussions | intended | [Stage, Style + Edit Real Estate Images with EDIT by DIY Render](https://3das.com/edit/) |
+| [AIBD-0600](https://petervartanian.xyz/aibd/records/AIBD-0600.html) | An AI companion is being developed for style reflection | intended | [yourcore — mean what you wear](https://www.linkedin.com/posts/ckaraba_yourcore-find-your-authentic-style-activity-7408689806060417025-YA1E) |
+
+Source corrections include the synthetic nature of GrantRail demonstration figures, the preexisting Mingomba deposit, the limited attribution of Virginia regulatory savings to AI, and unresolved AI attribution in Civic workflow reports.
+
+No claimed campaign, voting, educational, health, or economic benefit was promoted to an independently verified effect solely because the application exists.

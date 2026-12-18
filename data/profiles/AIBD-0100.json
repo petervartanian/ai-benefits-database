@@ -1,0 +1,2745 @@
+{
+  "case_id": "AIBD-0100",
+  "catalog_version": "1.0.0",
+  "source_fingerprint": "be1166208f04b7548778432209474b2cd5681e92f02599c12cc54dfb165ee969",
+  "collection_refs": [
+    {
+      "collection_id": "aibd",
+      "version": "snapshot-8bf7cfec9cb185aa"
+    },
+    {
+      "collection_id": "aibd",
+      "version": "2026-10-25"
+    }
+  ],
+  "source_ids": [
+    "AIBD-0100-source-0001",
+    "AIBD-0100-source-0002",
+    "AIBD-0100-source-0003",
+    "AIBD-0100-source-0004",
+    "AIBD-0100-source-0005"
+  ],
+  "families": {
+    "strategic assessments": {
+      "state": "unresolved",
+      "reason": "The retained profile does not establish whether this case has a relevant record in the strategic assessments category.",
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Explicit unresolved assignment from the retained structured material. No new source inspection or substantive field review is claimed.",
+        "source_refs": [
+          "AIBD-0100-source-0001",
+          "AIBD-0100-source-0002",
+          "AIBD-0100-source-0003",
+          "AIBD-0100-source-0004"
+        ],
+        "record_fields": [],
+        "follow_up": "Establish whether a relevant strategic assessments record exists, identify its source and scope, and assess the individual questions."
+      },
+      "record_ids": []
+    },
+    "evaluations": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "records": [
+            {
+              "id": "AIBD-0100-E01",
+              "design": "facility-cluster randomized encouragement trial",
+              "facilities": 40,
+              "treatment_facilities": 20,
+              "control_facilities": 20,
+              "counties": 8,
+              "baseline_n": 6139,
+              "treatment_n": 3140,
+              "control_n": 2999,
+              "postpartum_respondents": 5509,
+              "postpartum_eligible": 6128,
+              "recruitment_start": "2021-11-08",
+              "recruitment_end": "2021-12-10",
+              "follow_up_end": "2022-08-24",
+              "outcomes": [
+                {
+                  "metric": "knowledge index",
+                  "effect_sd": 0.08,
+                  "ci95": [
+                    0.03,
+                    0.12
+                  ],
+                  "p": 0.002
+                },
+                {
+                  "metric": "birth preparedness index",
+                  "effect_sd": 0.08,
+                  "ci95": [
+                    0.02,
+                    0.13
+                  ],
+                  "p": 0.018
+                },
+                {
+                  "metric": "routine care-seeking index",
+                  "effect_sd": 0.07,
+                  "ci95": [
+                    0.03,
+                    0.11
+                  ],
+                  "p": 0.003
+                },
+                {
+                  "metric": "newborn care index",
+                  "effect_sd": 0.09,
+                  "ci95": [
+                    0.07,
+                    0.12
+                  ],
+                  "p_below": 0.001
+                },
+                {
+                  "metric": "postpartum care content index",
+                  "effect_sd": 0.06,
+                  "ci95": [
+                    0.01,
+                    0.12
+                  ],
+                  "p": 0.043
+                },
+                {
+                  "metric": "danger-sign care-seeking index",
+                  "ci95": [
+                    -0.01,
+                    0.08
+                  ],
+                  "p": 0.096,
+                  "statistically_significant": false
+                }
+              ],
+              "source_refs": [
+                "AIBD-0100-source-0001"
+              ],
+              "locator": "Tables 2–6 and abstract"
+            },
+            {
+              "id": "AIBD-0100-E02",
+              "design": "separate two-week comparison of helpdesk models",
+              "messages": 5323,
+              "outcome": "User-reported answer satisfaction",
+              "trim_ai_satisfaction_percent": 79.51,
+              "earlier_model_satisfaction_percent": 78.89,
+              "overall_statistically_significant": false,
+              "scope": "Technical comparison of responses, not maternal clinical outcomes or the whole-platform trial.",
+              "source_refs": [
+                "AIBD-0100-source-0002"
+              ],
+              "locator": "Online appendix, A/B experiment results"
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Original sources and locators are preserved with each observation.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0100-source-0001",
+          "AIBD-0100-source-0002"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "The original evaluation and any distinct follow-up analyses."
+      },
+      "record_ids": [
+        "AIBD-0100-E01",
+        "AIBD-0100-E02"
+      ]
+    },
+    "monetary observations": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "records": [
+            {
+              "id": "AIBD-0100-C01",
+              "type": "estimated_delivery_cost",
+              "amount": 0.74,
+              "currency": "USD",
+              "unit": "enrollee over time on platform",
+              "source_refs": [
+                "AIBD-0100-source-0003",
+                "AIBD-0100-source-0001"
+              ],
+              "locator": "R3 p. 2; R1 discussion citing ref. 36",
+              "components": [
+                "message delivery",
+                "technical infrastructure",
+                "field enrollment",
+                "county engagement"
+              ],
+              "price_base_year": null
+            },
+            {
+              "id": "AIBD-0100-M01",
+              "type": "provider_estimated_operating_saving",
+              "before": 819,
+              "after": 632,
+              "difference": 187,
+              "currency": "USD",
+              "unit": "month",
+              "scope": "NLP model and translation services",
+              "source_rounded_equivalent": {
+                "amount": 24000,
+                "currency": "KES",
+                "qualifier": "approximate equivalent of the source’s rounded US$200 monthly saving"
+              },
+              "source_refs": [
+                "AIBD-0100-source-0002"
+              ],
+              "locator": "p. 14626",
+              "verified_cash_saving": false
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Original sources and locators are preserved with each observation.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0100-source-0003",
+          "AIBD-0100-source-0001",
+          "AIBD-0100-source-0002"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "The reported costs, forecasts, or savings, with their separate scopes."
+      },
+      "record_ids": [
+        "AIBD-0100-C01",
+        "AIBD-0100-M01"
+      ]
+    },
+    "institutional decisions": {
+      "state": "unresolved",
+      "reason": "The retained profile does not establish whether this case has a relevant record in the institutional decisions category.",
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Explicit unresolved assignment from the retained structured material. No new source inspection or substantive field review is claimed.",
+        "source_refs": [
+          "AIBD-0100-source-0001",
+          "AIBD-0100-source-0002",
+          "AIBD-0100-source-0003",
+          "AIBD-0100-source-0004"
+        ],
+        "record_fields": [],
+        "follow_up": "Establish whether a relevant institutional decisions record exists, identify its source and scope, and assess the individual questions."
+      },
+      "record_ids": []
+    }
+  },
+  "fields": {
+    "actors[]": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "Jacaranda Health ran PROMPTS with Kenyan health facilities. Academic researchers and Innovations for Poverty Action evaluated it with the provider."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Affiliations and author contributions.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0100-source-0001"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Jacaranda Health ran PROMPTS with Kenyan health facilities. Academic researchers and Innovations for Poverty Action evaluated it with the provider."
+      }
+    },
+    "actors[].ownership_control": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "Jacaranda Health operated the platform. Participating facilities helped enroll women."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Intervention description.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0100-source-0001"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Jacaranda Health operated the platform. Participating facilities helped enroll women."
+      }
+    },
+    "ai_contribution": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "The trial evaluated the complete platform. It did not measure the separate effect of the NLP helpdesk."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Study design and limitations.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0100-source-0001"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "The trial evaluated the complete platform. It did not measure the separate effect of the NLP helpdesk."
+      }
+    },
+    "ai_relationship": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "The helpdesk used natural language processing to sort incoming questions."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Intervention description.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0100-source-0001"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "The helpdesk used natural language processing to sort incoming questions."
+      }
+    },
+    "assessments[].alternatives": {
+      "state": "unresolved",
+      "reason": "No documented set of alternative ratings or interpretations has been assigned for this case. Ratings for different stakeholder groups are not automatically alternatives to one another.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [
+          "ratings"
+        ],
+        "source_refs": [],
+        "follow_up": "Other ratings and disagreements are recorded only where a source documents them."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "Alternative ratings have not been established."
+      }
+    },
+    "assessments[].assessor_date": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "documented_field_review_events": [
+            {
+              "target_field": "assessments[].depth",
+              "reviewed_on": "2026-10-25",
+              "recorded_reviewer": null,
+              "reviewer_attribution": "The retained basis does not identify the reviewer by name.",
+              "method": "source_review",
+              "basis": "Application of the existing AIBD depth rubric to the reported benefit.",
+              "source_refs": [
+                "AIBD-0100-source-0001"
+              ],
+              "review_coverage": "complete"
+            },
+            {
+              "target_field": "assessments[].rationale",
+              "reviewed_on": "2026-10-25",
+              "recorded_reviewer": null,
+              "reviewer_attribution": "The retained basis does not identify the reviewer by name.",
+              "method": "source_review",
+              "basis": "Benefit depth is assessed separately from strength of evidence.",
+              "source_refs": [
+                "AIBD-0100-source-0001"
+              ],
+              "review_coverage": "complete"
+            },
+            {
+              "target_field": "outcomes[].claim",
+              "reviewed_on": "2026-10-25",
+              "recorded_reviewer": null,
+              "reviewer_attribution": "The retained basis does not identify the reviewer by name.",
+              "method": "source_review",
+              "basis": "Tables 2–6.",
+              "source_refs": [
+                "AIBD-0100-source-0001"
+              ],
+              "review_coverage": "complete"
+            },
+            {
+              "target_field": "outcomes[].status",
+              "reviewed_on": "2026-10-25",
+              "recorded_reviewer": null,
+              "reviewer_attribution": "The retained basis does not identify the reviewer by name.",
+              "method": "source_review",
+              "basis": "Methods and results.",
+              "source_refs": [
+                "AIBD-0100-source-0001"
+              ],
+              "review_coverage": "complete"
+            },
+            {
+              "target_field": "claims[].evidence_strength",
+              "reviewed_on": "2026-10-25",
+              "recorded_reviewer": null,
+              "reviewer_attribution": "The retained basis does not identify the reviewer by name.",
+              "method": "source_review",
+              "basis": "Methods, affiliations, and author contributions.",
+              "source_refs": [
+                "AIBD-0100-source-0001"
+              ],
+              "review_coverage": "complete"
+            },
+            {
+              "target_field": "ai_contribution",
+              "reviewed_on": "2026-10-25",
+              "recorded_reviewer": null,
+              "reviewer_attribution": "The retained basis does not identify the reviewer by name.",
+              "method": "source_review",
+              "basis": "Study design and limitations.",
+              "source_refs": [
+                "AIBD-0100-source-0001"
+              ],
+              "review_coverage": "complete"
+            },
+            {
+              "target_field": "ai_relationship",
+              "reviewed_on": "2026-10-25",
+              "recorded_reviewer": null,
+              "reviewer_attribution": "The retained basis does not identify the reviewer by name.",
+              "method": "source_review",
+              "basis": "Intervention description.",
+              "source_refs": [
+                "AIBD-0100-source-0001"
+              ],
+              "review_coverage": "complete"
+            }
+          ],
+          "scope": "These are the existing dated reviews of the named fields. They do not identify an original legacy rating assessor or date unless the event expressly does so.",
+          "human_approval_inferred": false
+        }
+      },
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Mapped from dated review provenance already stored on the named case fields. This mapping performs no new review and does not infer human approval or original rating authorship.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0100-source-0001"
+        ]
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial",
+      "display": {
+        "answer": "Dated reviews of the listed case fields are recorded. Each event retains its target, method, and any explicitly named reviewer; original legacy-rating attribution remains unresolved where it was not recorded."
+      }
+    },
+    "assessments[].depth": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "ratings": [
+            {
+              "group": "personal",
+              "depth": 2,
+              "reason": "Women had measurable improvements in knowledge and reported care practices."
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Application of the existing AIBD depth rubric to the reported benefit.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0100-source-0001"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Personal: 2"
+      }
+    },
+    "assessments[].display_confidence": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "confidence": "medium",
+          "evidence_word": "reported",
+          "claim_status": "Independently reported",
+          "basis": "Sources: one independent news report, two peer-reviewed studies from the makers and two reports from the deployer. The cited evidence includes no independent study or research report and no finding by an external body."
+        }
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Derived from the corrected source inventory; authorship and original findings are documented separately.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0100-source-0001",
+          "AIBD-0100-source-0002",
+          "AIBD-0100-source-0003",
+          "AIBD-0100-source-0004"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "The deployer's account"
+      }
+    },
+    "assessments[].rationale": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "Women had measurable improvements in knowledge and reported care practices."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Benefit depth is assessed separately from strength of evidence.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0100-source-0001"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Women had measurable improvements in knowledge and reported care practices."
+      }
+    },
+    "assessments[].rubric_version": {
+      "state": "unresolved",
+      "reason": "The version of the depth rubric under which the retained assessments were made has not been recorded. The current field-catalog version does not establish that historical rubric.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [
+          "ratings"
+        ],
+        "source_refs": [],
+        "follow_up": "The version of the rating scale that was used at the time is not yet known."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The version of the assessment rubric is unknown."
+      }
+    },
+    "assessments[].status_basis": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "Observed in a randomized evaluation."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Methods, Tables 1–6, discussion, and S1–S2 Text.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0100-source-0001"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Observed in a randomized evaluation."
+      }
+    },
+    "assessments[].target": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "Women’s health knowledge and reported care practices."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Tables 2–6.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0100-source-0001"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Women’s health knowledge and reported care practices."
+      }
+    },
+    "availability": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "Jacaranda reported continued operation in Kenya and an agreement for national expansion in Ghana during 2025."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Scale figures and Ghana section.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0100-source-0004"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Jacaranda reported continued operation in Kenya and an agreement for national expansion in Ghana during 2025."
+      }
+    },
+    "brief": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "answer": "Women invited to PROMPTS improved several measures of knowledge, preparation for childbirth, and reported care by 0.06–0.09 standard deviations.",
+          "source_refs": [
+            "AIBD-0100-source-0001",
+            "AIBD-0100-source-0002",
+            "AIBD-0100-source-0003",
+            "AIBD-0100-source-0004"
+          ],
+          "scope": "A presentation of the retained summary and available qualifications, not new evidence review or a complete synthesis of every claim."
+        }
+      },
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Curatorial presentation of the retained case summary and existing qualifications. No external source was opened and no new evidentiary judgment was made for this brief.",
+        "record_fields": [
+          "summary",
+          "title"
+        ],
+        "source_refs": [
+          "AIBD-0100-source-0001",
+          "AIBD-0100-source-0002",
+          "AIBD-0100-source-0003",
+          "AIBD-0100-source-0004"
+        ]
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial",
+      "display": {
+        "answer": "Women invited to PROMPTS improved several measures of knowledge, preparation for childbirth, and reported care by 0.06–0.09 standard deviations."
+      }
+    },
+    "case_kind": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "classification": "evaluation or study",
+          "answer": "The record centers on a cluster randomized trial of the platform.",
+          "scope": "The period and activity described in the case."
+        }
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "record_fields": [
+          "account",
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0100-source-0001"
+        ],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "The record centers on a cluster randomized trial of the platform."
+      }
+    },
+    "case_links[]": {
+      "state": "unresolved",
+      "reason": "No related case is recorded.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "The record links no related case.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "claims[].evidence_links": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "links": [
+            {
+              "proposition": "Original trial of the complete platform, with sample, methods, outcomes, and limitations.",
+              "source_refs": [
+                "AIBD-0100-source-0001"
+              ],
+              "locator": "Methods, Tables 1–6, discussion, and S1–S2 Text."
+            },
+            {
+              "proposition": "Original technical account of the earlier classifier, TRIM-AI, deployment date, response workflow, and estimated operating costs.",
+              "source_refs": [
+                "AIBD-0100-source-0002"
+              ],
+              "locator": "pp. 14621–26 and online appendix."
+            },
+            {
+              "proposition": "Original provider estimate of lifetime cost per enrollee and description of the clinical helpdesk.",
+              "source_refs": [
+                "AIBD-0100-source-0003"
+              ],
+              "locator": "p. 2, costs; p. 3, helpdesk and AI."
+            },
+            {
+              "proposition": "Later cumulative enrollment and service expansion, distinct from the trial’s measured effects.",
+              "source_refs": [
+                "AIBD-0100-source-0004"
+              ],
+              "locator": "Opening scale figures and Ghana expansion section."
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Original-source lineage.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0100-source-0001",
+          "AIBD-0100-source-0002",
+          "AIBD-0100-source-0003",
+          "AIBD-0100-source-0004"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "The sources are linked to the findings that they support."
+      }
+    },
+    "claims[].evidence_strength": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "answer": "Independently reported. Sources: one independent news report, the makers' peer-reviewed study, two reports from the deployer and the evaluators' peer-reviewed study. The cited evidence includes no independent study or report and no finding by a regulator or court.",
+          "evidence_word": "reported",
+          "claim_status": "Independently reported"
+        }
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "record_fields": [
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0100-source-0001",
+          "AIBD-0100-source-0002",
+          "AIBD-0100-source-0003",
+          "AIBD-0100-source-0004",
+          "AIBD-0100-source-0005"
+        ],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Independently reported. Sources: one independent news report, the makers' peer-reviewed study, two reports from the deployer and the evaluators' peer-reviewed study. The cited evidence includes no independent study or report and no finding by a regulator or court."
+      }
+    },
+    "claims[].missingness": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "The trial evaluated the whole platform, so it did not measure the separate effect of the natural-language processing helpdesk. The trial was not powered for clinical outcomes. The helpdesk system changed in June 2022, during follow-up."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "record_fields": [
+          "account",
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0100-source-0001",
+          "AIBD-0100-source-0002",
+          "AIBD-0100-source-0003",
+          "AIBD-0100-source-0004",
+          "AIBD-0100-source-0005"
+        ],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The trial evaluated the whole platform, so it did not measure the separate effect of the natural-language processing helpdesk. The trial was not powered for clinical outcomes. The helpdesk system changed in June 2022, during follow-up."
+      }
+    },
+    "claims[].proposition": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "Offering the complete platform improved several reported measures of knowledge and care."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Results.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0100-source-0001"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Offering the complete platform improved several reported measures of knowledge and care."
+      }
+    },
+    "cross_border_flows[]": {
+      "state": "not_reported",
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Affiliations and technical setup.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0100-source-0001",
+          "AIBD-0100-source-0002"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "reason": "The technical work involved Kenyan and U.S. institutions and Google Cloud services. The papers do not establish where participants’ messages were stored.",
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "The technical work involved Kenyan and U.S. institutions and Google Cloud services. The papers do not establish where participants’ messages were stored."
+      }
+    },
+    "decisions[].action_outcome": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established institutional decisions record for this case. Applicability of action and observed consequence remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0100-source-0001",
+          "AIBD-0100-source-0002",
+          "AIBD-0100-source-0003",
+          "AIBD-0100-source-0004"
+        ],
+        "follow_up": "First establish whether a relevant institutional decisions record exists. Then identify its source and assign action and observed consequence without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The result of an institutional decision is not established."
+      },
+      "family": "institutional decisions"
+    },
+    "decisions[].grounds": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established institutional decisions record for this case. Applicability of decision grounds and alternatives remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0100-source-0001",
+          "AIBD-0100-source-0002",
+          "AIBD-0100-source-0003",
+          "AIBD-0100-source-0004"
+        ],
+        "follow_up": "First establish whether a relevant institutional decisions record exists. Then identify its source and assign decision grounds and alternatives without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The grounds for an institutional decision are unclear."
+      },
+      "family": "institutional decisions"
+    },
+    "decisions[].institution_task": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established institutional decisions record for this case. Applicability of institution and decision remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0100-source-0001",
+          "AIBD-0100-source-0002",
+          "AIBD-0100-source-0003",
+          "AIBD-0100-source-0004"
+        ],
+        "follow_up": "First establish whether a relevant institutional decisions record exists. Then identify its source and assign institution and decision without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "A relevant institutional decision has not been established."
+      },
+      "family": "institutional decisions"
+    },
+    "decisions[].success_criterion": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established institutional decisions record for this case. Applicability of what would show success remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0100-source-0001",
+          "AIBD-0100-source-0002",
+          "AIBD-0100-source-0003",
+          "AIBD-0100-source-0004"
+        ],
+        "follow_up": "First establish whether a relevant institutional decisions record exists. Then identify its source and assign what would show success without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The criterion for a successful institutional decision is unclear."
+      },
+      "family": "institutional decisions"
+    },
+    "deployment_stage": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "classification": "scaling",
+          "answer": "The system was being scaled up. PROMPTS was already enrolling women across Kenya when the trial introduced it to new facilities.",
+          "scope": "The period and activity described in the case."
+        }
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "record_fields": [
+          "account",
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0100-source-0001"
+        ],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "The system was being scaled up. PROMPTS was already enrolling women across Kenya when the trial introduced it to new facilities."
+      }
+    },
+    "economics[].amount": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "Jacaranda estimated US$0.74 per enrollee over their time on PROMPTS. The technical paper reports monthly NLP costs falling from US$819 to US$632."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "R3 p. 2; R2 p. 14626.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0100-source-0003",
+          "AIBD-0100-source-0002"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Jacaranda estimated US$0.74 per enrollee over their time on PROMPTS. The technical paper reports monthly NLP costs falling from US$819 to US$632."
+      }
+    },
+    "economics[].costs[]": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "The enrollment estimate covers messages, technical infrastructure, enrollment work, and county partnerships."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "R1 discussion citing R3.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0100-source-0003",
+          "AIBD-0100-source-0002"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "The enrollment estimate covers messages, technical infrastructure, enrollment work, and county partnerships."
+      }
+    },
+    "economics[].counterfactual": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "The technical comparison is the earlier Google Cloud classifier plus translation versus TRIM-AI."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "R2 p. 14626.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0100-source-0003",
+          "AIBD-0100-source-0002"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "The technical comparison is the earlier Google Cloud classifier plus translation versus TRIM-AI."
+      }
+    },
+    "economics[].currency_price_basis": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "The sources report U.S. dollars. The technical paper also gives about KES 24,000 for its rounded monthly saving of about US$200."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "R3 p. 2; R2 p. 14626.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0100-source-0003",
+          "AIBD-0100-source-0002"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "The sources report U.S. dollars. The technical paper also gives about KES 24,000 for its rounded monthly saving of about US$200."
+      }
+    },
+    "economics[].gross_net": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "The enrollment figure is a cost. The technical saving covers model and translation services, not the full health program."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "R2 p. 14626; R3 p. 2.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0100-source-0003",
+          "AIBD-0100-source-0002"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "The enrollment figure is a cost. The technical saving covers model and translation services, not the full health program."
+      }
+    },
+    "economics[].measure_type": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "A provider estimate of enrollment cost and a separate estimate of NLP operating costs."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "R3 p. 2; R2 p. 14626.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0100-source-0003",
+          "AIBD-0100-source-0002"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "A provider estimate of enrollment cost and a separate estimate of NLP operating costs."
+      }
+    },
+    "economics[].period_unit": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "Per enrollee over their time on the platform, and per month for the separate NLP estimate."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "R3 p. 2; R2 p. 14626.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0100-source-0003",
+          "AIBD-0100-source-0002"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Per enrollee over their time on the platform, and per month for the separate NLP estimate."
+      }
+    },
+    "economics[].realization": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "Both figures are provider estimates. The trial did not audit them or measure a net monetary benefit."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "R3 p. 2; R2 p. 14626.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0100-source-0003",
+          "AIBD-0100-source-0002"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Both figures are provider estimates. The trial did not audit them or measure a net monetary benefit."
+      }
+    },
+    "economics[].recipient_payer": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "Jacaranda and its partners fund delivery. Participants use PROMPTS free of charge."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "R1 intervention; R3 p. 2.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0100-source-0003",
+          "AIBD-0100-source-0002"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Jacaranda and its partners fund delivery. Participants use PROMPTS free of charge."
+      }
+    },
+    "economics[].return_payback": {
+      "state": "not_reported",
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Cost discussion and provider estimates.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0100-source-0001",
+          "AIBD-0100-source-0002",
+          "AIBD-0100-source-0003"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "reason": "No full financial return or payback period is reported.",
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "No full financial return or payback period is reported."
+      }
+    },
+    "economics[].valuation_method": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "Jacaranda supplied the operating estimates. Subtracting US$632 from US$819 gives US$187 per month."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "R2 p. 14626.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0100-source-0003",
+          "AIBD-0100-source-0002"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Jacaranda supplied the operating estimates. Subtracting US$632 from US$819 gives US$187 per month."
+      }
+    },
+    "editorial.capture_quality": {
+      "state": "not_assessed",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "editorial.inclusion_decision": {
+      "state": "not_assessed",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "editorial.information_gaps": {
+      "state": "not_assessed",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "editorial.review_state": {
+      "state": "not_assessed",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].ai_uplift": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "The evaluation did not separate automated triage from information, reminders, or clinician support."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Design and limitations.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0100-source-0001"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "The evaluation did not separate automated triage from information, reminders, or clinician support."
+      }
+    },
+    "evaluations[].comparator": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "Women at control facilities were not systematically introduced to PROMPTS, although they could join independently."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Intervention and design.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0100-source-0001"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Women at control facilities were not systematically introduced to PROMPTS, although they could join independently."
+      }
+    },
+    "evaluations[].design": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "Twenty facilities introduced PROMPTS and twenty continued usual care. Assignment was stratified within counties."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Methods and S1 Text.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0100-source-0001"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Twenty facilities introduced PROMPTS and twenty continued usual care. Assignment was stratified within counties."
+      }
+    },
+    "evaluations[].effect": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "Five indices improved by 0.06–0.09 standard deviations. Care-seeking for danger signs showed no statistically significant difference."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Abstract and Tables 2–6.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0100-source-0001"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Five indices improved by 0.06–0.09 standard deviations. Care-seeking for danger signs showed no statistically significant difference."
+      }
+    },
+    "evaluations[].exposure": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "Among treatment participants surveyed during pregnancy, 1,453 of 1,700 reported joining PROMPTS."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Results, uptake.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0100-source-0001"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Among treatment participants surveyed during pregnancy, 1,453 of 1,700 reported joining PROMPTS."
+      }
+    },
+    "evaluations[].id": {
+      "state": "value_present",
+      "value": {
+        "kind": "identifiers",
+        "identifiers": [
+          "AIBD-0100-E01",
+          "AIBD-0100-E02"
+        ],
+        "role": "evaluations"
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Identifiers assigned to the evaluations described here.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0100-source-0001",
+          "AIBD-0100-source-0002"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "AIBD-0100-E01, AIBD-0100-E02"
+      }
+    },
+    "evaluations[].measurement_method": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "Telephone surveys measured knowledge and reported care. Analysis compared assigned groups and accounted for clustering by facility."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Methods.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0100-source-0001"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Telephone surveys measured knowledge and reported care. Analysis compared assigned groups and accounted for clustering by facility."
+      }
+    },
+    "evaluations[].metric": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "Knowledge, birth preparation, routine and danger-sign care, newborn care, and postpartum care content."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Outcome definitions; Tables 2–6.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0100-source-0001"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Knowledge, birth preparation, routine and danger-sign care, newborn care, and postpartum care content."
+      }
+    },
+    "evaluations[].reproduction_materials": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "The public repository contains analysis code and documentation. Participant data remain restricted under the study’s approvals."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Data availability; repository README at https://github.com/RVatsa96/prompts-evaluation.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0100-source-0001"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "The public repository contains analysis code and documentation. Participant data remain restricted under the study’s approvals."
+      }
+    },
+    "evaluations[].setting_sample": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "There were 6,139 participants at 40 facilities. Researchers completed 5,509 of 6,128 eligible postpartum interviews."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Flow diagram; pp. 12–13.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0100-source-0001"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "There were 6,139 participants at 40 facilities. Researchers completed 5,509 of 6,128 eligible postpartum interviews."
+      }
+    },
+    "evaluations[].uncertainty_limitations": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "Outcomes were self-reported. The study was not powered for clinical outcomes, and a parallel nurse-training program could have influenced care."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Strengths and limitations.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0100-source-0001"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Outcomes were self-reported. The study was not powered for clinical outcomes, and a parallel nurse-training program could have influenced care."
+      }
+    },
+    "external_references[]": {
+      "state": "unresolved",
+      "reason": "The revised record no longer states this information.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "The record revision removed the mapped value.",
+        "record_fields": [
+          "registry_ids",
+          "source_collection",
+          "source_entry",
+          "paired_incident"
+        ],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "follow_up[]": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "For July–September 2025, Jacaranda reported cumulative reach of 3,580,095 mothers across 23 Kenyan counties and 1,500 facilities."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Opening scale figures.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0100-source-0004"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "For July–September 2025, Jacaranda reported cumulative reach of 3,580,095 mothers across 23 Kenyan counties and 1,500 facilities."
+      }
+    },
+    "human_oversight": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "Clinical staff prepared responses and handled escalated messages. The authors of the technical evaluation asked users whether automated answers were helpful."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Deployment section and online appendix.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0100-source-0002"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Clinical staff prepared responses and handled escalated messages. The authors of the technical evaluation asked users whether automated answers were helpful."
+      }
+    },
+    "id": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "id": "AIBD-0100"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "id"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "infrastructure_dependencies[]": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "Women needed access to a phone that could receive texts. The service also needed mobile networks, facility enrollment, and clinical helpdesk staff."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Eligibility and intervention.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0100-source-0001"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Women needed access to a phone that could receive texts. The service also needed mobile networks, facility enrollment, and clinical helpdesk staff."
+      }
+    },
+    "outcomes[].beneficiaries": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "Women attending participating facilities who had access to a mobile phone."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Eligibility.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0100-source-0001"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Women attending participating facilities who had access to a mobile phone."
+      }
+    },
+    "outcomes[].beneficiary_count": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "outcomes[].benefit_type": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "Improved health knowledge and use of recommended maternal and newborn care."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Tables 2–6.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0100-source-0001"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Improved health knowledge and use of recommended maternal and newborn care."
+      }
+    },
+    "outcomes[].claim": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "The invitation to use PROMPTS improved several measures of knowledge, preparation, and care."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Tables 2–6.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0100-source-0001"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "The invitation to use PROMPTS improved several measures of knowledge, preparation, and care."
+      }
+    },
+    "outcomes[].distribution": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "The trial covered public and faith-based facilities in eight counties. It excluded women without phone access."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Setting and eligibility.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0100-source-0001"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "The trial covered public and faith-based facilities in eight counties. It excluded women without phone access."
+      }
+    },
+    "outcomes[].duration": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "The trial enrolled women in November and December 2021 and followed them through August 2022, from pregnancy into the early postpartum period. Jacaranda Health reported cumulative reach of 3,580,095 mothers in its report for July–September 2025."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "record_fields": [
+          "account",
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0100-source-0001",
+          "AIBD-0100-source-0002",
+          "AIBD-0100-source-0003",
+          "AIBD-0100-source-0004",
+          "AIBD-0100-source-0005"
+        ],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The trial enrolled women in November and December 2021 and followed them through August 2022, from pregnancy into the early postpartum period. Jacaranda Health reported cumulative reach of 3,580,095 mothers in its report for July–September 2025."
+      }
+    },
+    "outcomes[].id": {
+      "state": "unresolved",
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "reason": "The case has not been divided into separately identified stakeholder-specific outcomes. Its case identifier names the entry, not an enumerated benefit; outcome boundaries and stable identifiers need an explicit editorial decision.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Not yet checked against the sources.",
+        "record_fields": [
+          "summary"
+        ],
+        "source_refs": [],
+        "follow_up": "An editorial decision is needed that delineates distinct outcomes before assigning identifiers; case and stakeholder counts are not outcome counts."
+      }
+    },
+    "outcomes[].stakeholder_group": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "Pregnant and postpartum women and their newborns."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Study population.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0100-source-0001"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Pregnant and postpartum women and their newborns."
+      }
+    },
+    "outcomes[].status": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "A randomized evaluation measured the improvements."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Methods and results.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0100-source-0001"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "A randomized evaluation measured the improvements."
+      }
+    },
+    "outcomes[].tradeoffs": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "The service depended on phone access and did not replace clinical care. Jacaranda Health's head of programs told Talk Africa that some mothers have no phone or cannot read Kiswahili. A doctor cautioned against overreliance on automated systems. The researchers did not establish effects on deaths or serious illness."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "record_fields": [
+          "account",
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0100-source-0001",
+          "AIBD-0100-source-0002",
+          "AIBD-0100-source-0003",
+          "AIBD-0100-source-0004",
+          "AIBD-0100-source-0005"
+        ],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The service depended on phone access and did not replace clinical care. Jacaranda Health's head of programs told Talk Africa that some mothers have no phone or cannot read Kiswahili. A doctor cautioned against overreliance on automated systems. The researchers did not establish effects on deaths or serious illness."
+      }
+    },
+    "outcomes[].unexpected": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "Better knowledge and care were the intended benefits."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Study objectives.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0100-source-0001"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Better knowledge and care were the intended benefits."
+      }
+    },
+    "places[]": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "Forty facilities participated across Kajiado, Kilifi, Kirinyaga, Kisii, Meru, Narok, Nyeri, and Siaya counties in Kenya."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Study setting and Table 1.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0100-source-0001"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Forty facilities participated across Kajiado, Kilifi, Kirinyaga, Kisii, Meru, Narok, Nyeri, and Siaya counties in Kenya."
+      }
+    },
+    "publication_terms": {
+      "state": "not_assessed",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "purpose": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "PROMPTS provided pregnancy information, reminders, and help with questions through text messages."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Intervention description, pp. 5–6.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0100-source-0001"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "PROMPTS provided pregnancy information, reminders, and help with questions through text messages."
+      }
+    },
+    "record_dates": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "date_observed": "2022-08-24",
+          "date_basis": "event",
+          "date_precision": "day"
+        }
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "record_fields": [
+          "date_observed",
+          "date_basis",
+          "date_precision"
+        ],
+        "source_refs": [
+          "AIBD-0100-source-0001"
+        ],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Observed August 24, 2022. The trial's last data collection, the postpartum follow-up, ended on August 24, 2022, so the measured results date to that day."
+      }
+    },
+    "replication.attempts[]": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "The later report documents expansion, rather than a new randomized test of the Kenyan trial result."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Scale and expansion sections.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0100-source-0004"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "The later report documents expansion, rather than a new randomized test of the Kenyan trial result."
+      }
+    },
+    "replication.conditions": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "Women need access to SMS, facilities must support enrollment, and clinicians must be available for escalated questions."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Intervention and eligibility.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0100-source-0001"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Women need access to SMS, facilities must support enrollment, and clinicians must be available for escalated questions."
+      }
+    },
+    "revision_history[]": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "revisions": [
+            {
+              "date": "2026-10-20",
+              "change": "Record drafted from the cited sources.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-10-20",
+              "change": "Linked a related incident.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-10-20",
+              "change": "Reworded the helpdesk description so that roughly 86% of messages receive automated guidance and only escalations reach clinical agents, and restated authorship so that Harvard holds the first and joint senior authorships, the IPA authors did data curation, investigation and supervision, five authors are Jacaranda Health employees, and the USAID DIV and Gates grants were awarded to the Jacaranda Health team.",
+              "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11835334/",
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-10-21",
+              "change": "Benefit type set to Improved Physical Health under Trustible's full taxonomy of 23 types; it was Improved Learning among the six first used.",
+              "source": "https://trustible.ai/post/a-framework-for-measuring-the-benefits-of-ai/",
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-10-21",
+              "change": "Added what the benefit is measured against, what happened since from the cited sources.",
+              "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11835334/; https://jacarandahealth.org/ypoagriw/2025/11/Q3-2025-Impact-Report-1.pdf",
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-10-21",
+              "change": "Country of the developer and the deployer added from the organization's own site or a registry.",
+              "source": "https://www.jacarandahealth.org/; https://www.jacarandahealth.org/",
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-10-21",
+              "change": "Rewrote a rating reason, the account and the statement of the system's part in shorter sentences and expanded the abbreviations, leaving the facts and quotations unchanged.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-10-25",
+              "change": "Updated the system details, methods, outcomes, limitations, costs and source lineage from the original evidence and supporting material.",
+              "source": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1004527",
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-10-29",
+              "change": "Removed the link to a related incident.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-10-29",
+              "change": "Added one source, an independent one; recorded one other attempt to repeat the benefit.",
+              "source": "https://www.talkafrica.co.ke/ai-supported-text-service-helps-kenyan-mothers-but-information-alone-is-not-enough/",
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-10-29",
+              "change": "Edited the headline, summary, metric, account of events for accuracy and clarity; restated earlier revision notes.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-10-29",
+              "change": "Classified the record as an aggregate result, a benefit measured across many people or cases.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-10-30",
+              "change": "Rewrote the prose in plain sentences, with its facts, figures and quotations unchanged.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-10-31",
+              "change": "Removed the references to other databases.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-10-31",
+              "change": "Linked the record to its broad benefits, the O*NET work activities that the AI performed.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-10-31",
+              "change": "Rewrote the prose in plain sentences, with its facts, figures and quotations unchanged.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-01",
+              "change": "Placed the benefit under its broad categories and recorded its reach, duration, distribution and frequency from its sources.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-01",
+              "change": "One source tied to the makers no longer counts as a commissioned evaluation.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-03",
+              "change": "Reworded the title and account in the house style. No fact changed.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-11",
+              "change": "Dated the later outcome and added its quotation and the model that now answers mothers.",
+              "source": "https://jacarandahealth.org/ypoagriw/2025/11/Q3-2025-Impact-Report-1.pdf",
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-12-13",
+              "change": "Rewrote the headline and the description for a reader who knows none of the names in them. The facts and figures are unchanged.",
+              "source": null,
+              "editor": "AIBD"
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "revisions"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "sector": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "Maternal and newborn health."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Introduction.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0100-source-0001"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Maternal and newborn health."
+      }
+    },
+    "sources[].access_version": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "previous_review": {
+            "text": "Original papers, relevant supplements, technical appendix, and provider reports were inspected. Model exposure by trial participant remains unresolved.",
+            "provenance": {
+              "kind": "source_review",
+              "basis": "Methods, Tables 1–6, discussion, and S1–S2 Text.; pp. 14621–26 and online appendix.; p. 2, costs; p. 3, helpdesk and AI.; Opening scale figures and Ghana expansion section.",
+              "record_fields": [],
+              "source_refs": [
+                "AIBD-0100-source-0001",
+                "AIBD-0100-source-0002",
+                "AIBD-0100-source-0003",
+                "AIBD-0100-source-0004"
+              ],
+              "reviewed_on": "2026-10-25"
+            }
+          },
+          "reviewed_on": "2026-10-27",
+          "latest_inspections": [
+            {
+              "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1004527",
+              "source_refs": [
+                "AIBD-0100-source-0001"
+              ],
+              "title": "original",
+              "relationship": "original",
+              "contribution": "The cluster trial assessed the entire SMS platform and self-reported outcomes, with no significant danger-sign care-seeking effect.",
+              "locator": "Abstract, Methods and findings; Conclusions",
+              "access_status": "content inspected"
+            },
+            {
+              "url": "https://ojs.aaai.org/index.php/AAAI/article/view/26709",
+              "source_refs": [
+                "AIBD-0100-source-0002"
+              ],
+              "title": "original",
+              "relationship": "original",
+              "contribution": "The NLP paper dates TRIM-AI deployment to June 2022 and describes English-Swahili messages and prioritization for human helpdesk agents.",
+              "locator": "Abstract",
+              "access_status": "content inspected"
+            }
+          ],
+          "latest_limitations": "The two abstracts establish the distinction; detailed timing of each participant’s exposure to each NLP version is not available."
+        }
+      },
+      "display": {
+        "answer": "The two abstracts establish the distinction; detailed timing of each participant’s exposure to each NLP version is not available."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Access results recorded for the specific sources and passages listed in the lineage assessment.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0100-source-0001",
+          "AIBD-0100-source-0002"
+        ],
+        "reviewed_on": "2026-10-27"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete"
+    },
+    "sources[].citation_locator": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "The trial provides the benefit findings. Its references lead to the original NLP paper and provider cost estimate. A later provider report covers expansion."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Methods, Tables 1–6, discussion, and S1–S2 Text.; pp. 14621–26 and online appendix.; p. 2, costs; p. 3, helpdesk and AI.; Opening scale figures and Ghana expansion section.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0100-source-0001",
+          "AIBD-0100-source-0002",
+          "AIBD-0100-source-0003",
+          "AIBD-0100-source-0004"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "The trial provides the benefit findings. Its references lead to the original NLP paper and provider cost estimate. A later provider report covers expansion."
+      }
+    },
+    "sources[].id": {
+      "state": "value_present",
+      "value": {
+        "kind": "identifiers",
+        "identifiers": [
+          "AIBD-0100-source-0001",
+          "AIBD-0100-source-0002",
+          "AIBD-0100-source-0003",
+          "AIBD-0100-source-0004",
+          "AIBD-0100-source-0005"
+        ],
+        "role": "Existing evidence items, in their original order"
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Retained evidence in the reviewed order.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0100-source-0001",
+          "AIBD-0100-source-0002",
+          "AIBD-0100-source-0003",
+          "AIBD-0100-source-0004"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "AIBD-0100-source-0001, AIBD-0100-source-0002, AIBD-0100-source-0003, AIBD-0100-source-0004"
+      }
+    },
+    "sources[].language": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "English."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Methods, Tables 1–6, discussion, and S1–S2 Text.; pp. 14621–26 and online appendix.; p. 2, costs; p. 3, helpdesk and AI.; Opening scale figures and Ghana expansion section.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0100-source-0001",
+          "AIBD-0100-source-0002",
+          "AIBD-0100-source-0003",
+          "AIBD-0100-source-0004"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "English."
+      }
+    },
+    "sources[].relationship": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "The benefit study includes both outside researchers and Jacaranda. The technical and cost claims come from the developer partnership and provider."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Methods, Tables 1–6, discussion, and S1–S2 Text.; pp. 14621–26 and online appendix.; p. 2, costs; p. 3, helpdesk and AI.; Opening scale figures and Ghana expansion section.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0100-source-0001",
+          "AIBD-0100-source-0002",
+          "AIBD-0100-source-0003",
+          "AIBD-0100-source-0004"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "The benefit study includes both outside researchers and Jacaranda. The technical and cost claims come from the developer partnership and provider."
+      }
+    },
+    "sources[].upstream_sources": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "reviewed_on": "2026-10-27",
+          "lead_source_ref": "AIBD-0100-source-0001",
+          "retained_source_order": [
+            "AIBD-0100-source-0001",
+            "AIBD-0100-source-0002",
+            "AIBD-0100-source-0003",
+            "AIBD-0100-source-0004",
+            "AIBD-0100-source-0005"
+          ],
+          "origins": [
+            {
+              "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1004527",
+              "title": "Impact Evaluation of a Digital Health Platform Empowering Kenyan Women across the Pregnancy-Postpartum Care Continuum: A Cluster Randomized Controlled Trial",
+              "locator": "Methods, Tables 1–6, discussion, and S1–S2 Text.",
+              "contribution": "Original trial of the complete platform, with sample, methods, outcomes, and limitations.",
+              "relationship": "Primary study by researchers from Harvard, the World Bank, Innovations for Poverty Action, and Jacaranda Health. Five authors were Jacaranda employees.",
+              "source_refs": [
+                "AIBD-0100-source-0001"
+              ],
+              "access": "Original publisher PDF downloaded. Methods, results, discussion, references, and the complete randomization and exclusions supplements were read. The protocol was downloaded and searched, not fully reviewed.",
+              "publication_date": "2025-02-03",
+              "latest_inspection": {
+                "title": "original",
+                "relationship": "original",
+                "contribution": "The cluster trial assessed the entire SMS platform and self-reported outcomes, with no significant danger-sign care-seeking effect.",
+                "locator": "Abstract, Methods and findings; Conclusions",
+                "access_status": "content inspected"
+              }
+            },
+            {
+              "url": "https://journals.plos.org/plosmedicine/article/file?id=10.1371/journal.pmed.1004527&type=printable",
+              "locator": "Published article.",
+              "contribution": "Published article.",
+              "relationship": "Access copy, supplement, or earlier version of the same work.",
+              "source_refs": [
+                "AIBD-0100-source-0001"
+              ]
+            },
+            {
+              "url": "https://journals.plos.org/plosmedicine/article/file?id=10.1371/journal.pmed.1004527.s004&type=supplementary",
+              "locator": "S1 Text, randomization.",
+              "contribution": "S1 Text, randomization.",
+              "relationship": "Access copy, supplement, or earlier version of the same work.",
+              "source_refs": [
+                "AIBD-0100-source-0001"
+              ]
+            },
+            {
+              "url": "https://journals.plos.org/plosmedicine/article/file?id=10.1371/journal.pmed.1004527.s005&type=supplementary",
+              "locator": "S2 Text, outcomes omitted or changed from preregistration.",
+              "contribution": "S2 Text, outcomes omitted or changed from preregistration.",
+              "relationship": "Access copy, supplement, or earlier version of the same work.",
+              "source_refs": [
+                "AIBD-0100-source-0001"
+              ]
+            },
+            {
+              "url": "https://ojs.aaai.org/index.php/AAAI/article/view/26709",
+              "title": "A Continual Pre-Training Approach to Tele-Triaging Pregnant Women in Kenya",
+              "locator": "pp. 14621–26 and online appendix.",
+              "contribution": "Original technical account of the earlier classifier, TRIM-AI, deployment date, response workflow, and estimated operating costs.",
+              "relationship": "Primary technical study by the developers and Jacaranda Health.",
+              "source_refs": [
+                "AIBD-0100-source-0002"
+              ],
+              "access": "Original publisher PDF and complete two-page online appendix were read in the cited sections.",
+              "publication_date": "2023-06-26",
+              "latest_inspection": {
+                "title": "original",
+                "relationship": "original",
+                "contribution": "The NLP paper dates TRIM-AI deployment to June 2022 and describes English-Swahili messages and prioritization for human helpdesk agents.",
+                "locator": "Abstract",
+                "access_status": "content inspected"
+              }
+            },
+            {
+              "url": "https://ojs.aaai.org/index.php/AAAI/article/download/26709/26481",
+              "locator": "Published technical paper.",
+              "contribution": "Published technical paper.",
+              "relationship": "Access copy, supplement, or earlier version of the same work.",
+              "source_refs": [
+                "AIBD-0100-source-0002"
+              ]
+            },
+            {
+              "url": "https://raw.githubusercontent.com/wenbozhangjs/AAAI2023-paper-appendix/main/AAAI23_paper_appendix.pdf",
+              "locator": "Original online appendix.",
+              "contribution": "Original online appendix.",
+              "relationship": "Access copy, supplement, or earlier version of the same work.",
+              "source_refs": [
+                "AIBD-0100-source-0002"
+              ]
+            },
+            {
+              "url": "https://jacarandahealth.org/ypoagriw/2023/11/PROMPTS-BROCHURE-V4.pdf",
+              "title": "PROMPTS",
+              "locator": "p. 2, costs; p. 3, helpdesk and AI.",
+              "contribution": "Original provider estimate of lifetime cost per enrollee and description of the clinical helpdesk.",
+              "relationship": "Provider’s own operational account. This is the source that R1 cites for cost and some platform details.",
+              "source_refs": [
+                "AIBD-0100-source-0003"
+              ],
+              "access": "Original PDF downloaded. Cost, helpdesk, and expansion sections were read. The publication day and price-base year are not established by the URL."
+            },
+            {
+              "url": "https://jacarandahealth.org/ypoagriw/2025/11/Q3-2025-Impact-Report-1.pdf",
+              "title": "Q3 Impact Report 2025",
+              "locator": "Opening scale figures and Ghana expansion section.",
+              "contribution": "Later cumulative enrollment and service expansion, distinct from the trial’s measured effects.",
+              "relationship": "Original provider report. Enrollment totals are reach, not counts of people with a measured benefit.",
+              "source_refs": [
+                "AIBD-0100-source-0004"
+              ],
+              "access": "Original PDF downloaded. The title, scale figures, and Ghana expansion section were read. The reporting quarter is known; the upload path does not establish publication on November 1."
+            }
+          ],
+          "excluded_or_consolidated_sources": [
+            {
+              "old_source_ref": "AIBD-0100-source-0001",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11835334/",
+              "retained_source_ref": "AIBD-0100-source-0001",
+              "reason": "Mirror or version consolidated into the original work."
+            }
+          ],
+          "review_scope": "Original evidence, systems, evaluation methods and results, costs, chronology, human roles, limitations, and follow-up.",
+          "chronology_source": {
+            "source_ref": "AIBD-0100-source-0001",
+            "role": "The methods establish recruitment on 8 November–10 December 2021 and follow-up through 24 August 2022."
+          },
+          "source_relationship_note": "Versions, supplements, reanalyses, and repeated developer statements are not independent replications.",
+          "latest_review": {
+            "reviewed_on": "2026-10-27",
+            "status": "partial_original",
+            "source_inspections": [
+              {
+                "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1004527",
+                "source_refs": [
+                  "AIBD-0100-source-0001"
+                ],
+                "title": "original",
+                "relationship": "original",
+                "contribution": "The cluster trial assessed the entire SMS platform and self-reported outcomes, with no significant danger-sign care-seeking effect.",
+                "locator": "Abstract, Methods and findings; Conclusions",
+                "access_status": "content inspected"
+              },
+              {
+                "url": "https://ojs.aaai.org/index.php/AAAI/article/view/26709",
+                "source_refs": [
+                  "AIBD-0100-source-0002"
+                ],
+                "title": "original",
+                "relationship": "original",
+                "contribution": "The NLP paper dates TRIM-AI deployment to June 2022 and describes English-Swahili messages and prioritization for human helpdesk agents.",
+                "locator": "Abstract",
+                "access_status": "content inspected"
+              }
+            ],
+            "limitations": "The two abstracts establish the distinction; detailed timing of each participant’s exposure to each NLP version is not available.",
+            "origin_chain": "Retained citation to the original report or research article."
+          },
+          "scope": "The listed original sources or intermediaries were inspected for the identified claims. Access limits remain explicit.",
+          "ordering_basis": "The existing lead supports the central case account. Additional material records the original evidence and its qualifications; source independence is assessed separately."
+        }
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "record_fields": [
+          "account",
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0100-source-0001",
+          "AIBD-0100-source-0002",
+          "AIBD-0100-source-0003",
+          "AIBD-0100-source-0004",
+          "AIBD-0100-source-0005"
+        ],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The authors of the trial in PLOS Medicine cite the technical paper for the natural-language processing system and Jacaranda Health's brochure for costs. The figures on later reach come from Jacaranda Health's own impact report for July–September 2025. Talk Africa reported on October 13, 2026, from its interviews with a PROMPTS user, a doctor and Jacaranda Health's head of programs."
+      }
+    },
+    "strategic_assessments[]": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established strategic assessments record for this case. Applicability of geopolitical interpretation remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0100-source-0001",
+          "AIBD-0100-source-0002",
+          "AIBD-0100-source-0003",
+          "AIBD-0100-source-0004"
+        ],
+        "follow_up": "First establish whether a relevant strategic assessments record exists. Then identify its source and assign geopolitical interpretation without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The geopolitical implications are unclear."
+      },
+      "family": "strategic assessments"
+    },
+    "summary": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "Women invited to PROMPTS improved several measures of knowledge, preparation for childbirth, and reported care by 0.06–0.09 standard deviations."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Methods, Tables 1–6, discussion, and S1–S2 Text.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0100-source-0001"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Women invited to PROMPTS improved several measures of knowledge, preparation for childbirth, and reported care by 0.06–0.09 standard deviations."
+      }
+    },
+    "systems[].autonomy_permissions": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "In the documented TRIM-AI workflow, sufficiently confident classifications triggered vetted replies. Failed or uncertain exchanges went to staff."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Deployment section and online appendix.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0100-source-0002"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "In the documented TRIM-AI workflow, sufficiently confident classifications triggered vetted replies. Failed or uncertain exchanges went to staff."
+      }
+    },
+    "systems[].component_role": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "Natural language processing classified messages for routine replies or clinical helpdesk review."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Intervention description, p. 6.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0100-source-0001"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Natural language processing classified messages for routine replies or clinical helpdesk review."
+      }
+    },
+    "systems[].deployment_configuration": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "The later TRIM-AI classifier adapted a multilingual model using 939,819 messages, then trained for 58 intents on 107,714 labeled messages."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "pp. 14623–24.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0100-source-0002"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "The later TRIM-AI classifier adapted a multilingual model using 939,819 messages, then trained for 58 intents on 107,714 labeled messages."
+      }
+    },
+    "systems[].inputs_outputs": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "Women sent questions by SMS. The platform classified their intent and urgency, then provided guidance or routed the message to clinicians."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Intervention description, p. 6.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0100-source-0001"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Women sent questions by SMS. The platform classified their intent and urgency, then provided guidance or routed the message to clinicians."
+      }
+    },
+    "systems[].model_name": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "An earlier Google Cloud classifier preceded TRIM-AI. The later system adapted XLM-RoBERTa-large as XLM-RoBERTa-JH."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "pp. 14621–24, 14626.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0100-source-0002"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "An earlier Google Cloud classifier preceded TRIM-AI. The later system adapted XLM-RoBERTa-large as XLM-RoBERTa-JH."
+      }
+    },
+    "systems[].model_version": {
+      "state": "unresolved",
+      "provenance": {
+        "kind": "source_review",
+        "basis": "R1 study dates; R2 pp. 14623–24 and deployment date on p. 14626.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0100-source-0001",
+          "AIBD-0100-source-0002"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "reason": "The exact deployment release and each trial participant’s exposure to it are not reported.",
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "The exact deployment release and each trial participant’s exposure to it are not reported.",
+        "editor_note": "The trial ran from November 2021 through August 2022, while the technical paper dates TRIM-AI deployment to June 2022. Its use during the latter part of follow-up is plausible, but the trial does not report participants’ exposure by model.",
+        "inferred": true
+      }
+    },
+    "systems[].product_name": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "PROMPTS."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Intervention description.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0100-source-0001"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "PROMPTS."
+      }
+    },
+    "systems[].provider": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "Jacaranda Health."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Intervention description.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0100-source-0001"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Jacaranda Health."
+      }
+    },
+    "taxonomy_crosswalks[]": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "mapping": [
+            {
+              "taxonomy": "Trustible AI Benefits Framework",
+              "version": "2024-05-01",
+              "dimension": "Benefit type",
+              "category": "Improved Physical Health",
+              "relationship": "exact retained category",
+              "inferred": false,
+              "source_url": "https://trustible.ai/ai-benefits/improved-physical-health/",
+              "basis_field": "benefit_type"
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "derivation",
+        "basis": "The retained benefit category is linked to its published definition. OECD task correspondences are qualified inferences from the stated system and purpose, with their textual basis retained.",
+        "record_fields": [
+          "benefit_type",
+          "system",
+          "purpose",
+          "ai_role"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial",
+      "display": {
+        "answer": "The benefit falls under Trustible’s “Improved Physical Health” category.",
+        "inferred": false
+      }
+    },
+    "title": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "PROMPTS improves pregnant women’s knowledge and reported care in Kenya"
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Methods, Tables 1–6, discussion, and S1–S2 Text.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0100-source-0001"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "PROMPTS improves pregnant women’s knowledge and reported care in Kenya"
+      }
+    },
+    "version": {
+      "state": "value_present",
+      "value": {
+        "kind": "identifiers",
+        "identifiers": [
+          "be1166208f04b7548778432209474b2cd5681e92f02599c12cc54dfb165ee969"
+        ],
+        "role": "SHA-256 of normalized original case data"
+      },
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Deterministic content version assigned by the local migration.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "complete"
+    },
+    "workflow": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "Women received scheduled messages and reminders and could text the helpdesk. Clinicians handled questions that required human review."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Intervention description.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0100-source-0001"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Women received scheduled messages and reminders and could text the helpdesk. Clinicians handled questions that required human review."
+      }
+    }
+  },
+  "curation_complete": false
+}

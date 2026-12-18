@@ -1,0 +1,13 @@
+{% extends "shell.html" %}
+{% set page = 'removed' %}
+{% set page_description = "This benefit is not shown for now." %}
+{% block title %}{{ hidden.id }}, not shown for now - {{ site.name }}{% endblock %}
+{% block styles %}<meta name="robots" content="noindex"><link rel="stylesheet" href="{{ root }}benefit.css?v={{ asset_versions['benefit.css'] }}">{% endblock %}
+{% block main %}
+<article class="doc">
+  <h1>{{ hidden.id }} is not shown for now</h1>
+  <p>{{ (hidden.headline or hidden.title)|plain }}</p>
+  <p>Only the parties to this benefit support it. For now the site shows a benefit once a source that is independent of the parties supports it. The benefit stays in the <a href="../benefits.html?open=data">data</a>.</p>
+  <p><a href="../">All benefits</a></p>
+</article>
+{% endblock %}

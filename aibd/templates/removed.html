@@ -1,0 +1,13 @@
+{% extends "shell.html" %}
+{% set page = 'removed' %}
+{% set page_description = "This benefit was removed from the database." %}
+{% block title %}{{ removed.id }}, removed - {{ site.name }}{% endblock %}
+{% block styles %}<meta name="robots" content="noindex"><link rel="stylesheet" href="{{ root }}benefit.css?v={{ asset_versions['benefit.css'] }}">{% endblock %}
+{% block main %}
+<article class="doc">
+  <h1>{{ removed.id }} was removed</h1>
+  <p>{{ removed.title }}</p>
+  <p>{{ removed.reason }} It left the database on {{ removed.date|fmt_date }}.</p>
+  <p><a href="../">All benefits</a></p>
+</article>
+{% endblock %}

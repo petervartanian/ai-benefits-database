@@ -1,0 +1,113 @@
+/*
+  Access-Control-Allow-Origin: *
+  Strict-Transport-Security: max-age=31556952
+  Access-Control-Expose-Headers: Link
+
+/*.txt
+  Content-Type: text/plain; charset=utf-8
+
+/*.md
+  Content-Type: text/markdown; charset=utf-8
+
+/aibd/*
+  Content-Usage: train-ai=y
+  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'; upgrade-insecure-requests
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: SAMEORIGIN
+  Referrer-Policy: strict-origin-when-cross-origin
+
+/aibd/data/*
+  Link: <https://petervartanian.xyz/aibd/>; rel="collection"; type="text/html"
+  Link: <https://petervartanian.xyz/aibd/linkset.json>; rel="linkset"; type="application/linkset+json"
+
+/aibd/croissant.json
+  Content-Type: application/ld+json
+  Link: <https://petervartanian.xyz/aibd/>; rel="describes"; type="text/html"
+  Link: <https://petervartanian.xyz/aibd/linkset.json>; rel="linkset"; type="application/linkset+json"
+
+/aibd/linkset.json
+  Content-Type: application/linkset+json
+
+# The descriptions of the data in other formats, each with the type that its readers expect.
+/aibd/data/csv-metadata.json
+  Content-Type: application/csvm+json
+
+/aibd/data/ro-crate-metadata.json
+  Content-Type: application/ld+json
+
+/aibd/data/*.csv
+  Link: <https://petervartanian.xyz/aibd/data/csv-metadata.json>; rel="describedby"; type="application/csvm+json"
+
+/aibd/datacite.json
+  Content-Type: application/vnd.datacite.datacite+json
+
+/aibd/datacite.xml
+  Content-Type: application/vnd.datacite.datacite+xml
+
+/aibd/openapi.json
+  Content-Type: application/vnd.oai.openapi+json;version=3.1
+
+/aibd/benefit/*.bib
+  Content-Type: application/x-bibtex; charset=utf-8
+
+/aibd/data/*.sqlite
+  Content-Type: application/vnd.sqlite3
+
+/aibd/*.jsonld
+  Content-Type: application/ld+json
+
+/aibd/benefit/:id.json
+  Link: <https://petervartanian.xyz/aibd/benefit/:id.html>; rel="collection"; type="text/html"
+
+/aibd/benefit/:id.bib
+  Link: <https://petervartanian.xyz/aibd/benefit/:id.html>; rel="describes"; type="text/html"
+
+/aibd/CITATION.cff
+  Content-Type: application/yaml
+
+/aibd/aibd.bib
+  Content-Type: application/x-bibtex; charset=utf-8
+
+/aibd/aibd.ris
+  Content-Type: application/x-research-info-systems; charset=utf-8
+
+/aibd/aibd.csl.json
+  Content-Type: application/vnd.citationstyles.csl+json
+
+/aibd/opensearch.xml
+  Content-Type: application/opensearchdescription+xml
+
+# The builds request each file below with ?v=<hash of its contents>, so the file at such an
+# address never changes and browsers may keep it for a year without asking again.
+/aibd/*.css
+  Cache-Control: public, max-age=31536000, immutable
+
+/aibd/*.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/aibd/fonts/optimized/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/aibd/front/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/aibd/browse.json
+  Cache-Control: public, max-age=31536000, immutable
+
+/aibd/browse-*.json
+  Cache-Control: public, max-age=31536000, immutable
+
+/assets/css/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/assets/js/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# Files that the pages request by a fixed name: the Modes' faces and drawings, the flags and the
+# banknote mockups. They change rarely, so browsers keep them for a day. The placeholder matches
+# one path segment, so the versioned faces in fonts/optimized keep their year.
+/aibd/fonts/:file
+  Cache-Control: public, max-age=86400
+
+/aibd/*.svg
+  Cache-Control: public, max-age=86400

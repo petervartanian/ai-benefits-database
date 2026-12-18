@@ -1,0 +1,202 @@
+{% extends "base.html" %}
+{% set page = monetary_slug|default('money') %}
+{% set dataset_page = true %}
+{% set collection_name = monetary_name|default('Monetary outcomes') %}
+{% set collection_slug = monetary_slug|default('money') %}
+{% set all_claims = dividend.published + dividend.pending + dividend.context %}
+{% from "_case_metadata.html" import identity, case_date, review_dates with context %}
+{% set currency_options = namespace(values=[]) %}
+{% set jurisdiction_options = namespace(values=[]) %}
+{% for claim in all_claims %}
+  {% for jurisdiction in claim.jurisdictions|default([]) %}{% if jurisdiction not in jurisdiction_options.values %}{% set jurisdiction_options.values = jurisdiction_options.values + [jurisdiction] %}{% endif %}{% endfor %}
+  {% for currency in claim.local_currencies|default(claim.currencies) %}{% if currency not in currency_options.values %}{% set currency_options.values = currency_options.values + [currency] %}{% endif %}{% endfor %}
+  {% if claim.has_unstated_local_currency|default(claim.has_unstated_currency) and 'Unstated' not in currency_options.values %}{% set currency_options.values = currency_options.values + ['Unstated'] %}{% endif %}
+{% endfor %}
+{% block title %}{{ collection_name }}: Monetary outcomes - {{ site.name }}{% endblock %}
+{% block bodyclass %}money-page{% endblock %}
+{% block mainclass %}stack{% endblock %}
+{% block before_app_scripts %}<script src="{{ root }}search.js?v={{ asset_versions['search.js'] }}" defer></script>{% endblock %}
+{% block styles %}<link rel="stylesheet" href="{{ root }}datasets.css?v={{ asset_versions['datasets.css'] }}">
+<link rel="stylesheet" href="{{ root }}dividend.css?v={{ asset_versions['dividend.css'] }}">{% endblock %}
+{% block scripts %}<script src="{{ root }}dividend.js?v={{ asset_versions['dividend.js'] }}" defer></script>{% endblock %}
+
+{% macro claim_row(claim) %}
+{% set case = records_by_id.get(claim.case_id) if records_by_id is defined else records|selectattr('id', 'equalto', claim.case_id)|first %}
+{% set checked_sources = claim.sources|selectattr('reviewed_at')|list %}
+<li id="{{ claim.id }}" data-dv-row data-type="{{ claim.financial_type }}" data-category="{{ claim.monetary_group }}" data-status="{{ claim.realization }}" data-currencies="{{ (claim.local_currencies|default(claim.currencies) + (['Unstated'] if claim.has_unstated_local_currency|default(claim.has_unstated_currency) else []))|join(',') }}" data-jurisdictions="{{ claim.jurisdictions|default([])|join('|') }}" data-title="{{ claim.title }}" data-case-title="{{ claim.case_title }}" data-checked="{{ checked_sources|map(attribute='reviewed_at')|sort|last if checked_sources else '' }}">
+  <div class="money-row-body">
+    <header class="money-claim-head">
+    {% if case %}<p class="collection-date">{{ case_date(case) }}</p>{% endif %}
+    <h3><a href="{{ root }}{{ claim.case_url }}">{{ claim.title }}</a></h3>
+    {% set case_context = (case.headline or case.title) if case else claim.case_title %}
+    {% if case_context != claim.title %}<p class="money-case">{{ case_context|headline_html }}</p>{% endif %}
+    </header>
+    <div class="money-entry-grid">
+    <div class="money-ledger">
+    {% for amount in claim.amounts %}
+    <div class="money-amount" data-dv-amount data-currency="{{ amount.currency or 'Unstated' }}" data-local-currency="{{ amount.local_currency or amount.currency or 'Unstated' }}" data-relationship="{{ amount.relationship }}" data-local-primary="{{ 'true' if amount.local_primary|default(true) else 'false' }}" data-usd-primary="{{ 'true' if amount.usd_primary|default(true) else 'false' }}" data-usd-available="{{ 'true' if amount.usd_display else 'false' }}"{% if not amount.local_primary|default(true) %} hidden{% endif %}>
+      <p class="metric"><span data-dv-local-value>{{ amount.local_display or amount.amount_display }}</span>{% if amount.usd_display %}<span data-dv-usd-value hidden>{{ amount.usd_display }}</span>{% endif %}</p>
+      <p class="money-type">{{ claim.financial_type_label }}</p>
+      <div class="meta"><span>{{ amount.realization_label }}</span><span data-dv-denomination>{{ amount.local_currency or amount.currency or 'Currency unstated' }}</span></div>
+      {% if amount.local_derived %}<p class="money-conversion" data-dv-local-note>Equivalent at {{ dividend.fx.label }} rates.</p>{% endif %}
+      {% if not amount.usd_display %}<p class="money-conversion" data-dv-usd-note hidden>{{ amount.usd_note or 'No conversion to USD is available for this amount.' }}</p>{% endif %}
+    </div>
+    {% endfor %}
+    <p class="money-claim-sources">{{ claim.sources|length }} source{{ 's' if claim.sources|length != 1 }} for the claim</p>
+    {% if claim.reviewed_on %}<p class="money-reviewed">Monetary claim assessed <time datetime="{{ claim.reviewed_on }}">{{ claim.reviewed_on|fmt_date }}</time></p>{% endif %}
+    </div>
+    {% if case %}<div class="money-case-identity">{{ identity(case, true, jurisdictions=claim.jurisdictions, location_label='Where the claim applies') }}</div>{% endif %}
+    </div>
+    {% if case %}
+    <div class="money-case-foot">
+      <div class="money-case-mark">{{ mobile(case) }}</div>
+      <div class="money-case-evidence">{% set source_count = case|sources|length %}<a href="{{ root }}benefit/{{ case.id }}.html#sources" title="Publications may describe the same observation.">{{ source_count }} publication{{ 's' if source_count != 1 }}</a></div>
+      <div class="collection-review-dates">{{ review_dates(case) }}</div>
+      <button type="button" class="case-select" data-keep="{{ case.id }}" data-keep-label="Compare benefit" data-kept-label="Selected" aria-label="Compare benefit: {{ claim.title }}" aria-pressed="false">Compare benefit</button>
+    </div>
+    {% endif %}
+    {% set amount_source = claim.sources|first %}{% if amount_source %}<p class="money-evidence-source">{% if amount_source.url %}<a href="{{ amount_source.url }}" rel="noopener">{{ amount_source.title or amount_source.citation }}</a>{% else %}{{ amount_source.title or amount_source.citation }}{% endif %}</p>{% endif %}
+    <details class="money-detail" id="{{ claim.id }}-evidence">
+      <summary>Details<span class="visually-hidden"> for {{ claim.title }}</span></summary>
+      <div class="money-detail-body">
+        <p>{{ claim.summary }}</p>
+        <dl class="props facts money-facts">
+          <div><dt>Reported amount</dt><dd>{{ claim.source_display|default(claim.amount_display) }}</dd></div>
+          {% if claim.currency_context %}<div><dt>Currency</dt><dd>{{ claim.currency_context }}</dd></div>{% endif %}
+          {% for amount in claim.amounts if amount.local_primary and amount.local_derived %}<div><dt>Local equivalent</dt><dd>{{ amount.local_display }}. {{ amount.local_note }}</dd></div>{% endfor %}
+          {% for amount in claim.amounts if amount.usd_primary and amount.usd_display and amount.currency != 'USD' %}<div><dt>USD equivalent</dt><dd>{{ amount.usd_display }}. {{ amount.usd_note }}</dd></div>{% endfor %}
+          <div><dt>Beneficiary</dt><dd>{{ claim.beneficiary }}</dd></div>
+          <div><dt>Paid by</dt><dd>{{ claim.payer }}</dd></div>
+          <div><dt>Unit</dt><dd>{{ claim.unit }}</dd></div>
+          <div><dt>Period</dt><dd>{{ claim.period }}</dd></div>
+          <div><dt>Basis of the amount</dt><dd>{{ claim.amount_basis|replace('_', ' ')|capitalize }}</dd></div>
+          <div><dt>Accounting</dt><dd>{{ claim.accounting_boundary }}</dd></div>
+          <div><dt>Comparison</dt><dd>{{ claim.comparator }}</dd></div>
+          <div><dt>AI's part</dt><dd>{{ claim.ai_attribution }}</dd></div>
+        </dl>
+        {% for limitation in claim.limitations %}<p class="money-limit">{{ limitation }}</p>{% endfor %}
+        {% for overlap in claim.overlap_flags %}<p class="money-limit">{{ overlap }}</p>{% endfor %}
+        {% for source in claim.sources %}
+        <div class="money-source">
+          <p>{% if source.url %}<a href="{{ source.url }}" rel="noopener">{{ source.title or source.citation }}</a>{% else %}{{ source.title or source.citation }}{% endif %}{% if source.date %}, <time datetime="{{ source.date }}">{{ source.date }}</time>{% endif %}</p>
+          {% if source.quote %}<blockquote>{{ source.quote }}</blockquote>{% endif %}
+          {% if source.locator %}<p class="meta">{{ source.locator }}</p>{% endif %}
+          <div class="meta">{% if source.written_by and source.written_by != 'unknown' %}<span>{{ {'makers': 'Reported by the developer', 'deployer': 'Reported by the deployer', 'beneficiary': 'Reported by the beneficiary', 'independent': 'Independent source'}.get(source.written_by, source.written_by) }}</span>{% endif %}{% if source.reviewed_at %}<span>{{ 'Excerpt checked' if source.review_method == 'indexed_excerpt' else 'Source checked' }} {{ source.reviewed_at }}</span>{% endif %}</div>
+        </div>
+        {% endfor %}
+        {% for amount in claim.amounts if amount.relationship != 'primary' %}
+        <section class="money-additional-amount" aria-labelledby="{{ claim.id }}-{{ amount.id }}-title">
+          <h4 id="{{ claim.id }}-{{ amount.id }}-title">{{ amount.relationship_label }}: {{ amount.amount_display }}{% if amount.currency %} ({{ amount.currency }}){% endif %}</h4>
+          {% if amount.equivalence_note %}<p>{{ amount.equivalence_note }}</p>{% endif %}
+          <dl class="props facts money-facts">
+            <div><dt>Reported amount</dt><dd>{{ amount.source_display|default(amount.amount_display) }}</dd></div>
+            {% if amount.usd_display and amount.currency != 'USD' %}<div><dt>Basis in USD</dt><dd>{{ amount.usd_note }}</dd></div>{% endif %}
+            <div><dt>Unit</dt><dd>{{ amount.unit }}</dd></div>
+            <div><dt>Period</dt><dd>{{ amount.period }}</dd></div>
+            <div><dt>Status</dt><dd>{{ amount.realization_label }}</dd></div>
+            <div><dt>Accounting</dt><dd>{{ amount.accounting_boundary }}</dd></div>
+            {% if amount.price_basis %}<div><dt>Basis of the price</dt><dd>{{ amount.price_basis }}</dd></div>{% endif %}
+          </dl>
+          {% for source in amount.sources %}
+          <div class="money-source">
+            <p>{% if source.url %}<a href="{{ source.url }}" rel="noopener">{{ source.title or source.citation }}</a>{% else %}{{ source.title or source.citation }}{% endif %}{% if source.date %}, <time datetime="{{ source.date }}">{{ source.date }}</time>{% endif %}</p>
+            {% if source.quote %}<blockquote>{{ source.quote }}</blockquote>{% endif %}
+            {% if source.locator %}<p class="meta">{{ source.locator }}</p>{% endif %}
+            {% if source.reviewed_at %}<p class="meta">{{ 'Excerpt checked' if source.review_method == 'indexed_excerpt' else 'Source checked' }} {{ source.reviewed_at }}</p>{% endif %}
+          </div>
+          {% endfor %}
+          {% if not amount.source_checked and amount.review_note %}<p>{{ amount.review_note }}</p>{% endif %}
+        </section>
+        {% endfor %}
+        {% if claim.curation_status == 'awaiting_review' and claim.review_note %}<p>{{ claim.review_note }}</p>{% endif %}
+        <p class="money-identifier">{{ claim.id }}, {{ claim.case_id }}</p>
+      </div>
+    </details>
+  </div>
+</li>
+{% endmacro %}
+
+{% block main %}
+<div class="money-collection" data-dividend aria-labelledby="money-title">
+  <div class="money-opening">
+    <header class="money-head sheet">
+      <p class="money-subtitle">{{ collection_name }}</p>
+      <h1 id="money-title"><span>Monetary outcomes</span><svg class="money-cornucopia" viewBox="0 0 78 54" aria-hidden="true" focusable="false">
+      <path class="cornucopia-paper" d="M35 11C27 17 26 28 18 36C13 41 7 42 4 39C7 47 18 48 29 42C39 36 47 29 52 24Z"/>
+      <path d="M29 20c4 3 7 8 7 14M24 29c3 2 5 6 5 10M18 36c2 2 4 5 4 8M12 40l3 5"/>
+      <path class="cornucopia-hatch" d="m26 39 5-5m-8 8 5-5m-9 7 4-4m-8 5 3-3M30 24l3 2m-6 2 6 4"/>
+      <ellipse class="cornucopia-paper" cx="43" cy="20" rx="8" ry="14" transform="rotate(-36 43 20)"/>
+      <path d="M36 12c-3 3-1 11 4 17M39 10c5 0 11 6 13 12"/>
+      <path class="cornucopia-paper" d="M51 12C50 5 57 3 61 4C59 10 55 12 51 12Z"/>
+      <path d="m51 12 7-6"/>
+      <path class="cornucopia-paper" d="M53 14C48 11 45 16 47 21C48 26 51 28 54 25C57 28 61 24 61 19C61 14 57 12 55 14"/>
+      <path d="M55 14c-1-3 0-5 2-6m-8 9c-1 2 0 4 1 5"/>
+      <path class="cornucopia-paper" d="M64 19c-4-1-3 3-6 7c-4 5 0 11 5 11s9-5 6-10c-3-4-2-7-5-8Z"/>
+      <path d="m64 19 1-4m-5 14c-1 2 0 4 2 5"/>
+      <path class="cornucopia-paper" d="M65 18c1-5 6-6 10-5c-2 5-6 6-10 5Z"/>
+      <path d="m65 18 7-3"/>
+      <g class="cornucopia-paper"><circle cx="43" cy="28" r="2.6"/><circle cx="48" cy="28" r="2.6"/><circle cx="40.5" cy="32.5" r="2.6"/><circle cx="45.5" cy="32.5" r="2.6"/><circle cx="50.5" cy="32.5" r="2.6"/><circle cx="43" cy="37" r="2.6"/><circle cx="48" cy="37" r="2.6"/><circle cx="45.5" cy="41" r="2.5"/></g>
+      <path d="m45 25 1-3m-7 24c9 1 19 0 27-2"/>
+    </svg></h1>
+      <p class="money-description">Money gained with help from AI.</p>
+      <p class="money-opening-count">{{ dividend.published|length }} claims</p>
+    </header>
+    <div class="money-window" aria-hidden="true"></div>
+  </div>
+  <section class="sheet money-register" aria-label="Explore {{ collection_name }}">
+    <div data-dv-tools hidden>
+      <form class="money-filters" data-dv-filters role="search" aria-label="Search monetary claims" action="{{ root }}{{ collection_slug }}.html" method="get">
+        <label class="money-search"><span class="visually-hidden">Search monetary claims</span><input type="search" name="q" placeholder="Search the claims" autocomplete="off"></label>
+        <label>Show <select name="view" data-dv-view-select><option value="published">Outcomes ({{ dividend.published|length }})</option>{% if dividend.pending %}<option value="pending">Awaiting review ({{ dividend.pending|length }})</option>{% endif %}{% if dividend.context %}<option value="context">Context ({{ dividend.context|length }})</option>{% endif %}</select></label>
+        <details class="money-filter-more" data-dv-more-filters><summary>Filters</summary><div>
+        <label>Jurisdiction <select name="jurisdiction"><option value="">All</option>{% for jurisdiction in jurisdiction_options.values|sort %}<option value="{{ jurisdiction }}">{{ jurisdiction }}</option>{% endfor %}</select></label>
+        <label>Type <select name="type"><option value="">All</option>{% for claim in all_claims|sort(attribute='financial_type_label')|unique(attribute='financial_type') %}<option value="{{ claim.financial_type }}">{{ claim.financial_type_label }}</option>{% endfor %}</select></label>
+        <label>Status <select name="status"><option value="">All</option>{% for claim in all_claims|sort(attribute='realization_label')|unique(attribute='realization') %}<option value="{{ claim.realization }}">{{ claim.realization_label }}</option>{% endfor %}</select></label>
+        <fieldset class="money-currencies" aria-describedby="money-currency-hint">
+          <legend>Currencies</legend>
+          <div class="money-currency-options">{% for currency in currency_options.values|sort %}<label><input type="checkbox" name="currency" value="{{ currency }}"><span>{{ currency }} <span class="money-currency-count" data-dv-currency-count="{{ currency }}"></span></span></label>{% endfor %}</div>
+          <p id="money-currency-hint">By jurisdiction. <button type="button" class="textbtn" data-dv-currency-reset hidden>Clear currencies</button></p>
+        </fieldset>
+        </div></details>
+        <button type="submit" class="visually-hidden" tabindex="-1">Search</button>
+      </form>
+      <div class="money-list-head"><span class="mono ink3" data-dv-count role="status" aria-live="polite" aria-atomic="true"></span><button type="button" class="textbtn" data-dv-reset hidden>Clear filters</button><label class="money-usd"><input type="checkbox" role="switch" data-dv-usd{% if dividend.fx.month %} aria-describedby="money-usd-basis"{% else %} disabled{% endif %}> Show in US dollars</label><label class="money-order">Order <select name="sort" data-dv-sort><option value="collection">Order of the collection</option><option value="case">Name of the claim</option><option value="type">Financial type</option><option value="currency">Currency</option><option value="checked">Recently checked</option></select></label><a href="{{ root }}benefits.html?open=shelf" data-shelf-link>Compare</a><button type="button" class="benefit-key-open" data-legend-trigger aria-controls="benefit-legend" aria-haspopup="dialog"><span class="benefit-info" aria-hidden="true">i</span> Marks</button></div>
+      {% if dividend.fx.month %}<p id="money-usd-basis" class="money-usd-basis" data-dv-usd-basis hidden>USD at {{ dividend.fx.label }} rates. No adjustment for inflation.</p>{% endif %}
+    </div>
+
+    <section class="money-section" id="outcomes" data-dv-section="published" aria-label="Reviewed monetary claims">
+      {% for group in ['value', 'payments', 'other'] %}
+      {% set grouped_claims = dividend.published|selectattr('monetary_group', 'equalto', group)|list %}
+      {% if grouped_claims %}<section class="money-category" data-dv-category="{{ group }}" aria-labelledby="{{ group }}-title">
+        <header class="money-category-head"><h2 id="{{ group }}-title">{{ grouped_claims[0].monetary_group_label }}</h2></header>
+        <ol class="money-results" data-dv-list>{% for claim in grouped_claims %}{{ claim_row(claim) }}{% endfor %}</ol>
+      </section>{% endif %}
+      {% endfor %}
+      <p class="empty ink3" data-dv-empty{% if dividend.published %} hidden{% endif %}>No matching outcomes. <button type="button" class="textbtn" data-dv-reset hidden>Clear filters</button></p>
+    </section>
+
+    {% if dividend.pending %}<section class="money-section" id="pending" data-dv-section="pending" aria-labelledby="pending-title">
+      <h2 id="pending-title">Awaiting review</h2>
+      <ol class="money-results" data-dv-list>{% for claim in dividend.pending %}{{ claim_row(claim) }}{% endfor %}</ol>
+      <p class="empty ink3" data-dv-empty hidden>No matching claims. <button type="button" class="textbtn" data-dv-reset hidden>Clear filters</button></p>
+    </section>{% endif %}
+
+    {% if dividend.context %}<section class="money-section" id="context" data-dv-section="context" aria-labelledby="context-title">
+      <h2 id="context-title">Context</h2>
+      <p class="money-section-note">{{ dividend.context|length }} amounts that give context.</p>
+      <ol class="money-results" data-dv-list>{% for claim in dividend.context %}{{ claim_row(claim) }}{% endfor %}</ol>
+      <p class="empty ink3" data-dv-empty hidden>No matching amounts. <button type="button" class="textbtn" data-dv-reset hidden>Clear filters</button></p>
+    </section>{% endif %}
+
+    <details class="money-data"><summary>Data</summary><div>
+      <p><a href="{{ root }}fields.html#collection-{{ collection_slug }}">How the collection is assembled</a></p>
+      <p>Amounts use the currency of the benefit's jurisdiction. Calculated local equivalents are marked. International amounts retain their reported denomination when no single local currency applies. The details keep each figure as its source gives it. Each download includes them.</p>
+      {% if dividend.fx.month %}<p>The conversion to USD uses <a href="{{ dividend.fx.source_url }}" rel="noopener">{{ dividend.fx.label }} InforEuro rates</a>. {{ dividend.fx.basis }} An equivalent given in a source remains one amount.</p>{% endif %}
+      <p>Each mark keeps the depth of its benefit, with the grade of its evidence.</p>
+      <p class="money-art-credit">Vincent van Gogh, <i>Grapes, Lemons, Pears, and Apples</i>, 1887. <a href="https://www.artic.edu/artworks/64957/grapes-lemons-pears-and-apples">Art Institute of Chicago</a>.</p>
+      <dl><div><dt>Curated claims</dt><dd><a href="{{ archive_file(collection_slug ~ '.csv') }}" download>CSV</a>, <a href="{{ archive_file(collection_slug ~ '.json') }}" download>JSON</a></dd></div><div><dt>What the fields mean</dt><dd><a href="{{ archive_file(collection_slug ~ '-schema.json') }}">Schema</a></dd></div></dl>
+    </div></details>
+  </section>
+</div>
+{% include "_benefit_legend.html" %}
+{% endblock %}

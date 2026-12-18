@@ -1,0 +1,17 @@
+<p class="prose">Each suggestion gets a public number on GitHub, which needs an account. Private material can go by email instead.</p>
+<form class="submit" data-contribution data-contact="{{ site.contact }}" data-submission-url="https://github.com/petervartanian/aibd-contributions/issues/new">
+  <label>What you suggest<select name="kind"><option value="source">An original source</option><option value="correction">A correction</option><option value="followup">A later result</option><option value="new">A new benefit</option></select></label>
+  <label>Number of the benefit, if there is one<input name="case" type="text" placeholder="№ 0212" maxlength="40"></label>
+  <label>What you found<textarea name="body" rows="4" maxlength="6000" required></textarea></label>
+  <label>Link to the source<input type="url" name="source" placeholder="https://" maxlength="2000" required></label>
+  <label>Place in the source, if useful<input type="text" name="locator" maxlength="300"></label>
+  <label>Your name, if you want credit<input type="text" name="who" autocomplete="name" maxlength="160"></label>
+  <button type="submit" class="textbtn">Prepare the draft</button>
+</form>
+<div class="contribution-draft" data-contribution-draft hidden>
+  <label>Draft<textarea data-contribution-body rows="8" readonly></textarea></label>
+  <p class="contribution-actions"><a href="https://github.com/petervartanian/aibd-contributions/issues/new" data-contribution-submit target="_blank" rel="noopener">Continue on GitHub</a> <a href="mailto:{{ site.contact }}" data-contribution-email>Email privately</a> <button type="button" class="textbtn" data-contribution-copy>Copy</button> <button type="button" class="textbtn" data-contribution-download>Download draft</button></p>
+  <p class="note" data-contribution-status role="status"></p>
+</div>
+<p class="note"><a href="https://github.com/petervartanian/aibd-contributions/issues">Public suggestions</a>, each with its status. {{ site.author }} reviews each one before publication.</p>
+<noscript><p><a href="https://github.com/petervartanian/aibd-contributions/issues/new?template=contribution.md">Make a suggestion on GitHub</a>. Private material can go <a href="mailto:{{ site.contact }}?subject=AIBD%20suggestion">by email</a> instead.</p></noscript>

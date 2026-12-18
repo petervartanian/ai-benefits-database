@@ -1,0 +1,345 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>AIBD browser checks</title>
+<script>
+// The checks of the benefits list as it stands: the list and its numbers, the jacks and their
+// cables, the comparison, the Modes, search, a phone's width, and a contribution. Each check
+// names what a visitor would see if it failed.
+window.results = [];
+window.done = false;
+window.total = 17;
+const pause = ms => new Promise(resolve => setTimeout(resolve, ms));
+async function until(check) {
+  for (let i = 0; i < 120; i++) { if (check()) return; await pause(50); }
+  throw new Error('Timed out waiting for the page.');
+}
+function assert(condition, message) { if (!condition) throw new Error(message); }
+async function check(name, action) {
+  window.stage = name;
+  try { await action(); results.push({name, passed: true}); }
+  catch (error) { results.push({name, passed: false, error: String(error)}); }
+}
+async function page(path, width = 1280, height = 900) {
+  window.stage = 'Loading ' + path;
+  const frame = document.createElement('iframe');
+  frame.width = String(width); frame.height = String(height);
+  const loaded = new Promise((resolve, reject) => {
+    frame.onload = resolve;
+    frame.onerror = () => reject(new Error('Could not load ' + path));
+  });
+  frame.src = path;
+  document.body.append(frame);
+  await Promise.race([loaded, pause(8000).then(() => { throw new Error('Timed out loading ' + path); })]);
+  return frame;
+}
+function change(control, value) {
+  control.value = value;
+  control.dispatchEvent(new control.ownerDocument.defaultView.Event('change', {bubbles: true}));
+}
+const shown = doc => [...doc.querySelectorAll('ol.results li[data-row]')].filter(li => !li.hidden && li.getClientRects().length);
+const clear = 'rgba(0, 0, 0, 0)';
+window.onload = async () => {
+  const saved = localStorage.getItem('aibd-shelf');
+  const savedFields = localStorage.getItem('aibd-comparison-fields');
+  try {
+    localStorage.removeItem('aibd-comparison-fields');
+    localStorage.removeItem('aibd-shelf');
+    const comparisons = await (await fetch('/compare.json')).json();
+    const assumedId = Object.keys(comparisons).find(id => comparisons[id].basis === 'assumed');
+    const measuredId = Object.keys(comparisons).find(id => comparisons[id].basis === 'measured');
+
+    const list = await page('/site/benefits.html');
+    const ldoc = list.contentDocument, lwin = list.contentWindow;
+    const explorer = ldoc.querySelector('[data-explorer]');
+    const lit = li => lwin.getComputedStyle(li.querySelector('.case-no')).backgroundColor !== clear;
+    const cable = () => (ldoc.querySelector('.patch-cables .cable') || {getAttribute: () => ''}).getAttribute('d') || '';
+    await check('The list shows its first rows and its count', async () => {
+      await until(() => shown(ldoc).length > 3);
+      assert(/\d/.test(ldoc.querySelector('[data-count]').textContent), 'The count of benefits is missing.');
+    });
+    await check('Each number stands under its jack and reads upward', async () => {
+      await until(() => shown(ldoc)[0].querySelector('.case-select').style.top);
+      for (const li of shown(ldoc).slice(0, 5)) {
+        const number = li.querySelector('.case-no'), jack = li.querySelector('.case-select');
+        assert(number && jack, 'A row lacks its jack or its number.');
+        assert(number.textContent.replace(/\s+/g, ' ') === '№ ' + li.dataset.id.slice(5), 'The number is not that of its benefit: ' + number.textContent);
+        assert(['sideways-lr', 'vertical-rl'].includes(lwin.getComputedStyle(number).writingMode), 'The number is not set upward.');
+        const n = number.getBoundingClientRect(), j = jack.getBoundingClientRect(), row = li.getBoundingClientRect();
+        assert(n.height > n.width, 'The number lies flat.');
+        assert(n.top >= j.bottom - 1, 'The number is not beneath its jack.');
+        assert(Math.abs((n.left + n.width / 2) - (j.left + j.width / 2)) <= 3, 'The number is not under the middle of its jack.');
+        assert(n.bottom <= row.bottom + 1, 'The number runs out of its row.');
+        assert(!lit(li), 'A number is lit with nothing plugged in.');
+      }
+    });
+    await check('One plugged benefit shows its pin and an unlit number', async () => {
+      const li = shown(ldoc)[0];
+      li.querySelector('.case-select').click();
+      await until(() => li.classList.contains('kept') && li.querySelector('.case-select').getAttribute('aria-pressed') === 'true');
+      await pause(400);
+      assert(!explorer.classList.contains('patched'), 'One benefit alone closes the circuit.');
+      assert(!lit(li), 'A lone number is lit.');
+      assert(lwin.getComputedStyle(li.querySelector('.case-select')).backgroundImage.includes('gradient'), 'The plugged jack shows no pin.');
+      assert(!cable(), 'A cable is drawn from one benefit to nothing.');
+    });
+    await check('Two plugged benefits light their numbers and a cable joins them', async () => {
+      const [a, , b] = shown(ldoc);
+      b.querySelector('.case-select').click();
+      await until(() => explorer.classList.contains('patched'));
+      await until(() => lit(a) && lit(b));
+      await until(() => cable().length > 10);
+      assert(ldoc.querySelector('.patch-cables .flow').getAttribute('d') === cable(), 'The light does not follow the cable.');
+      assert(ldoc.querySelector('[data-shelf-count]').textContent === '2', 'The count of plugged benefits is wrong.');
+      assert(shown(ldoc).filter(lit).length === 2, 'A number is lit that is not plugged in.');
+    });
+    await check('A wire runs from the foot of a number to the next jack and wraps no number', async () => {
+      const [a, between, b] = shown(ldoc);
+      const path = ldoc.querySelector('.patch-cables .cable'), frame = path.ownerSVGElement.getBoundingClientRect();
+      const numbers = [a, between, b].map(li => li.querySelector('.case-no').getBoundingClientRect());
+      const start = path.getPointAtLength(0), end = path.getPointAtLength(path.getTotalLength());
+      const foot = numbers[0], jack = b.querySelector('.case-select').getBoundingClientRect();
+      assert(Math.abs(start.y + frame.top - foot.bottom) <= 3 && Math.abs(start.x + frame.left - (foot.left + foot.width / 2)) <= 2, 'The wire does not leave the foot of the first number.');
+      assert(Math.abs(end.y + frame.top - jack.top) <= 3 && Math.abs(end.x + frame.left - (jack.left + jack.width / 2)) <= 2, 'The wire does not enter the next jack from above.');
+      for (let s = 0; s <= path.getTotalLength(); s += 2) {
+        const point = path.getPointAtLength(s), x = point.x + frame.left, y = point.y + frame.top;
+        for (const r of [numbers[0], numbers[2]]) assert(!(y > r.top + 1 && y < r.bottom - 1), 'The wire runs beside a lit number.');
+        assert(!(y > numbers[1].top && y < numbers[1].bottom && x > numbers[1].left - 3 && x < numbers[1].right + 3), 'The wire touches the number of an unplugged benefit.');
+      }
+    });
+    await check('A number is plain text: a click neither selects all of it nor says anything', async () => {
+      const number = shown(ldoc)[1].querySelector('.case-no');
+      const style = lwin.getComputedStyle(number);
+      assert(style.userSelect !== 'all' && style.webkitUserSelect !== 'all' && style.cursor !== 'copy' && !number.hasAttribute('title'), 'The number still offers itself for copying.');
+      lwin.getSelection().removeAllRanges();
+      number.click();
+      await pause(250);
+      assert(String(lwin.getSelection()) === '', 'A click selected the number.');
+      assert(ldoc.querySelector('[data-explorer-feedback]').textContent === '', 'The page announces something after a click on a number.');
+    });
+    await check('Unplugging one benefit puts the light out', async () => {
+      const [a, , b] = shown(ldoc);
+      await pause(500);
+      b.querySelector('.case-select').click();
+      await until(() => !explorer.classList.contains('patched'));
+      await until(() => !lit(a) && !cable());
+      await pause(500);
+      a.querySelector('.case-select').click();
+      await until(() => ldoc.querySelector('[data-shelf-count]').textContent === '0');
+    });
+    list.remove();
+    localStorage.removeItem('aibd-shelf');
+
+    const record = await page('/site/benefit/' + assumedId + '.html');
+    const data = await page('/site/benefits.html');
+    await check('Saved comparisons update across open pages', async () => {
+      localStorage.setItem('aibd-shelf', JSON.stringify([assumedId, measuredId]));
+      await until(() => data.contentDocument.querySelector('[data-shelf-count]').textContent === '2');
+      data.contentDocument.querySelector('[data-compare-open]').click();
+      await until(() => data.contentDocument.querySelector('table.compare'));
+      const rows = [...data.contentDocument.querySelectorAll('table.compare tbody tr')];
+      const comparison = rows.find(row => row.querySelector('th').textContent === 'Comparison');
+      assert(comparison.cells[1].textContent.endsWith('BasisAssumed'), comparison.textContent);
+      assert(comparison.cells[2].textContent.endsWith('BasisMeasured'), comparison.textContent);
+      assert(rows.length === 10 && rows[0].querySelector('th').textContent === 'In one line', 'The comparison does not start with its ten fields.');
+      assert(!rows.some(row => row.querySelector('th').textContent === 'Sector'), 'Unselected fields crowd the initial comparison.');
+      // Compare is a view of its own: the list and its toolbar stand aside, and a row of jacks heads the columns.
+      assert(!data.contentDocument.querySelector('.explorer-canvas').getClientRects().length, 'The list still stands beside the comparison.');
+      assert(!data.contentDocument.querySelector('[data-case-controls]').getClientRects().length, 'The list\'s toolbar still stands over the comparison.');
+      assert(data.contentDocument.querySelectorAll('table.compare thead .col-jack').length === 2, 'The columns have no jacks.');
+      const differences = data.contentDocument.querySelector('[data-compare-differences]');
+      const alike = rows.filter(row => row.classList.contains('same')).length;
+      assert(differences.disabled === !alike, 'The differences switch does not follow the rows that are the same.');
+      if (alike) {
+        differences.click();
+        assert(data.contentDocument.querySelectorAll('table.compare tbody tr.same').length === alike && ![...data.contentDocument.querySelectorAll('table.compare tbody tr.same')].some(row => row.getClientRects().length), 'Differences only leaves a row that is the same.');
+        assert(!data.contentDocument.querySelector('[data-compare-same]').hidden, 'Nothing says that rows were put away.');
+        data.contentDocument.querySelector('[data-compare-differences]').click();
+      }
+      const doc = data.contentDocument;
+      const fieldsButton = doc.querySelector('[data-compare-fields-open]');
+      fieldsButton.click();
+      const fieldsDialog = doc.querySelector('#comparison-fields');
+      assert(fieldsDialog.open, 'The field chooser did not open.');
+      const checkboxes = [...fieldsDialog.querySelectorAll('[data-compare-field]')];
+      assert(checkboxes.length === 15, 'Some comparison fields are unavailable.');
+      const date = checkboxes.find(checkbox => checkbox.value === 'date');
+      const sector = checkboxes.find(checkbox => checkbox.value === 'sector');
+      sector.click();
+      assert(doc.querySelector('[data-comparison-field="sector"] th').textContent === 'Sector', 'A newly selected field did not appear immediately.');
+      sector.click();
+      checkboxes.filter(checkbox => checkbox.checked && checkbox !== date).forEach(checkbox => checkbox.click());
+      assert(date.disabled && doc.querySelectorAll('table.compare tbody tr').length === 1, 'The final field can be removed.');
+      assert(JSON.parse(localStorage.getItem('aibd-comparison-fields')).join(',') === 'date', 'Field preferences were not saved.');
+      const restored = await page('/benefits.html?open=shelf');
+      try {
+        await until(() => restored.contentDocument.querySelector('table.compare'));
+        assert(restored.contentDocument.querySelectorAll('table.compare tbody tr').length === 1 && restored.contentDocument.querySelector('[data-comparison-field="date"]'), 'A new page lost the chosen comparison fields.');
+      } finally { restored.remove(); }
+      const defaults = ['summary', 'system', 'developer', 'country', 'date', 'depth', 'confidence', 'certainty', 'comparison', 'later'];
+      checkboxes.filter(checkbox => defaults.includes(checkbox.value) && !checkbox.checked).forEach(checkbox => checkbox.click());
+      fieldsDialog.dispatchEvent(new data.contentWindow.Event('cancel', {cancelable:true}));
+      await until(() => doc.activeElement === fieldsButton);
+      assert(!fieldsDialog.open, 'Escape did not close the chooser.');
+      fieldsButton.click();
+      fieldsDialog.querySelector('[data-compare-fields-close]').click();
+      await until(() => doc.activeElement === fieldsButton);
+      record.contentDocument.querySelector('[data-keep]').click();
+      await until(() => data.contentDocument.querySelector('[data-shelf-count]').textContent === '1');
+      assert(data.contentDocument.querySelectorAll('table.compare thead th').length === 2, 'The removed case remains in the comparison.');
+    });
+    data.remove(); record.remove();
+    localStorage.setItem('aibd-shelf', JSON.stringify([assumedId, measuredId]));
+    const delayed = await page('/slow-compare/benefits.html?open=shelf');
+    await check('A comparison that is still loading says so and asks for its details once', async () => {
+      const doc = delayed.contentDocument, status = doc.querySelector('[data-compare-status]');
+      const opener = doc.querySelector('[data-compare-open]'), box = doc.querySelector('[data-compare]');
+      await until(() => !status.hidden);
+      assert(doc.querySelector('[data-compare-message]').textContent.includes('Loading'), 'The wait for the details is unexplained.');
+      assert(doc.querySelector('[data-compare-retry]').hidden, 'Retry is offered while the details are still loading.');
+      assert(box.getAttribute('aria-busy') === 'true', 'The comparison is not marked as busy.');
+      opener.click();
+      await until(() => status.hidden);
+      opener.click();
+      await until(() => !status.hidden);
+      assert(delayed.contentWindow.comparisonRequests === 1, 'Reopening the comparison asks for the details a second time.');
+      delayed.contentWindow.releaseCaseDetails();
+      await until(() => doc.querySelector('table.compare'));
+      assert(status.hidden, 'Loaded details remain marked as loading.');
+      assert(box.getAttribute('aria-busy') === 'false', 'The comparison remains busy.');
+    });
+    delayed.remove();
+    const failedComparison = await page('/fault-compare/benefits.html?open=shelf');
+    await check('A comparison that fails to load says so and Retry restores it', async () => {
+      const doc = failedComparison.contentDocument, status = doc.querySelector('[data-compare-status]');
+      const opener = doc.querySelector('[data-compare-open]'), retry = doc.querySelector('[data-compare-retry]');
+      await until(() => !status.hidden && !retry.hidden);
+      assert(doc.querySelector('[data-compare-message]').textContent.includes('could not load'), 'The failed request is unexplained.');
+      opener.click();
+      await until(() => status.hidden);
+      opener.click();
+      await until(() => !status.hidden);
+      assert(!retry.hidden, 'Reopening the comparison hides the way to retry.');
+      assert(failedComparison.contentWindow.comparisonRequests === 1, 'The failed request is repeated without the visitor\'s word.');
+      retry.click();
+      await until(() => doc.querySelector('table.compare'));
+      assert(status.hidden, 'The failure remains on show after recovery.');
+      assert(failedComparison.contentWindow.comparisonRequests === 2, 'Retry asked for the details more than once.');
+    });
+    failedComparison.remove();
+    const failedSearch = await page('/fault/benefits.html?q=' + assumedId);
+    await check('A search that fails to load says so and Retry restores it', async () => {
+      const doc = failedSearch.contentDocument, status = doc.querySelector('[data-search-status]');
+      await until(() => !status.hidden);
+      assert(status.textContent.includes('could not load'), 'The failed search is unexplained.');
+      assert(shown(doc).length === 0, 'A failed search lists benefits as though they matched.');
+      doc.querySelector('[data-search-retry]').click();
+      await until(() => doc.querySelector('[data-count]').textContent.trim().startsWith('1 of '));
+      assert(status.hidden, 'The failure remains on show after recovery.');
+      assert(shown(doc).length === 1 && shown(doc)[0].dataset.id === assumedId, 'Retry did not find the benefit.');
+      assert(doc.querySelector('ol.results').getAttribute('aria-busy') === 'false', 'Search remains busy.');
+    });
+    failedSearch.remove();
+    localStorage.removeItem('aibd-shelf');
+
+    const moded = await page('/site/benefits.html?m=A');
+    await check('A Mode from the address narrows the list and leaving it restores the list', async () => {
+      const doc = moded.contentDocument;
+      await until(() => doc.documentElement.getAttribute('data-mode') === 'viator');
+      const select = doc.querySelector('[data-mode-select]');
+      await until(() => select.value === 'viator');
+      await until(() => shown(doc).length > 0);
+      assert(shown(doc).slice(0, 5).every(li => (li.getAttribute('data-modes') || '').split(' ').includes('viator')), 'The Mode lists a benefit that is not its own.');
+      doc.querySelector('[data-mode-off]').click();
+      await until(() => !doc.documentElement.hasAttribute('data-mode'));
+      await until(() => select.value === 'all');
+    });
+    moded.remove();
+
+    const olden = await page('/site/benefits.html?mode=E');
+    await check('An address with a letter from before the Modes were put in menu order still opens its Mode', async () => {
+      const doc = olden.contentDocument;
+      await until(() => doc.documentElement.getAttribute('data-mode') === 'viator');
+      await until(() => shown(doc).length > 0);
+      const next = doc.querySelector('[data-mode-select]');
+      next.value = 'limes'; next.dispatchEvent(new Event('change', { bubbles: true }));
+      await until(() => doc.documentElement.getAttribute('data-mode') === 'limes');
+      const address = new URL(olden.contentWindow.location.href).searchParams;
+      assert(address.get('m') === 'B' && !address.has('mode'), 'The address keeps the old parameter after a new choice.');
+    });
+    olden.remove();
+
+    const found = await page('/site/benefits.html?q=' + assumedId);
+    await check('A search for a number finds its benefit', async () => {
+      const doc = found.contentDocument;
+      await until(() => shown(doc).length === 1 && shown(doc)[0].dataset.id === assumedId);
+      assert(doc.querySelector('[data-count]').textContent.trim().startsWith('1 of '), 'The count does not say that one benefit is shown.');
+      assert(shown(doc)[0].querySelector('.case-no').textContent.replace(/\s+/g, ' ') === '№ ' + assumedId.slice(5), 'The found row shows another number.');
+    });
+    found.remove();
+
+    const shared = await page('/site/benefits.html?compare=' + assumedId + ',' + measuredId);
+    await check('A shared address plugs its benefits in', async () => {
+      const doc = shared.contentDocument;
+      await until(() => doc.querySelector('[data-shelf-count]').textContent === '2');
+      assert(doc.querySelector('[data-explorer]').classList.contains('patched'), 'The shared benefits are not joined.');
+      assert(localStorage.getItem('aibd-shelf') === null, 'A shared address overwrote the visitor\'s own selection.');
+    });
+    shared.remove();
+
+    const phone = await page('/site/benefits.html', 390, 844);
+    await check('On a phone each number keeps to its row and its screen', async () => {
+      const doc = phone.contentDocument;
+      await until(() => shown(doc).length > 3 && shown(doc)[0].querySelector('.case-select').style.top);
+      for (const li of shown(doc).slice(0, 4)) {
+        const n = li.querySelector('.case-no').getBoundingClientRect(), row = li.getBoundingClientRect();
+        const heading = li.querySelector('h3').getBoundingClientRect();
+        assert(n.left >= 0 && n.right <= heading.left, 'The number runs off the screen or over the headline.');
+        assert(n.bottom <= row.bottom + 1, 'The number runs out of its row.');
+      }
+      const [a, b] = shown(doc);
+      a.querySelector('.case-select').click();
+      await pause(500);
+      b.querySelector('.case-select').click();
+      await until(() => doc.querySelector('[data-explorer]').classList.contains('patched'));
+      await pause(500);
+      a.querySelector('.case-select').click();
+      await pause(500);
+      b.querySelector('.case-select').click();
+      await until(() => doc.querySelector('[data-shelf-count]').textContent === '0');
+    });
+    phone.remove();
+    localStorage.removeItem('aibd-shelf');
+
+    const contribute = await page('/benefits.html?open=submit&case=AIBD-0212&kind=correction');
+    await check('A contribution retains its entry and prepares an unsent draft', async () => {
+      const doc = contribute.contentDocument;
+      const form = doc.querySelector('[data-contribution]');
+      assert(form.elements.case.value === 'AIBD-0212', 'The linked entry was lost.');
+      assert(form.elements.kind.value === 'correction', 'The contribution type was lost.');
+      form.elements.body.value = 'The source gives a different model name.';
+      form.elements.source.value = 'https://example.org/original';
+      form.elements.locator.value = 'Table 2';
+      form.dispatchEvent(new contribute.contentWindow.Event('submit', {bubbles:true, cancelable:true}));
+      const draft = doc.querySelector('[data-contribution-draft]');
+      assert(!draft.hidden, 'No reviewable draft.');
+      assert(draft.querySelector('textarea').value.includes('AIBD-0212'), 'The draft lacks the entry number.');
+      assert(draft.querySelector('textarea').value.includes('Table 2'), 'The precise locator was lost.');
+      assert(draft.querySelector('[data-contribution-email]').href.startsWith('mailto:'), 'The private email option was lost.');
+      const submission = new URL(draft.querySelector('[data-contribution-submit]').href);
+      assert(submission.origin === 'https://github.com' && submission.pathname === '/petervartanian/aibd-contributions/issues/new', 'The public submission queue is wrong.');
+      assert(submission.searchParams.get('body').includes('Table 2') && submission.searchParams.get('title').includes('AIBD-0212'), 'The queue link lost the contribution.');
+      assert(doc.querySelector('[data-contribution-status]').textContent.includes('Nothing has been sent'), 'The draft falsely claims submission.');
+      assert(contribute.contentWindow.location.protocol === 'http:', 'Preparing the draft launched another application.');
+    });
+    contribute.remove();
+  } catch (error) { results.push({name: 'Harness', passed: false, error: String(error)}); }
+  finally {
+    if (saved === null) localStorage.removeItem('aibd-shelf');
+    else localStorage.setItem('aibd-shelf', saved);
+    if (savedFields === null) localStorage.removeItem('aibd-comparison-fields');
+    else localStorage.setItem('aibd-comparison-fields', savedFields);
+    window.done = true;
+  }
+};
+</script>
+<body></body>

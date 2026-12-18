@@ -1,0 +1,2739 @@
+{
+  "case_id": "AIBD-0124",
+  "catalog_version": "1.0.0",
+  "source_fingerprint": "7c9a59f8d3236d72c95baca07c1275a2e48ca0b86eb1b1af1647e650b117f0b6",
+  "collection_refs": [
+    {
+      "collection_id": "aibd",
+      "version": "snapshot-8bf7cfec9cb185aa"
+    }
+  ],
+  "source_ids": [
+    "AIBD-0124-source-0001",
+    "AIBD-0124-source-0002",
+    "AIBD-0124-source-0003",
+    "AIBD-0124-source-0004",
+    "AIBD-0124-source-0005",
+    "AIBD-0124-source-0006"
+  ],
+  "families": {
+    "strategic assessments": {
+      "state": "unresolved",
+      "reason": "The retained profile does not establish whether this case has a relevant record in the strategic assessments category.",
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Explicit unresolved assignment from the retained structured material. No new source inspection or substantive field review is claimed.",
+        "source_refs": [
+          "AIBD-0124-source-0002",
+          "AIBD-0124-source-0001",
+          "AIBD-0124-source-0003",
+          "AIBD-0124-source-0004",
+          "AIBD-0124-source-0005",
+          "AIBD-0124-source-0006"
+        ],
+        "record_fields": [],
+        "follow_up": "Establish whether a relevant strategic assessments record exists, identify its source and scope, and assess the individual questions."
+      },
+      "record_ids": []
+    },
+    "evaluations": {
+      "state": "unresolved",
+      "reason": "The retained profile does not establish whether this case has a relevant record in the evaluations category.",
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Explicit unresolved assignment from the retained structured material. No new source inspection or substantive field review is claimed.",
+        "source_refs": [
+          "AIBD-0124-source-0002",
+          "AIBD-0124-source-0001",
+          "AIBD-0124-source-0003",
+          "AIBD-0124-source-0004",
+          "AIBD-0124-source-0005",
+          "AIBD-0124-source-0006"
+        ],
+        "record_fields": [],
+        "follow_up": "Establish whether a relevant evaluations record exists, identify its source and scope, and assess the individual questions."
+      },
+      "record_ids": []
+    },
+    "monetary observations": {
+      "state": "unresolved",
+      "reason": "The retained profile does not establish whether this case has a relevant record in the monetary observations category.",
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Explicit unresolved assignment from the retained structured material. No new source inspection or substantive field review is claimed.",
+        "source_refs": [
+          "AIBD-0124-source-0002",
+          "AIBD-0124-source-0001",
+          "AIBD-0124-source-0003",
+          "AIBD-0124-source-0004",
+          "AIBD-0124-source-0005",
+          "AIBD-0124-source-0006"
+        ],
+        "record_fields": [],
+        "follow_up": "Establish whether a relevant monetary observations record exists, identify its source and scope, and assess the individual questions."
+      },
+      "record_ids": []
+    },
+    "institutional decisions": {
+      "state": "unresolved",
+      "reason": "The retained profile does not establish whether this case has a relevant record in the institutional decisions category.",
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Explicit unresolved assignment from the retained structured material. No new source inspection or substantive field review is claimed.",
+        "source_refs": [
+          "AIBD-0124-source-0002",
+          "AIBD-0124-source-0001",
+          "AIBD-0124-source-0003",
+          "AIBD-0124-source-0004",
+          "AIBD-0124-source-0005",
+          "AIBD-0124-source-0006"
+        ],
+        "record_fields": [],
+        "follow_up": "Establish whether a relevant institutional decisions record exists, identify its source and scope, and assess the individual questions."
+      },
+      "record_ids": []
+    }
+  },
+  "fields": {
+    "actors[]": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "developer": "Code Intelligence GmbH",
+          "deployer": "Code Intelligence GmbH (beta test run by the vendor)"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "developer",
+          "deployer"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "actors[].ownership_control": {
+      "state": "unresolved",
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "reason": "Ownership and control for Code Intelligence GmbH are not separately documented. A dated registry or organizational source is needed where control is material; headquarters alone does not establish ownership, nationality, or state control.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Not yet checked against the sources.",
+        "record_fields": [
+          "summary"
+        ],
+        "source_refs": [],
+        "follow_up": "Dated corporate, registry, or institutional documents are needed where ownership or control matters to this case."
+      }
+    },
+    "ai_contribution": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "ai_role": {
+            "status": "assessed",
+            "statement": "By the vendor's account, Spark selected the target, generated the fuzz test and ran it after a single “cifuzz spark” command. A person confirmed in one manual step that the finding was real and exploitable under narrow conditions. In the pull request and the release notes, wolfSSL's maintainers confirm the bug, its location in pem_read_bio_key(), the timing and the reporter's first name. They mention neither AI nor Code Intelligence. So the claim that Spark found the bug on its own rests on the vendor's statements, which QA Financial and SC Media repeated. No independent test of the claim is on record."
+          }
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "ai_role"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "ai_relationship": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "ai_role": {
+            "status": "assessed",
+            "statement": "By the vendor's account, Spark selected the target, generated the fuzz test and ran it after a single “cifuzz spark” command. A person confirmed in one manual step that the finding was real and exploitable under narrow conditions. In the pull request and the release notes, wolfSSL's maintainers confirm the bug, its location in pem_read_bio_key(), the timing and the reporter's first name. They mention neither AI nor Code Intelligence. So the claim that Spark found the bug on its own rests on the vendor's statements, which QA Financial and SC Media repeated. No independent test of the claim is on record."
+          },
+          "category": "benefit created"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "ai_role",
+          "category"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "assessments[].alternatives": {
+      "state": "unresolved",
+      "reason": "No documented set of alternative ratings or interpretations has been assigned for this case. Ratings for different stakeholder groups are not automatically alternatives to one another.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [
+          "ratings"
+        ],
+        "source_refs": [],
+        "follow_up": "Other ratings and disagreements are recorded only where a source documents them."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "Alternative ratings have not been established."
+      }
+    },
+    "assessments[].assessor_date": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "documented_field_review_events": [
+            {
+              "target_field": "outcomes[].status",
+              "reviewed_on": "2026-10-27",
+              "recorded_reviewer": "The editor",
+              "reviewer_attribution": "Explicitly named in the retained basis.",
+              "method": "curatorial",
+              "basis": "The editor reviewed this entry’s retained account, AI-role statement, and evidence excerpts. This is a partial curatorial review of retained material, not a fresh external source verification or independent human approval.",
+              "source_refs": [
+                "AIBD-0124-source-0002",
+                "AIBD-0124-source-0001",
+                "AIBD-0124-source-0003",
+                "AIBD-0124-source-0004",
+                "AIBD-0124-source-0005",
+                "AIBD-0124-source-0006"
+              ],
+              "review_coverage": "partial"
+            },
+            {
+              "target_field": "claims[].missingness",
+              "reviewed_on": "2026-10-27",
+              "recorded_reviewer": "The editor",
+              "reviewer_attribution": "Explicitly named in the retained basis.",
+              "method": "curatorial",
+              "basis": "The editor reviewed this entry’s retained account, AI-role statement, and evidence excerpts. This is a partial curatorial review of retained material, not a fresh external source verification or independent human approval.",
+              "source_refs": [
+                "AIBD-0124-source-0002",
+                "AIBD-0124-source-0001",
+                "AIBD-0124-source-0003",
+                "AIBD-0124-source-0004",
+                "AIBD-0124-source-0005",
+                "AIBD-0124-source-0006"
+              ],
+              "review_coverage": "partial"
+            }
+          ],
+          "scope": "These are the existing dated reviews of the named fields. They do not identify an original legacy rating assessor or date unless the event expressly does so.",
+          "human_approval_inferred": false
+        }
+      },
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Mapped from dated review provenance already stored on the named case fields. This mapping performs no new review and does not infer human approval or original rating authorship.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0124-source-0002",
+          "AIBD-0124-source-0001",
+          "AIBD-0124-source-0003",
+          "AIBD-0124-source-0004",
+          "AIBD-0124-source-0005",
+          "AIBD-0124-source-0006"
+        ]
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial",
+      "display": {
+        "answer": "Dated reviews of the listed case fields are recorded. Each event retains its target, method, and any explicitly named reviewer; original legacy-rating attribution remains unresolved where it was not recorded."
+      }
+    },
+    "assessments[].depth": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "ratings": [
+            {
+              "group": "organizational",
+              "depth": 2,
+              "reason": "wolfSSL received a reproducible report of a heap use-after-free in a path that parses private keys. It merged the fix within days, in pull request 8139 on November 1, 2024, and shipped it in 5.7.6 on December 31, 2024. The maintainers listed it among bug fixes, and the release's Vulnerabilities section does not include it. wolfSSL lists no Common Vulnerabilities and Exposures identifier for it on its page of vulnerabilities. The vendor itself says that the exploit conditions “don't seem easy to meet”, so the benefit is material and bounded."
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 6 November 2026.",
+        "record_fields": [
+          "ratings"
+        ],
+        "source_refs": [
+          "AIBD-0124-source-0001",
+          "AIBD-0124-source-0002",
+          "AIBD-0124-source-0003",
+          "AIBD-0124-source-0004",
+          "AIBD-0124-source-0005",
+          "AIBD-0124-source-0006"
+        ],
+        "reviewed_on": "2026-11-06"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Organizations: 2."
+      }
+    },
+    "assessments[].display_confidence": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "confidence": "low",
+          "evidence_word": "claimed",
+          "claim_status": "The makers' claim",
+          "basis": "Sources: two news reports from the makers, two press releases from the makers and two other sources from the beneficiary. For the benefit itself, the cited sources include no independent source and no finding by an external body.",
+          "interpretation": "Existing display rule preserved; the richer outcome-specific confidence question still needs review."
+        }
+      },
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Derived from the existing case display properties; not a new evidentiary judgment.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "assessments[].rationale": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "ratings": [
+            {
+              "group": "organizational",
+              "depth": 2,
+              "reason": "wolfSSL received a reproducible report of a heap use-after-free in a path that parses private keys. It merged the fix within days, in pull request 8139 on November 1, 2024, and shipped it in 5.7.6 on December 31, 2024. The maintainers listed it among bug fixes, and the release's Vulnerabilities section does not include it. wolfSSL lists no Common Vulnerabilities and Exposures identifier for it on its page of vulnerabilities. The vendor itself says that the exploit conditions “don't seem easy to meet”, so the benefit is material and bounded."
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "ratings"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "assessments[].rubric_version": {
+      "state": "unresolved",
+      "reason": "The version of the depth rubric under which the retained assessments were made has not been recorded. The current field-catalog version does not establish that historical rubric.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [
+          "ratings"
+        ],
+        "source_refs": [],
+        "follow_up": "The version of the rating scale that was used at the time is not yet known."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The version of the assessment rubric is unknown."
+      }
+    },
+    "assessments[].status_basis": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "case_benefit_status": "reported",
+          "answer": "The maintainer fixed and released a confirmed software defect, while autonomous discovery remains a qualified vendor claim and avoided exploits are unmeasured.",
+          "scope": "Case-level category; individual outcome status retains its existing qualifications."
+        }
+      },
+      "display": {
+        "answer": "The maintainer fixed and released a confirmed software defect, while autonomous discovery remains a qualified vendor claim and avoided exploits are unmeasured."
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Curatorial interpretation of existing reviewed assessments, with the retained title/account used where needed; no original source was freshly reopened for this assignment pass. Supporting retained fields: AIBD-0124:outcomes[].status, AIBD-0124:claims[].missingness, AIBD-0124:sources[].upstream_sources.",
+        "source_refs": [
+          "AIBD-0124-source-0002",
+          "AIBD-0124-source-0001",
+          "AIBD-0124-source-0003",
+          "AIBD-0124-source-0004",
+          "AIBD-0124-source-0005",
+          "AIBD-0124-source-0006"
+        ],
+        "record_fields": [
+          "benefit_status"
+        ]
+      }
+    },
+    "assessments[].target": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "ratings": [
+            {
+              "group": "organizational",
+              "depth": 2,
+              "reason": "wolfSSL received a reproducible report of a heap use-after-free in a path that parses private keys. It merged the fix within days, in pull request 8139 on November 1, 2024, and shipped it in 5.7.6 on December 31, 2024. The maintainers listed it among bug fixes, and the release's Vulnerabilities section does not include it. wolfSSL lists no Common Vulnerabilities and Exposures identifier for it on its page of vulnerabilities. The vendor itself says that the exploit conditions “don't seem easy to meet”, so the benefit is material and bounded."
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "ratings"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "availability": {
+      "state": "value_present",
+      "review_state": "reviewed",
+      "coverage": "partial",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Retained release and vendor account identify version 5.7.6 as the fixed release.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0124-source-0002",
+          "AIBD-0124-source-0003"
+        ],
+        "reviewed_on": "2026-10-27"
+      },
+      "display": {
+        "answer": "Users received the fix in wolfSSL 5.7.6."
+      },
+      "value": {
+        "kind": "text",
+        "text": "Users received the fix in wolfSSL 5.7.6."
+      }
+    },
+    "brief": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "answer": "Spark, an AI fuzz-test agent, found a heap use-after-free in wolfSSL in late Oct 2024; fixed in PR 8139 and shipped in 5.7.6 on 31 December 2024.\n\nThe maintainer’s patch corroborates a software defect, but it does not identify Spark as the discovery mechanism. Autonomous test generation rests on vendor reporting, and no comparative detection rate, reproducibility test, or avoided exploit is established.",
+          "source_refs": [
+            "AIBD-0124-source-0002",
+            "AIBD-0124-source-0001",
+            "AIBD-0124-source-0003",
+            "AIBD-0124-source-0004",
+            "AIBD-0124-source-0005",
+            "AIBD-0124-source-0006"
+          ],
+          "scope": "A presentation of the retained summary and available qualifications, not new evidence review or a complete synthesis of every claim."
+        }
+      },
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Curatorial presentation of the retained case summary and existing qualifications. No external source was opened and no new evidentiary judgment was made for this brief.",
+        "record_fields": [
+          "summary",
+          "title"
+        ],
+        "source_refs": [
+          "AIBD-0124-source-0002",
+          "AIBD-0124-source-0001",
+          "AIBD-0124-source-0003",
+          "AIBD-0124-source-0004",
+          "AIBD-0124-source-0005",
+          "AIBD-0124-source-0006"
+        ]
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial",
+      "display": {
+        "answer": "Spark, an AI fuzz-test agent, found a heap use-after-free in wolfSSL in late Oct 2024; fixed in PR 8139 and shipped in 5.7.6 on December 31, 2024.\n\nThe maintainer’s patch corroborates a software defect, but it does not identify Spark as the discovery mechanism. Autonomous test generation rests on vendor reporting, and no comparative detection rate, reproducibility test, or avoided exploit is established."
+      }
+    },
+    "case_kind": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "classification": "individual experience",
+          "answer": "The record describes one bug found in one library during one test run, and its fix.",
+          "scope": "The period and activity described in the case."
+        }
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "record_fields": [
+          "account",
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0124-source-0001"
+        ],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "The record describes one bug found in one library during one test run, and its fix."
+      }
+    },
+    "case_links[]": {
+      "state": "unresolved",
+      "reason": "No related case is recorded.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "The record links no related case.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "claims[].evidence_links": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "retained_statement_links": [
+            {
+              "statement": "Fix for potential heap use after free with wolfSSL_PEM_read_bio_PrivateKey. Thanks to Peter for the issue reported. (PR 8139)",
+              "source_ref": "AIBD-0124-source-0002",
+              "url": "https://github.com/wolfSSL/wolfssl/releases/tag/v5.7.6-stable",
+              "citation": "wolfSSL (2024). wolfSSL Release 5.7.6 (Dec 31, 2024), release notes, Bug Fixes. GitHub, wolfSSL/wolfssl, tag v5.7.6-stable, published 31 December 2024.",
+              "relationship": "The existing record attributes this quotation to this source. Its support for the case-level outcome or AI contribution has not been separately classified."
+            },
+            {
+              "statement": "src/pk.c: in pem_read_bio_key(), fix invalid read (ZD#18875).",
+              "source_ref": "AIBD-0124-source-0001",
+              "url": "https://github.com/wolfSSL/wolfssl/pull/8139",
+              "citation": "douzzer (2024). 20241031-fixes. wolfSSL/wolfssl pull request 8139, GitHub, opened and merged 1 November 2024; commit b41ce042 changes src/pk.c.",
+              "relationship": "The existing record attributes this quotation to this source. Its support for the case-level outcome or AI contribution has not been separately classified."
+            },
+            {
+              "statement": "The vulnerability was identified in wolfSSL, an open-source cryptography library widely used in developing embedded devices and IoT systems, during the final week of October 2024.",
+              "source_ref": "AIBD-0124-source-0003",
+              "url": "https://web.archive.org/web/20250109141038/https://www.code-intelligence.com/blog/ai-generated-fuzz-test-wolfssl-vulnerability",
+              "citation": "Samarin, P. (2025). How AI-generated fuzz test uncovered a vulnerability in wolfSSL. Code Intelligence blog, 3 January 2025; Wayback Machine capture of 9 January 2025 (the live domain did not resolve on 20 October 2026).",
+              "relationship": "The existing record attributes this quotation to this source. Its support for the case-level outcome or AI contribution has not been separately classified."
+            },
+            {
+              "statement": "The only human involvement was launching a single command to run the AI Test Agent; analyzing the code, generating a relevant test case, and running it was done autonomously.",
+              "source_ref": "AIBD-0124-source-0004",
+              "url": "https://www.prnewswire.com/news-releases/code-intelligence-launches-spark-its-ai-test-agent-that-autonomously-uncovers-vulnerabilities-without-human-interaction-302345548.html",
+              "citation": "Code Intelligence (2025). Code Intelligence Launches Spark, Its AI Test Agent That Autonomously Uncovers Vulnerabilities Without Human Interaction. PR Newswire, Bonn, 9 January 2025.",
+              "relationship": "The existing record attributes this quotation to this source. Its support for the case-level outcome or AI contribution has not been separately classified."
+            },
+            {
+              "statement": "Brueggemann claimed his firm shared the bug with WolfSSL’s team, which went on to issue a warning and update in December of last year.",
+              "source_ref": "AIBD-0124-source-0005",
+              "url": "https://qa-financial.com/german-startup-to-launch-worlds-first-ai-test-agent/",
+              "citation": "Willems, M. (2025). German startup to launch world's first AI test agent. QA Financial, 13 January 2025.",
+              "relationship": "The existing record attributes this quotation to this source. Its support for the case-level outcome or AI contribution has not been separately classified."
+            },
+            {
+              "statement": "Code Intelligence’s Spark autonomously discovering a heap-based user-after-free vulnerability in popular open-source wolfSSL library during its beta testing in October 2024.",
+              "source_ref": "AIBD-0124-source-0006",
+              "url": "https://www.scworld.com/feature/how-ai-can-revolutionize-vulnerability-research",
+              "citation": "French, L. (2025). How AI can revolutionize vulnerability research. SC Media, 3 February 2025.",
+              "relationship": "The existing record attributes this quotation to this source. Its support for the case-level outcome or AI contribution has not been separately classified."
+            }
+          ],
+          "scope": "Partial attribution of retained quotations only; not a complete claim-to-evidence map and not fresh source verification."
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Mapped from the retained case or existing profile metadata. This assignment performs no new source review or evidentiary assessment.",
+        "record_fields": [
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0124-source-0002",
+          "AIBD-0124-source-0001",
+          "AIBD-0124-source-0003",
+          "AIBD-0124-source-0004",
+          "AIBD-0124-source-0005",
+          "AIBD-0124-source-0006"
+        ]
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial",
+      "display": {
+        "answer": "The record attributes 6 retained quotations to their cited sources. Their support for the particular benefit and AI-contribution claims remains unclassified."
+      }
+    },
+    "claims[].evidence_strength": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "answer": "The makers' claim. Sources: two news reports from the makers, two press releases from the makers and two other sources from the beneficiary. For the benefit itself, the cited sources include no independent source and no finding by an external body.",
+          "evidence_word": "claimed",
+          "claim_status": "The makers' claim"
+        }
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 6 November 2026.",
+        "record_fields": [
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0124-source-0001",
+          "AIBD-0124-source-0002",
+          "AIBD-0124-source-0003",
+          "AIBD-0124-source-0004",
+          "AIBD-0124-source-0005",
+          "AIBD-0124-source-0006"
+        ],
+        "reviewed_on": "2026-11-06"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "The makers' claim. Sources: two news reports from the makers, two press releases from the makers and two other sources from the beneficiary. For the benefit itself, the cited sources include no independent source and no finding by an external body."
+      }
+    },
+    "claims[].missingness": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "The maintainers confirm the defect in their patch, but they do not say that Spark found it. The claim that Spark wrote the test on its own rests on the vendor's reports. The sources show no comparative rate of detection, no test of reproducibility and no exploit avoided."
+      },
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "The editor reviewed this entry’s retained account, AI-role statement, and evidence excerpts. This is a partial curatorial review of retained material, not a fresh external source verification or independent human approval.",
+        "source_refs": [
+          "AIBD-0124-source-0002",
+          "AIBD-0124-source-0001",
+          "AIBD-0124-source-0003",
+          "AIBD-0124-source-0004",
+          "AIBD-0124-source-0005",
+          "AIBD-0124-source-0006"
+        ],
+        "reviewed_on": "2026-10-27"
+      },
+      "review_state": "reviewed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The maintainers confirm the defect in their patch, but they do not say that Spark found it. The claim that Spark wrote the test on its own rests on the vendor's reports. The sources show no comparative rate of detection, no test of reproducibility and no exploit avoided."
+      }
+    },
+    "claims[].proposition": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "retained_case_account": "Spark is the AI test agent in Code Intelligence GmbH's CI Fuzz product. Its final beta test in late October 2024 ran it on wolfSSL, an open-source cryptography library for embedded and IoT devices. By the vendor's account, after one command the agent chose the target, generated and ran a fuzz test and exposed a heap use-after-free in pem_read_bio_key(). There a BIO write-back could reallocate a buffer still referenced by a pointer. The vendor reported it to wolfSSL, which merged a fix in PR 8139 on 1 November 2024. It shipped in release 5.7.6 on 31 December 2024, crediting “Peter” in the release notes. The vendor's blog post on the find is by engineer Peter Samarin.",
+          "retained_ai_contribution_statement": {
+            "status": "assessed",
+            "statement": "On the vendor's account, Spark selected the target, generated the fuzz test and ran it after a single “cifuzz spark” command. One manual step confirmed that the finding was real and exploitable under narrow conditions. wolfSSL's pull request and release notes confirm the bug, its location in pem_read_bio_key(), the timing and the reporter's first name. They mention neither AI nor Code Intelligence. The autonomous discovery therefore rests on the vendor's statements, repeated by QA Financial and SC Media, not on an independent test."
+          },
+          "retained_source_statements": [
+            {
+              "source_ref": "AIBD-0124-source-0002",
+              "statement": "Fix for potential heap use after free with wolfSSL_PEM_read_bio_PrivateKey. Thanks to Peter for the issue reported. (PR 8139)",
+              "attribution": "Quotation retained in the existing record; not freshly checked."
+            },
+            {
+              "source_ref": "AIBD-0124-source-0001",
+              "statement": "src/pk.c: in pem_read_bio_key(), fix invalid read (ZD#18875).",
+              "attribution": "Quotation retained in the existing record; not freshly checked."
+            },
+            {
+              "source_ref": "AIBD-0124-source-0003",
+              "statement": "The vulnerability was identified in wolfSSL, an open-source cryptography library widely used in developing embedded devices and IoT systems, during the final week of October 2024.",
+              "attribution": "Quotation retained in the existing record; not freshly checked."
+            },
+            {
+              "source_ref": "AIBD-0124-source-0004",
+              "statement": "The only human involvement was launching a single command to run the AI Test Agent; analyzing the code, generating a relevant test case, and running it was done autonomously.",
+              "attribution": "Quotation retained in the existing record; not freshly checked."
+            },
+            {
+              "source_ref": "AIBD-0124-source-0005",
+              "statement": "Brueggemann claimed his firm shared the bug with WolfSSL’s team, which went on to issue a warning and update in December of last year.",
+              "attribution": "Quotation retained in the existing record; not freshly checked."
+            },
+            {
+              "source_ref": "AIBD-0124-source-0006",
+              "statement": "Code Intelligence’s Spark autonomously discovering a heap-based user-after-free vulnerability in popular open-source wolfSSL library during its beta testing in October 2024.",
+              "attribution": "Quotation retained in the existing record; not freshly checked."
+            }
+          ],
+          "scope": "Existing assertions are preserved as a case-level bundle. They have not been separated into atomic claims or independently verified by this assignment."
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Mapped from the retained case or existing profile metadata. This assignment performs no new source review or evidentiary assessment.",
+        "record_fields": [
+          "account",
+          "ai_role",
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0124-source-0002",
+          "AIBD-0124-source-0001",
+          "AIBD-0124-source-0003",
+          "AIBD-0124-source-0004",
+          "AIBD-0124-source-0005",
+          "AIBD-0124-source-0006"
+        ]
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial",
+      "display": {
+        "answer": "Spark, an AI fuzz-test agent, found a heap use-after-free in wolfSSL in late Oct 2024; fixed in PR 8139 and shipped in 5.7.6 on December 31, 2024."
+      }
+    },
+    "cross_border_flows[]": {
+      "state": "unresolved",
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "reason": "Cross-border flows associated with Spark, AI test agent in Code Intelligence's CI Fuzz (invoked as 'cifuzz spark') have not been assessed. The locations of the participants alone do not establish a flow.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Not yet checked against the sources.",
+        "record_fields": [
+          "summary"
+        ],
+        "source_refs": [],
+        "follow_up": "Each cross-border flow needs a source that establishes its route."
+      }
+    },
+    "decisions[].action_outcome": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established institutional decisions record for this case. Applicability of action and observed consequence remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0124-source-0002",
+          "AIBD-0124-source-0001",
+          "AIBD-0124-source-0003",
+          "AIBD-0124-source-0004",
+          "AIBD-0124-source-0005",
+          "AIBD-0124-source-0006"
+        ],
+        "follow_up": "First establish whether a relevant institutional decisions record exists. Then identify its source and assign action and observed consequence without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The result of an institutional decision is not established."
+      },
+      "family": "institutional decisions"
+    },
+    "decisions[].grounds": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established institutional decisions record for this case. Applicability of decision grounds and alternatives remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0124-source-0002",
+          "AIBD-0124-source-0001",
+          "AIBD-0124-source-0003",
+          "AIBD-0124-source-0004",
+          "AIBD-0124-source-0005",
+          "AIBD-0124-source-0006"
+        ],
+        "follow_up": "First establish whether a relevant institutional decisions record exists. Then identify its source and assign decision grounds and alternatives without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The grounds for an institutional decision are unclear."
+      },
+      "family": "institutional decisions"
+    },
+    "decisions[].institution_task": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established institutional decisions record for this case. Applicability of institution and decision remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0124-source-0002",
+          "AIBD-0124-source-0001",
+          "AIBD-0124-source-0003",
+          "AIBD-0124-source-0004",
+          "AIBD-0124-source-0005",
+          "AIBD-0124-source-0006"
+        ],
+        "follow_up": "First establish whether a relevant institutional decisions record exists. Then identify its source and assign institution and decision without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "A relevant institutional decision has not been established."
+      },
+      "family": "institutional decisions"
+    },
+    "decisions[].success_criterion": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established institutional decisions record for this case. Applicability of what would show success remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0124-source-0002",
+          "AIBD-0124-source-0001",
+          "AIBD-0124-source-0003",
+          "AIBD-0124-source-0004",
+          "AIBD-0124-source-0005",
+          "AIBD-0124-source-0006"
+        ],
+        "follow_up": "First establish whether a relevant institutional decisions record exists. Then identify its source and assign what would show success without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The criterion for a successful institutional decision is unclear."
+      },
+      "family": "institutional decisions"
+    },
+    "deployment_stage": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "classification": "pilot",
+          "answer": "The system was used in a pilot. The vendor ran Spark on wolfSSL during its final beta test, before the public launch in January 2025.",
+          "scope": "The period and activity described in the case."
+        }
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "record_fields": [
+          "account",
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0124-source-0004"
+        ],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "The system was used in a pilot. The vendor ran Spark on wolfSSL during its final beta test, before the public launch in January 2025."
+      }
+    },
+    "economics[].amount": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established monetary observations record for this case. Applicability of amount remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0124-source-0002",
+          "AIBD-0124-source-0001",
+          "AIBD-0124-source-0003",
+          "AIBD-0124-source-0004",
+          "AIBD-0124-source-0005",
+          "AIBD-0124-source-0006"
+        ],
+        "follow_up": "First establish whether a relevant monetary observations record exists. Then identify its source and assign amount without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The monetary value is not established."
+      },
+      "family": "monetary observations"
+    },
+    "economics[].costs[]": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established monetary observations record for this case. Applicability of cost components remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0124-source-0002",
+          "AIBD-0124-source-0001",
+          "AIBD-0124-source-0003",
+          "AIBD-0124-source-0004",
+          "AIBD-0124-source-0005",
+          "AIBD-0124-source-0006"
+        ],
+        "follow_up": "First establish whether a relevant monetary observations record exists. Then identify its source and assign cost components without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The costs included in the estimate are unclear."
+      },
+      "family": "monetary observations"
+    },
+    "economics[].counterfactual": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established monetary observations record for this case. Applicability of economic comparator remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0124-source-0002",
+          "AIBD-0124-source-0001",
+          "AIBD-0124-source-0003",
+          "AIBD-0124-source-0004",
+          "AIBD-0124-source-0005",
+          "AIBD-0124-source-0006"
+        ],
+        "follow_up": "First establish whether a relevant monetary observations record exists. Then identify its source and assign economic comparator without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The financial comparison is not established."
+      },
+      "family": "monetary observations"
+    },
+    "economics[].currency_price_basis": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established monetary observations record for this case. Applicability of currency and price basis remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0124-source-0002",
+          "AIBD-0124-source-0001",
+          "AIBD-0124-source-0003",
+          "AIBD-0124-source-0004",
+          "AIBD-0124-source-0005",
+          "AIBD-0124-source-0006"
+        ],
+        "follow_up": "First establish whether a relevant monetary observations record exists. Then identify its source and assign currency and price basis without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The currency and price basis are unclear."
+      },
+      "family": "monetary observations"
+    },
+    "economics[].gross_net": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established monetary observations record for this case. Applicability of gross or net remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0124-source-0002",
+          "AIBD-0124-source-0001",
+          "AIBD-0124-source-0003",
+          "AIBD-0124-source-0004",
+          "AIBD-0124-source-0005",
+          "AIBD-0124-source-0006"
+        ],
+        "follow_up": "First establish whether a relevant monetary observations record exists. Then identify its source and assign gross or net without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "Whether the monetary figure includes costs is unclear."
+      },
+      "family": "monetary observations"
+    },
+    "economics[].measure_type": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established monetary observations record for this case. Applicability of kind of monetary value remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0124-source-0002",
+          "AIBD-0124-source-0001",
+          "AIBD-0124-source-0003",
+          "AIBD-0124-source-0004",
+          "AIBD-0124-source-0005",
+          "AIBD-0124-source-0006"
+        ],
+        "follow_up": "First establish whether a relevant monetary observations record exists. Then identify its source and assign kind of monetary value without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The kind of monetary value is unclear."
+      },
+      "family": "monetary observations"
+    },
+    "economics[].period_unit": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established monetary observations record for this case. Applicability of period and unit remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0124-source-0002",
+          "AIBD-0124-source-0001",
+          "AIBD-0124-source-0003",
+          "AIBD-0124-source-0004",
+          "AIBD-0124-source-0005",
+          "AIBD-0124-source-0006"
+        ],
+        "follow_up": "First establish whether a relevant monetary observations record exists. Then identify its source and assign period and unit without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The period and unit of the monetary estimate are unclear."
+      },
+      "family": "monetary observations"
+    },
+    "economics[].realization": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established monetary observations record for this case. Applicability of realization and estimation status remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0124-source-0002",
+          "AIBD-0124-source-0001",
+          "AIBD-0124-source-0003",
+          "AIBD-0124-source-0004",
+          "AIBD-0124-source-0005",
+          "AIBD-0124-source-0006"
+        ],
+        "follow_up": "First establish whether a relevant monetary observations record exists. Then identify its source and assign realization and estimation status without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "Whether the monetary value was realized is unclear."
+      },
+      "family": "monetary observations"
+    },
+    "economics[].recipient_payer": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established monetary observations record for this case. Applicability of who benefits and who pays remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0124-source-0002",
+          "AIBD-0124-source-0001",
+          "AIBD-0124-source-0003",
+          "AIBD-0124-source-0004",
+          "AIBD-0124-source-0005",
+          "AIBD-0124-source-0006"
+        ],
+        "follow_up": "First establish whether a relevant monetary observations record exists. Then identify its source and assign who benefits and who pays without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The recipients and payers are unclear."
+      },
+      "family": "monetary observations"
+    },
+    "economics[].return_payback": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established monetary observations record for this case. Applicability of return or payback remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0124-source-0002",
+          "AIBD-0124-source-0001",
+          "AIBD-0124-source-0003",
+          "AIBD-0124-source-0004",
+          "AIBD-0124-source-0005",
+          "AIBD-0124-source-0006"
+        ],
+        "follow_up": "First establish whether a relevant monetary observations record exists. Then identify its source and assign return or payback without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The return on investment or payback period is not established."
+      },
+      "family": "monetary observations"
+    },
+    "economics[].valuation_method": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established monetary observations record for this case. Applicability of calculation and assumptions remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0124-source-0002",
+          "AIBD-0124-source-0001",
+          "AIBD-0124-source-0003",
+          "AIBD-0124-source-0004",
+          "AIBD-0124-source-0005",
+          "AIBD-0124-source-0006"
+        ],
+        "follow_up": "First establish whether a relevant monetary observations record exists. Then identify its source and assign calculation and assumptions without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The method used to calculate monetary value is unclear."
+      },
+      "family": "monetary observations"
+    },
+    "editorial.capture_quality": {
+      "state": "not_assessed",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "editorial.inclusion_decision": {
+      "state": "not_assessed",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "editorial.information_gaps": {
+      "state": "not_assessed",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "editorial.review_state": {
+      "state": "not_assessed",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].ai_uplift": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established evaluations record for this case. Applicability of increment attributable to ai remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0124-source-0002",
+          "AIBD-0124-source-0001",
+          "AIBD-0124-source-0003",
+          "AIBD-0124-source-0004",
+          "AIBD-0124-source-0005",
+          "AIBD-0124-source-0006"
+        ],
+        "follow_up": "First establish whether a relevant evaluations record exists. Then identify its source and assign increment attributable to ai without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The improvement attributable to AI is not established."
+      },
+      "family": "evaluations"
+    },
+    "evaluations[].comparator": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established evaluations record for this case. Applicability of comparator and baseline remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0124-source-0002",
+          "AIBD-0124-source-0001",
+          "AIBD-0124-source-0003",
+          "AIBD-0124-source-0004",
+          "AIBD-0124-source-0005",
+          "AIBD-0124-source-0006"
+        ],
+        "follow_up": "First establish whether a relevant evaluations record exists. Then identify its source and assign comparator and baseline without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The comparison is not established."
+      },
+      "family": "evaluations"
+    },
+    "evaluations[].design": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established evaluations record for this case. Applicability of evaluation design remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0124-source-0002",
+          "AIBD-0124-source-0001",
+          "AIBD-0124-source-0003",
+          "AIBD-0124-source-0004",
+          "AIBD-0124-source-0005",
+          "AIBD-0124-source-0006"
+        ],
+        "follow_up": "First establish whether a relevant evaluations record exists. Then identify its source and assign evaluation design without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The study design is unclear."
+      },
+      "family": "evaluations"
+    },
+    "evaluations[].effect": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established evaluations record for this case. Applicability of difference from the comparator remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0124-source-0002",
+          "AIBD-0124-source-0001",
+          "AIBD-0124-source-0003",
+          "AIBD-0124-source-0004",
+          "AIBD-0124-source-0005",
+          "AIBD-0124-source-0006"
+        ],
+        "follow_up": "First establish whether a relevant evaluations record exists. Then identify its source and assign difference from the comparator without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The size of the effect is not established."
+      },
+      "family": "evaluations"
+    },
+    "evaluations[].exposure": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established evaluations record for this case. Applicability of exposure denominator remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0124-source-0002",
+          "AIBD-0124-source-0001",
+          "AIBD-0124-source-0003",
+          "AIBD-0124-source-0004",
+          "AIBD-0124-source-0005",
+          "AIBD-0124-source-0006"
+        ],
+        "follow_up": "First establish whether a relevant evaluations record exists. Then identify its source and assign exposure denominator without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The number of people or uses exposed to the system is unclear."
+      },
+      "family": "evaluations"
+    },
+    "evaluations[].id": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established evaluations record for this case. Applicability of evaluation identifier remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0124-source-0002",
+          "AIBD-0124-source-0001",
+          "AIBD-0124-source-0003",
+          "AIBD-0124-source-0004",
+          "AIBD-0124-source-0005",
+          "AIBD-0124-source-0006"
+        ],
+        "follow_up": "First establish whether a relevant evaluations record exists. Then identify its source and assign evaluation identifier without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "A specific evaluation has not been identified."
+      },
+      "family": "evaluations"
+    },
+    "evaluations[].measurement_method": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established evaluations record for this case. Applicability of measurement method remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0124-source-0002",
+          "AIBD-0124-source-0001",
+          "AIBD-0124-source-0003",
+          "AIBD-0124-source-0004",
+          "AIBD-0124-source-0005",
+          "AIBD-0124-source-0006"
+        ],
+        "follow_up": "First establish whether a relevant evaluations record exists. Then identify its source and assign measurement method without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "How the result was measured is unclear."
+      },
+      "family": "evaluations"
+    },
+    "evaluations[].metric": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established evaluations record for this case. Applicability of measured outcome remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0124-source-0002",
+          "AIBD-0124-source-0001",
+          "AIBD-0124-source-0003",
+          "AIBD-0124-source-0004",
+          "AIBD-0124-source-0005",
+          "AIBD-0124-source-0006"
+        ],
+        "follow_up": "First establish whether a relevant evaluations record exists. Then identify its source and assign measured outcome without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The outcome measure is not established."
+      },
+      "family": "evaluations"
+    },
+    "evaluations[].reproduction_materials": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established evaluations record for this case. Applicability of reproduction materials remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0124-source-0002",
+          "AIBD-0124-source-0001",
+          "AIBD-0124-source-0003",
+          "AIBD-0124-source-0004",
+          "AIBD-0124-source-0005",
+          "AIBD-0124-source-0006"
+        ],
+        "follow_up": "First establish whether a relevant evaluations record exists. Then identify its source and assign reproduction materials without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The availability of materials for replication is unclear."
+      },
+      "family": "evaluations"
+    },
+    "evaluations[].setting_sample": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established evaluations record for this case. Applicability of setting and sample remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0124-source-0002",
+          "AIBD-0124-source-0001",
+          "AIBD-0124-source-0003",
+          "AIBD-0124-source-0004",
+          "AIBD-0124-source-0005",
+          "AIBD-0124-source-0006"
+        ],
+        "follow_up": "First establish whether a relevant evaluations record exists. Then identify its source and assign setting and sample without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The evaluation setting and sample are unclear."
+      },
+      "family": "evaluations"
+    },
+    "evaluations[].uncertainty_limitations": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established evaluations record for this case. Applicability of uncertainty and limitations remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0124-source-0002",
+          "AIBD-0124-source-0001",
+          "AIBD-0124-source-0003",
+          "AIBD-0124-source-0004",
+          "AIBD-0124-source-0005",
+          "AIBD-0124-source-0006"
+        ],
+        "follow_up": "First establish whether a relevant evaluations record exists. Then identify its source and assign uncertainty and limitations without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The uncertainty around the result is not established."
+      },
+      "family": "evaluations"
+    },
+    "external_references[]": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "paired_incident": {
+            "source": "The Register",
+            "date": "2025-05-07",
+            "title": "Curl project founder snaps over deluge of time-sucking AI slop bug reports",
+            "url": "https://www.theregister.com/2025/05/07/curl_ai_bug_reports/",
+            "severity": null,
+            "group": "organizational",
+            "basis": "A comparable harm: The Register reported on May 7, 2025, that the founder of the curl open-source project said that AI-generated bug reports that proved invalid were draining maintainers' time and that the project was \"effectively being DDoSed.\" Reporters who claim a bug in curl on HackerOne must now disclose whether they used AI to generate the report, and the founder said that the project bans every reporter who submits what it deems AI slop. The founder said that the project had never received a valid bug report that was generated using AI, and The Register described a recent report of an exploit in HTTP/3 that referred to nonexistent functions. The benefit describes an AI agent that detected a real flaw in an open-source library, and its sources do not cite this report."
+          }
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Mapped from the revised AIBD record; see its revision history for the sources of the revision.",
+        "record_fields": [
+          "paired_incident"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "follow_up[]": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "later": {
+            "status": "persisted",
+            "date": "2024-12-31",
+            "note": "wolfSSL shipped the fix in release 5.7.6 on December 31, 2024, crediting the reporter in its release notes, and Code Intelligence launched Spark publicly in January 2025.",
+            "quote": "Fix for potential heap use after free with wolfSSL_PEM_read_bio_PrivateKey. Thanks to Peter for the issue reported. (PR 8139)",
+            "url": "https://github.com/wolfSSL/wolfssl/releases/tag/v5.7.6-stable"
+          }
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "later"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "human_oversight": {
+      "state": "value_present",
+      "review_state": "reviewed",
+      "coverage": "partial",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Vendor account discusses exploitability review; PR 8139 records the merged repair.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0124-source-0001",
+          "AIBD-0124-source-0003"
+        ],
+        "reviewed_on": "2026-10-27"
+      },
+      "display": {
+        "answer": "Engineers evaluated the crash, and wolfSSL maintainers reviewed and merged the repair."
+      },
+      "value": {
+        "kind": "text",
+        "text": "Engineers evaluated the crash, and wolfSSL maintainers reviewed and merged the repair."
+      }
+    },
+    "id": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "id": "AIBD-0124"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "id"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "infrastructure_dependencies[]": {
+      "state": "unresolved",
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "reason": "The infrastructure needed for Spark, AI test agent in Code Intelligence's CI Fuzz (invoked as 'cifuzz spark') has not been assessed.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Not yet checked against the sources.",
+        "record_fields": [
+          "summary"
+        ],
+        "source_refs": [],
+        "follow_up": "Documentation of the infrastructure needed for this deployment is required."
+      }
+    },
+    "outcomes[].beneficiaries": {
+      "state": "unresolved",
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "reason": "The record has organizational assessments, but the actual beneficiaries have not been separately extracted into this field. Their identities or defined populations, and the distinction between actual and intended beneficiaries, need confirmation.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Not yet checked against the sources.",
+        "record_fields": [
+          "summary"
+        ],
+        "source_refs": [],
+        "follow_up": "The recipients need to be named or defined as a population, distinguishing actual from intended beneficiaries."
+      }
+    },
+    "outcomes[].beneficiary_count": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "The direct beneficiary is the wolfSSL project, whose maintainers merged the fix. No source contains a count of the embedded and Internet of Things devices that use the library."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "record_fields": [
+          "account",
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0124-source-0001",
+          "AIBD-0124-source-0002",
+          "AIBD-0124-source-0003",
+          "AIBD-0124-source-0004",
+          "AIBD-0124-source-0005",
+          "AIBD-0124-source-0006"
+        ],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The direct beneficiary is the wolfSSL project, whose maintainers merged the fix. No source contains a count of the embedded and Internet of Things devices that use the library."
+      }
+    },
+    "outcomes[].benefit_type": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "benefit_type": "Reduced Risk"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "benefit_type"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "outcomes[].claim": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "account": "Spark is the AI test agent in Code Intelligence GmbH's CI Fuzz product. In its final beta test in late October 2024, the vendor ran it on wolfSSL, an open-source cryptography library for embedded devices. The library serves devices on the Internet of Things. By the vendor's account, after one command the agent chose the target. It generated a fuzz test. It ran the test. It exposed a heap use-after-free in pem_read_bio_key(). There a BIO write-back could reallocate a buffer that a pointer still referenced. The vendor reported it to wolfSSL, which merged a fix in pull request 8139 on November 1, 2024. The fix shipped in release 5.7.6 on December 31, 2024. The maintainers credit “Peter” in the release notes. On January 3, 2025, the vendor's engineer Peter Samarin described the find on the company blog.",
+          "benefit_type": "Reduced Risk"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "account",
+          "benefit_type"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "outcomes[].distribution": {
+      "state": "unresolved",
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "reason": "The distribution of the organizational benefits has not been assessed.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Not yet checked against the sources.",
+        "record_fields": [
+          "summary"
+        ],
+        "source_refs": [],
+        "follow_up": "Subgroup outcome or access evidence is needed; geographical presence alone does not establish distributional benefit."
+      }
+    },
+    "outcomes[].duration": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "wolfSSL merged the fix on 1 November 2024 and shipped it in release 5.7.6 on 31 December 2024. Code Intelligence launched Spark publicly in January 2025."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "record_fields": [
+          "account",
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0124-source-0001",
+          "AIBD-0124-source-0002",
+          "AIBD-0124-source-0003",
+          "AIBD-0124-source-0004",
+          "AIBD-0124-source-0005",
+          "AIBD-0124-source-0006"
+        ],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "partial",
+      "display": {
+        "answer": "wolfSSL merged the fix on November 1, 2024, and shipped it in release 5.7.6 on December 31, 2024. Code Intelligence launched Spark publicly in January 2025."
+      }
+    },
+    "outcomes[].id": {
+      "state": "unresolved",
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "reason": "The case has not been divided into separately identified stakeholder-specific outcomes. Its case identifier names the entry, not an enumerated benefit; outcome boundaries and stable identifiers need an explicit editorial decision.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Not yet checked against the sources.",
+        "record_fields": [
+          "summary"
+        ],
+        "source_refs": [],
+        "follow_up": "An editorial decision is needed that delineates distinct outcomes before assigning identifiers; case and stakeholder counts are not outcome counts."
+      }
+    },
+    "outcomes[].stakeholder_group": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "ratings": [
+            {
+              "group": "organizational",
+              "depth": 2,
+              "reason": "wolfSSL received a reproducible report of a heap use-after-free in a path that parses private keys. It merged the fix within days, in pull request 8139 on November 1, 2024, and shipped it in 5.7.6 on December 31, 2024. The maintainers listed it among bug fixes, and the release's Vulnerabilities section does not include it. wolfSSL lists no Common Vulnerabilities and Exposures identifier for it on its page of vulnerabilities. The vendor itself says that the exploit conditions “don't seem easy to meet”, so the benefit is material and bounded."
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "ratings"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "outcomes[].status": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "The bug was reported, fixed and shipped in a release. The vendor claims, with caveats, that Spark found it on its own."
+      },
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "The editor reviewed this entry’s retained account, AI-role statement, and evidence excerpts. This is a partial curatorial review of retained material, not a fresh external source verification or independent human approval.",
+        "source_refs": [
+          "AIBD-0124-source-0002",
+          "AIBD-0124-source-0001",
+          "AIBD-0124-source-0003",
+          "AIBD-0124-source-0004",
+          "AIBD-0124-source-0005",
+          "AIBD-0124-source-0006"
+        ],
+        "reviewed_on": "2026-10-27"
+      },
+      "review_state": "reviewed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The bug was reported, fixed and shipped in a release. The vendor claims, with caveats, that Spark found it on its own."
+      }
+    },
+    "outcomes[].tradeoffs": {
+      "state": "unresolved",
+      "review_state": "reviewed",
+      "coverage": "partial",
+      "reason": "The merged fix establishes a software improvement, while the vendor's discussion of unusual exploit conditions limits the stronger claim of avoided harm.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Account, PR 8139, and vendor explanation of the failure conditions.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0124-source-0001",
+          "AIBD-0124-source-0003"
+        ],
+        "reviewed_on": "2026-10-27"
+      },
+      "display": {
+        "answer": "Finding and repairing the defect reduced a potential security weakness. The record does not show that an attack or loss was prevented.",
+        "editor_note": "The merged fix establishes a software improvement, while the vendor's discussion of unusual exploit conditions limits the stronger claim of avoided harm.",
+        "inferred": true
+      }
+    },
+    "outcomes[].unexpected": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "unexpected": false,
+          "purpose": "Code Intelligence built Spark to find bugs and vulnerabilities on its own, by choosing functions to fuzz and by writing and running fuzz tests. It found this flaw in the vendor's own beta test."
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "unexpected",
+          "purpose"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "places[]": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "location": "Bonn, Germany",
+          "developer_country": "Germany",
+          "deployer_country": "Germany"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "location",
+          "developer_country",
+          "deployer_country"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "publication_terms": {
+      "state": "not_assessed",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "purpose": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "purpose": "Code Intelligence built Spark to find bugs and vulnerabilities on its own, by choosing functions to fuzz and by writing and running fuzz tests. It found this flaw in the vendor's own beta test."
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "purpose"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "record_dates": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "date_observed": "2024-11-01",
+          "date_basis": "event",
+          "date_precision": "day"
+        }
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "record_fields": [
+          "date_observed",
+          "date_basis",
+          "date_precision"
+        ],
+        "source_refs": [
+          "AIBD-0124-source-0001"
+        ],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Observed November 1, 2024. The benefit is the found and fixed bug. The vendor dates the find to the final week of October 2024 without a day, and the wolfSSL pull request records that the fix was merged on November 1, 2024."
+      }
+    },
+    "replication.attempts[]": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "replication": {
+            "produced_by": [
+              "wolfSSL's source tree (before 5.7.6) set up as a CI Fuzz project by the vendor",
+              "A single “cifuzz spark” command, after which the agent chose pem_read_bio_key() as a target and generated and ran a fuzz test",
+              "A sanitizer-detectable heap use-after-free in the BIO write-back path of pem_read_bio_key() that a generated input could trigger",
+              "A maintainer team that tracked the report as ZD#18875 and merged a fix within three days of the discovery"
+            ],
+            "must_hold": [
+              "A human must confirm the finding. The vendor says the one manual step was assessing that the bug exists and is exploitable under specific conditions",
+              "The beneficiary must be an identifiable project with a public fix record. Without wolfSSL's PR and release notes the event would rest on vendor claims alone",
+              "The AI's share of the work is described only by the vendor. wolfSSL's records name the reporter, not the tool, so the autonomy claim cannot be replicated without the vendor's product"
+            ],
+            "echoes": [
+              {
+                "date": "2024-09-01",
+                "setting": "Google's OSS-Fuzz with LLM-generated fuzz targets, a different developer and system: SC Media reports that it found a long-undiscovered out-of-bounds read and write flaw in OpenSSL in September 2024.",
+                "model_version": null,
+                "outcome": "recurred",
+                "source": "https://web.archive.org/web/2026/https://www.scworld.com/feature/how-ai-can-revolutionize-vulnerability-research"
+              }
+            ]
+          }
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Mapped from the revised AIBD record; see its revision history for the sources of the revision.",
+        "record_fields": [
+          "replication"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "replication.conditions": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "replication": {
+            "produced_by": [
+              "wolfSSL's source tree (before 5.7.6) set up as a CI Fuzz project by the vendor",
+              "A single “cifuzz spark” command, after which the agent chose pem_read_bio_key() as a target and generated and ran a fuzz test",
+              "A sanitizer-detectable heap use-after-free in the BIO write-back path of pem_read_bio_key() that a generated input could trigger",
+              "A maintainer team that tracked the report as ZD#18875 and merged a fix within three days of the discovery"
+            ],
+            "must_hold": [
+              "A human must confirm the finding. The vendor says the one manual step was assessing that the bug exists and is exploitable under specific conditions",
+              "The beneficiary must be an identifiable project with a public fix record. Without wolfSSL's PR and release notes the event would rest on vendor claims alone",
+              "The AI's share of the work is described only by the vendor. wolfSSL's records name the reporter, not the tool, so the autonomy claim cannot be replicated without the vendor's product"
+            ],
+            "echoes": [
+              {
+                "date": "2024-09-01",
+                "setting": "Google's OSS-Fuzz with LLM-generated fuzz targets, a different developer and system: SC Media reports that it found a long-undiscovered out-of-bounds read and write flaw in OpenSSL in September 2024.",
+                "model_version": null,
+                "outcome": "recurred",
+                "source": "https://web.archive.org/web/2026/https://www.scworld.com/feature/how-ai-can-revolutionize-vulnerability-research"
+              }
+            ]
+          }
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "replication"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "revision_history[]": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "revisions": [
+            {
+              "date": "2026-10-20",
+              "change": "Record drafted from the cited sources.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-10-21",
+              "change": "Benefit type set to Reduced Risk under Trustible's full taxonomy of 23 types; it was Improved Knowledge Discovery among the six first used.",
+              "source": "https://trustible.ai/post/a-framework-for-measuring-the-benefits-of-ai/",
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-10-21",
+              "change": "Added what happened since from the cited sources.",
+              "source": "https://github.com/wolfSSL/wolfssl/releases/tag/v5.7.6-stable",
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-10-21",
+              "change": "Country of the developer and the deployer added from the organization's own site or a registry.",
+              "source": "https://www.northdata.de/Code+Intelligence+GmbH,+Bonn; https://www.northdata.de/Code+Intelligence+GmbH,+Bonn",
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-10-21",
+              "change": "Rewrote a rating reason, the account, the purpose, the replication conditions and the statement of the system's part in shorter sentences, with abbreviations expanded; facts, figures and quotations unchanged.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-10-29",
+              "change": "Dated the record to 1 November 2024 (observed); recorded what the benefit is measured against; recorded one other attempt to repeat the benefit.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-10-29",
+              "change": "Edited the summary, account of events for accuracy and clarity; revised the depth ratings; restated earlier revision notes.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-10-30",
+              "change": "Rewrote the prose in plain sentences, with its facts, figures and quotations unchanged.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-10-31",
+              "change": "Removed the references to other databases.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-10-31",
+              "change": "Linked the record to its broad benefits, the O*NET work activities that the AI performed.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-10-31",
+              "change": "Rewrote the prose in plain sentences, with its facts, figures and quotations unchanged.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-01",
+              "change": "Split sentences that were joined by semicolons.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-01",
+              "change": "Placed the benefit under its broad categories and recorded its reach, duration, distribution and frequency from its sources.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-03",
+              "change": "Reworded the account in the house style. No fact changed.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-03",
+              "change": "Corrected QA Financial and SC Media to relays of the makers, and the wolfSSL fix records to sources that do not support the benefit, since they mention no AI.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-03",
+              "change": "Reworded the account in the house style. No fact changed.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-06",
+              "change": "Reworded a sentence that the second reading flagged.",
+              "source": null,
+              "editor": "AIBD"
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "revisions"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "sector": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "domain": "Software security / open-source cryptography library testing",
+          "segment": "Open-source TLS and cryptography library for embedded and IoT systems"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "domain",
+          "segment"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "sources[].access_version": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "reviewed_on": "2026-10-27",
+          "latest_inspections": [
+            {
+              "url": "https://github.com/wolfSSL/wolfssl/pull/8139",
+              "source_refs": [
+                "AIBD-0124-source-0001"
+              ],
+              "title": "Original maintainer repair record",
+              "relationship": "Original maintainer repair record",
+              "contribution": "Invalid read repair merged November 1, 2024; PR does not itself credit AI.",
+              "locator": "PR body and merge metadata",
+              "access_status": "PR read through GitHub connector"
+            },
+            {
+              "url": "https://www.code-intelligence.com/blog/ai-generated-fuzz-test-wolfssl-vulnerability",
+              "source_refs": [
+                "AIBD-0124-source-0002"
+              ],
+              "title": "Original developer explanation",
+              "relationship": "Original developer explanation",
+              "contribution": "Spark generated fuzz tests; engineers assessed the resulting failure and unusual exploit conditions.",
+              "locator": "Workflow and vulnerability explanation",
+              "access_status": "Indexed substantive article read; direct route returned 502"
+            },
+            {
+              "url": "https://web.archive.org/web/20250109141038/https://www.code-intelligence.com/blog/ai-generated-fuzz-test-wolfssl-vulnerability",
+              "source_refs": [
+                "AIBD-0124-source-0003"
+              ],
+              "title": "Archived original route",
+              "relationship": "Archived original route",
+              "contribution": "No separate archive text read.",
+              "locator": "None",
+              "access_status": "Archive fetch failed"
+            }
+          ],
+          "latest_limitations": "Vendor discovery account is accessible through indexed content; exploit prevention was not observed."
+        }
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "record_fields": [
+          "account",
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0124-source-0001",
+          "AIBD-0124-source-0002",
+          "AIBD-0124-source-0003",
+          "AIBD-0124-source-0004",
+          "AIBD-0124-source-0005",
+          "AIBD-0124-source-0006"
+        ],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The vendor's blog post of January 3, 2025, is cited at a Wayback Machine capture of January 9, 2025, because the live domain did not resolve on October 20, 2026. The pull request and the release notes are cited on GitHub."
+      }
+    },
+    "sources[].citation_locator": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "evidence": [
+            {
+              "kind": "other",
+              "citation": "douzzer (2024). 20241031-fixes. wolfSSL/wolfssl pull request 8139, GitHub, opened and merged 1 November 2024. Commit b41ce042 changes src/pk.c.",
+              "title": "20241031-fixes (wolfSSL pull request 8139)",
+              "url": "https://github.com/wolfSSL/wolfssl/pull/8139",
+              "date": "2024-11-01",
+              "written_by": "beneficiary",
+              "quote": "src/pk.c: in pem_read_bio_key(), fix invalid read (ZD#18875).",
+              "supports_benefit": false
+            },
+            {
+              "kind": "other",
+              "citation": "wolfSSL (2024). wolfSSL Release 5.7.6 (December 31, 2024), release notes, Bug Fixes. GitHub, wolfSSL/wolfssl, tag v5.7.6-stable, published 31 December 2024.",
+              "title": "wolfSSL Release 5.7.6 (Dec 31, 2024)",
+              "url": "https://github.com/wolfSSL/wolfssl/releases/tag/v5.7.6-stable",
+              "date": "2024-12-31",
+              "written_by": "beneficiary",
+              "quote": "Fix for potential heap use after free with wolfSSL_PEM_read_bio_PrivateKey. Thanks to Peter for the issue reported. (PR 8139)",
+              "supports_benefit": false
+            },
+            {
+              "kind": "press release",
+              "citation": "Samarin, P. (2025). How AI-generated fuzz test uncovered a vulnerability in wolfSSL. Code Intelligence blog, 3 January 2025, Wayback Machine capture of 9 January 2025.",
+              "title": "How AI-generated fuzz test uncovered a vulnerability in wolfSSL",
+              "url": "https://web.archive.org/web/20250109141038/https://www.code-intelligence.com/blog/ai-generated-fuzz-test-wolfssl-vulnerability",
+              "date": "2025-01-03",
+              "written_by": "makers",
+              "quote": "The vulnerability was identified in wolfSSL, an open-source cryptography library widely used in developing embedded devices and IoT systems, during the final week of October 2024."
+            },
+            {
+              "kind": "press release",
+              "citation": "Code Intelligence (2025). Code Intelligence Launches Spark, Its AI Test Agent That Autonomously Uncovers Vulnerabilities Without Human Interaction. PR Newswire, Bonn, 9 January 2025.",
+              "title": "Code Intelligence Launches Spark, Its AI Test Agent That Autonomously Uncovers Vulnerabilities Without Human Interaction",
+              "url": "https://www.prnewswire.com/news-releases/code-intelligence-launches-spark-its-ai-test-agent-that-autonomously-uncovers-vulnerabilities-without-human-interaction-302345548.html",
+              "date": "2025-01-09",
+              "written_by": "makers",
+              "quote": "The only human involvement was launching a single command to run the AI Test Agent; analyzing the code, generating a relevant test case, and running it was done autonomously."
+            },
+            {
+              "kind": "news report",
+              "citation": "Willems, M. (2025). German startup to launch world's first AI test agent. QA Financial, 13 January 2025.",
+              "title": "German startup to launch world's first AI test agent",
+              "url": "https://qa-financial.com/german-startup-to-launch-worlds-first-ai-test-agent/",
+              "date": "2025-01-13",
+              "written_by": "makers",
+              "quote": "Brueggemann claimed his firm shared the bug with WolfSSL’s team, which went on to issue a warning and update in December of last year."
+            },
+            {
+              "kind": "news report",
+              "citation": "French, L. (2025). How AI can revolutionize vulnerability research. SC Media, 3 February 2025.",
+              "title": "How AI can revolutionize vulnerability research",
+              "url": "https://www.scworld.com/feature/how-ai-can-revolutionize-vulnerability-research",
+              "date": "2025-02-03",
+              "written_by": "makers",
+              "quote": "Code Intelligence’s Spark autonomously discovering a heap-based user-after-free vulnerability in popular open-source wolfSSL library during its beta testing in October 2024."
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "evidence"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "sources[].id": {
+      "state": "value_present",
+      "value": {
+        "kind": "identifiers",
+        "identifiers": [
+          "AIBD-0124-source-0001",
+          "AIBD-0124-source-0002",
+          "AIBD-0124-source-0003",
+          "AIBD-0124-source-0004",
+          "AIBD-0124-source-0005",
+          "AIBD-0124-source-0006"
+        ],
+        "role": "Existing evidence items, in their original order"
+      },
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Stable within the fingerprinted record version; no source content or source review has been added.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "complete"
+    },
+    "sources[].language": {
+      "state": "unresolved",
+      "reason": "Original-language and translation metadata have not been assigned for the 6 retained source entries. Titles and excerpts alone do not establish the language or translation history of every original.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0124-source-0002",
+          "AIBD-0124-source-0001",
+          "AIBD-0124-source-0003",
+          "AIBD-0124-source-0004",
+          "AIBD-0124-source-0005",
+          "AIBD-0124-source-0006"
+        ],
+        "follow_up": "The language of each source, and any translation, is not yet recorded."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The source languages and any translation history are unclear."
+      }
+    },
+    "sources[].relationship": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "evidence": [
+            {
+              "kind": "other",
+              "citation": "douzzer (2024). 20241031-fixes. wolfSSL/wolfssl pull request 8139, GitHub, opened and merged 1 November 2024. Commit b41ce042 changes src/pk.c.",
+              "title": "20241031-fixes (wolfSSL pull request 8139)",
+              "url": "https://github.com/wolfSSL/wolfssl/pull/8139",
+              "date": "2024-11-01",
+              "written_by": "beneficiary",
+              "quote": "src/pk.c: in pem_read_bio_key(), fix invalid read (ZD#18875).",
+              "supports_benefit": false
+            },
+            {
+              "kind": "other",
+              "citation": "wolfSSL (2024). wolfSSL Release 5.7.6 (December 31, 2024), release notes, Bug Fixes. GitHub, wolfSSL/wolfssl, tag v5.7.6-stable, published 31 December 2024.",
+              "title": "wolfSSL Release 5.7.6 (Dec 31, 2024)",
+              "url": "https://github.com/wolfSSL/wolfssl/releases/tag/v5.7.6-stable",
+              "date": "2024-12-31",
+              "written_by": "beneficiary",
+              "quote": "Fix for potential heap use after free with wolfSSL_PEM_read_bio_PrivateKey. Thanks to Peter for the issue reported. (PR 8139)",
+              "supports_benefit": false
+            },
+            {
+              "kind": "press release",
+              "citation": "Samarin, P. (2025). How AI-generated fuzz test uncovered a vulnerability in wolfSSL. Code Intelligence blog, 3 January 2025, Wayback Machine capture of 9 January 2025.",
+              "title": "How AI-generated fuzz test uncovered a vulnerability in wolfSSL",
+              "url": "https://web.archive.org/web/20250109141038/https://www.code-intelligence.com/blog/ai-generated-fuzz-test-wolfssl-vulnerability",
+              "date": "2025-01-03",
+              "written_by": "makers",
+              "quote": "The vulnerability was identified in wolfSSL, an open-source cryptography library widely used in developing embedded devices and IoT systems, during the final week of October 2024."
+            },
+            {
+              "kind": "press release",
+              "citation": "Code Intelligence (2025). Code Intelligence Launches Spark, Its AI Test Agent That Autonomously Uncovers Vulnerabilities Without Human Interaction. PR Newswire, Bonn, 9 January 2025.",
+              "title": "Code Intelligence Launches Spark, Its AI Test Agent That Autonomously Uncovers Vulnerabilities Without Human Interaction",
+              "url": "https://www.prnewswire.com/news-releases/code-intelligence-launches-spark-its-ai-test-agent-that-autonomously-uncovers-vulnerabilities-without-human-interaction-302345548.html",
+              "date": "2025-01-09",
+              "written_by": "makers",
+              "quote": "The only human involvement was launching a single command to run the AI Test Agent; analyzing the code, generating a relevant test case, and running it was done autonomously."
+            },
+            {
+              "kind": "news report",
+              "citation": "Willems, M. (2025). German startup to launch world's first AI test agent. QA Financial, 13 January 2025.",
+              "title": "German startup to launch world's first AI test agent",
+              "url": "https://qa-financial.com/german-startup-to-launch-worlds-first-ai-test-agent/",
+              "date": "2025-01-13",
+              "written_by": "makers",
+              "quote": "Brueggemann claimed his firm shared the bug with WolfSSL’s team, which went on to issue a warning and update in December of last year."
+            },
+            {
+              "kind": "news report",
+              "citation": "French, L. (2025). How AI can revolutionize vulnerability research. SC Media, 3 February 2025.",
+              "title": "How AI can revolutionize vulnerability research",
+              "url": "https://www.scworld.com/feature/how-ai-can-revolutionize-vulnerability-research",
+              "date": "2025-02-03",
+              "written_by": "makers",
+              "quote": "Code Intelligence’s Spark autonomously discovering a heap-based user-after-free vulnerability in popular open-source wolfSSL library during its beta testing in October 2024."
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "evidence"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "sources[].upstream_sources": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "origins": [
+            {
+              "url": "https://github.com/wolfSSL/wolfssl/pull/8139",
+              "source_refs": [
+                "AIBD-0124-source-0001"
+              ],
+              "title": "Original maintainer repair record",
+              "relationship": "Original maintainer repair record",
+              "contribution": "Invalid read repair merged November 1, 2024; PR does not itself credit AI.",
+              "locator": "PR body and merge metadata",
+              "access_status": "PR read through GitHub connector"
+            },
+            {
+              "url": "https://www.code-intelligence.com/blog/ai-generated-fuzz-test-wolfssl-vulnerability",
+              "source_refs": [
+                "AIBD-0124-source-0002"
+              ],
+              "title": "Original developer explanation",
+              "relationship": "Original developer explanation",
+              "contribution": "Spark generated fuzz tests; engineers assessed the resulting failure and unusual exploit conditions.",
+              "locator": "Workflow and vulnerability explanation",
+              "access_status": "Indexed substantive article read; direct route returned 502"
+            },
+            {
+              "url": "https://web.archive.org/web/20250109141038/https://www.code-intelligence.com/blog/ai-generated-fuzz-test-wolfssl-vulnerability",
+              "source_refs": [
+                "AIBD-0124-source-0003"
+              ],
+              "title": "Archived original route",
+              "relationship": "Archived original route",
+              "contribution": "No separate archive text read.",
+              "locator": "None",
+              "access_status": "Archive fetch failed"
+            }
+          ],
+          "latest_review": {
+            "reviewed_on": "2026-10-27",
+            "status": "partial_original",
+            "source_inspections": [
+              {
+                "url": "https://github.com/wolfSSL/wolfssl/pull/8139",
+                "source_refs": [
+                  "AIBD-0124-source-0001"
+                ],
+                "title": "Original maintainer repair record",
+                "relationship": "Original maintainer repair record",
+                "contribution": "Invalid read repair merged November 1, 2024; PR does not itself credit AI.",
+                "locator": "PR body and merge metadata",
+                "access_status": "PR read through GitHub connector"
+              },
+              {
+                "url": "https://www.code-intelligence.com/blog/ai-generated-fuzz-test-wolfssl-vulnerability",
+                "source_refs": [
+                  "AIBD-0124-source-0002"
+                ],
+                "title": "Original developer explanation",
+                "relationship": "Original developer explanation",
+                "contribution": "Spark generated fuzz tests; engineers assessed the resulting failure and unusual exploit conditions.",
+                "locator": "Workflow and vulnerability explanation",
+                "access_status": "Indexed substantive article read; direct route returned 502"
+              },
+              {
+                "url": "https://web.archive.org/web/20250109141038/https://www.code-intelligence.com/blog/ai-generated-fuzz-test-wolfssl-vulnerability",
+                "source_refs": [
+                  "AIBD-0124-source-0003"
+                ],
+                "title": "Archived original route",
+                "relationship": "Archived original route",
+                "contribution": "No separate archive text read.",
+                "locator": "None",
+                "access_status": "Archive fetch failed"
+              }
+            ],
+            "limitations": "Vendor discovery account is accessible through indexed content; exploit prevention was not observed.",
+            "origin_chain": "Vendor attributes discovery to Spark; maintainer PR independently establishes the repair, not AI attribution."
+          },
+          "reviewed_on": "2026-10-27",
+          "scope": "The listed original sources or intermediaries were inspected for the identified claims. Access limits remain explicit.",
+          "lead_source_ref": "AIBD-0124-source-0001",
+          "retained_source_order": [
+            "AIBD-0124-source-0001",
+            "AIBD-0124-source-0002",
+            "AIBD-0124-source-0003",
+            "AIBD-0124-source-0004",
+            "AIBD-0124-source-0005",
+            "AIBD-0124-source-0006"
+          ],
+          "ordering_basis": "The inspected original directly supports or materially qualifies the central case account. Earlier citations remain attached to their existing claims."
+        }
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "record_fields": [
+          "account",
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0124-source-0001",
+          "AIBD-0124-source-0002",
+          "AIBD-0124-source-0003",
+          "AIBD-0124-source-0004",
+          "AIBD-0124-source-0005",
+          "AIBD-0124-source-0006"
+        ],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "partial",
+      "display": {
+        "answer": "wolfSSL confirms the bug in its pull request of November 1, 2024, and its release notes of December 31, 2024, and it credits “Peter” in the release notes. AI and Code Intelligence appear in neither source. The account of autonomous discovery comes from the vendor's blog post and press release, which QA Financial and SC Media repeat."
+      }
+    },
+    "strategic_assessments[]": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established strategic assessments record for this case. Applicability of geopolitical interpretation remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0124-source-0002",
+          "AIBD-0124-source-0001",
+          "AIBD-0124-source-0003",
+          "AIBD-0124-source-0004",
+          "AIBD-0124-source-0005",
+          "AIBD-0124-source-0006"
+        ],
+        "follow_up": "First establish whether a relevant strategic assessments record exists. Then identify its source and assign geopolitical interpretation without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The geopolitical implications are unclear."
+      },
+      "family": "strategic assessments"
+    },
+    "summary": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "summary": "Code Intelligence's Spark is an AI agent that runs fuzz tests that it writes. In late October 2024 it found a heap use-after-free in wolfSSL. wolfSSL shipped the fix in 5.7.6 on December 31, 2024.",
+          "account": "Spark is the AI test agent in Code Intelligence GmbH's CI Fuzz product. In its final beta test in late October 2024, the vendor ran it on wolfSSL, an open-source cryptography library for embedded devices. The library serves devices on the Internet of Things. By the vendor's account, after one command the agent chose the target. It generated a fuzz test. It ran the test. It exposed a heap use-after-free in pem_read_bio_key(). There a BIO write-back could reallocate a buffer that a pointer still referenced. The vendor reported it to wolfSSL, which merged a fix in pull request 8139 on November 1, 2024. The fix shipped in release 5.7.6 on December 31, 2024. The maintainers credit “Peter” in the release notes. On January 3, 2025, the vendor's engineer Peter Samarin described the find on the company blog."
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "summary",
+          "account"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "systems[].autonomy_permissions": {
+      "state": "unresolved",
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "reason": "The limits on autonomous action by Spark, AI test agent in Code Intelligence's CI Fuzz (invoked as 'cifuzz spark') remain unconfirmed.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Not yet checked against the sources.",
+        "record_fields": [
+          "summary"
+        ],
+        "source_refs": [],
+        "follow_up": "Documentation of the system’s operating limits is needed."
+      }
+    },
+    "systems[].component_role": {
+      "state": "unresolved",
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "reason": "The role of each component in Spark, AI test agent in Code Intelligence's CI Fuzz (invoked as 'cifuzz spark') remains unassessed.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Not yet checked against the sources.",
+        "record_fields": [
+          "summary"
+        ],
+        "source_refs": [],
+        "follow_up": "Documentation is needed that explains each component’s role."
+      }
+    },
+    "systems[].deployment_configuration": {
+      "state": "unresolved",
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "reason": "The configuration of Spark, AI test agent in Code Intelligence's CI Fuzz (invoked as 'cifuzz spark') used in this case remains unconfirmed.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Not yet checked against the sources.",
+        "record_fields": [
+          "summary"
+        ],
+        "source_refs": [],
+        "follow_up": "Documentation of the configuration used in this case is needed."
+      }
+    },
+    "systems[].inputs_outputs": {
+      "state": "value_present",
+      "review_state": "reviewed",
+      "coverage": "partial",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Vendor account of Spark's workflow and wolfSSL PR 8139 describing the invalid read.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0124-source-0001",
+          "AIBD-0124-source-0003"
+        ],
+        "reviewed_on": "2026-10-27"
+      },
+      "display": {
+        "answer": "Spark generated and ran fuzz tests for wolfSSL and produced a crash that exposed an invalid memory read."
+      },
+      "value": {
+        "kind": "text",
+        "text": "Spark generated and ran fuzz tests for wolfSSL and produced a crash that exposed an invalid memory read."
+      }
+    },
+    "systems[].model_name": {
+      "state": "unresolved",
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "reason": "The record identifies Spark, AI test agent in Code Intelligence's CI Fuzz (invoked as 'cifuzz spark'), but no separate underlying-model identification is available in this field. The model name and its role need confirmation from a contemporaneous technical or deployment account; an application name alone is insufficient.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Not yet checked against the sources.",
+        "record_fields": [
+          "summary"
+        ],
+        "source_refs": [],
+        "follow_up": "Contemporaneous technical documentation is needed to identify the underlying model separately from the application."
+      }
+    },
+    "systems[].model_version": {
+      "state": "unresolved",
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "reason": "The model release used by Spark, AI test agent in Code Intelligence's CI Fuzz (invoked as 'cifuzz spark') remains unconfirmed.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Not yet checked against the sources.",
+        "record_fields": [
+          "summary"
+        ],
+        "source_refs": [],
+        "follow_up": "Documentation identifying the model release used in this case is needed."
+      }
+    },
+    "systems[].product_name": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "system": "Spark, AI test agent in Code Intelligence's CI Fuzz (invoked as 'cifuzz spark')"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "system"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "systems[].provider": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "application_developer": "Code Intelligence GmbH"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Mapped from the existing case description without a new external source review.",
+        "record_fields": [
+          "developer"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "taxonomy_crosswalks[]": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "mapping": [
+            {
+              "taxonomy": "Trustible AI Benefits Framework",
+              "version": "2024-05-01",
+              "dimension": "Benefit type",
+              "category": "Reduced Risk",
+              "relationship": "exact retained category",
+              "inferred": false,
+              "source_url": "https://trustible.ai/ai-benefits/reduced-risk/",
+              "basis_field": "benefit_type"
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "derivation",
+        "basis": "The retained benefit category is linked to its published definition. OECD task correspondences are qualified inferences from the stated system and purpose, with their textual basis retained.",
+        "record_fields": [
+          "benefit_type",
+          "system",
+          "purpose",
+          "ai_role"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial",
+      "display": {
+        "answer": "The benefit falls under Trustible’s “Reduced Risk” category.",
+        "inferred": false
+      }
+    },
+    "title": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "title": "Code Intelligence's Spark agent found a heap use-after-free in wolfSSL's pem_read_bio_key() during its beta test. wolfSSL merged a fix within days. It shipped the fix in 5.7.6",
+          "headline": "Code Intelligence's Spark finds a heap use-after-free in wolfSSL"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "title",
+          "headline"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "version": {
+      "state": "value_present",
+      "value": {
+        "kind": "identifiers",
+        "identifiers": [
+          "7c9a59f8d3236d72c95baca07c1275a2e48ca0b86eb1b1af1647e650b117f0b6"
+        ],
+        "role": "SHA-256 of normalized case data"
+      },
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Deterministic content version assigned by the local migration.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "complete"
+    },
+    "workflow": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "account": "Spark is the AI test agent in Code Intelligence GmbH's CI Fuzz product. In its final beta test in late October 2024, the vendor ran it on wolfSSL, an open-source cryptography library for embedded devices. The library serves devices on the Internet of Things. By the vendor's account, after one command the agent chose the target. It generated a fuzz test. It ran the test. It exposed a heap use-after-free in pem_read_bio_key(). There a BIO write-back could reallocate a buffer that a pointer still referenced. The vendor reported it to wolfSSL, which merged a fix in pull request 8139 on November 1, 2024. The fix shipped in release 5.7.6 on December 31, 2024. The maintainers credit “Peter” in the release notes. On January 3, 2025, the vendor's engineer Peter Samarin described the find on the company blog.",
+          "replication": {
+            "produced_by": [
+              "wolfSSL's source tree (before 5.7.6) set up as a CI Fuzz project by the vendor",
+              "A single “cifuzz spark” command, after which the agent chose pem_read_bio_key() as a target and generated and ran a fuzz test",
+              "A sanitizer-detectable heap use-after-free in the BIO write-back path of pem_read_bio_key() that a generated input could trigger",
+              "A maintainer team that tracked the report as ZD#18875 and merged a fix within three days of the discovery"
+            ],
+            "must_hold": [
+              "A human must confirm the finding. The vendor says the one manual step was assessing that the bug exists and is exploitable under specific conditions",
+              "The beneficiary must be an identifiable project with a public fix record. Without wolfSSL's PR and release notes the event would rest on vendor claims alone",
+              "The AI's share of the work is described only by the vendor. wolfSSL's records name the reporter, not the tool, so the autonomy claim cannot be replicated without the vendor's product"
+            ],
+            "echoes": [
+              {
+                "date": "2024-09-01",
+                "setting": "Google's OSS-Fuzz with LLM-generated fuzz targets, a different developer and system: SC Media reports that it found a long-undiscovered out-of-bounds read and write flaw in OpenSSL in September 2024.",
+                "model_version": null,
+                "outcome": "recurred",
+                "source": "https://web.archive.org/web/2026/https://www.scworld.com/feature/how-ai-can-revolutionize-vulnerability-research"
+              }
+            ]
+          }
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "account",
+          "replication"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    }
+  },
+  "curation_complete": false
+}

@@ -1,0 +1,11 @@
+<figure class="viator-map">
+  <svg viewBox="0 0 {{ world.WIDTH }} {{ world.HEIGHT }}" role="img" aria-labelledby="viator-map-title viator-map-description">
+    <title id="viator-map-title">Map of the jurisdictions</title>
+    <desc id="viator-map-description">The map shows each developer’s headquarters with the jurisdictions of its benefits. The lists below give the same places.</desc>
+    {% set origins = collection.filters[0].options|map(attribute='value')|list %}
+    {% set destinations = collection.filters[1].options|map(attribute='value')|list %}
+    {% for name, d in world.PATHS.items() %}<path d="{{ d }}" data-collection-country data-country="{{ name }}" data-origin-active="{{ 'true' if name in origins else 'false' }}" data-destination-active="{{ 'true' if name in destinations else 'false' }}"><title>{{ name }}</title></path>{% endfor %}
+    {% for marker in collection_map_markers if marker.name in origins or marker.name in destinations %}<circle cx="{{ marker.cx }}" cy="{{ marker.cy }}" r="4" data-collection-country data-country="{{ marker.name }}" data-origin-active="{{ 'true' if marker.name in origins else 'false' }}" data-destination-active="{{ 'true' if marker.name in destinations else 'false' }}"><title>{{ marker.name }}</title></circle>{% endfor %}
+  </svg>
+  <figcaption><span class="map-origin">Headquarters</span><span class="map-destination">Jurisdiction</span><span class="map-both">Both</span></figcaption>
+</figure>

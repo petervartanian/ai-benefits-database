@@ -1,0 +1,50 @@
+{% extends "base.html" %}
+{% set page = 'privacy' %}
+{% set page_description = "How the AI Benefits Database treats personal data." %}
+{% block title %}Privacy - {{ site.name }}{% endblock %}
+{% block styles %}
+<style>
+.privacy { max-width: 38rem; margin: 0 auto; padding: 24px 0 12px; }
+.privacy h1 { font-size: var(--t-h1); line-height: var(--l-h1); margin-bottom: 24px; }
+.privacy h2 { margin: 32px 0 8px; }
+.privacy p { color: var(--ink-2); }
+</style>
+{% endblock %}
+{% block main %}
+<div class="privacy">
+<h1>Privacy</h1>
+
+<h2>People in the benefits</h2>
+<p>The database records the benefits of AI systems from published sources. Organizations appear under the names that the sources use. People in public roles appear by name.</p>
+<p>Since 31 October 2026, private individuals are not named in the benefits. Private individuals include these people:</p>
+<ul>
+<li>people in a criminal case</li>
+<li>patients</li>
+<li>people injured in accidents</li>
+<li>recipients of aid</li>
+<li>minors</li>
+<li>relatives whose names would identify one of these people</li>
+</ul>
+<p>Each such person is described by role: “the patient.” Some are described by age: “a 30-year-old woman.” Inside a quotation, the replacement stands in square brackets.</p>
+<p>Some links to sources keep a name in their address. They stay so that readers can check the source.</p>
+
+<h2 id="communities">Communities in the benefits</h2>
+<p>Some benefits concern Indigenous peoples. A community that a benefit describes can ask for a correction or for the benefit’s removal. Write to <a href="mailto:{{ site.contact }}">{{ site.contact }}</a> and give the number of the benefit. The editor follows the community’s request.</p>
+
+<h2>The legal basis</h2>
+<p>For people in the European Union and the United Kingdom, the database processes personal data from published sources, for research that serves the public interest in knowing what AI systems do. The legal basis is legitimate interests, under Article 6(1)(f) of the General Data Protection Regulation.</p>
+<p>For health information in a published source, the basis is that the person made it public, under Article 9(2)(e). It may also be that the processing serves research with safeguards, under Articles 9(2)(j) and 89. There are two safeguards. Private individuals are not named. Each benefit keeps only the details that it needs.</p>
+
+<h2>What the website collects</h2>
+<p>The website does not track you. It sets no cookies. Some pages keep your choices in your browser’s local storage. None of it leaves your device.</p>
+<p>Cloudflare hosts the website. Cloudflare logs the IP address of each visit for security, under the <a href="https://www.cloudflare.com/privacypolicy/" rel="noopener">Cloudflare Privacy Policy</a>.</p>
+
+<h2>Requests</h2>
+<p>If others can recognize you in a benefit, you can ask for a change. Write to <a href="mailto:{{ site.contact }}">{{ site.contact }}</a>. Give the number of the benefit in your request. You will receive an answer within 30 days.</p>
+<p>A person who is not a public figure is then made anonymous in the benefit.</p>
+<p>Two archives hold copies of the database: Harvard Dataverse, under the database’s DOI, and Hugging Face. When a request concerns a copy, the files that contain the person’s name are withdrawn from public view there too.</p>
+
+<h2>Who decides</h2>
+<p>Peter H. Vartanian edits the database. He decides how its data are used.</p>
+</div>
+{% endblock %}

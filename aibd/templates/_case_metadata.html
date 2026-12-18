@@ -1,0 +1,35 @@
+{% macro country(name) -%}
+<span class="case-country"><span class="case-icon" aria-hidden="true">{% set flag = name|flag %}{% if flag %}<img class="flag" src="{{ root }}flags/{{ flag }}" alt="" width="20" height="14" loading="lazy" decoding="async">{% endif %}</span><span class="case-country-name">{{ name }}</span></span>
+{%- endmacro %}
+
+{% macro countries(names) -%}
+{% for name in names %}{{ country(name) }}{% if not loop.last %}, {% endif %}{% endfor %}
+{%- endmacro %}
+
+{% macro party(name, jurisdiction) -%}
+<span class="case-party"><span class="case-party-line"><span class="case-icon" aria-hidden="true">{% set logo = name|logo_thumb %}{% if logo %}{% set box = name|logo_box(24, 60) %}<img class="case-company-logo" src="{{ root }}logos/{{ logo }}" alt="" width="{{ box[0] }}" height="{{ box[1] }}" loading="lazy" decoding="async">{% endif %}</span><span class="case-party-name">{{ name }}</span></span>{% if jurisdiction %}{{ country(jurisdiction) }}{% endif %}</span>
+{%- endmacro %}
+
+{% macro identity(r, show_location=false, outcome=none, jurisdictions=none, location_label=none) -%}
+<dl class="case-identity">
+  <div><dt>System</dt><dd><span class="case-text-only">{{ r.system }}</span></dd></div>
+  {% if r.developer %}<div><dt>{{ 'Developer that deployed it' if r.developer == r.deployer and r.developer_country == r.deployer_country else 'Developer' }}</dt><dd>{{ party(r.developer, r.developer_country) }}</dd></div>{% endif %}
+  {% if r.deployer and (r.deployer != r.developer or r.deployer_country != r.developer_country) %}<div><dt>Deployer</dt><dd>{{ party(r.deployer, r.deployer_country) }}</dd></div>{% endif %}
+  {% if show_location %}{% if jurisdictions is none %}{% set jurisdictions = r.location|case_jurisdictions %}{% endif %}<div><dt>{{ location_label or ('Jurisdictions' if jurisdictions|length > 1 else 'Jurisdiction') }}</dt><dd class="case-jurisdictions">{% if jurisdictions %}{% for name in jurisdictions %}{{ country(name) }}{% endfor %}{% else %}<span class="case-text-only">Not established</span>{% endif %}</dd></div>{% endif %}
+  {% if outcome %}<div><dt>Benefit</dt><dd><span class="case-text-only">{{ outcome }}</span></dd></div>{% endif %}
+</dl>
+{%- endmacro %}
+
+{% macro case_date(r) -%}
+{% set chronology = r|chronology %}{% if chronology %}<time datetime="{{ chronology.date_iso }}">{{ chronology.date_display }}</time> <span class="case-date-kind">{{ chronology.date_label }}</span>{% else %}<span class="case-date-kind">Date unknown</span>{% endif %}
+{%- endmacro %}
+
+{% macro chronology_date(item, source_context=false) -%}
+{% set label = {'Source published': 'Published', 'Source information as of': 'Information as of'}.get(item.date_label, item.date_label) %}
+{% set separate_source = item.date_label == 'Source published' and item.date_source and item.date_source.url and item.source and item.date_source.url != item.source.url %}
+<span{% if source_context %} class="visually-hidden"{% endif %}>{{ label }} </span>{% if separate_source %}<a href="{{ item.date_source.url }}" rel="noopener" title="{{ item.date_source.title or item.date_source.citation }}">{% endif %}<time datetime="{{ item.date_iso }}">{{ item.date_display }}</time>{% if separate_source %}</a>{% endif %}
+{%- endmacro %}
+
+{% macro review_dates(r) -%}
+{% set reviewed = case_date_reviews.get(r.id) %}{% if reviewed %}<span>Date assessed <time datetime="{{ reviewed.isoformat() }}">{{ reviewed|fmt_date }}</time></span> {% endif %}<span>Updated <time datetime="{{ r.updated.isoformat() }}">{{ r.updated|fmt_date }}</time></span>
+{%- endmacro %}

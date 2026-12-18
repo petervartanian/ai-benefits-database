@@ -1,0 +1,16 @@
+{% macro benefit_bundle(record, benefits, full=false) %}
+{% if benefits %}
+{% set sources = record|sources %}
+<div class="benefit-bundle{% if full %} benefit-bundle-full{% endif %}" role="list" aria-label="Benefits">
+  {% for benefit in benefits %}
+  <div class="benefit-item" role="listitem"{% if full %} id="{{ benefit.id }}"{% endif %}>
+    <div class="benefit-mark">{{ mobile(benefit) }}</div>
+    <div class="benefit-text">
+      {% if full %}<h3 class="benefit-title">{{ benefit.title|headline_html }}</h3>{% else %}<h4 class="benefit-title"><a href="{{ root }}benefit/{{ record.id }}.html#{{ benefit.id }}">{{ benefit.title|headline_html }}</a></h4>{% endif %}
+      <p class="benefit-statement">{{ benefit.statement|home_text_html }}{% if benefit.source_refs %}<span class="benefit-sources">{% for source in sources %}{% if source.source_refs|select('in', benefit.source_refs)|list %} <a href="{% if not full %}{{ root }}benefit/{{ record.id }}.html{% endif %}#source-{{ loop.index }}"{% if full %} data-source-preview{% endif %} aria-label="Source {{ loop.index }} for {{ benefit.title|plain }}">[{{ loop.index }}]</a>{% endif %}{% endfor %}</span>{% endif %}</p>
+    </div>
+  </div>
+  {% endfor %}
+</div>
+{% endif %}
+{% endmacro %}

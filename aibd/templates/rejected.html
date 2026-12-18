@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% set page = 'rejected' %}
+{% block title %}Not admitted – {{ site.name }}{% endblock %}
+{% block main %}
+<div class="page-head"><h1>Not admitted</h1><span class="count">{{ rejections|length }} candidates</span></div>
+<p class="ink2">Candidates that the editor excluded, each with the reason. When the contribution of AI is unresolved, more evidence may settle it. Weak evidence alone does not exclude a candidate.</p>
+{% for kind, heading in [('duplicate of a record', 'Duplicate of a benefit'), ('no AI system', 'No AI system took part'), ('nothing to write up', 'Nothing to write up'), ('a harm, not a benefit', 'A harm'), ('no identified AI contribution', 'Contribution of AI not established'), ('no beneficial result', 'No beneficial result established')] %}
+{% set items = rejections|selectattr('reason_kind', 'equalto', kind)|list %}
+{% if items %}
+<section class="card">
+  <div class="card-head"><h2>{{ heading }}</h2><div class="right mono ink3">{{ items|length }}</div></div>
+  <div class="card-body">
+    <ul class="plain">
+    {% for x in items %}
+      <li><span class="ink2">{% if x.source_url %}<a href="{{ x.source_url }}">{{ x.candidate }}</a>{% else %}{{ x.candidate }}{% endif %}</span>{% if x.duplicate_of %} <a class="mono" href="{{ root }}benefit/{{ x.duplicate_of }}.html">{{ x.duplicate_of }}</a>{% endif %}<p style="margin:6px 0 0;max-width:60rem;color:var(--ink)">{{ x.reason }}</p></li>
+    {% endfor %}
+    </ul>
+  </div>
+</section>
+{% endif %}
+{% endfor %}
+{% endblock %}

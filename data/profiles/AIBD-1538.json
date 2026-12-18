@@ -1,0 +1,1533 @@
+{
+  "case_id": "AIBD-1538",
+  "catalog_version": "1.0.0",
+  "source_fingerprint": "1e94ae86ba8ca2fe3140c9ce06dab6739d4ca0df6abcb0826c0c2ee3c2db56f0",
+  "collection_refs": [
+    {
+      "collection_id": "aibd",
+      "version": "2026-11-10"
+    }
+  ],
+  "source_ids": [
+    "AIBD-1538-source-0001",
+    "AIBD-1538-source-0002",
+    "AIBD-1538-source-0003",
+    "AIBD-1538-source-0004",
+    "AIBD-1538-source-0005"
+  ],
+  "families": {
+    "strategic assessments": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established strategic assessments record for this case.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "record_ids": []
+    },
+    "evaluations": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established evaluations record for this case.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "record_ids": []
+    },
+    "monetary observations": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established monetary observations record for this case.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "record_ids": []
+    },
+    "institutional decisions": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established institutional decisions record for this case.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "record_ids": []
+    }
+  },
+  "fields": {
+    "actors[]": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "developer": "Hala Systems",
+          "deployer": "Hala Systems with the Syrian Civil Defence (White Helmets)"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "developer",
+          "deployer"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "actors[].ownership_control": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "ai_contribution": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "ai_relationship": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "category": "aggregate result",
+          "ai_role": {
+            "statement": "The system's models screen social media and sensor data, and an algorithm computes the likely target and arrival time. Human observers and the alarm network carry the rest, and the sources do not separate the parts.",
+            "status": "unassessed"
+          }
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "ai_role",
+          "category"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "assessments[].alternatives": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "assessments[].assessor_date": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "assessments[].depth": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "ratings": [
+            {
+              "depth": 4,
+              "group": "personal",
+              "reason": "People who received warnings took shelter before strikes, and 89% of surveyed recipients said that they acted on them. Hala's estimate of 106 lives saved is its own and was not validated."
+            },
+            {
+              "depth": 2,
+              "group": "organizational",
+              "reason": "Hospitals and schools on the network received warnings that let staff move patients and pupils and prepare for casualties."
+            },
+            {
+              "depth": null,
+              "group": "societal",
+              "reason": "The reduction in deaths across the region is Hala's estimate, which the evaluators did not validate."
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "ratings"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "assessments[].display_confidence": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "confidence": "medium",
+          "evidence_word": "reported",
+          "claim_status": "Independently reported",
+          "basis": "Sources: one independent news report, the makers' descriptive report and the evaluators' evaluation report. For the benefit itself, the cited sources include no independent study or research report and no finding by an external body.",
+          "interpretation": "Existing display rule preserved; the richer outcome-specific confidence question still needs review."
+        }
+      },
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Derived from the existing case display properties; not a new evidentiary judgment.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "assessments[].rationale": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "ratings": [
+            {
+              "depth": 4,
+              "group": "personal",
+              "reason": "People who received warnings took shelter before strikes, and 89% of surveyed recipients said that they acted on them. Hala's estimate of 106 lives saved is its own and was not validated."
+            },
+            {
+              "depth": 2,
+              "group": "organizational",
+              "reason": "Hospitals and schools on the network received warnings that let staff move patients and pupils and prepare for casualties."
+            },
+            {
+              "depth": null,
+              "group": "societal",
+              "reason": "The reduction in deaths across the region is Hala's estimate, which the evaluators did not validate."
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "ratings"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "assessments[].rubric_version": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "assessments[].status_basis": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "assessments[].target": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "ratings": [
+            {
+              "depth": 4,
+              "group": "personal",
+              "reason": "People who received warnings took shelter before strikes, and 89% of surveyed recipients said that they acted on them. Hala's estimate of 106 lives saved is its own and was not validated."
+            },
+            {
+              "depth": 2,
+              "group": "organizational",
+              "reason": "Hospitals and schools on the network received warnings that let staff move patients and pupils and prepare for casualties."
+            },
+            {
+              "depth": null,
+              "group": "societal",
+              "reason": "The reduction in deaths across the region is Hala's estimate, which the evaluators did not validate."
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "ratings"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "availability": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "brief": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "case_kind": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "classification": "deployment",
+          "answer": "A deployment. The sources describe one deployment of one system.",
+          "scope": "The period and activity described in the case."
+        }
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "record_fields": [
+          "account",
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-1538-source-0001"
+        ],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "A deployment. The sources describe one deployment of one system."
+      }
+    },
+    "case_links[]": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "claims[].evidence_links": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "claims[].evidence_strength": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "answer": "The evaluator's account. Sources: the makers' descriptive report and the evaluators' evaluation report. For the benefit itself, the cited sources include no independent source and no finding by an external body.",
+          "evidence_word": "claimed",
+          "claim_status": "The evaluator's account"
+        }
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "record_fields": [
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-1538-source-0001",
+          "AIBD-1538-source-0002",
+          "AIBD-1538-source-0003",
+          "AIBD-1538-source-0004"
+        ],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "The evaluator's account. Sources: the makers' descriptive report and the evaluators' evaluation report. For the benefit itself, the cited sources include no independent source and no finding by an external body."
+      }
+    },
+    "claims[].missingness": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "claims[].proposition": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "cross_border_flows[]": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "decisions[].action_outcome": {
+      "state": "unresolved",
+      "family": "institutional decisions",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "decisions[].grounds": {
+      "state": "unresolved",
+      "family": "institutional decisions",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "decisions[].institution_task": {
+      "state": "unresolved",
+      "family": "institutional decisions",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "decisions[].success_criterion": {
+      "state": "unresolved",
+      "family": "institutional decisions",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "deployment_stage": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "classification": "routine use",
+          "answer": "The system was in routine use. The sources describe this stage.",
+          "scope": "The period and activity described in the case."
+        }
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "record_fields": [
+          "account",
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-1538-source-0001"
+        ],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "The system was in routine use. The sources describe this stage."
+      }
+    },
+    "economics[].amount": {
+      "state": "unresolved",
+      "family": "monetary observations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "economics[].costs[]": {
+      "state": "unresolved",
+      "family": "monetary observations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "economics[].counterfactual": {
+      "state": "unresolved",
+      "family": "monetary observations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "economics[].currency_price_basis": {
+      "state": "unresolved",
+      "family": "monetary observations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "economics[].gross_net": {
+      "state": "unresolved",
+      "family": "monetary observations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "economics[].measure_type": {
+      "state": "unresolved",
+      "family": "monetary observations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "economics[].period_unit": {
+      "state": "unresolved",
+      "family": "monetary observations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "economics[].realization": {
+      "state": "unresolved",
+      "family": "monetary observations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "economics[].recipient_payer": {
+      "state": "unresolved",
+      "family": "monetary observations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "economics[].return_payback": {
+      "state": "unresolved",
+      "family": "monetary observations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "economics[].valuation_method": {
+      "state": "unresolved",
+      "family": "monetary observations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "editorial.capture_quality": {
+      "state": "not_assessed",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "editorial.inclusion_decision": {
+      "state": "not_assessed",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "editorial.information_gaps": {
+      "state": "not_assessed",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "editorial.review_state": {
+      "state": "not_assessed",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].ai_uplift": {
+      "state": "unresolved",
+      "family": "evaluations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].comparator": {
+      "state": "unresolved",
+      "family": "evaluations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].design": {
+      "state": "unresolved",
+      "family": "evaluations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].effect": {
+      "state": "unresolved",
+      "family": "evaluations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].exposure": {
+      "state": "unresolved",
+      "family": "evaluations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].id": {
+      "state": "unresolved",
+      "family": "evaluations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].measurement_method": {
+      "state": "unresolved",
+      "family": "evaluations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].metric": {
+      "state": "unresolved",
+      "family": "evaluations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].reproduction_materials": {
+      "state": "unresolved",
+      "family": "evaluations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].setting_sample": {
+      "state": "unresolved",
+      "family": "evaluations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].uncertainty_limitations": {
+      "state": "unresolved",
+      "family": "evaluations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "external_references[]": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "follow_up[]": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "later": {
+            "date": null,
+            "note": "The evaluators wrote that the Syrian Civil Defence would take over the system in northwest Syria from the end of 2022. No report on its operation after that date was found.",
+            "quote": null,
+            "status": "unknown",
+            "url": null
+          }
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "later"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "human_oversight": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "id": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "id": "AIBD-1538"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "id"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "infrastructure_dependencies[]": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "outcomes[].beneficiaries": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "outcomes[].beneficiary_count": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "outcomes[].benefit_type": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "benefit_type": "Reduced Risk"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "benefit_type"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "outcomes[].claim": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "account": "Hala Systems began to develop Sentry in 2016. The system gathers reports of aircraft from acoustic sensors, from news and social media that machine learning models screen, and from trained observers with a phone app. Algorithms validate the reports and calculate a likely target and arrival time, and alarms then go out through sirens, warning lights in hospitals, radio, and social media. Triple Line Consulting assessed the system in 2022 for Creating Hope in Conflict, a funder of Hala Systems. It reports Hala's analysis of casualty rates in Eastern Ghouta and Idlib, which indicated that mortality fell by 20% to 30% where timely warnings were available, and Hala's later estimate of a 20% reduction for 2019 and 2020. The evaluators state that validating Hala's method was beyond their scope. Hala estimates 106 lives saved and 363 injuries averted over the grant period. In a survey of 3,033 people, 27% subscribed to Sentry on their phones, and 89% of those who received warnings acted on them. The warnings did not cover artillery, mortars, or missiles, they depended on the internet, and some people stopped responding after years of strikes. The Syrian Civil Defence was due to take over the system at the end of 2022.",
+          "benefit_type": "Reduced Risk"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "account",
+          "benefit_type"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "outcomes[].distribution": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "outcomes[].duration": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "outcomes[].id": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "outcomes[].stakeholder_group": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "ratings": [
+            {
+              "depth": 4,
+              "group": "personal",
+              "reason": "People who received warnings took shelter before strikes, and 89% of surveyed recipients said that they acted on them. Hala's estimate of 106 lives saved is its own and was not validated."
+            },
+            {
+              "depth": 2,
+              "group": "organizational",
+              "reason": "Hospitals and schools on the network received warnings that let staff move patients and pupils and prepare for casualties."
+            },
+            {
+              "depth": null,
+              "group": "societal",
+              "reason": "The reduction in deaths across the region is Hala's estimate, which the evaluators did not validate."
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "ratings"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "outcomes[].status": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "benefit_status": "reported"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "benefit_status"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "outcomes[].tradeoffs": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "outcomes[].unexpected": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "unexpected": false,
+          "purpose": "Hala Systems built Sentry so that civilians and hospitals have time to take shelter before an airstrike."
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "unexpected",
+          "purpose"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "places[]": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "location": "Northwest Syria",
+          "developer_country": "United States",
+          "deployer_country": "Syria"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "location",
+          "developer_country",
+          "deployer_country"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "publication_terms": {
+      "state": "not_assessed",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "purpose": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "purpose": "Hala Systems built Sentry so that civilians and hospitals have time to take shelter before an airstrike."
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "purpose"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "record_dates": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "date_observed": "2020-12-31",
+          "date_basis": "event",
+          "date_precision": "year",
+          "revisions": [
+            {
+              "change": "Added the benefit from its own sources.",
+              "date": "2026-11-10",
+              "editor": "AIBD",
+              "source": "https://alnap.org/documents/22146/Hala-Systems-Outcome-Case-Study.pdf"
+            },
+            {
+              "date": "2026-11-11",
+              "change": "Added its distribution from the cited sources.",
+              "source": "https://alnap.org/documents/22146/Hala-Systems-Outcome-Case-Study.pdf",
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-13",
+              "change": "Added a source that is independent of the parties.",
+              "source": "https://www.wired.com/story/syria-civil-war-hala-sentry/",
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-12-13",
+              "change": "Rewrote the headline and the description for a reader who knows none of the names in them. The facts and figures are unchanged.",
+              "source": null,
+              "editor": "AIBD"
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "date_observed",
+          "date_basis",
+          "date_precision",
+          "revisions"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "replication.attempts[]": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "replication.conditions": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "replication": {
+            "echoes": [],
+            "must_hold": [
+              "People must know what to do when a warning arrives",
+              "The internet and the alarm devices must stay in service",
+              "Warnings must stay rare enough that people keep acting on them"
+            ],
+            "produced_by": [
+              "Acoustic sensors, trained observers and social media as sources of reports",
+              "Models that screen the reports and compute a target and arrival time",
+              "Sirens, hospital warning lights, radio and phone alerts"
+            ]
+          }
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "replication"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "revision_history[]": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "revisions": [
+            {
+              "change": "Added the benefit from its own sources.",
+              "date": "2026-11-10",
+              "editor": "AIBD",
+              "source": "https://alnap.org/documents/22146/Hala-Systems-Outcome-Case-Study.pdf"
+            },
+            {
+              "date": "2026-11-11",
+              "change": "Added its distribution from the cited sources.",
+              "source": "https://alnap.org/documents/22146/Hala-Systems-Outcome-Case-Study.pdf",
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-13",
+              "change": "Added a source that is independent of the parties.",
+              "source": "https://www.wired.com/story/syria-civil-war-hala-sentry/",
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-12-13",
+              "change": "Rewrote the headline and the description for a reader who knows none of the names in them. The facts and figures are unchanged.",
+              "source": null,
+              "editor": "AIBD"
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "revisions"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "sector": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "domain": "Humanitarian protection (airstrike early warning)"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "domain"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "sources[].access_version": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "sources[].citation_locator": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "evidence": [
+            {
+              "citation": "Hale S, Poulson C, Winslow E, Mahrousa MB, Alhayes M. Outcome case study: Hala Systems. Triple Line Consulting for Creating Hope in Conflict: A Humanitarian Grand Challenge, December 2023. The funders of Hala Systems' grant commissioned the study. The evaluators report the developer's casualty estimates and state that they did not validate its method.",
+              "date": "2023-12-29",
+              "kind": "evaluation report",
+              "quote": "indicated that overall mortality was reduced by 20% - 30% when timely warnings are available",
+              "title": "Outcome case study: Hala Systems",
+              "url": "https://alnap.org/documents/22146/Hala-Systems-Outcome-Case-Study.pdf",
+              "written_by": "evaluator"
+            },
+            {
+              "citation": "Hale S, Poulson C, Winslow E, Mahrousa MB, Alhayes M. Outcome case study: Hala Systems. Triple Line Consulting for Creating Hope in Conflict: A Humanitarian Grand Challenge, December 2023. The funders of Hala Systems' grant commissioned the study. The evaluators report the developer's casualty estimates and state that they did not validate its method.",
+              "date": "2023-12-29",
+              "kind": "evaluation report",
+              "quote": "Hala Systems estimate 106 lives saved over the grant period and 363 injuries averted",
+              "title": "Outcome case study: Hala Systems",
+              "url": "https://alnap.org/documents/22146/Hala-Systems-Outcome-Case-Study.pdf",
+              "written_by": "evaluator"
+            },
+            {
+              "citation": "Hale S, Poulson C, Winslow E, Mahrousa MB, Alhayes M. Outcome case study: Hala Systems. Triple Line Consulting for Creating Hope in Conflict: A Humanitarian Grand Challenge, December 2023. The funders of Hala Systems' grant commissioned the study. The evaluators report the developer's casualty estimates and state that they did not validate its method.",
+              "date": "2023-12-29",
+              "kind": "evaluation report",
+              "quote": "it did not warn of artillery, mortar or missile attacks; that it was vulnerable to internet outages; and that people did not always respond appropriately",
+              "supports_benefit": false,
+              "title": "Outcome case study: Hala Systems",
+              "url": "https://alnap.org/documents/22146/Hala-Systems-Outcome-Case-Study.pdf",
+              "written_by": "evaluator"
+            },
+            {
+              "citation": "Nyman R, Busse F, Levin D, Henebery D. Supporting Civilian Protection: A Machine Learning System for Detecting Evidence of Airstrikes on Social Media. Poster, AI for Social Good workshop, NeurIPS 2019. The four authors work at Hala Systems.",
+              "date": "2019-12-14",
+              "kind": "descriptive report",
+              "quote": "Hala Systems has built and deployed a machine learning-based system that automatically ingests data from Facebook, Telegram and Twitter and detects and aggregates evidence of airstrikes in Syria",
+              "supports_benefit": false,
+              "title": "Supporting Civilian Protection: A Machine Learning System for Detecting Evidence of Airstrikes on Social Media",
+              "url": "https://aiforsocialgood.github.io/neurips2019/accepted/track1/posters/73_aisg_neurips2019.pdf",
+              "written_by": "makers"
+            },
+            {
+              "kind": "news report",
+              "citation": "Danny Gold. Saving Lives With Tech Amid Syria's Endless Civil War. WIRED, 2018-08-16. Gold is a WIRED reporter with no tie to Hala Systems or the Syrian Civil Defence; he interviewed a Sentry subscriber in Idlib.",
+              "title": "Saving Lives With Tech Amid Syria's Endless Civil War",
+              "url": "https://www.wired.com/story/syria-civil-war-hala-sentry/",
+              "date": "2018-08-16",
+              "written_by": "independent",
+              "quote": "Without the Sentry warning, my family and I would probably be dead."
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "evidence"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "sources[].id": {
+      "state": "value_present",
+      "value": {
+        "kind": "identifiers",
+        "identifiers": [
+          "AIBD-1538-source-0001",
+          "AIBD-1538-source-0002",
+          "AIBD-1538-source-0003",
+          "AIBD-1538-source-0004",
+          "AIBD-1538-source-0005"
+        ],
+        "role": "Existing evidence items, in their original order"
+      },
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Stable within the fingerprinted record version; no source content or source review has been added.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "complete"
+    },
+    "sources[].language": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "sources[].relationship": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "evidence": [
+            {
+              "citation": "Hale S, Poulson C, Winslow E, Mahrousa MB, Alhayes M. Outcome case study: Hala Systems. Triple Line Consulting for Creating Hope in Conflict: A Humanitarian Grand Challenge, December 2023. The funders of Hala Systems' grant commissioned the study. The evaluators report the developer's casualty estimates and state that they did not validate its method.",
+              "date": "2023-12-29",
+              "kind": "evaluation report",
+              "quote": "indicated that overall mortality was reduced by 20% - 30% when timely warnings are available",
+              "title": "Outcome case study: Hala Systems",
+              "url": "https://alnap.org/documents/22146/Hala-Systems-Outcome-Case-Study.pdf",
+              "written_by": "evaluator"
+            },
+            {
+              "citation": "Hale S, Poulson C, Winslow E, Mahrousa MB, Alhayes M. Outcome case study: Hala Systems. Triple Line Consulting for Creating Hope in Conflict: A Humanitarian Grand Challenge, December 2023. The funders of Hala Systems' grant commissioned the study. The evaluators report the developer's casualty estimates and state that they did not validate its method.",
+              "date": "2023-12-29",
+              "kind": "evaluation report",
+              "quote": "Hala Systems estimate 106 lives saved over the grant period and 363 injuries averted",
+              "title": "Outcome case study: Hala Systems",
+              "url": "https://alnap.org/documents/22146/Hala-Systems-Outcome-Case-Study.pdf",
+              "written_by": "evaluator"
+            },
+            {
+              "citation": "Hale S, Poulson C, Winslow E, Mahrousa MB, Alhayes M. Outcome case study: Hala Systems. Triple Line Consulting for Creating Hope in Conflict: A Humanitarian Grand Challenge, December 2023. The funders of Hala Systems' grant commissioned the study. The evaluators report the developer's casualty estimates and state that they did not validate its method.",
+              "date": "2023-12-29",
+              "kind": "evaluation report",
+              "quote": "it did not warn of artillery, mortar or missile attacks; that it was vulnerable to internet outages; and that people did not always respond appropriately",
+              "supports_benefit": false,
+              "title": "Outcome case study: Hala Systems",
+              "url": "https://alnap.org/documents/22146/Hala-Systems-Outcome-Case-Study.pdf",
+              "written_by": "evaluator"
+            },
+            {
+              "citation": "Nyman R, Busse F, Levin D, Henebery D. Supporting Civilian Protection: A Machine Learning System for Detecting Evidence of Airstrikes on Social Media. Poster, AI for Social Good workshop, NeurIPS 2019. The four authors work at Hala Systems.",
+              "date": "2019-12-14",
+              "kind": "descriptive report",
+              "quote": "Hala Systems has built and deployed a machine learning-based system that automatically ingests data from Facebook, Telegram and Twitter and detects and aggregates evidence of airstrikes in Syria",
+              "supports_benefit": false,
+              "title": "Supporting Civilian Protection: A Machine Learning System for Detecting Evidence of Airstrikes on Social Media",
+              "url": "https://aiforsocialgood.github.io/neurips2019/accepted/track1/posters/73_aisg_neurips2019.pdf",
+              "written_by": "makers"
+            },
+            {
+              "kind": "news report",
+              "citation": "Danny Gold. Saving Lives With Tech Amid Syria's Endless Civil War. WIRED, 2018-08-16. Gold is a WIRED reporter with no tie to Hala Systems or the Syrian Civil Defence; he interviewed a Sentry subscriber in Idlib.",
+              "title": "Saving Lives With Tech Amid Syria's Endless Civil War",
+              "url": "https://www.wired.com/story/syria-civil-war-hala-sentry/",
+              "date": "2018-08-16",
+              "written_by": "independent",
+              "quote": "Without the Sentry warning, my family and I would probably be dead."
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "evidence"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "sources[].upstream_sources": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "strategic_assessments[]": {
+      "state": "unresolved",
+      "family": "strategic assessments",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "summary": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "summary": "The company Hala Systems estimates that its Sentry early warning system cut deaths from airstrikes in northwest Syria by 20% in 2019 and 2020. Evaluators for a funder reported the estimate and did not validate it.",
+          "account": "Hala Systems began to develop Sentry in 2016. The system gathers reports of aircraft from acoustic sensors, from news and social media that machine learning models screen, and from trained observers with a phone app. Algorithms validate the reports and calculate a likely target and arrival time, and alarms then go out through sirens, warning lights in hospitals, radio, and social media. Triple Line Consulting assessed the system in 2022 for Creating Hope in Conflict, a funder of Hala Systems. It reports Hala's analysis of casualty rates in Eastern Ghouta and Idlib, which indicated that mortality fell by 20% to 30% where timely warnings were available, and Hala's later estimate of a 20% reduction for 2019 and 2020. The evaluators state that validating Hala's method was beyond their scope. Hala estimates 106 lives saved and 363 injuries averted over the grant period. In a survey of 3,033 people, 27% subscribed to Sentry on their phones, and 89% of those who received warnings acted on them. The warnings did not cover artillery, mortars, or missiles, they depended on the internet, and some people stopped responding after years of strikes. The Syrian Civil Defence was due to take over the system at the end of 2022."
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "summary",
+          "account"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "systems[].autonomy_permissions": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "systems[].component_role": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "systems[].deployment_configuration": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "systems[].inputs_outputs": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "systems[].model_name": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "systems[].model_version": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "systems[].product_name": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "system": "Sentry early warning system"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "system"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "systems[].provider": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "taxonomy_crosswalks[]": {
+      "state": "not_assessed",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "title": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "title": "Sentry airstrike warnings for civilians in northwest Syria",
+          "headline": "An AI warning system alerts people in Syria to airstrikes minutes before they land"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "title",
+          "headline"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "version": {
+      "state": "value_present",
+      "value": {
+        "kind": "identifiers",
+        "identifiers": [
+          "1e94ae86ba8ca2fe3140c9ce06dab6739d4ca0df6abcb0826c0c2ee3c2db56f0"
+        ],
+        "role": "SHA-256 of normalized original case data"
+      },
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Deterministic content version assigned by the local migration.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "complete"
+    },
+    "workflow": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "account": "Hala Systems began to develop Sentry in 2016. The system gathers reports of aircraft from acoustic sensors, from news and social media that machine learning models screen, and from trained observers with a phone app. Algorithms validate the reports and calculate a likely target and arrival time, and alarms then go out through sirens, warning lights in hospitals, radio, and social media. Triple Line Consulting assessed the system in 2022 for Creating Hope in Conflict, a funder of Hala Systems. It reports Hala's analysis of casualty rates in Eastern Ghouta and Idlib, which indicated that mortality fell by 20% to 30% where timely warnings were available, and Hala's later estimate of a 20% reduction for 2019 and 2020. The evaluators state that validating Hala's method was beyond their scope. Hala estimates 106 lives saved and 363 injuries averted over the grant period. In a survey of 3,033 people, 27% subscribed to Sentry on their phones, and 89% of those who received warnings acted on them. The warnings did not cover artillery, mortars, or missiles, they depended on the internet, and some people stopped responding after years of strikes. The Syrian Civil Defence was due to take over the system at the end of 2022.",
+          "replication": {
+            "echoes": [],
+            "must_hold": [
+              "People must know what to do when a warning arrives",
+              "The internet and the alarm devices must stay in service",
+              "Warnings must stay rare enough that people keep acting on them"
+            ],
+            "produced_by": [
+              "Acoustic sensors, trained observers and social media as sources of reports",
+              "Models that screen the reports and compute a target and arrival time",
+              "Sirens, hospital warning lights, radio and phone alerts"
+            ]
+          }
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "account",
+          "replication"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    }
+  },
+  "curation_complete": false
+}

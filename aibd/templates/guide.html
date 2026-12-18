@@ -1,0 +1,198 @@
+{% extends "base.html" %}
+{% set page = 'guide' %}
+{% import "_formulas.html" as formula %}
+{% set page_description = "The rules that the editor of the AI Benefits Database follows." %}
+{% block title %}Editor’s guide - {{ site.name }}{% endblock %}
+{% block main %}
+<article class="doc guide">
+  <h1>Editor’s guide</h1>
+  <h2 id="definition">Definition</h2>
+  <p>A benefit of AI is a good that a beneficiary received with help from an identifiable AI system. The good may be one that the beneficiary is only meant to receive. The beneficiary is one of three kinds:</p>
+  <ul>
+    <li>a person</li>
+    <li>an organization</li>
+    <li>society</li>
+  </ul>
+  <p>A system counts as AI when it learned from data how to produce its outputs. Software that only follows rules written by people does not count. When the sources do not show that a system learns, the benefit is marked <i>Not shown</i>. Such a benefit stays when a source calls the system AI. A benefit is removed when no source calls its system AI and none shows that it learns. The sources show that a system learns when they speak of training or of learning from data, or when they name a technique that works only by learning, such as a language model, generative AI, or the recognition of speech or of images. The word AI alone does not show it. Whether a system learns is a fact about the system. Benefits of the same system therefore agree, from the day on which the system that learns entered service.</p>
+  <p>A benefit enters the database only when its sources show four things:</p>
+  <ul>
+    <li>the system</li>
+    <li>the beneficiary</li>
+    <li>the good</li>
+    <li>what the system did toward the good</li>
+  </ul>
+  <p>Being about AI is not enough. A conference on AI, for example, does not qualify.</p>
+  <p>Each benefit has a status:</p>
+  <ul>
+    <li><b>realized:</b> it happened</li>
+    <li><b>partly realized:</b> part of it happened</li>
+    <li><b>tested:</b> a test showed it, but no one has received it yet</li>
+    <li><b>intended:</b> it is planned</li>
+    <li><b>unclear:</b> the sources conflict or do not show whether it happened</li>
+  </ul>
+  <p>Each benefit has a stage of use:</p>
+  <ul>
+    <li>proposed</li>
+    <li>tested in a simulation</li>
+    <li>tested in a laboratory</li>
+    <li>in a pilot</li>
+    <li>in routine use</li>
+    <li>expanding</li>
+    <li>retired</li>
+    <li>not established</li>
+  </ul>
+  <h2 id="kinds">Kinds</h2>
+  <p>Each benefit is one of five kinds:</p>
+  <ul>
+    <li>a benefit created, which includes a benefit restored</li>
+    <li>a harm prevented</li>
+    <li>a protective response whose effect is unproven</li>
+    <li>a result measured across many people</li>
+    <li>a program described as a whole</li>
+  </ul>
+  <p>The kind does not change how a benefit is rated.</p>
+  <h2 id="candidates">Candidates</h2>
+  <p>Candidates come from four places:</p>
+  <ul>
+    <li>searches of news indexes, feeds, the releases of cities, ministries, police forces and hospitals, parliamentary records and posts on X and Bluesky, in English, Japanese, Korean, Chinese, Spanish, Portuguese, French and German</li>
+    <li>the sources of other benefits</li>
+    <li>collections that others have published</li>
+    <li>contributions</li>
+  </ul>
+{% if site.last_searched %}  <p>The last search covered reports to {{ site.last_searched|fmt_date }}.</p>
+{% endif %}  <p>Sources about the same benefit belong to one benefit. A repeat of the benefit elsewhere is noted in the benefit that it repeats.</p>
+  <h2 id="sources">Sources</h2>
+  <p>Each claim is traced to the work that produced it. A work repeated in several places is one source. A further source stays only when it adds one of these:</p>
+  <ul>
+    <li>evidence</li>
+    <li>an independent check</li>
+    <li>a correction</li>
+    <li>a limitation</li>
+  </ul>
+  <p>Quotations are checked against the source. When an original cannot be read, the benefit lists the intermediary.</p>
+  <p>The database notes who wrote each source. Four kinds of author are the parties to the benefit:</p>
+  <ul>
+    <li><b>the makers:</b> the developer, with its staff and its funders</li>
+    <li><b>the deployer:</b> the organization that used the system, including a body that checks its own system</li>
+    <li><b>a commissioned evaluator:</b> an evaluator that one of them hired</li>
+    <li><b>the beneficiary</b></li>
+  </ul>
+  <p>An author that is none of these is independent. A study with even one author from the makers is not independent. Researchers who study a system that others made count as independent when their published paper names no tie to the maker, even when their own hospital, school, or office used the system. A tie is an author from the maker, the maker’s money, the maker’s free supply of the system, or a declared interest in the maker. An organization’s independent evaluation office is independent of its programs, as an inspector general is. A news report is independent only when the outlet did its own reporting. When a body with authority only repeats the deployer’s figures, its document gives only the grade reported. A collection that prints a project’s own account does not change who wrote it: The account counts as the project’s, and the data name the collection in a field of its own.</p>
+  <h2 id="grade">Grades of evidence</h2>
+  <p>A source supports a benefit only when its authors credit the AI system with at least part of the benefit. The strongest support sets the grade. The line around a mark shows the grade:</p>
+  <ul>
+    <li><b>found</b>, a full mark: a body with authority found it</li>
+    <li><b>studied</b>, a mark filled with lines: independent researchers studied it</li>
+    <li><b>reported</b>, an outline: an independent outlet reported it</li>
+    <li><b>claimed</b>, a dotted outline: only the parties support it</li>
+  </ul>
+  <table class="guide-kinds">
+    <caption>Kinds of independent source, by the grade that they give</caption>
+    <tbody>
+      <tr><th scope="row">found</th><td>court document<br>regulatory document<br>audit report<br>inquiry report<br>assessment report<br>evaluation report</td></tr>
+      <tr><th scope="row">studied</th><td>peer-reviewed study<br>case report<br>research report</td></tr>
+      <tr><th scope="row">reported</th><td>descriptive report<br>news report<br>preprint<br>dataset</td></tr>
+      <tr><th scope="row">no grade</th><td>press release<br>registry label<br>other</td></tr>
+    </tbody>
+  </table>
+  <p>A test of a product by an independent body is a research report. It gives the grade studied.</p>
+  <p>A source that does not support the benefit stays in the list. It never raises the grade. {% if hidden_total %}For now the site shows only the benefits that an independent source supports. The {{ "{:,}".format(hidden_total) }} benefits that are only claimed stay in the data.{% else %}The switch for independent evidence hides the benefits that are only claimed.{% endif %}</p>
+
+  <h2 id="certainty">Certainty</h2>
+  <p>Certainty says how sure one can be that the AI made the gain that was measured. It follows the four levels of GRADE, the scale that medicine uses to rate certainty: high, moderate, low and very low. Four bars show it, one lit for each level.</p>
+  <p>A benefit starts from the comparison behind it. A randomized trial starts high, because chance decided who used the AI. A controlled comparison or a test against a known answer starts low. A count before and after, or no comparison at all, starts very low. So does a benefit whose comparison has not yet been confirmed, and a benefit that is only intended, because nothing yet shows that it happened. A benefit that has only been tested, or that a later report challenged or reversed, drops one level. The editor then lowers the level by one for each of four faults that GRADE names: the way the study was run, the small size of the study, a test that differed from real use, and results that disagree. GRADE also lets a level rise, for a large effect, for an effect that grows with the dose, or for other factors that would have hidden the gain. Each benefit’s page states every change with its reason.</p>
+  <p>The grade of the evidence says who supports a benefit. The certainty says how well the comparison shows that the AI caused it.</p>
+
+  <h2 id="dates">Dates</h2>
+  <p>Each benefit takes the date when it happened, if a source gives that date. Otherwise it takes the first of these that is available:</p>
+  <ul>
+    <li>the start of the deployment</li>
+    <li>an official finding</li>
+    <li>the first report</li>
+    <li>the publication of the source</li>
+  </ul>
+  <p>Each benefit shows what its date marks. A date known only to the month shows the month alone. In the lists, the date is the day on which the benefit was reported. Where a source dates the event itself, the benefit’s page gives that day, and one Mode lists these benefits by it.</p>
+  <h2 id="depth">Depth</h2>
+  <p>Each kind of beneficiary is rated from 1 to 5, with a reason. The rating rests on what the sources report as realized:</p>
+  <ol>
+    <li>A small gain.</li>
+    <li>A measurable improvement.</li>
+    <li>A change that lasts.</li>
+    <li>A serious harm averted in time.</li>
+    <li>Survival:
+      <ul>
+        <li>a life saved</li>
+        <li>a livelihood saved</li>
+      </ul>
+    </li>
+  </ol>
+  <p>An outcome stays gray when the sources do not show that it happened. Each benefit’s page gives the reason.</p>
+  <p>Depth rates the gain to each beneficiary.</p>
+  <h2 id="size">Size</h2>
+  <p>Magnitude follows the <a href="{{ scsp_report_url }}">framework of SCSP and Johns Hopkins APL</a> (2023, Appendix 2). These are its formulas:</p>
+  {{ formula.formulas() }}
+  <p>Each input is a whole number from 1 to 5. Each denominator is the highest sum possible, so each fraction runs from 0.2 to 1. Magnitude runs from 0.04 to 1. In the last formula, <i>n</i> counts the category’s benefits that have a magnitude.</p>
+  <p>Each input rests on a fact quoted from the benefit’s own sources. An input without such a fact stays empty. Each benefit’s page gives the reason.</p>
+  <p>Magnitude appears only when all six inputs are documented. A benefit that is not shown to have happened has none. A benefit’s magnitude is exact, with three decimals at most. A category’s magnitude is rounded half up to two decimals. The magnitude does not use the grade.</p>
+  <p>SCSP allows a weighted mean for a category. Here every benefit has equal weight. SCSP scores harms by the same method with factors for harm, but the database holds no harms.</p>
+  <ul>
+    <li><b>Scale:</b> the highest depth among the beneficiaries.</li>
+    <li><b>Reach:</b> the number of beneficiaries, in the bands of the table below. In a test, the beneficiaries are the people who used the system or were treated with its help. A test of accuracy has no beneficiaries yet, and its duration and frequency stay empty.</li>
+    <li><b>Duration:</b> 1, one occasion. 2, days to weeks. 3, months. 4, at least a year. 5, permanent, as with a life saved.</li>
+    <li><b>Distribution:</b> 1, mainly to groups already better off. 2, the sources list groups that it missed. 3, shared alike. 4, reached a group that the authors of the sources describe as disadvantaged compared with others. The name of a group alone does not show disadvantage. 5, narrowed a gap that the sources measure.</li>
+    <li><b>Probability:</b> 3 if realized. 2 if partly realized. One recurrence elsewhere adds 1. More recurrences add 2. The most is 5.</li>
+    <li><b>Frequency:</b> 1, once. 2, a few times a year. 3, monthly. 4, weekly. 5, at least daily.</li>
+  </ul>
+  <table class="guide-kinds">
+    <caption>Bands of reach</caption>
+    <thead><tr><th scope="col">Band</th><th scope="col">People</th><th scope="col">Organizations</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">1</th><td>1</td><td>1</td></tr>
+      <tr><th scope="row">2</th><td>up to 99</td><td>up to 9</td></tr>
+      <tr><th scope="row">3</th><td>up to 9,999</td><td>up to 99</td></tr>
+      <tr><th scope="row">4</th><td>up to 999,999</td><td>up to 999</td></tr>
+      <tr><th scope="row">5</th><td>more</td><td>more</td></tr>
+    </tbody>
+  </table>
+  <h2 id="broad">Broad benefits</h2>
+  <p>A broad benefit gathers the specific benefits that do one kind of good. Each benefit has up to two, the main one first. Most take their names from the framework of SCSP and Johns Hopkins APL. The editor wrote every definition. He added four categories:</p>
+  <ul>
+    <li>knowledge discovery</li>
+    <li>culture</li>
+    <li>accessibility</li>
+    <li>animal health</li>
+  </ul>
+  {% if door_areas %}<h2 id="policy-areas">Policy areas</h2>
+  <p>A <a href="policy-areas.html">policy area</a> is the field of public policy in which a benefit did its good. Each benefit has one. The {{ door_areas|length }} areas are the major topics of the <a href="https://www.comparativeagendas.net/pages/master-codebook">Master Codebook</a> of the Comparative Agendas Project, and each benefit’s page also names the subtopic. Technology takes the benefits whose good lies in the technology itself, such as faster computing.</p>
+  {% endif %}<h2 id="place">Place</h2>
+  <p>Each benefit in the list names the place where the system was used. A flag stands for a country. A small map stands for a region, with the region in black. Where the sources name no place of use, the list gives the country in which the user, the maker or the authors sit, with its flag in gray and its name in blue.</p>
+  <h2 id="contribution">The system’s part</h2>
+  <p>What the system contributed is assessed apart from whether the benefit happened. A system can be present without having caused the benefit. A contribution is assessed when the authors of a source isolate it, for example by comparing results with the system to results without it.</p>
+  <h2 id="comparisons">Comparisons</h2>
+  <p>Each benefit gives its comparison when a source gives one. A baseline that no one measured is marked as assumed.</p>
+  <h2 id="follow-up">Later outcome</h2>
+  <p>Each benefit shows what happened later. The outcome is one of these:</p>
+  <ul>
+    <li>persisted</li>
+    <li>expanded</li>
+    <li>challenged</li>
+    <li>taken to court</li>
+    <li>reversed</li>
+    <li>withdrawn</li>
+    <li>declined after a pilot: the body that tried it chose not to adopt or continue it</li>
+    <li>promised, not delivered: a source says that the announced benefit was delayed, cancelled or abandoned</li>
+    <li>nothing later known</li>
+  </ul>
+  <p>Each benefit lists any repeats elsewhere.</p>
+  <h2 id="modes">Modes</h2>
+  <p>A Mode is one way of reading the benefits, for one kind of reader. Each Mode lists only the benefits that carry its field and shows that field on every row. The menu groups the Modes by the question each answers and names each by its task, the More menu by its reader, and the address by its letter, as in <a href="benefits.html?m={{ mode_nav[0].letter }}">benefits.html?m={{ mode_nav[0].letter }}</a>. After Z the letters continue with the Greek alphabet, and an address may spell a Greek letter out, as in <a href="benefits.html?m=alpha">benefits.html?m=alpha</a>. The last column names the function, among the nine that the MIT AI Risk Initiative set out for incident data, that the Mode serves.</p>
+  <table class="size-table modes-table">
+    <thead><tr><th scope="col">Letter</th><th scope="col">Group</th><th scope="col">I need to</th><th scope="col">Serves</th></tr></thead>
+    <tbody>{% for m in mode_nav %}
+    <tr><th scope="row"><a class="size-band mode-letter-cell{% if m.letter > 'Z' %} greek{% endif %}" href="benefits.html?m={{ m.letter }}">{{ m.letter }}</a></th><td>{{ mode_group[m.slug] }}</td><td>{{ m.pick }}</td><td>{{ mode_serves[m.slug]|join(", ") }}</td></tr>{% endfor %}
+    </tbody>
+  </table>
+  <h2 id="corrections">Corrections</h2>
+  <p>Send any suggestion through the <a href="benefits.html?open=submit">suggestion form</a>. You can post it on <a href="https://github.com/petervartanian/aibd-contributions/issues">GitHub</a> instead. {{ site.author }} reviews each one.</p>
+</article>
+{% endblock %}

@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en"{% if page == 'cases' %} data-list{% endif %}>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="{{ root }}mode.js?v={{ asset_versions['mode.js'] }}"></script>
+<meta name="color-scheme" content="light">
+<title>{% block title %}{{ site.name }}{% endblock %}</title>
+{% set page_description = page_description|default(collection.description if collection is defined else ('Monetary outcomes of AI, each amount checked against its source.' if page == monetary_slug else site.description)) %}
+<meta name="description" content="{{ page_description }}">
+<link rel="canonical" href="{{ site.url }}{{ path }}">
+{% if not dataset_page|default(false) %}<meta property="og:type" content="website">
+{% endif %}<meta property="og:site_name" content="{{ site.name }}">
+<meta property="og:title" content="{{ self.title() }}">
+<meta property="og:description" content="{{ page_description }}">
+<meta property="og:url" content="{{ site.url }}{{ path }}">
+<meta property="og:image" content="{{ site.url }}share.png?v={{ asset_versions['share.png'] }}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:alt" content="Artificial Intelligence Benefits Database">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{ self.title() }}">
+<meta name="twitter:description" content="{{ page_description }}">
+<meta name="twitter:image" content="{{ site.url }}share.png?v={{ asset_versions['share.png'] }}">
+<meta name="twitter:image:alt" content="Artificial Intelligence Benefits Database">
+<meta name="theme-color" content="#ffffff">
+<meta name="application-name" content="AIBD">
+<meta name="apple-mobile-web-app-title" content="AIBD">
+{% if page in ['home', 'cases'] %}<link rel="schema.DC" href="http://purl.org/dc/elements/1.1/">
+<link rel="schema.DCTERMS" href="http://purl.org/dc/terms/">
+<meta name="DC.type" content="Dataset">
+<meta name="DC.title" content="{{ site.name }}">
+<meta name="DC.creator" content="{{ site.author.split(' ')[-1] }}, {{ site.author.rsplit(' ', 1)[0] }}">
+<meta name="DCTERMS.issued" content="{{ dataset_metadata.main.datePublished }}">
+<meta name="DC.language" content="en">
+<meta name="DC.rights" content="{{ site.license }}">
+{% endif %}{% include "_structured_data.html" %}
+<link rel="icon" href="{{ root }}favicon.ico?v={{ asset_versions['favicon.ico'] }}" sizes="16x16 32x32 48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="{{ root }}favicon-32.png?v={{ asset_versions['favicon-32.png'] }}">
+<link rel="icon" type="image/png" sizes="16x16" href="{{ root }}favicon-16.png?v={{ asset_versions['favicon-16.png'] }}">
+<link rel="icon" type="image/svg+xml" sizes="any" href="{{ root }}favicon.svg?v={{ asset_versions['favicon.svg'] }}">
+<link rel="apple-touch-icon" sizes="180x180" href="{{ root }}apple-touch-icon.png?v={{ asset_versions['apple-touch-icon.png'] }}">
+<link rel="mask-icon" href="{{ root }}safari-pinned-tab.svg?v={{ asset_versions['safari-pinned-tab.svg'] }}" color="#000000">
+<link rel="manifest" href="{{ root }}site.webmanifest">
+{% for font in font_preloads %}<link rel="preload" href="{{ root }}{{ font }}" as="font" type="font/woff2" crossorigin media="(min-width: 701px)">
+{% endfor %}<link rel="stylesheet" href="{{ root }}style.css?v={{ asset_versions['style.css'] }}">
+<link rel="stylesheet" href="{{ root }}mode-art.css?v={{ asset_versions['mode-art.css'] }}">
+{% if page in ['records', 'fields'] %}<link rel="stylesheet" href="{{ root }}requirements.css?v={{ asset_versions['requirements.css'] }}">{% endif %}
+{% block meta %}{% endblock %}
+{# The feed follows the typed links: one FAIR checker stops reading links after an .xml address. #}
+<link rel="search" type="application/opensearchdescription+xml" title="AIBD" href="{{ root }}opensearch.xml">
+{% block styles %}{% endblock %}
+{% if page == 'cases' %}{# The list of benefits has the top and the faces of the front page. #}
+<link rel="stylesheet" href="{{ root }}list.css?v={{ asset_versions['list.css'] }}">
+<script src="{{ root }}shell.js?v={{ asset_versions['shell.js'] }}" defer></script>
+{% endif %}{% block before_app_scripts %}{% endblock %}
+<script src="{{ root }}app.js?v={{ asset_versions['app.js'] }}" defer></script>
+{% block scripts %}{% endblock %}
+</head>
+<body class="{% block bodyclass %}{% endblock %}">
+<a class="skip-to-content" href="#main-content">Skip to content</a>
+<div class="page">
+<header class="masthead sheet">
+  <div class="mast-row">
+    {% include "_dataset_nav.html" %}
+  </div>
+</header>
+<main id="main-content" class="{% block mainclass %}sheet{% endblock %}">
+{% block main %}{% endblock %}
+</main>
+<footer class="footer">
+  <div class="footer-inner">
+    {% for slug in ('querist', 'viator', 'chanticleer', 'nilometer', 'populus', 'ager') %}{% set art = collection_artwork[slug] %}<p class="mode-art-credit mode-art-credit-{{ slug }}">{{ art.artist }}, <a href="{{ art.source_url }}"><cite>{{ art.title }}</cite></a>, {{ art.date }}. {{ art.credit }}.</p>{% endfor %}
+    <p class="door-credit"><span>Curated by <a href="https://www.linkedin.com/in/petervartanian">{{ site.author }}</a> @ <a class="fruition-credit" href="https://www.linkedin.com/company/fruition">F<span class="small-caps">ruition</span></a><img class="fruition-foot" src="{{ root }}fruition-mark.png?v={{ asset_versions['fruition-mark.png'] }}" alt="" width="240" height="240" loading="lazy"><img class="fruition-foot fruition-foot-negative" src="{{ root }}fruition-mark-negative.png?v={{ asset_versions['fruition-mark-negative.png'] }}" alt="" width="240" height="240" loading="lazy"></span></p>
+    {% if page != 'cases' %}<a href="{{ root }}about.html"{% if page == 'about' %} aria-current="page"{% endif %}>About</a>
+    <a href="{{ root }}guide.html"{% if page == 'guide' %} aria-current="page"{% endif %}>Guide</a>{% endif %}
+    <a href="{{ root }}privacy.html"{% if page == 'privacy' %} aria-current="page"{% endif %}>Privacy</a>
+    {% if page != 'cases' %}<a href="{{ root }}benefits.html?open=data">Data</a>
+    {% if site.contact %}<a href="mailto:{{ site.contact }}">Contact</a>{% endif %}{% endif %}
+    {% if site.license_url %}<a href="{{ site.license_url }}" rel="license">{{ site.license }}</a>{% endif %}
+    <noscript><span class="footer-downloads"><a href="{{ archive_file('records.json') }}">JSON</a><a href="{{ archive_file('records.csv') }}">CSV</a></span></noscript>
+  </div>
+</footer>
+</div>
+<div class="tip" data-tip aria-hidden="true"></div>
+</body>
+</html>

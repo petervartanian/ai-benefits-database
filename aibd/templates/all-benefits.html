@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% set page = 'all-cases' %}
+{% block title %}All benefits - {{ site.name }}{% endblock %}
+{% block bodyclass %}explore{% endblock %}
+{% block mainclass %}stack{% endblock %}
+{% block main %}
+{{ icon_sprite() }}
+<section class="sheet explorer">
+  <h1 class="lede">All {{ records|length }} benefits</h1>
+  <h2 class="visually-hidden">Benefits</h2>
+  <ol class="results">
+    {# Mode fields show only once a script turns a Mode on, so this page for readers without scripts leaves them out. #}
+    {% for r in ranked %}{% with mode_rows = {} %}{% include "_case_row.html" %}{% endwith %}{% endfor %}
+  </ol>
+</section>
+{% endblock %}

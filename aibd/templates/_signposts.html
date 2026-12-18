@@ -1,0 +1,2 @@
+{% macro signposts(links) %}{% for l in links %}<link rel="{{ l.rel }}" href="{{ l.href }}"{% if l.type %} type="{{ l.type }}"{% endif %}{% if l.profile %} profile="{{ l.profile }}"{% endif %}>
+{% endfor %}{% endmacro %}

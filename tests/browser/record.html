@@ -1,0 +1,78 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>AIBD record reading checks</title>
+<script>
+window.done = false;
+window.results = [];
+const pause = ms => new Promise(resolve => setTimeout(resolve, ms));
+const assert = (condition, message) => { if (!condition) throw new Error(message); };
+function navigateHash(win, hash) {
+  return new Promise((resolve, reject) => {
+    const onChange = () => {
+      clearTimeout(timeout);
+      resolve();
+    };
+    const timeout = setTimeout(() => {
+      win.removeEventListener('hashchange', onChange);
+      reject(new Error('The field or section link did not finish navigating.'));
+    }, 2000);
+    win.addEventListener('hashchange', onChange, {once: true});
+    win.location.hash = hash;
+  });
+}
+async function check(name, action) {
+  window.stage = name;
+  try { await action(); results.push({name, passed: true}); }
+  catch (error) { results.push({name, passed: false, error: String(error)}); }
+}
+async function page(path) {
+  const frame = document.createElement('iframe');
+  frame.style.width = '1000px';
+  frame.style.height = '700px';
+  const ready = new Promise(resolve => { frame.onload = resolve; });
+  frame.src = path;
+  document.body.append(frame);
+  await ready;
+  return frame;
+}
+window.onload = async () => {
+  let frame;
+  try {
+    frame = await page('benefit/AIBD-0191.html');
+    const doc = frame.contentDocument;
+    const win = frame.contentWindow;
+    await check('The findings and their evidence come first', () => {
+      const findings = doc.querySelector('.record-findings');
+      const verdict = doc.querySelector('.record-verdict');
+      const facts = doc.querySelector('.record-facts');
+      assert(findings && verdict && facts, 'A part of the opening is missing.');
+      assert(findings.compareDocumentPosition(verdict) & Node.DOCUMENT_POSITION_FOLLOWING, 'The evidence precedes the findings.');
+      assert(verdict.compareDocumentPosition(facts) & Node.DOCUMENT_POSITION_FOLLOWING, 'The facts precede the evidence.');
+      assert(doc.querySelectorAll('.finding').length >= 1, 'No finding is listed.');
+      assert(doc.querySelector('.grade-current'), 'The grade of the record is not marked.');
+    });
+    await check('No review symbols, switches or dialogs remain', () => {
+      assert(!doc.querySelector('.review-symbol, details.field-review, [data-record-mode], #record-citation'), 'An old control remains.');
+    });
+    await check('A direct field link reaches its answer', async () => {
+      const row = doc.querySelector('.record-details .field-row');
+      assert(row && row.id, 'No answered field has an anchor.');
+      await navigateHash(win, '#' + row.id);
+      assert(row.getClientRects().length, 'The linked answer is hidden.');
+    });
+    await check('The reference is printed with its record number', () => {
+      const text = doc.querySelector('#cite-text').textContent;
+      assert(text.includes('AIBD-0191'), 'The reference omits the record number.');
+      assert(doc.querySelector('.cite-tools a[href$=".bib"]'), 'BibTeX is not offered.');
+    });
+    await check('Phone answers have regular word spacing', async () => {
+      frame.style.width = '390px';
+      await pause(60);
+      const answer = doc.querySelector('.finding-text');
+      assert(win.getComputedStyle(answer).textAlign !== 'justify', 'Phone prose is justified.');
+      assert(doc.documentElement.scrollWidth <= win.innerWidth, 'The record overflows horizontally.');
+    });
+  } catch (error) { results.push({name: 'Record fixture', passed: false, error: String(error)}); }
+  finally { if (frame) frame.remove(); window.done = true; }
+};
+</script>

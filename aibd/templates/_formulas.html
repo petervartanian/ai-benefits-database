@@ -1,0 +1,21 @@
+{# SCSP and Johns Hopkins APL's formulas (2023, Appendix 2), typeset in MathML. Screen
+   readers meet each formula as an image named by the formula in words; HTML allows no
+   other role on the math element itself, so a span carries it. #}
+{% macro terms(items) %}<mrow>{% for item in items %}{% if not loop.first %}<mo>+</mo>{% endif %}{% if item is number %}<mn>{{ item }}</mn>{% else %}<mi>{{ item }}</mi>{% endif %}{% endfor %}</mrow>{% endmacro %}
+
+{% macro impact(items=['scale', 'reach', 'duration', 'distribution']) %}<mfrac>{{ terms(items) }}<mn>20</mn></mfrac>{% endmacro %}
+
+{% macro likelihood(items=['probability', 'frequency']) %}<mfrac>{{ terms(items) }}<mn>10</mn></mfrac>{% endmacro %}
+
+{% macro impact_words(items=['scale', 'reach', 'duration', 'distribution']) %}{{ items|join(' plus ') }}, divided by 20{% endmacro %}
+
+{% macro likelihood_words(items=['probability', 'frequency']) %}{{ items|join(' plus ') }}, divided by 10{% endmacro %}
+
+{% macro formulas(category=true) %}<div class="formulas">
+<p><span role="img" aria-label="impact equals {{ impact_words() }}"><math displaystyle="true"><mi>impact</mi><mo>=</mo>{{ impact() }}</math></span></p>
+<p><span role="img" aria-label="likelihood equals {{ likelihood_words() }}"><math displaystyle="true"><mi>likelihood</mi><mo>=</mo>{{ likelihood() }}</math></span></p>
+<p><span role="img" aria-label="magnitude equals impact times likelihood"><math displaystyle="true"><mi>magnitude</mi><mo>=</mo><mi>impact</mi><mo>×</mo><mi>likelihood</mi></math></span></p>
+{% if category %}<p><span role="img" aria-label="magnitude of a category equals the sum of the magnitudes, divided by n"><math displaystyle="true"><mtext>magnitude of a category</mtext><mo>=</mo><mfrac><mrow><mo largeop="false">∑</mo><mi>magnitude</mi></mrow><mi>n</mi></mfrac></math></span></p>{% endif %}
+</div>{% endmacro %}
+
+{% macro worked(bands) %}{% set inputs = [bands.scale, bands.reach, bands.duration, bands.distribution] %}{% set chances = [bands.probability, bands.frequency] %}<span role="img" aria-label="equals {{ impact_words(inputs) }}, times {{ likelihood_words(chances) }}"><math displaystyle="true"><mo>=</mo>{{ impact(inputs) }}<mo>×</mo>{{ likelihood(chances) }}</math></span>{% endmacro %}

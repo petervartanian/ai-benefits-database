@@ -1,0 +1,20 @@
+<nav class="mast-nav" aria-label="Main navigation">
+  {# The name lies over the drawing as text that cannot be seen, word on word, so that a reader can select and copy it. #}
+  {% set wordmark %}<span class="wordmark-art"><img class="wordmark-full" src="{{ root }}wordmark.svg?v={{ asset_versions['wordmark.svg'] }}" alt="Artificial Intelligence Benefits Database" width="490" height="119"><svg class="wordmark-text" viewBox="0 0 489.79 119.32" aria-hidden="true" focusable="false"><text font-size="46" xml:space="preserve"><tspan x="0" y="39.6" textLength="207.5" lengthAdjust="spacingAndGlyphs">Artificial </tspan><tspan x="251.5" y="39.6" textLength="238.3" lengthAdjust="spacingAndGlyphs">Intelligence </tspan><tspan x="0" y="119.2" textLength="207.5" lengthAdjust="spacingAndGlyphs">Benefits </tspan><tspan x="251.5" y="119.2" textLength="238.3" lengthAdjust="spacingAndGlyphs">Database</tspan></text></svg></span>{% endset %}
+  {% if page != 'home' %}  <div class="collections-menu modes-menu"><span class="mode-prompt" aria-hidden="true">{{ mode_prompt }}</span><span class="mode-choice"><select class="mode-select" data-mode-select data-list="{{ root }}benefits.html" aria-label="I need to"><option value="" disabled{% if page != 'cases' %} selected{% endif %}>…</option><option value="all"{% if page == 'cases' %} selected{% endif %}>see every benefit</option>{% for label, ms in mode_groups %}<optgroup label="{{ label }}">{% for m in ms %}<option value="{{ m.slug }}">{{ m.pick }}</option>{% endfor %}</optgroup>{% endfor %}<hr><option value="data">download or cite the data</option></select><button type="button" class="mode-clear" data-mode-off aria-label="Turn off this view" title="Turn off this view"></button></span></div>{% endif %}
+  {% if page == 'home' %}<h1 class="wordmark"><a class="wordmark-home" href="./">{{ wordmark }}</a></h1>{% else %}<a class="wordmark" href="{{ root or './' }}">{{ wordmark }}</a>{% endif %}
+  {% if page != 'home' %}
+  <form class="find" action="{{ root }}benefits.html" method="get" data-search="{{ root }}benefits.html" role="search"><span class="find-prompt" aria-hidden="true">I want to find…</span><input name="q" type="search" enterkeyhint="search" aria-label="I want to find"{% if page == 'cases' %} aria-describedby="search-query-help"{% endif %} data-search-input>{% if page == 'cases' %}<p class="search-help" id="search-query-help">Words can appear in any order. Quotation marks keep a phrase together.</p>{% endif %}</form>
+  {% endif %}
+  {% if page == 'cases' %}{# One information symbol stands for the four links, as on the front page. A press lists them. #}
+  <div class="top-nav">
+    <a class="info" href="{{ root }}about.html" role="button" data-info aria-expanded="false" aria-controls="info-list" aria-label="Information" title="Information"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10.25" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="7.4" r="1.15" fill="currentColor"/><rect x="11.15" y="10.4" width="1.7" height="6.9" fill="currentColor"/></svg></a>
+    <ul class="info-list" id="info-list" hidden>
+      <li><a href="{{ root }}about.html">About</a></li>
+      <li><a href="{{ root }}guide.html">Guide</a></li>
+      <li><a href="{{ root }}benefits.html?open=data">Data</a></li>
+      {% if site.contact %}<li><a href="mailto:{{ site.contact }}">Contact</a></li>{% endif %}
+    </ul>
+  </div>
+  {% endif %}
+</nav>

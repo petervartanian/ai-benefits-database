@@ -1,0 +1,11 @@
+{% extends "shell.html" %}
+{% set page = 'merged' %}
+{% set page_description = "This benefit was merged into " ~ target.id ~ "." %}
+{% block title %}{{ merged.id }}, merged into {{ target.id }} - {{ site.name }}{% endblock %}
+{% block styles %}<meta http-equiv="refresh" content="3; url={{ target.id }}.html"><link rel="canonical" href="{{ target.id }}.html"><meta name="robots" content="noindex"><link rel="stylesheet" href="{{ root }}benefit.css?v={{ asset_versions['benefit.css'] }}">{% endblock %}
+{% block main %}
+<article class="doc">
+  <h1>{{ merged.id }} is now part of {{ target.id }}</h1>
+  <p>{{ merged.reason }} On {{ merged.date|fmt_date }} the two benefits became one. The sources of this one moved to <a href="{{ target.id }}.html">{{ target.id }}: {{ (target.headline or target.title)|plain }}</a>.</p>
+</article>
+{% endblock %}

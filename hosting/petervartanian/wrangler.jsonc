@@ -1,0 +1,20 @@
+{
+  // petervartanian.xyz, served from the committed files of the personal site.
+  // scripts/deploy_cloudflare.sh exports them to ./dist and deploys. hosting/petervartanian-www sends
+  // www.petervartanian.xyz to this address.
+  "name": "petervartanian",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-10-01",
+  "workers_dev": false,
+  "preview_urls": false,
+  // The records of petervartanian.xyz are proxied. GitHub Pages stays behind them as the origin.
+  "routes": [{ "pattern": "petervartanian.xyz/*", "zone_name": "petervartanian.xyz" }],
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "html_handling": "none",
+    "not_found_handling": "none",
+    // Every request under /200/ runs through the script first. Everything else is served as a plain file without the script.
+    "run_worker_first": ["/200", "/200/*"]
+  }
+}

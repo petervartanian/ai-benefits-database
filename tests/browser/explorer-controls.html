@@ -1,0 +1,110 @@
+<!doctype html><meta charset="utf-8"><title>AIBD explorer checks</title>
+<script>
+window.results = []; window.done = false;
+const pause = ms => new Promise(resolve => setTimeout(resolve, ms));
+async function until(test) { for (let i=0; i<100; i++) { if (test()) return; await pause(100); } throw new Error('Timed out'); }
+function assert(value, message) { if (!value) throw new Error(message); }
+async function check(name, run) { try { await run(); results.push({name, passed:true}); } catch (error) { results.push({name, passed:false, error:String(error)}); } }
+async function page(path) { const frame=document.createElement('iframe'); frame.width='390'; frame.height='750'; frame.src=path; document.body.append(frame); await until(()=>frame.contentDocument?.querySelector('[data-explorer][data-ready]')); return frame; }
+function change(frame, element, value) { element.value=value; element.dispatchEvent(new frame.contentWindow.Event('change',{bubbles:true})); }
+window.onload = async () => {
+  const frames=[];
+  try {
+    const map=await page('/benefits.html?open=map&country=Kenya'); frames.push(map);
+    await check('Country filters include multi-country cases and preserve the map', async()=>{
+      const doc=map.contentDocument;
+      assert([...doc.querySelectorAll('[data-row]')].some(row=>row.dataset.id==='AIBD-0191'), 'Nuru is absent from Kenya');
+      doc.querySelector('[data-open-tool=lists]').click();
+      assert(!doc.querySelector('[data-tool-panel=map]').hidden, 'Opening filters hides the map');
+      assert(doc.querySelector('[data-case-view]').value==='map', 'The chosen view was lost');
+      doc.querySelector('[data-filter-close]').click();
+      assert(!doc.querySelector('[data-tool-panel=map]').hidden, 'Closing filters loses the map');
+      assert(new URL(map.contentWindow.location.href).searchParams.get('open')==='map','The map is absent from the link');
+    });
+    await check('Status and date filters work together without changing the map',async()=>{
+      const doc=map.contentDocument; doc.querySelector('[data-open-tool=lists]').click(); doc.querySelector('[data-filter-reset]').click();
+      doc.querySelector('[data-facet=status][data-value=reported]').click();
+      change(map,doc.querySelector('[data-date-from]'),'2024-01-01'); change(map,doc.querySelector('[data-date-to]'),'2026-12-31');
+      const rows=[...doc.querySelectorAll('.results>[data-row]')];
+      assert(rows.length>0,'No reported cases in range');
+      assert(rows.every(row=>row.dataset.status==='reported'&&row.dataset.date>='2024-01-01'&&row.dataset.date<='2026-12-31'),'An excluded case remains');
+      assert(!doc.querySelector('[data-tool-panel=map]').hidden,'Filtering closed the map');
+      assert(new URL(map.contentWindow.location.href).searchParams.get('from')==='2024-01-01','Date did not enter URL');
+      const countries=doc.querySelector('[data-facet-group=country]'); countries.open=true;
+      const input=countries.querySelector('[data-facet-search]'); input.value='ken'; input.dispatchEvent(new map.contentWindow.Event('input',{bubbles:true}));
+      assert([...countries.querySelectorAll('[data-facet]:not([hidden])')].every(button=>button.dataset.value.toLowerCase().includes('ken')),'Country finder did not narrow choices');
+      assert(doc.documentElement.scrollWidth<=doc.documentElement.clientWidth+1,'Filters overflow phone width');
+    });
+    const table=await page('/benefits.html?open=table&status=reported&from=2024-01-01'); frames.push(table);
+    await check('Table uses native column and row relationships',async()=>{
+      const doc=table.contentDocument;
+      assert(doc.querySelectorAll('.case-table thead th[scope=col]').length===7,'Column headers are missing');
+      assert(doc.querySelector('.case-table tbody th[scope=row] a'),'Rows lack semantic headings');
+      assert(doc.querySelector('ol.results').hidden,'The full list repeats the table');
+      doc.querySelector('.case-table [data-sort-key=date]').click();
+      assert(doc.querySelector('.case-table [data-sort-key=date]').closest('th').getAttribute('aria-sort')==='descending','Sort direction missing');
+      assert(doc.documentElement.scrollWidth<=doc.documentElement.clientWidth+1,'Table overflows the page');
+      const selection=doc.querySelector('.case-table [data-keep]'), selectedId=selection.dataset.keep; selection.focus(); selection.click();
+      assert(doc.activeElement.matches('.case-table [data-keep]')&&doc.activeElement.dataset.keep===selectedId,'Selecting a table case loses row focus');
+    });
+    const trends=await page('/benefits.html?open=timeline&from=2020-01-01'); frames.push(trends);
+    await check('Trends change grouping and proportions with links to matching cases',async()=>{
+      const doc=trends.contentDocument; change(trends,doc.querySelector('[data-trend-group]'),'sector');
+      doc.querySelector('[data-trend-mode=share]').click();
+      assert(doc.querySelectorAll('.trend-years>li').length>0,'No chart years');
+      assert([...doc.querySelectorAll('.trend-bar')].every(bar=>bar.style.width==='100%'),'Proportion bars have different lengths');
+      const link=doc.querySelector('.trend-bar a'); const url=new URL(link.href);
+      assert(url.searchParams.has('sector')&&url.searchParams.has('from')&&url.searchParams.has('to_date'),'Chart link lacks its filters');
+      assert(!url.searchParams.has('open'),'Chart link does not open the matching list');
+      assert(new URL(trends.contentWindow.location.href).searchParams.get('measure')==='share','Chart state absent from URL');
+    });
+    await check('Every trend segment has a labeled table route with a large tap target',async()=>{
+      const doc=trends.contentDocument; change(trends,doc.querySelector('[data-trend-group]'),'type');
+      const disclosure=doc.querySelector('.trend-data'); disclosure.open=true;
+      const chartLinks=[...doc.querySelectorAll('.trend-bar a')], tableLinks=[...doc.querySelectorAll('.trend-data-table tbody a')];
+      assert(tableLinks.length===chartLinks.length&&tableLinks.length>0,'Chart data omits a category');
+      chartLinks.forEach((link,index)=>{
+        const tableLink=tableLinks[index], row=tableLink.closest('tr');
+        assert(tableLink.href===link.href,'Chart data uses a different filtered route');
+        assert(tableLink.textContent.trim().length>0,'A category has no visible label');
+        assert(row.querySelector('th[scope=row]')&&row.cells[1].textContent===link.textContent,'Chart data loses the count or row heading');
+        assert(/^\d+(\.\d+)?%$/.test(row.cells[2].textContent),'The share is missing');
+        assert(tableLink.getBoundingClientRect().height>=44,'The text route is too short to tap');
+      });
+      assert(doc.querySelectorAll('.trend-data-table caption').length===doc.querySelectorAll('.trend-years>li').length,'A year is missing from chart data');
+      assert(doc.documentElement.scrollWidth<=doc.documentElement.clientWidth+1,'Chart data overflows phone width');
+    });
+    await check('Closing a view returns focus to its visible control',async()=>{
+      [[map,'map'],[table,'table'],[trends,'timeline']].forEach(([frame,view])=>{
+        const doc=frame.contentDocument, button=doc.querySelector('[data-explorer-view="'+view+'"]'); button.click();
+        assert(doc.querySelector('[data-case-view]').tabIndex<0,'The hidden compatibility control remains in the tab order');
+        const close=doc.querySelector('[data-tool-panel="'+view+'"] [data-tool-close]'); close.focus(); close.click();
+        assert(doc.activeElement===button&&button.getClientRects().length,'Closing the view lost visible focus');
+      });
+    });
+    const saved=localStorage.getItem('aibd-shelf');
+    const compare=await page('/benefits.html?open=shelf&compare=0001,0191&fields=status,country&q=AIBD-0001&status=reported&from=2030-01-01'); frames.push(compare);
+    await check('A shared comparison restores cases and fields without overwriting saved cases',async()=>{
+      const doc=compare.contentDocument; await until(()=>doc.querySelector('table.compare'));
+      assert(doc.querySelectorAll('table.compare thead a').length===2,'List filters removed a selected case');
+      assert(new URL(compare.contentWindow.location.href).searchParams.get('q')==='AIBD-0001','The list query was discarded');
+      assert(doc.querySelectorAll('[data-comparison-field]').length===2,'Shared fields not restored');
+      assert(doc.querySelector('[data-comparison-field=country]'),'Shared country field missing');
+      assert(localStorage.getItem('aibd-shelf')===saved,'Shared view overwrote saved cases');
+      const url=new URL(compare.contentWindow.location.href); assert(url.searchParams.get('compare').includes('AIBD-0191'),'Comparison IDs lost from URL');
+    });
+    await check('Comparison exports preserve every selected case despite list filters',async()=>{
+      const doc=compare.contentDocument, win=compare.contentWindow; let blob=null;
+      const make=win.URL.createObjectURL, click=win.HTMLAnchorElement.prototype.click;
+      win.URL.createObjectURL=value=>{blob=value; return 'blob:test';}; win.HTMLAnchorElement.prototype.click=function(){};
+      try {
+        doc.querySelector('[data-export-results=csv]').click(); assert(blob,'CSV was not created');
+        const csv=await blob.text(); assert(csv.includes('AIBD-0001')&&csv.includes('AIBD-0191')&&!csv.includes('AIBD-0002'),'CSV has the wrong selection');
+        blob=null; doc.querySelector('[data-export-results=json]').click(); await until(()=>blob!==null);
+        const data=JSON.parse(await blob.text()); assert(data.records.length===2,'JSON has the wrong count'); assert(data.records.every(record=>['AIBD-0001','AIBD-0191'].includes(record.id)),'JSON leaked an unselected case');
+      } finally { win.URL.createObjectURL=make; win.HTMLAnchorElement.prototype.click=click; }
+    });
+  } catch(error) { results.push({name:'Harness',passed:false,error:String(error)}); }
+  finally { frames.forEach(frame=>frame.remove()); window.done=true; }
+};
+</script><body></body>

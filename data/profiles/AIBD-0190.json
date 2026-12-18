@@ -1,0 +1,2541 @@
+{
+  "case_id": "AIBD-0190",
+  "catalog_version": "1.0.0",
+  "source_fingerprint": "4829995ecc6d320036c0fbdc1f8252792631516d49e5b0698aea737de184c1e0",
+  "collection_refs": [
+    {
+      "collection_id": "aibd",
+      "version": "snapshot-8bf7cfec9cb185aa"
+    }
+  ],
+  "source_ids": [
+    "AIBD-0190-source-0001",
+    "AIBD-0190-source-0002",
+    "AIBD-0190-source-0003",
+    "AIBD-0190-source-0004",
+    "AIBD-0190-source-0005"
+  ],
+  "families": {
+    "strategic assessments": {
+      "state": "unresolved",
+      "reason": "The retained profile does not establish whether this case has a relevant record in the strategic assessments category.",
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Explicit unresolved assignment from the retained structured material. No new source inspection or substantive field review is claimed.",
+        "source_refs": [
+          "AIBD-0190-source-0001",
+          "AIBD-0190-source-0002",
+          "AIBD-0190-source-0003"
+        ],
+        "record_fields": [],
+        "follow_up": "Establish whether a relevant strategic assessments record exists, identify its source and scope, and assess the individual questions."
+      },
+      "record_ids": []
+    },
+    "evaluations": {
+      "state": "value_present",
+      "value": {
+        "kind": "identifiers",
+        "identifiers": [
+          "AIBD-0190-evaluation-1",
+          "AIBD-0190-evaluation-2"
+        ],
+        "role": "Evaluations of the benefit"
+      },
+      "record_ids": [
+        "AIBD-0190-evaluation-1",
+        "AIBD-0190-evaluation-2"
+      ],
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "source_refs": [
+          "AIBD-0190-source-0001",
+          "https://arxiv.org/html/1910.04906"
+        ],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "partial"
+    },
+    "monetary observations": {
+      "state": "unresolved",
+      "reason": "The retained profile does not establish whether this case has a relevant record in the monetary observations category.",
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Explicit unresolved assignment from the retained structured material. No new source inspection or substantive field review is claimed.",
+        "source_refs": [
+          "AIBD-0190-source-0001",
+          "AIBD-0190-source-0002",
+          "AIBD-0190-source-0003"
+        ],
+        "record_fields": [],
+        "follow_up": "Establish whether a relevant monetary observations record exists, identify its source and scope, and assess the individual questions."
+      },
+      "record_ids": []
+    },
+    "institutional decisions": {
+      "state": "unresolved",
+      "reason": "The retained profile does not establish whether this case has a relevant record in the institutional decisions category.",
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Explicit unresolved assignment from the retained structured material. No new source inspection or substantive field review is claimed.",
+        "source_refs": [
+          "AIBD-0190-source-0001",
+          "AIBD-0190-source-0002",
+          "AIBD-0190-source-0003"
+        ],
+        "record_fields": [],
+        "follow_up": "Establish whether a relevant institutional decisions record exists, identify its source and scope, and assess the individual questions."
+      },
+      "record_ids": []
+    }
+  },
+  "fields": {
+    "actors[]": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "developer": "City of Chicago Department of Innovation and Technology with the Department of Public Health, Allstate Insurance data scientists and the Civic Consulting Alliance",
+          "deployer": "Chicago Department of Public Health"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "developer",
+          "deployer"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "actors[].ownership_control": {
+      "state": "unresolved",
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "reason": "Ownership and control for City of Chicago Department of Innovation and Technology with the Department of Public Health, Allstate Insurance data scientists and the Civic Consulting Alliance are not separately documented. A dated registry or organizational source is needed where control is material; headquarters alone does not establish ownership, nationality, or state control.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Not yet checked against the sources.",
+        "record_fields": [
+          "summary"
+        ],
+        "source_refs": [],
+        "follow_up": "Dated corporate, registry, or institutional documents are needed where ownership or control matters to this case."
+      }
+    },
+    "ai_contribution": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "ai_role": {
+            "status": "assessed",
+            "statement": "The model is a logistic regression that the City of Chicago built with pro bono partners. The Department of Public Health uses it to order inspections, and inspectors carry out every inspection. Researchers with no tie to the city re-ran it and confirmed the simulated gain of about 7.4 days, with a standard deviation of 25.2 days. They found that the most influential feature was the group of inspectors who last visited an establishment, and they argue that this feature unfairly raises risk scores. They could not separate the model's effect in live use from restaurant turnover and stricter inspection after better training."
+          }
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Mapped from the revised AIBD record; see its revision history for the sources of the revision.",
+        "record_fields": [
+          "ai_role"
+        ],
+        "source_refs": [
+          "AIBD-0190-source-0001",
+          "AIBD-0190-source-0002",
+          "AIBD-0190-source-0003"
+        ]
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "ai_relationship": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "ai_role": {
+            "status": "assessed",
+            "statement": "The model is a logistic regression that the City of Chicago built with pro bono partners. The Department of Public Health uses it to order inspections, and inspectors carry out every inspection. Researchers with no tie to the city re-ran it and confirmed the simulated gain of about 7.4 days, with a standard deviation of 25.2 days. They found that the most influential feature was the group of inspectors who last visited an establishment, and they argue that this feature unfairly raises risk scores. They could not separate the model's effect in live use from restaurant turnover and stricter inspection after better training."
+          },
+          "category": "aggregate result"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "ai_role",
+          "category"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "assessments[].alternatives": {
+      "state": "unresolved",
+      "reason": "No documented set of alternative ratings or interpretations has been assigned for this case. Ratings for different stakeholder groups are not automatically alternatives to one another.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [
+          "ratings"
+        ],
+        "source_refs": [],
+        "follow_up": "Other ratings and disagreements are recorded only where a source documents them."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "Alternative ratings have not been established."
+      }
+    },
+    "assessments[].assessor_date": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "documented_field_review_events": [
+            {
+              "target_field": "outcomes[].status",
+              "reviewed_on": "2026-10-27",
+              "recorded_reviewer": "The editor",
+              "reviewer_attribution": "Explicitly named in the retained basis.",
+              "method": "curatorial",
+              "basis": "The editor reviewed this entry’s retained account, AI-role statement, and evidence excerpts. This is a partial curatorial review of retained material, not a fresh external source verification or independent human approval.",
+              "source_refs": [
+                "AIBD-0190-source-0001",
+                "AIBD-0190-source-0002",
+                "AIBD-0190-source-0003"
+              ],
+              "review_coverage": "partial"
+            },
+            {
+              "target_field": "claims[].missingness",
+              "reviewed_on": "2026-10-27",
+              "recorded_reviewer": "The editor",
+              "reviewer_attribution": "Explicitly named in the retained basis.",
+              "method": "curatorial",
+              "basis": "The editor reviewed this entry’s retained account, AI-role statement, and evidence excerpts. This is a partial curatorial review of retained material, not a fresh external source verification or independent human approval.",
+              "source_refs": [
+                "AIBD-0190-source-0001",
+                "AIBD-0190-source-0002",
+                "AIBD-0190-source-0003"
+              ],
+              "review_coverage": "partial"
+            }
+          ],
+          "scope": "These are the existing dated reviews of the named fields. They do not identify an original legacy rating assessor or date unless the event expressly does so.",
+          "human_approval_inferred": false
+        }
+      },
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Mapped from dated review provenance already stored on the named case fields. This mapping performs no new review and does not infer human approval or original rating authorship.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0190-source-0001",
+          "AIBD-0190-source-0002",
+          "AIBD-0190-source-0003"
+        ]
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial",
+      "display": {
+        "answer": "Dated reviews of the listed case fields are recorded. Each event retains its target, method, and any explicitly named reviewer; original legacy-rating attribution remains unresolved where it was not recorded."
+      }
+    },
+    "assessments[].depth": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "No depth is assigned. The 7.5-day gain exists only in a simulation, and the one independent analysis of live use could not attribute any earlier discovery of violations to the model."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 6 November 2026.",
+        "record_fields": [
+          "ratings"
+        ],
+        "source_refs": [
+          "AIBD-0190-source-0001",
+          "AIBD-0190-source-0002",
+          "AIBD-0190-source-0003",
+          "AIBD-0190-source-0004",
+          "AIBD-0190-source-0005"
+        ],
+        "reviewed_on": "2026-11-06"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "No depth is assigned. The 7.5-day gain exists only in a simulation, and the one independent analysis of live use could not attribute any earlier discovery of violations to the model."
+      }
+    },
+    "assessments[].display_confidence": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "confidence": "medium",
+          "evidence_word": "studied",
+          "claim_status": "Independently studied",
+          "basis": "Sources: one independent peer-reviewed study, one independent news report, one independent preprint and the makers' report. For the benefit itself, the cited sources include no finding by an external body.",
+          "interpretation": "Existing display rule preserved; the richer outcome-specific confidence question still needs review."
+        }
+      },
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Derived from the existing case display properties; not a new evidentiary judgment.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "assessments[].rationale": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "ratings": [
+            {
+              "group": "organizational",
+              "depth": null,
+              "reason": "Only a retrospective simulation is documented. In it, 69% of the establishments with critical violations would have been found in the first half of the work, against 55% in the normal order. No outcome of live use that can be credited to the model is documented."
+            },
+            {
+              "group": "societal",
+              "depth": null,
+              "reason": "The city gives earlier discovery of violations as the rationale, since discovery otherwise may come “potentially after patrons became ill”. No outcome for illness is documented."
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "ratings"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "assessments[].rubric_version": {
+      "state": "unresolved",
+      "reason": "The version of the depth rubric under which the retained assessments were made has not been recorded. The current field-catalog version does not establish that historical rubric.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [
+          "ratings"
+        ],
+        "source_refs": [],
+        "follow_up": "The version of the rating scale that was used at the time is not yet known."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The version of the assessment rubric is unknown."
+      }
+    },
+    "assessments[].status_basis": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "Tested. The 7.5-day gain comes from a retrospective simulation of 2014 inspections, and no outcome of live use is credited to the model."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "record_fields": [
+          "benefit_status"
+        ],
+        "source_refs": [],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Tested. The 7.5-day gain comes from a retrospective simulation of 2014 inspections, and no outcome of live use is credited to the model."
+      }
+    },
+    "assessments[].target": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "ratings": [
+            {
+              "group": "organizational",
+              "depth": null,
+              "reason": "Only a retrospective simulation is documented. In it, 69% of the establishments with critical violations would have been found in the first half of the work, against 55% in the normal order. No outcome of live use that can be credited to the model is documented."
+            },
+            {
+              "group": "societal",
+              "depth": null,
+              "reason": "The city gives earlier discovery of violations as the rationale, since discovery otherwise may come “potentially after patrons became ill”. No outcome for illness is documented."
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "ratings"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "availability": {
+      "state": "unresolved",
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "reason": "Access to Food Inspection Forecasting (predictive analytics model, open-sourced in R) has not been established for a stated date. A published demonstration does not establish public availability.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Not yet checked against the sources.",
+        "record_fields": [
+          "summary"
+        ],
+        "source_refs": [],
+        "follow_up": "A dated source establishing the terms of access is needed."
+      }
+    },
+    "brief": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "answer": "Double-blind retrodiction of 1,637 Chicago inspections (Sept-Oct 2014): the model would have found 69% of critical-violation sites in the first half of the work versus 55%, 7.5 days earlier.\n\nThe 7.5-day improvement comes from reordering already completed inspections. It is not an observed acceleration during the pilot, and the record does not show fewer illnesses or a prospective controlled benefit after deployment.",
+          "source_refs": [
+            "AIBD-0190-source-0001",
+            "AIBD-0190-source-0002",
+            "AIBD-0190-source-0003"
+          ],
+          "scope": "A presentation of the retained summary and available qualifications, not new evidence review or a complete synthesis of every claim."
+        }
+      },
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Curatorial presentation of the retained case summary and existing qualifications. No external source was opened and no new evidentiary judgment was made for this brief.",
+        "record_fields": [
+          "summary",
+          "title"
+        ],
+        "source_refs": [
+          "AIBD-0190-source-0001",
+          "AIBD-0190-source-0002",
+          "AIBD-0190-source-0003"
+        ]
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial",
+      "display": {
+        "answer": "Double-blind retrodiction of 1,637 Chicago inspections (Sept-Oct 2014): the model would have found 69% of critical-violation sites in the first half of the work versus 55%, 7.5 days earlier.\n\nThe 7.5-day improvement comes from reordering already completed inspections. It is not an observed acceleration during the pilot, and the record does not show fewer illnesses or a prospective controlled benefit after deployment."
+      }
+    },
+    "case_kind": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "classification": "evaluation or study",
+          "answer": "The record reports a retrospective evaluation of a forecasting model against two months of completed inspections.",
+          "scope": "The period and activity described in the case."
+        }
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "record_fields": [
+          "account",
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0190-source-0001"
+        ],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "The record reports a retrospective evaluation of a forecasting model against two months of completed inspections."
+      }
+    },
+    "case_links[]": {
+      "state": "unresolved",
+      "reason": "No related case is recorded.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "The record links no related case.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "claims[].evidence_links": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "retained_statement_links": [
+            {
+              "statement": "Over the two month pilot, establishments with violations were found, on average, 7 and a half days earlier.",
+              "source_ref": "AIBD-0190-source-0001",
+              "url": "https://chicago.github.io/food-inspections-evaluation/",
+              "citation": "City of Chicago. Food Inspection Forecasting: Optimizing Inspections with Analytics. chicago.github.io (undated; copyright 2014-2017).",
+              "relationship": "The existing record attributes this quotation to this source. Its support for the case-level outcome or AI contribution has not been separately classified."
+            },
+            {
+              "statement": "When using an analytics-based procedure, Chicago was able to discover critical violations, on average, seven days earlier than if they had used the traditional inspection procedure.",
+              "source_ref": "AIBD-0190-source-0002",
+              "url": "http://datasmart.ash.harvard.edu/news/article/delivering-faster-results-with-food-inspection-forecasting-631",
+              "citation": "Thornton S. Delivering Faster Results with Food Inspection Forecasting: Chicago's Analytics-Driven Plan to Prevent Foodborne Illness. Data-Smart City Solutions, Harvard Ash Center, 19 May 2015.",
+              "relationship": "The existing record attributes this quotation to this source. Its support for the case-level outcome or AI contribution has not been separately classified."
+            }
+          ],
+          "scope": "Partial attribution of retained quotations only; not a complete claim-to-evidence map and not fresh source verification."
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Mapped from the retained case or existing profile metadata. This assignment performs no new source review or evidentiary assessment.",
+        "record_fields": [
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0190-source-0001",
+          "AIBD-0190-source-0002"
+        ]
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial",
+      "display": {
+        "answer": "The record attributes 2 retained quotations to their cited sources. Their support for the particular benefit and AI-contribution claims remains unclassified."
+      }
+    },
+    "claims[].evidence_strength": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "answer": "Independently studied. Sources: one independent peer-reviewed study, one independent news report, one independent preprint and the makers' report. For the benefit itself, the cited sources include no finding by an external body.",
+          "evidence_word": "studied",
+          "claim_status": "Independently studied"
+        }
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "record_fields": [
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0190-source-0001",
+          "AIBD-0190-source-0002",
+          "AIBD-0190-source-0003",
+          "AIBD-0190-source-0004",
+          "AIBD-0190-source-0005"
+        ],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Independently studied. Sources: one independent peer-reviewed study, one independent news report, one independent preprint and the makers' report. For the benefit itself, the cited sources include no finding by an external body."
+      }
+    },
+    "claims[].missingness": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "The gain of 7.5 days comes from re-ordering inspections that had already been completed. In their analysis of 2019, independent researchers could not credit the higher violation rates after 2015 to the model, since restaurant turnover or stricter inspectors may explain them. The Chicago Department of Public Health has published no evidence of fewer illnesses."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "record_fields": [
+          "account",
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0190-source-0001",
+          "AIBD-0190-source-0002",
+          "AIBD-0190-source-0003"
+        ],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The gain of 7.5 days comes from re-ordering inspections that had already been completed. In their analysis of 2019, independent researchers could not credit the higher violation rates after 2015 to the model, since restaurant turnover or stricter inspectors may explain them. The Chicago Department of Public Health has published no evidence of fewer illnesses."
+      }
+    },
+    "claims[].proposition": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "retained_case_account": "Chicago's Department of Innovation and Technology and Department of Public Health built a model. Pro bono data scientists from Allstate Insurance and the Civic Consulting Alliance helped. It assigns each of the city's 15,000+ food establishments a likelihood of a critical violation. Predictors include previous critical or serious violations, three-day average high temperature, nearby garbage and sanitation complaints and facility type. Others are nearby burglaries, licenses, time since last inspection, length of operation and the inspector assigned. In a double-blind retrodiction, the Department of Public Health inspected 1,637 establishments in its normal order during September and October 2014. Of these, 258 (almost 16%) had at least one critical violation, 141 (55%) found in the first month. Re-ordering the same inspections by the model's probabilities would have found 178 (69%) in the first half of the work, on average 7.5 days earlier. Another 37 would have been cited in the first month. The Harvard Ash Center's Data-Smart City Solutions wrote up the pilot on 19 May 2015. The city page is undated. The code is open source in R.",
+          "retained_ai_contribution_statement": {
+            "status": "assessed",
+            "statement": "Developer and deployer are the same body. The City of Chicago built the model in-house with pro bono partners and the Department of Public Health is the user. The evaluation re-scored inspections after they were completed, so the model did not change any inspection in the pilot. Model type is not stated in the sources."
+          },
+          "retained_source_statements": [
+            {
+              "source_ref": "AIBD-0190-source-0001",
+              "statement": "Over the two month pilot, establishments with violations were found, on average, 7 and a half days earlier.",
+              "attribution": "Quotation retained in the existing record; not freshly checked."
+            },
+            {
+              "source_ref": "AIBD-0190-source-0002",
+              "statement": "When using an analytics-based procedure, Chicago was able to discover critical violations, on average, seven days earlier than if they had used the traditional inspection procedure.",
+              "attribution": "Quotation retained in the existing record; not freshly checked."
+            }
+          ],
+          "scope": "Existing assertions are preserved as a case-level bundle. They have not been separated into atomic claims or independently verified by this assignment."
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Mapped from the retained case or existing profile metadata. This assignment performs no new source review or evidentiary assessment.",
+        "record_fields": [
+          "account",
+          "ai_role",
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0190-source-0001",
+          "AIBD-0190-source-0002",
+          "AIBD-0190-source-0003"
+        ]
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial",
+      "display": {
+        "answer": "Double-blind retrodiction of 1,637 Chicago inspections (Sept-Oct 2014): the model would have found 69% of critical-violation sites in the first half of the work versus 55%, 7.5 days earlier."
+      }
+    },
+    "cross_border_flows[]": {
+      "state": "unresolved",
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "reason": "Cross-border flows associated with Food Inspection Forecasting (predictive analytics model, open-sourced in R) have not been assessed. The locations of the participants alone do not establish a flow.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Not yet checked against the sources.",
+        "record_fields": [
+          "summary"
+        ],
+        "source_refs": [],
+        "follow_up": "Each cross-border flow needs a source that establishes its route."
+      }
+    },
+    "decisions[].action_outcome": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established institutional decisions record for this case. Applicability of action and observed consequence remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0190-source-0001",
+          "AIBD-0190-source-0002",
+          "AIBD-0190-source-0003"
+        ],
+        "follow_up": "First establish whether a relevant institutional decisions record exists. Then identify its source and assign action and observed consequence without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The result of an institutional decision is not established."
+      },
+      "family": "institutional decisions"
+    },
+    "decisions[].grounds": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established institutional decisions record for this case. Applicability of decision grounds and alternatives remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0190-source-0001",
+          "AIBD-0190-source-0002",
+          "AIBD-0190-source-0003"
+        ],
+        "follow_up": "First establish whether a relevant institutional decisions record exists. Then identify its source and assign decision grounds and alternatives without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The grounds for an institutional decision are unclear."
+      },
+      "family": "institutional decisions"
+    },
+    "decisions[].institution_task": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established institutional decisions record for this case. Applicability of institution and decision remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0190-source-0001",
+          "AIBD-0190-source-0002",
+          "AIBD-0190-source-0003"
+        ],
+        "follow_up": "First establish whether a relevant institutional decisions record exists. Then identify its source and assign institution and decision without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "A relevant institutional decision has not been established."
+      },
+      "family": "institutional decisions"
+    },
+    "decisions[].success_criterion": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established institutional decisions record for this case. Applicability of what would show success remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0190-source-0001",
+          "AIBD-0190-source-0002",
+          "AIBD-0190-source-0003"
+        ],
+        "follow_up": "First establish whether a relevant institutional decisions record exists. Then identify its source and assign what would show success without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The criterion for a successful institutional decision is unclear."
+      },
+      "family": "institutional decisions"
+    },
+    "deployment_stage": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "classification": "simulated",
+          "answer": "The benefit was shown in a simulation. In September and October 2014 inspections followed the usual order, and the model only re-scored them afterward.",
+          "scope": "The period and activity described in the case."
+        }
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "record_fields": [
+          "account",
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0190-source-0001"
+        ],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "The benefit was shown in a simulation. In September and October 2014 inspections followed the usual order, and the model only re-scored them afterward."
+      }
+    },
+    "economics[].amount": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established monetary observations record for this case. Applicability of amount remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0190-source-0001",
+          "AIBD-0190-source-0002",
+          "AIBD-0190-source-0003"
+        ],
+        "follow_up": "First establish whether a relevant monetary observations record exists. Then identify its source and assign amount without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The monetary value is not established."
+      },
+      "family": "monetary observations"
+    },
+    "economics[].costs[]": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established monetary observations record for this case. Applicability of cost components remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0190-source-0001",
+          "AIBD-0190-source-0002",
+          "AIBD-0190-source-0003"
+        ],
+        "follow_up": "First establish whether a relevant monetary observations record exists. Then identify its source and assign cost components without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The costs included in the estimate are unclear."
+      },
+      "family": "monetary observations"
+    },
+    "economics[].counterfactual": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established monetary observations record for this case. Applicability of economic comparator remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0190-source-0001",
+          "AIBD-0190-source-0002",
+          "AIBD-0190-source-0003"
+        ],
+        "follow_up": "First establish whether a relevant monetary observations record exists. Then identify its source and assign economic comparator without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The financial comparison is not established."
+      },
+      "family": "monetary observations"
+    },
+    "economics[].currency_price_basis": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established monetary observations record for this case. Applicability of currency and price basis remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0190-source-0001",
+          "AIBD-0190-source-0002",
+          "AIBD-0190-source-0003"
+        ],
+        "follow_up": "First establish whether a relevant monetary observations record exists. Then identify its source and assign currency and price basis without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The currency and price basis are unclear."
+      },
+      "family": "monetary observations"
+    },
+    "economics[].gross_net": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established monetary observations record for this case. Applicability of gross or net remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0190-source-0001",
+          "AIBD-0190-source-0002",
+          "AIBD-0190-source-0003"
+        ],
+        "follow_up": "First establish whether a relevant monetary observations record exists. Then identify its source and assign gross or net without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "Whether the monetary figure includes costs is unclear."
+      },
+      "family": "monetary observations"
+    },
+    "economics[].measure_type": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established monetary observations record for this case. Applicability of kind of monetary value remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0190-source-0001",
+          "AIBD-0190-source-0002",
+          "AIBD-0190-source-0003"
+        ],
+        "follow_up": "First establish whether a relevant monetary observations record exists. Then identify its source and assign kind of monetary value without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The kind of monetary value is unclear."
+      },
+      "family": "monetary observations"
+    },
+    "economics[].period_unit": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established monetary observations record for this case. Applicability of period and unit remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0190-source-0001",
+          "AIBD-0190-source-0002",
+          "AIBD-0190-source-0003"
+        ],
+        "follow_up": "First establish whether a relevant monetary observations record exists. Then identify its source and assign period and unit without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The period and unit of the monetary estimate are unclear."
+      },
+      "family": "monetary observations"
+    },
+    "economics[].realization": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established monetary observations record for this case. Applicability of realization and estimation status remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0190-source-0001",
+          "AIBD-0190-source-0002",
+          "AIBD-0190-source-0003"
+        ],
+        "follow_up": "First establish whether a relevant monetary observations record exists. Then identify its source and assign realization and estimation status without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "Whether the monetary value was realized is unclear."
+      },
+      "family": "monetary observations"
+    },
+    "economics[].recipient_payer": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established monetary observations record for this case. Applicability of who benefits and who pays remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0190-source-0001",
+          "AIBD-0190-source-0002",
+          "AIBD-0190-source-0003"
+        ],
+        "follow_up": "First establish whether a relevant monetary observations record exists. Then identify its source and assign who benefits and who pays without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The recipients and payers are unclear."
+      },
+      "family": "monetary observations"
+    },
+    "economics[].return_payback": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established monetary observations record for this case. Applicability of return or payback remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0190-source-0001",
+          "AIBD-0190-source-0002",
+          "AIBD-0190-source-0003"
+        ],
+        "follow_up": "First establish whether a relevant monetary observations record exists. Then identify its source and assign return or payback without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The return on investment or payback period is not established."
+      },
+      "family": "monetary observations"
+    },
+    "economics[].valuation_method": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established monetary observations record for this case. Applicability of calculation and assumptions remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0190-source-0001",
+          "AIBD-0190-source-0002",
+          "AIBD-0190-source-0003"
+        ],
+        "follow_up": "First establish whether a relevant monetary observations record exists. Then identify its source and assign calculation and assumptions without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The method used to calculate monetary value is unclear."
+      },
+      "family": "monetary observations"
+    },
+    "editorial.capture_quality": {
+      "state": "not_assessed",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "editorial.inclusion_decision": {
+      "state": "not_assessed",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "editorial.information_gaps": {
+      "state": "not_assessed",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "editorial.review_state": {
+      "state": "not_assessed",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].ai_uplift": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "Study 1: The whole difference is attributed to the model's ordering, because the same inspections are re-ordered. Study 2: The authors argue that the post-2015 rise cannot be attributed to the model, because restaurant turnover and stricter inspection could explain it."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "record_fields": [
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0190-source-0001",
+          "https://arxiv.org/html/1910.04906"
+        ],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Study 1: The whole difference is attributed to the model's ordering, because the same inspections are re-ordered. Study 2: The authors argue that the post-2015 rise cannot be attributed to the model, because restaurant turnover and stricter inspection could explain it."
+      }
+    },
+    "evaluations[].comparator": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "Study 1: The department's usual inspection order in the same two months. Study 2: The usual inspection order in the test set; hit rates before January 2015."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "record_fields": [
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0190-source-0001",
+          "https://arxiv.org/html/1910.04906"
+        ],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Study 1: The department's usual inspection order in the same two months. Study 2: The usual inspection order in the test set; hit rates before January 2015."
+      }
+    },
+    "evaluations[].design": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "Study 1: simulation. Study 2: simulation."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "record_fields": [
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0190-source-0001",
+          "https://arxiv.org/html/1910.04906"
+        ],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Study 1: simulation. Study 2: simulation."
+      }
+    },
+    "evaluations[].effect": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "Study 1: 69 percent found in the first half against 55 percent. Violations were found on average 7.5 days earlier. Study 2: 7.438 days earlier on average in simulation, standard deviation 25.156 days. Hit rates rose after 2015 for several violation codes."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "record_fields": [
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0190-source-0001",
+          "https://arxiv.org/html/1910.04906"
+        ],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Study 1: 69 percent found in the first half against 55 percent. Violations were found on average 7.5 days earlier. Study 2: 7.438 days earlier on average in simulation, standard deviation 25.156 days. Hit rates rose after 2015 for several violation codes."
+      }
+    },
+    "evaluations[].exposure": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "Study 1: Simulation only. Study 2: Model in live use from January 2015."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "record_fields": [
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0190-source-0001",
+          "https://arxiv.org/html/1910.04906"
+        ],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Study 1: Simulation only. Study 2: Model in live use from January 2015."
+      }
+    },
+    "evaluations[].id": {
+      "state": "value_present",
+      "value": {
+        "kind": "identifiers",
+        "identifiers": [
+          "AIBD-0190-evaluation-1",
+          "AIBD-0190-evaluation-2"
+        ],
+        "role": "Evaluations of the benefit"
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "record_fields": [
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0190-source-0001",
+          "https://arxiv.org/html/1910.04906"
+        ],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Study 1: simulation. Study 2: simulation."
+      }
+    },
+    "evaluations[].measurement_method": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "Study 1: double-blind retrodiction. Inspections done in the usual order were re-ordered by the model's predicted risk, and the timing of critical-violation findings was compared. Study 2: independent re-run of the city's released model and test set, plus a comparison of monthly violation hit rates before and after. The comparison used public inspection records from January 2010 to June 2018."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "record_fields": [
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0190-source-0001",
+          "https://arxiv.org/html/1910.04906"
+        ],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Study 1: double-blind retrodiction. Inspections done in the usual order were re-ordered by the model's predicted risk, and the timing of critical-violation findings was compared. Study 2: independent re-run of the city's released model and test set, plus a comparison of monthly violation hit rates before and after. The comparison used public inspection records from January 2010 to June 2018."
+      }
+    },
+    "evaluations[].metric": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "Study 1: share of establishments with critical violations found in the first half of the work, and average days earlier. Study 2: days earlier to find establishments with a critical violation, and monthly hit rates by violation code before and after January 2015."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "record_fields": [
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0190-source-0001",
+          "https://arxiv.org/html/1910.04906"
+        ],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Study 1: share of establishments with critical violations found in the first half of the work, and average days earlier. Study 2: days earlier to find establishments with a critical violation, and monthly hit rates by violation code before and after January 2015."
+      }
+    },
+    "evaluations[].reproduction_materials": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "Study 1: Code and data released by the City of Chicago on GitHub. Study 2: Uses the city's public code and data on GitHub and the Chicago data portal."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "record_fields": [
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0190-source-0001",
+          "https://arxiv.org/html/1910.04906"
+        ],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Study 1: Code and data released by the City of Chicago on GitHub. Study 2: Uses the city's public code and data on GitHub and the Chicago data portal."
+      }
+    },
+    "evaluations[].setting_sample": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "Study 1: 1,637 canvass inspections by the Chicago Department of Public Health, September and October 2014, and 258 of them had at least one critical violation. Study 2: the city's test set of 1,637 inspections, plus 50,462 canvass and 17,088 complaint inspections from the public data."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "record_fields": [
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0190-source-0001",
+          "https://arxiv.org/html/1910.04906"
+        ],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Study 1: 1,637 canvass inspections by the Chicago Department of Public Health, September and October 2014, and 258 of them had at least one critical violation. Study 2: the city's test set of 1,637 inspections, plus 50,462 canvass and 17,088 complaint inspections from the public data."
+      }
+    },
+    "evaluations[].uncertainty_limitations": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "Study 1: No inspection was changed. The simulation rests on the assumption that results would be the same on an earlier date, and the city reports no confidence interval. Written by the city that built and uses the model. Study 2: The authors could not observe when establishments would have been inspected without the model, and the city does not release inspector assignments or inspection cycles. Presented at a symposium and not published as a journal article."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "record_fields": [
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0190-source-0001",
+          "https://arxiv.org/html/1910.04906"
+        ],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Study 1: No inspection was changed. The simulation rests on the assumption that results would be the same on an earlier date, and the city reports no confidence interval. Written by the city that built and uses the model. Study 2: The authors could not observe when establishments would have been inspected without the model, and the city does not release inspector assignments or inspection cycles. Presented at a symposium and not published as a journal article."
+      }
+    },
+    "external_references[]": {
+      "state": "unresolved",
+      "reason": "No external registry, collection, related-incident, or identified study reference has been assigned beyond the retained evidence citations.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [
+          "registry_ids",
+          "source_collection",
+          "source_entry",
+          "paired_incident",
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0190-source-0001",
+          "AIBD-0190-source-0002",
+          "AIBD-0190-source-0003"
+        ],
+        "follow_up": "A link to a matching outside record will be added if one is found."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "Other identifiers are not established."
+      }
+    },
+    "follow_up[]": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "later": {
+            "status": "persisted",
+            "date": "2016-11-28",
+            "note": "Chicago's Inspector General recorded in a November 2016 audit that CDPH runs its predictive model at the start of each year and again after the first round of high-risk inspections; the audit did not evaluate the model and found that CDPH inspected only 43.9% of high-risk establishments twice in 2015.",
+            "quote": "CDPH uses predictive analytics to identify high-risk establishments, i.e., those with the highest probability of committing health code violations and prioritize their inspections.",
+            "url": "https://igchicago.org/wp-content/uploads/2023/08/Audit-of-CDPH-Food-Establishment-Inspections.pdf"
+          }
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Mapped from the revised AIBD record; see its revision history for the sources of the revision.",
+        "record_fields": [
+          "later"
+        ],
+        "source_refs": [
+          "https://arxiv.org/html/1910.04906"
+        ]
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "human_oversight": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "The model sets the order of inspections, and Department of Public Health inspectors carry out every inspection. The 2019 independent analysis found that the strongest predictor was the group of inspectors who last visited, and its authors recommended that the city drop it."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "record_fields": [
+          "account",
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0190-source-0001",
+          "AIBD-0190-source-0002",
+          "AIBD-0190-source-0003"
+        ],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The model sets the order of inspections, and Department of Public Health inspectors carry out every inspection. The 2019 independent analysis found that the strongest predictor was the group of inspectors who last visited, and its authors recommended that the city drop it."
+      }
+    },
+    "id": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "id": "AIBD-0190"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "id"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "infrastructure_dependencies[]": {
+      "state": "unresolved",
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "reason": "The infrastructure needed for Food Inspection Forecasting (predictive analytics model, open-sourced in R) has not been assessed.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Not yet checked against the sources.",
+        "record_fields": [
+          "summary"
+        ],
+        "source_refs": [],
+        "follow_up": "Documentation of the infrastructure needed for this deployment is required."
+      }
+    },
+    "outcomes[].beneficiaries": {
+      "state": "unresolved",
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "reason": "The record has organizational, societal assessments, but the actual beneficiaries have not been separately extracted into this field. Their identities or defined populations, and the distinction between actual and intended beneficiaries, need confirmation.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Not yet checked against the sources.",
+        "record_fields": [
+          "summary"
+        ],
+        "source_refs": [],
+        "follow_up": "The recipients need to be named or defined as a population, distinguishing actual from intended beneficiaries."
+      }
+    },
+    "outcomes[].beneficiary_count": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "No source includes a count of beneficiaries. The model scores each of the city's 15,000+ food establishments, and the simulation covered 1,637 inspections in September and October 2014."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "record_fields": [
+          "account",
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0190-source-0001",
+          "AIBD-0190-source-0002",
+          "AIBD-0190-source-0003"
+        ],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "partial",
+      "display": {
+        "answer": "No source includes a count of beneficiaries. The model scores each of the city's 15,000+ food establishments, and the simulation covered 1,637 inspections in September and October 2014."
+      }
+    },
+    "outcomes[].benefit_type": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "benefit_type": "Improved Task Accuracy"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "benefit_type"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "outcomes[].claim": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "account": "Chicago's Department of Innovation and Technology and Department of Public Health built a model. Pro bono data scientists from Allstate Insurance and the Civic Consulting Alliance helped. It assigns each of the city's 15,000+ food establishments a likelihood of a critical violation. Predictors include previous critical violations. They include serious violations. They include the three-day average high temperature. They include nearby complaints about garbage. They include complaints about sanitation. They include the type of facility. They include nearby burglaries. They include licenses. They include the time since the last inspection. They include the length of operation. They include the inspector assigned. In a double-blind retrodiction, the Department of Public Health inspected 1,637 establishments in its normal order during September and October 2014. Of these, 258 (almost 16%) had at least one critical violation. Of those, 141 (55%) were found in the first month. Re-ordering the same inspections by the model's probabilities would have found 178 (69%) in the first half of the work, on average 7.5 days earlier. In the model's order, 37 more would have been cited in the first month. The Department of Public Health began using the model in January 2015. On May 19, 2015, the Harvard Ash Center's Data-Smart City Solutions published an article on the pilot. The city's own page on the pilot is undated. The code is open source in R. In 2019 independent researchers at the Illinois Institute of Technology re-ran the city's simulation. They found an average gain of 7.4 days, with a standard deviation of 25 days. They found that the strongest predictor was the group of inspectors who last visited. They report that the rise in violation rates after 2015 cannot be shown to come from the model.",
+          "benefit_type": "Improved Task Accuracy"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "account",
+          "benefit_type"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "outcomes[].distribution": {
+      "state": "unresolved",
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "reason": "The distribution of the organizational, societal benefits has not been assessed.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Not yet checked against the sources.",
+        "record_fields": [
+          "summary"
+        ],
+        "source_refs": [],
+        "follow_up": "Subgroup outcome or access evidence is needed; geographical presence alone does not establish distributional benefit."
+      }
+    },
+    "outcomes[].duration": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "The Department of Public Health began using the model in January 2015. In 2019 independent researchers reported that the rise in violation rates after 2015 cannot be shown to come from the model."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "record_fields": [
+          "account",
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0190-source-0001",
+          "AIBD-0190-source-0002",
+          "AIBD-0190-source-0003"
+        ],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The Department of Public Health began using the model in January 2015. In 2019 independent researchers reported that the rise in violation rates after 2015 cannot be shown to come from the model."
+      }
+    },
+    "outcomes[].id": {
+      "state": "unresolved",
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "reason": "The case has not been divided into separately identified stakeholder-specific outcomes. Its case identifier names the entry, not an enumerated benefit; outcome boundaries and stable identifiers need an explicit editorial decision.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Not yet checked against the sources.",
+        "record_fields": [
+          "summary"
+        ],
+        "source_refs": [],
+        "follow_up": "An editorial decision is needed that delineates distinct outcomes before assigning identifiers; case and stakeholder counts are not outcome counts."
+      }
+    },
+    "outcomes[].stakeholder_group": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "ratings": [
+            {
+              "group": "organizational",
+              "depth": null,
+              "reason": "Only a retrospective simulation is documented. In it, 69% of the establishments with critical violations would have been found in the first half of the work, against 55% in the normal order. No outcome of live use that can be credited to the model is documented."
+            },
+            {
+              "group": "societal",
+              "depth": null,
+              "reason": "The city gives earlier discovery of violations as the rationale, since discovery otherwise may come “potentially after patrons became ill”. No outcome for illness is documented."
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "ratings"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "outcomes[].status": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "Tested. The 7.5-day gain comes from a retrospective simulation of 2014 inspections, and no outcome of live use is credited to the model."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "record_fields": [
+          "benefit_status"
+        ],
+        "source_refs": [],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Tested. The 7.5-day gain comes from a retrospective simulation of 2014 inspections, and no outcome of live use is credited to the model."
+      }
+    },
+    "outcomes[].tradeoffs": {
+      "state": "unresolved",
+      "review_state": "reviewed",
+      "coverage": "partial",
+      "reason": "Inspector identity was an explicit predictor. That feature can capture differences in enforcement as well as differences in restaurant safety; the retained evidence does not separate those mechanisms.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Account: inspector assigned was a predictor. The measured label was a critical violation recorded during inspection.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0190-source-0001"
+        ],
+        "reviewed_on": "2026-10-27"
+      },
+      "display": {
+        "answer": "Using inspector identity probably improved predictions partly by learning differences in inspectors' detection or citation practices, which could make inspection priorities depend on who was assigned.",
+        "editor_note": "Inspector identity was an explicit predictor. That feature can capture differences in enforcement as well as differences in restaurant safety; the retained evidence does not separate those mechanisms.",
+        "inferred": true
+      }
+    },
+    "outcomes[].unexpected": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "unexpected": false,
+          "purpose": "Chicago built the model to forecast which food establishments are most likely to have critical sanitation violations, so that inspectors visit them first."
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "unexpected",
+          "purpose"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "places[]": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "location": "Chicago, United States",
+          "developer_country": "United States",
+          "deployer_country": "United States"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "location",
+          "developer_country",
+          "deployer_country"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "publication_terms": {
+      "state": "not_assessed",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "purpose": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "purpose": "Chicago built the model to forecast which food establishments are most likely to have critical sanitation violations, so that inspectors visit them first."
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "purpose"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "record_dates": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "date_observed": "2014-09-01",
+          "date_basis": "event",
+          "date_precision": "month"
+        }
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "record_fields": [
+          "date_observed",
+          "date_basis",
+          "date_precision"
+        ],
+        "source_refs": [
+          "AIBD-0190-source-0001"
+        ],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Observed September 2014. The retrodiction re-ordered inspections made in September and October 2014, so the measured result dates to those months."
+      }
+    },
+    "replication.attempts[]": {
+      "state": "unresolved",
+      "reason": "The current replication list contains no recorded attempt. This does not establish that no replication or failed attempt exists.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [
+          "replication"
+        ],
+        "source_refs": [
+          "AIBD-0190-source-0001",
+          "AIBD-0190-source-0002",
+          "AIBD-0190-source-0003"
+        ],
+        "follow_up": "Later studies or uses of the system are not yet recorded."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "Whether others have replicated the result is unclear."
+      }
+    },
+    "replication.conditions": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "replication": {
+            "produced_by": [
+              "Open inspection, 311 complaint, business license and weather data on the city's data portal",
+              "Fewer than three dozen inspectors for 15,000+ establishments, so ordering matters",
+              "A fixed two-month inspection record to re-score"
+            ],
+            "must_hold": [
+              "The predictor set (prior violations, nearby sanitation complaints, facility type, days since last inspection, inspector) remains available",
+              "A critical-violation base rate near 15%"
+            ],
+            "echoes": []
+          }
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "replication"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "revision_history[]": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "revisions": [
+            {
+              "date": "2026-10-20",
+              "change": "Record drafted from the cited sources.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-10-21",
+              "change": "Benefit type set to Improved Task Accuracy under Trustible's full taxonomy of 23 types; it was Improved Organizational Efficiency among the six first used.",
+              "source": "https://trustible.ai/post/a-framework-for-measuring-the-benefits-of-ai/",
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-10-21",
+              "change": "Added what the benefit is measured against and what happened later, from the cited sources.",
+              "source": "https://chicago.github.io/food-inspections-evaluation/; https://arxiv.org/abs/1910.04906",
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-10-21",
+              "change": "Country of the developer and the deployer added from the organization's own site or a registry.",
+              "source": "https://github.com/Chicago; https://en.wikipedia.org/wiki/Chicago_Department_of_Public_Health",
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-10-21",
+              "change": "Rewrote a rating reason, the account and the statement of the system's part in shorter sentences, with abbreviations expanded; facts, figures and quotations unchanged.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-10-29",
+              "change": "Corrected the details of two cited sources; dated the record to September 2014 (observed); changed the benefit status from intended to unclear; recorded what happened later (challenged); revised the account of the AI's contribution.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-10-29",
+              "change": "Edited the title, headline, summary, metric, account of events for accuracy and clarity; revised the depth ratings; restated earlier revision notes.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-10-29",
+              "change": "Classified the record as an aggregate result, a benefit measured across many people or cases.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-10-30",
+              "change": "Rewrote the prose in plain sentences, with its facts, figures and quotations unchanged.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-10-31",
+              "change": "Removed the references to other databases.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-10-31",
+              "change": "Linked the record to its broad benefits, the O*NET work activities that the AI performed.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-10-31",
+              "change": "Rewrote the prose in plain sentences, with its facts, figures and quotations unchanged.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-10-31",
+              "change": "Added an independent peer-reviewed study that supports the benefit.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-10-31",
+              "change": "Added an independent peer-reviewed study that questions the benefit.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-01",
+              "change": "Added a later outcome: persisted.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-01",
+              "change": "Placed the benefit under its broad categories.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-03",
+              "change": "Reworded the account in the house style. No fact changed.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-06",
+              "change": "Changed the benefit status from unclear to tested.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-11",
+              "change": "Recorded the size inputs from the benefit's own sources.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-12-13",
+              "change": "Rewrote the headline and the description for a reader who knows none of the names in them. The facts and figures are unchanged.",
+              "source": null,
+              "editor": "AIBD"
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "revisions"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "sector": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "domain": "Food safety / public health",
+          "segment": "Restaurant inspection targeting"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "domain",
+          "segment"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "sources[].access_version": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "reviewed_on": "2026-10-27",
+          "latest_inspections": [
+            {
+              "url": "https://chicago.github.io/food-inspections-evaluation/",
+              "source_refs": [
+                "AIBD-0190-source-0001"
+              ],
+              "title": "original",
+              "relationship": "original",
+              "contribution": "Lists inspector identity among predictors and explicitly says that normal-order inspections preceded the model simulation.",
+              "locator": "Forecasting Critical Violations; Evaluating the effectiveness of the model",
+              "access_status": "content inspected"
+            },
+            {
+              "url": "https://arxiv.org/abs/1910.04906",
+              "source_refs": [
+                "AIBD-0190-source-0003"
+              ],
+              "title": "original",
+              "relationship": "original",
+              "contribution": "Independent analysis reports operational deployment in 2015, after the 2014 retrodiction.",
+              "locator": "Abstract",
+              "access_status": "content inspected"
+            }
+          ],
+          "latest_limitations": "Only the later independent paper’s abstract was inspected."
+        }
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "record_fields": [
+          "account",
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0190-source-0001",
+          "AIBD-0190-source-0002",
+          "AIBD-0190-source-0003"
+        ],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The 2019 analysis is cited at its arXiv abstract page and at its HTML full text. The city's page is undated and carries a copyright notice for 2014 to 2017."
+      }
+    },
+    "sources[].citation_locator": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "evidence": [
+            {
+              "kind": "report",
+              "citation": "City of Chicago. Food Inspection Forecasting: Optimizing Inspections with Analytics. chicago.github.io (undated, copyright 2014–2017).",
+              "title": "Food Inspection Forecasting - City of Chicago",
+              "url": "https://chicago.github.io/food-inspections-evaluation/",
+              "date": null,
+              "written_by": "makers",
+              "quote": "Over the two month pilot, establishments with violations were found, on average, 7 and a half days earlier."
+            },
+            {
+              "kind": "news report",
+              "citation": "Thornton S. Delivering Faster Results with Food Inspection Forecasting: Chicago's Analytics-Driven Plan to Prevent Foodborne Illness. Data-Smart City Solutions, Harvard Ash Center, 19 May 2015.",
+              "title": "Delivering Faster Results with Food Inspection Forecasting",
+              "url": "http://datasmart.ash.harvard.edu/news/article/delivering-faster-results-with-food-inspection-forecasting-631",
+              "date": "2015-05-19",
+              "written_by": "independent",
+              "quote": "When using an analytics-based procedure, Chicago was able to discover critical violations, on average, seven days earlier than if they had used the traditional inspection procedure."
+            },
+            {
+              "kind": "preprint",
+              "citation": "Kannan V, Shapiro MA, Bilgic M. Hindsight Analysis of the Chicago Food Inspection Forecasting Model. arXiv:1910.04906, 10 October 2019, presented at the AAAI Fall Symposium on Artificial Intelligence in Government and Public Sector. The authors, at the Illinois Institute of Technology, have no stake in the model. They re-ran the city's simulation and confirm the 7.4-day result in simulation. But they argue that the gain cannot be shown in live use and that the feature for inspector clusters unfairly raises risk scores.",
+              "title": "Hindsight Analysis of the Chicago Food Inspection Forecasting Model",
+              "url": "https://arxiv.org/abs/1910.04906",
+              "date": "2019-10-10",
+              "written_by": "independent",
+              "quote": "We provide the first independent analysis of the model, the data, the predictor variables, the performance metrics, and the underlying assumptions."
+            },
+            {
+              "kind": "peer-reviewed study",
+              "citation": "Singh S, Shah B, Kanich C, Kash IA. Fair Decision-Making for Food Inspections. In: Equity and Access in Algorithms, Mechanisms, and Optimization (EAAMO '22), Arlington, VA, USA, 6-9 October 2022. ACM, New York, 11 pages. doi:10.1145/3551624.3555289",
+              "title": "Fair Decision-Making for Food Inspections",
+              "url": "https://conference2022.eaamo.org/papers/singh-5.pdf",
+              "date": "2022-10-06",
+              "written_by": "independent",
+              "quote": "The Default schedule is the most fair but the least efficient. In contrast, the Schenk Jr. schedule is the most efficient but the least fair to the sanitarian clusters."
+            },
+            {
+              "kind": "peer-reviewed study",
+              "citation": "Singh S, Shah B, Kanich C, Kash IA. Fair Decision-Making for Food Inspections. In: Equity and Access in Algorithms, Mechanisms, and Optimization (EAAMO '22), Arlington, VA, USA, 6-9 October 2022. ACM, New York, 11 pages. doi:10.1145/3551624.3555289",
+              "title": "Fair Decision-Making for Food Inspections",
+              "url": "https://conference2022.eaamo.org/papers/singh-5.pdf",
+              "date": "2022-10-06",
+              "written_by": "independent",
+              "quote": "a large part of the gain in critical violation detection for the advantaged regions under the Schenk Jr. schedule comes from inspections in those regions being moved earlier as a whole rather than specifically the inspections most likely to find critical violations.",
+              "supports_benefit": false
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "evidence"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "sources[].id": {
+      "state": "value_present",
+      "value": {
+        "kind": "identifiers",
+        "identifiers": [
+          "AIBD-0190-source-0001",
+          "AIBD-0190-source-0002",
+          "AIBD-0190-source-0003",
+          "AIBD-0190-source-0004",
+          "AIBD-0190-source-0005"
+        ],
+        "role": "Existing evidence items, in their original order"
+      },
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Stable within the fingerprinted record version; no source content or source review has been added.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "complete"
+    },
+    "sources[].language": {
+      "state": "unresolved",
+      "reason": "Original-language and translation metadata have not been assigned for the 3 retained source entries. Titles and excerpts alone do not establish the language or translation history of every original.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0190-source-0001",
+          "AIBD-0190-source-0002",
+          "AIBD-0190-source-0003"
+        ],
+        "follow_up": "The language of each source, and any translation, is not yet recorded."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The source languages and any translation history are unclear."
+      }
+    },
+    "sources[].relationship": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "evidence": [
+            {
+              "kind": "report",
+              "citation": "City of Chicago. Food Inspection Forecasting: Optimizing Inspections with Analytics. chicago.github.io (undated, copyright 2014–2017).",
+              "title": "Food Inspection Forecasting - City of Chicago",
+              "url": "https://chicago.github.io/food-inspections-evaluation/",
+              "date": null,
+              "written_by": "makers",
+              "quote": "Over the two month pilot, establishments with violations were found, on average, 7 and a half days earlier."
+            },
+            {
+              "kind": "news report",
+              "citation": "Thornton S. Delivering Faster Results with Food Inspection Forecasting: Chicago's Analytics-Driven Plan to Prevent Foodborne Illness. Data-Smart City Solutions, Harvard Ash Center, 19 May 2015.",
+              "title": "Delivering Faster Results with Food Inspection Forecasting",
+              "url": "http://datasmart.ash.harvard.edu/news/article/delivering-faster-results-with-food-inspection-forecasting-631",
+              "date": "2015-05-19",
+              "written_by": "independent",
+              "quote": "When using an analytics-based procedure, Chicago was able to discover critical violations, on average, seven days earlier than if they had used the traditional inspection procedure."
+            },
+            {
+              "kind": "preprint",
+              "citation": "Kannan V, Shapiro MA, Bilgic M. Hindsight Analysis of the Chicago Food Inspection Forecasting Model. arXiv:1910.04906, 10 October 2019, presented at the AAAI Fall Symposium on Artificial Intelligence in Government and Public Sector. The authors, at the Illinois Institute of Technology, have no stake in the model. They re-ran the city's simulation and confirm the 7.4-day result in simulation. But they argue that the gain cannot be shown in live use and that the feature for inspector clusters unfairly raises risk scores.",
+              "title": "Hindsight Analysis of the Chicago Food Inspection Forecasting Model",
+              "url": "https://arxiv.org/abs/1910.04906",
+              "date": "2019-10-10",
+              "written_by": "independent",
+              "quote": "We provide the first independent analysis of the model, the data, the predictor variables, the performance metrics, and the underlying assumptions."
+            },
+            {
+              "kind": "peer-reviewed study",
+              "citation": "Singh S, Shah B, Kanich C, Kash IA. Fair Decision-Making for Food Inspections. In: Equity and Access in Algorithms, Mechanisms, and Optimization (EAAMO '22), Arlington, VA, USA, 6-9 October 2022. ACM, New York, 11 pages. doi:10.1145/3551624.3555289",
+              "title": "Fair Decision-Making for Food Inspections",
+              "url": "https://conference2022.eaamo.org/papers/singh-5.pdf",
+              "date": "2022-10-06",
+              "written_by": "independent",
+              "quote": "The Default schedule is the most fair but the least efficient. In contrast, the Schenk Jr. schedule is the most efficient but the least fair to the sanitarian clusters."
+            },
+            {
+              "kind": "peer-reviewed study",
+              "citation": "Singh S, Shah B, Kanich C, Kash IA. Fair Decision-Making for Food Inspections. In: Equity and Access in Algorithms, Mechanisms, and Optimization (EAAMO '22), Arlington, VA, USA, 6-9 October 2022. ACM, New York, 11 pages. doi:10.1145/3551624.3555289",
+              "title": "Fair Decision-Making for Food Inspections",
+              "url": "https://conference2022.eaamo.org/papers/singh-5.pdf",
+              "date": "2022-10-06",
+              "written_by": "independent",
+              "quote": "a large part of the gain in critical violation detection for the advantaged regions under the Schenk Jr. schedule comes from inspections in those regions being moved earlier as a whole rather than specifically the inspections most likely to find critical violations.",
+              "supports_benefit": false
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "evidence"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "sources[].upstream_sources": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "origins": [
+            {
+              "url": "https://chicago.github.io/food-inspections-evaluation/",
+              "source_refs": [
+                "AIBD-0190-source-0001"
+              ],
+              "title": "original",
+              "relationship": "original",
+              "contribution": "Lists inspector identity among predictors and explicitly says that normal-order inspections preceded the model simulation.",
+              "locator": "Forecasting Critical Violations; Evaluating the effectiveness of the model",
+              "access_status": "content inspected"
+            },
+            {
+              "url": "https://arxiv.org/abs/1910.04906",
+              "source_refs": [
+                "AIBD-0190-source-0003"
+              ],
+              "title": "original",
+              "relationship": "original",
+              "contribution": "Independent analysis reports operational deployment in 2015, after the 2014 retrodiction.",
+              "locator": "Abstract",
+              "access_status": "content inspected"
+            }
+          ],
+          "latest_review": {
+            "reviewed_on": "2026-10-27",
+            "status": "partial_original",
+            "source_inspections": [
+              {
+                "url": "https://chicago.github.io/food-inspections-evaluation/",
+                "source_refs": [
+                  "AIBD-0190-source-0001"
+                ],
+                "title": "original",
+                "relationship": "original",
+                "contribution": "Lists inspector identity among predictors and explicitly says that normal-order inspections preceded the model simulation.",
+                "locator": "Forecasting Critical Violations; Evaluating the effectiveness of the model",
+                "access_status": "content inspected"
+              },
+              {
+                "url": "https://arxiv.org/abs/1910.04906",
+                "source_refs": [
+                  "AIBD-0190-source-0003"
+                ],
+                "title": "original",
+                "relationship": "original",
+                "contribution": "Independent analysis reports operational deployment in 2015, after the 2014 retrodiction.",
+                "locator": "Abstract",
+                "access_status": "content inspected"
+              }
+            ],
+            "limitations": "Only the later independent paper’s abstract was inspected.",
+            "origin_chain": "Retained citation to the original report or research article."
+          },
+          "reviewed_on": "2026-10-27",
+          "scope": "The listed original sources or intermediaries were inspected for the identified claims. Access limits remain explicit.",
+          "lead_source_ref": "AIBD-0190-source-0001",
+          "retained_source_order": [
+            "AIBD-0190-source-0001",
+            "AIBD-0190-source-0002",
+            "AIBD-0190-source-0003",
+            "AIBD-0190-source-0004",
+            "AIBD-0190-source-0005"
+          ],
+          "ordering_basis": "The existing lead supports the central case account. Additional material records the original evidence and its qualifications; source independence is assessed separately."
+        }
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "record_fields": [
+          "account",
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0190-source-0001",
+          "AIBD-0190-source-0002",
+          "AIBD-0190-source-0003"
+        ],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The pilot figures come from the city's own page, and the Harvard Ash Center's Data-Smart City Solutions reports the same pilot. In 2019 researchers at the Illinois Institute of Technology, who have no stake in the model, re-ran the city's simulation."
+      }
+    },
+    "strategic_assessments[]": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established strategic assessments record for this case. Applicability of geopolitical interpretation remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0190-source-0001",
+          "AIBD-0190-source-0002",
+          "AIBD-0190-source-0003"
+        ],
+        "follow_up": "First establish whether a relevant strategic assessments record exists. Then identify its source and assign geopolitical interpretation without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The geopolitical implications are unclear."
+      },
+      "family": "strategic assessments"
+    },
+    "summary": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "summary": "In a double-blind retrodiction (a re-ordering of past inspections by the model's probabilities) of 1,637 Chicago food inspections from 2014, the Food Inspection Forecasting model of the city would have found critical violations on average 7.5 days earlier.",
+          "account": "Chicago's Department of Innovation and Technology and Department of Public Health built a model. Pro bono data scientists from Allstate Insurance and the Civic Consulting Alliance helped. It assigns each of the city's 15,000+ food establishments a likelihood of a critical violation. Predictors include previous critical violations. They include serious violations. They include the three-day average high temperature. They include nearby complaints about garbage. They include complaints about sanitation. They include the type of facility. They include nearby burglaries. They include licenses. They include the time since the last inspection. They include the length of operation. They include the inspector assigned. In a double-blind retrodiction, the Department of Public Health inspected 1,637 establishments in its normal order during September and October 2014. Of these, 258 (almost 16%) had at least one critical violation. Of those, 141 (55%) were found in the first month. Re-ordering the same inspections by the model's probabilities would have found 178 (69%) in the first half of the work, on average 7.5 days earlier. In the model's order, 37 more would have been cited in the first month. The Department of Public Health began using the model in January 2015. On May 19, 2015, the Harvard Ash Center's Data-Smart City Solutions published an article on the pilot. The city's own page on the pilot is undated. The code is open source in R. In 2019 independent researchers at the Illinois Institute of Technology re-ran the city's simulation. They found an average gain of 7.4 days, with a standard deviation of 25 days. They found that the strongest predictor was the group of inspectors who last visited. They report that the rise in violation rates after 2015 cannot be shown to come from the model."
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "summary",
+          "account"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "systems[].autonomy_permissions": {
+      "state": "value_present",
+      "review_state": "reviewed",
+      "coverage": "partial",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "The account and ai_role describe double-blind retrodiction of September–October 2014 inspections.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0190-source-0001"
+        ],
+        "reviewed_on": "2026-10-27"
+      },
+      "display": {
+        "answer": "In this pilot, the model only reordered completed inspections in a simulation. It did not direct inspectors or change the actual order of their visits."
+      },
+      "value": {
+        "kind": "text",
+        "text": "In this pilot, the model only reordered completed inspections in a simulation. It did not direct inspectors or change the actual order of their visits."
+      }
+    },
+    "systems[].component_role": {
+      "state": "unresolved",
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "reason": "The role of each component in Food Inspection Forecasting (predictive analytics model, open-sourced in R) remains unassessed.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Not yet checked against the sources.",
+        "record_fields": [
+          "summary"
+        ],
+        "source_refs": [],
+        "follow_up": "Documentation is needed that explains each component’s role."
+      }
+    },
+    "systems[].deployment_configuration": {
+      "state": "unresolved",
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "reason": "The configuration of Food Inspection Forecasting (predictive analytics model, open-sourced in R) used in this case remains unconfirmed.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Not yet checked against the sources.",
+        "record_fields": [
+          "summary"
+        ],
+        "source_refs": [],
+        "follow_up": "Documentation of the configuration used in this case is needed."
+      }
+    },
+    "systems[].inputs_outputs": {
+      "state": "value_present",
+      "review_state": "reviewed",
+      "coverage": "partial",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "The account enumerates the predictors and identifies the probability that the model assigned.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0190-source-0001"
+        ],
+        "reviewed_on": "2026-10-27"
+      },
+      "display": {
+        "answer": "The model combined previous violations, weather, nearby complaints and crime, establishment characteristics, inspection timing, and inspector identity to assign each establishment a probability of a critical violation."
+      },
+      "value": {
+        "kind": "text",
+        "text": "The model combined previous violations, weather, nearby complaints and crime, establishment characteristics, inspection timing, and inspector identity to assign each establishment a probability of a critical violation."
+      }
+    },
+    "systems[].model_name": {
+      "state": "unresolved",
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "reason": "The record identifies Food Inspection Forecasting (predictive analytics model, open-sourced in R), but no separate underlying-model identification is available in this field. The model name and its role need confirmation from a contemporaneous technical or deployment account; an application name alone is insufficient.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Not yet checked against the sources.",
+        "record_fields": [
+          "summary"
+        ],
+        "source_refs": [],
+        "follow_up": "Contemporaneous technical documentation is needed to identify the underlying model separately from the application."
+      }
+    },
+    "systems[].model_version": {
+      "state": "unresolved",
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "reason": "The model release used by Food Inspection Forecasting (predictive analytics model, open-sourced in R) remains unconfirmed.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Not yet checked against the sources.",
+        "record_fields": [
+          "summary"
+        ],
+        "source_refs": [],
+        "follow_up": "Documentation identifying the model release used in this case is needed."
+      }
+    },
+    "systems[].product_name": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "system": "Food Inspection Forecasting (predictive analytics model, open-sourced in R)"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "system"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "systems[].provider": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "application_developer": "City of Chicago Department of Innovation and Technology with the Department of Public Health, Allstate Insurance data scientists and the Civic Consulting Alliance"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Mapped from the existing case description without a new external source review.",
+        "record_fields": [
+          "developer"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "taxonomy_crosswalks[]": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "mapping": [
+            {
+              "taxonomy": "Trustible AI Benefits Framework",
+              "version": "2024-05-01",
+              "dimension": "Benefit type",
+              "category": "Improved Task Accuracy",
+              "relationship": "exact retained category",
+              "inferred": false,
+              "source_url": "https://trustible.ai/ai-benefits/improved-task-accuracy/",
+              "basis_field": "benefit_type"
+            },
+            {
+              "taxonomy": "OECD Framework for the Classification of AI Systems",
+              "version": "2022",
+              "dimension": "Task & Output: system task",
+              "category": "Forecasting",
+              "relationship": "inferred classification",
+              "inferred": true,
+              "source_url": "https://doi.org/10.1787/cb6d9eca-en",
+              "locator": "Table 5, pp. 50–51",
+              "basis_field": "system",
+              "basis_excerpt": "Food Inspection Forecasting (predictive analytics model, open-sourced in R)",
+              "matched_phrase": "Forecasting"
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "derivation",
+        "basis": "The retained benefit category is linked to its published definition. OECD task correspondences are qualified inferences from the stated system and purpose, with their textual basis retained.",
+        "record_fields": [
+          "benefit_type",
+          "system",
+          "purpose",
+          "ai_role"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial",
+      "display": {
+        "answer": "The benefit falls under Trustible’s “Improved Task Accuracy” category. The likely OECD task is Forecasting.",
+        "inferred": true
+      }
+    },
+    "title": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "title": "In a double-blind retrodiction of 2014 inspections, Chicago's model for forecasting food inspections would have found critical violations 7.5 days earlier",
+          "headline": "An AI model would have found Chicago food violations 7.5 days earlier"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "title",
+          "headline"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "version": {
+      "state": "value_present",
+      "value": {
+        "kind": "identifiers",
+        "identifiers": [
+          "4829995ecc6d320036c0fbdc1f8252792631516d49e5b0698aea737de184c1e0"
+        ],
+        "role": "SHA-256 of normalized original case data"
+      },
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Deterministic content version assigned by the local migration.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "complete"
+    },
+    "workflow": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "account": "Chicago's Department of Innovation and Technology and Department of Public Health built a model. Pro bono data scientists from Allstate Insurance and the Civic Consulting Alliance helped. It assigns each of the city's 15,000+ food establishments a likelihood of a critical violation. Predictors include previous critical violations. They include serious violations. They include the three-day average high temperature. They include nearby complaints about garbage. They include complaints about sanitation. They include the type of facility. They include nearby burglaries. They include licenses. They include the time since the last inspection. They include the length of operation. They include the inspector assigned. In a double-blind retrodiction, the Department of Public Health inspected 1,637 establishments in its normal order during September and October 2014. Of these, 258 (almost 16%) had at least one critical violation. Of those, 141 (55%) were found in the first month. Re-ordering the same inspections by the model's probabilities would have found 178 (69%) in the first half of the work, on average 7.5 days earlier. In the model's order, 37 more would have been cited in the first month. The Department of Public Health began using the model in January 2015. On May 19, 2015, the Harvard Ash Center's Data-Smart City Solutions published an article on the pilot. The city's own page on the pilot is undated. The code is open source in R. In 2019 independent researchers at the Illinois Institute of Technology re-ran the city's simulation. They found an average gain of 7.4 days, with a standard deviation of 25 days. They found that the strongest predictor was the group of inspectors who last visited. They report that the rise in violation rates after 2015 cannot be shown to come from the model.",
+          "replication": {
+            "produced_by": [
+              "Open inspection, 311 complaint, business license and weather data on the city's data portal",
+              "Fewer than three dozen inspectors for 15,000+ establishments, so ordering matters",
+              "A fixed two-month inspection record to re-score"
+            ],
+            "must_hold": [
+              "The predictor set (prior violations, nearby sanitation complaints, facility type, days since last inspection, inspector) remains available",
+              "A critical-violation base rate near 15%"
+            ],
+            "echoes": []
+          }
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "account",
+          "replication"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    }
+  },
+  "curation_complete": false
+}

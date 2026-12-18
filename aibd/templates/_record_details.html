@@ -1,0 +1,21 @@
+{% set details = record_view.details %}
+{% if details.sections or details.absent or details.unchecked or details.withheld %}
+<section class="record-details" id="field-profile" aria-labelledby="details-title">
+  <h2 id="details-title">Details</h2>
+  {% for group in details.sections %}
+  <h3 class="details-group">{{ group.display_name or group.name }}</h3>
+  <dl class="field-rows">
+    {% for field in group.fields %}
+    <div class="field-row" data-field-key="{{ field.key }}" id="field-{{ field.key|replace('[]', '')|replace('.', '-') }}">
+      <dt>{{ field.display_label or field.label }}</dt>
+      <dd>
+        <p class="field-answer">{{ field.answer|field_answer_html(field.key) }}{% if field.source_refs %}<span class="field-source-links">{% for source in record_sources|default([]) %}{% if source.source_refs|select('in', field.source_refs)|list %} <a href="#source-{{ loop.index }}" data-source-preview aria-label="Source {{ loop.index }} for {{ field.display_label or field.label }}">[{{ loop.index }}]</a>{% endif %}{% endfor %}</span>{% endif %}</p>
+        {% for link in field.links %}<p class="field-related-link">{% if link.url %}<a href="{{ link.url }}" rel="noopener">{{ link.title }}</a>{% else %}{{ link.title }}{% endif %}</p>{% endfor %}
+        {% if field.editor_note %}<p class="field-editor-note"><em>Editor’s note.</em> {{ field.editor_note|home_text_html }}</p>{% endif %}
+      </dd>
+    </div>
+    {% endfor %}
+  </dl>
+  {% endfor %}
+</section>
+{% endif %}

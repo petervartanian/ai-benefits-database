@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% set page = 'taxonomy' %}
+{% block title %}Taxonomy – {{ site.name }}{% endblock %}
+{% block main %}
+<div class="page-head"><h1>Types of benefit</h1><p class="ink2">after <a href="{{ taxonomy.url }}">{{ taxonomy.source }}</a></p></div>
+<div class="cases">
+  {% for b in taxonomy.benefits %}
+  <article class="case">
+    <div class="n">{{ taxonomy_counts[b.name] }}<small>benefits</small></div>
+    <div>
+      <h3><a href="benefits.html?type={{ b.name|urlencode }}">{{ b.name|numeral }} {{ b.name }}</a></h3>
+      <p>{{ b.description }}</p>
+      <div class="meta"><span>{{ b.group.value }}</span><span>{{ b.category }}</span></div>
+    </div>
+  </article>
+  {% endfor %}
+</div>
+<section class="card" style="margin-top:20px">
+  <div class="card-head"><h2>How a benefit enters</h2></div><div class="card-body">
+  <dl class="facts wide">
+    {% for code, name in category_names.items() %}
+    <div><dt>{{ name }}</dt><dd>{% if code == 'benefit created' %}The system produced a real change for the better. The change was not mainly the prevention of a specific harm. The benefit needs an identifiable system in a real deployment, with an observed outcome for an identifiable beneficiary.{% elif code == 'harm prevented' %}A danger was under way. The system intervened. The evidence shows that the intervention changed what happened.{% elif code == 'protective response' %}The safeguard took an appropriate action that others could observe. No defensible comparison shows that harm would otherwise have occurred.{% else %}Benefits of any other kind. Depth does not depend on the other assessments.{% endif %}</dd></div>
+    {% endfor %}
+  </dl>
+</div>
+</section>
+{% endblock %}

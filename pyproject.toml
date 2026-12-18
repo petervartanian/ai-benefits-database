@@ -1,0 +1,25 @@
+[project]
+name = "aibd"
+version = "0.1.0"
+description = "Reported and intended benefits of AI, with sources and beneficiary-specific assessments."
+authors = [{ name = "Peter H. Vartanian" }]
+requires-python = ">=3.13"
+dependencies = ["pydantic>=2.12,<3", "jinja2>=3.1,<4"]
+
+[dependency-groups]
+dev = [
+    "pytest>=8",
+    "black>=24",
+    "jsonschema>=4,<5",
+]
+
+[tool.uv]
+package = false
+
+[tool.black]
+line-length = 88
+target-version = ["py313"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

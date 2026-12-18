@@ -1,0 +1,53 @@
+{% set chronology = r|chronology %}
+{% set case_sources = r|sources %}
+{% set first_source = case_sources|first %}
+{% set bundled_benefits = benefit_bundles.get(r.id, []) if benefit_bundles is defined else [] %}
+{% from "_benefit_bundle.html" import benefit_bundle with context %}
+<li id="{{ r.id }}" data-collection-row data-evidence="{{ r.evidence_word }}" data-filters="{{ entry.filters|tojson|forceescape }}" data-date="{{ chronology.date.isoformat() if chronology else '' }}" data-title="{{ (r.headline or r.title)|plain }}">
+  {% if collection.slug == 'querist' %}
+  <div class="querist-case">
+    <div class="collection-case-title"><span class="collection-caption">Claim</span><h3><a href="{{ root }}benefit/{{ r.id }}.html">{{ (r.headline or r.title)|headline_html }}</a></h3>{% if bundled_benefits %}{{ benefit_bundle(r, bundled_benefits) }}{% elif r.metric %}<p class="metric">{{ r.metric }}</p>{% endif %}</div>
+    <div class="querist-scrutiny"><span class="collection-caption">{{ item.summary_label }}</span>{% if item.summary_titles %}<ul class="querist-titles">{% for title in item.summary_titles %}<li>{{ title }}</li>{% endfor %}</ul>{% else %}<p>{{ item.summary }}</p>{% endif %}{% if item.summary_url %}<a class="collection-source-link" href="{{ item.summary_url }}">Read the source</a>{% endif %}</div>
+  </div>
+  <div class="querist-context">{{ identity(r, true) }}</div>
+  {% elif collection.slug == 'viator' %}
+  <div class="viator-case">
+    <div class="viator-place"><span class="collection-caption">Jurisdiction{{ 's' if item.jurisdictions|length != 1 }}</span><p>{% for jurisdiction in item.jurisdictions %}{{ country(jurisdiction) }}{% endfor %}</p></div>
+    <div class="collection-case-title"><h3><a href="{{ root }}benefit/{{ r.id }}.html">{{ (r.headline or r.title)|headline_html }}</a></h3>{% if bundled_benefits %}{{ benefit_bundle(r, bundled_benefits) }}{% elif r.metric %}<p class="metric">{{ r.metric }}</p>{% endif %}{{ identity(r) }}</div>
+  </div>
+  {% elif collection.slug == 'adyt' %}
+  <div class="adyt-case">
+    <div class="collection-case-title"><h3><a href="{{ root }}benefit/{{ r.id }}.html">{{ (r.headline or r.title)|headline_html }}</a></h3>{% if bundled_benefits %}{{ benefit_bundle(r, bundled_benefits) }}{% elif r.metric %}<p class="metric">{{ r.metric }}</p>{% endif %}</div>
+    <div class="adyt-assessment">
+      <div class="adyt-setting">{{ identity(r, true) }}</div>
+      {% if item.comparison.available %}
+      <div class="adyt-comparison"><span class="collection-caption">{{ item.comparison.basis|capitalize }} comparison</span><p>{{ item.comparison.against }}</p>{% if item.comparison.before or item.comparison.after %}<dl><div><dt>Baseline</dt><dd>{{ item.comparison.before or 'Not stated' }}</dd></div><div><dt>With AI</dt><dd>{{ item.comparison.after or 'Not stated' }}</dd></div></dl>{% endif %}</div>
+      {% else %}<p class="adyt-comparison-absent">No comparison documented.</p>{% endif %}
+    </div>
+  </div>
+  {% else %}
+  <div class="chanticleer-case">
+    <div class="chanticleer-date">{{ case_date(r) }}</div>
+    <div class="collection-case-title"><h3><a href="{{ root }}benefit/{{ r.id }}.html">{{ (r.headline or r.title)|headline_html }}</a></h3>{% if bundled_benefits %}{{ benefit_bundle(r, bundled_benefits) }}{% elif r.metric %}<p class="metric">{{ r.metric }}</p>{% endif %}{{ identity(r, true, benefit_names.get(r.benefit_status, 'Category not assigned')) }}</div>
+  </div>
+  {% endif %}
+  {% if first_source %}<p class="collection-evidence-source">{% if first_source.url %}<a href="{{ first_source.url }}" rel="noopener" title="{{ first_source.citation }}">{{ first_source.display_name }}</a>{% else %}{{ first_source.display_name }}{% endif %}</p>{% endif %}
+  <div class="collection-case-foot">
+    <div class="collection-mark">{{ mobile(r) }}</div>
+    <div class="collection-case-meta">{% set source_count = case_sources|length %}<a href="{{ root }}benefit/{{ r.id }}.html#sources" title="Publications may describe the same observation.">{{ source_count }} publication{{ 's' if source_count != 1 }}</a>{% if collection.slug != 'chanticleer' %}<span class="collection-date">{{ case_date(r) }}</span>{% endif %}</div>
+    <div class="collection-review-dates">{{ review_dates(r) }}</div>
+    <button type="button" class="case-select" data-keep="{{ r.id }}" data-keep-label="Compare" data-kept-label="Selected" aria-label="Compare: {{ (r.headline or r.title)|plain }}" aria-pressed="false">Compare</button>
+    <details class="collection-case-detail">
+      <summary>{% if collection.slug == 'querist' %}Documents{% elif collection.slug == 'viator' %}Details{% elif collection.slug == 'adyt' %}The AI’s part{% else %}Purpose{% endif %}<span class="visually-hidden"> for {{ (r.headline or r.title)|plain }}</span></summary>
+      <div class="collection-detail-body">
+        {% if collection.slug == 'querist' %}
+          {% for document in item.documents %}<p><span class="collection-caption">{{ document.kind|capitalize }}</span>{% if document.url %}<a href="{{ document.url }}">{{ document.title }}</a>{% else %}{{ document.title }}{% endif %}</p>{% endfor %}
+          {% if r.later %}<p>{{ r.later.note }}</p>{% endif %}
+        {% else %}
+          <dl class="collection-facts"><div><dt>AI system</dt><dd>{{ r.system }}{% if r.model_version %}, {{ r.model_version }}{% endif %}</dd></div>{% if r.developer %}<div><dt>Developer</dt><dd>{{ r.developer }}</dd></div>{% endif %}{% if r.deployer %}<div><dt>Deployer</dt><dd>{{ r.deployer }}</dd></div>{% endif %}{% for detail in entry.details %}<div><dt>{{ detail.label }}</dt><dd>{% if detail.url %}<a href="{{ detail.url }}">{{ detail.value }}</a>{% else %}{{ detail.value }}{% endif %}</dd></div>{% endfor %}</dl>
+        {% endif %}
+        <p><a href="{{ root }}benefit/{{ r.id }}.html">Read the benefit</a></p>
+      </div>
+    </details>
+  </div>
+</li>

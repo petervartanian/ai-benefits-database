@@ -1,0 +1,1 @@
+(function () { var target = new URL(document.currentScript.getAttribute('data-target'), location.href); new URLSearchParams(location.search).forEach(function (value, key) { if (!target.searchParams.has(key)) target.searchParams.set(key, value); }); location.replace(target.pathname + target.search + location.hash); })();

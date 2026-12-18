@@ -1,0 +1,161 @@
+{% import "_signposts.html" as signposting %}
+{% set page = 'home' %}
+{% set dataset_page = true %}
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>{{ site.name }}</title>
+<meta name="description" content="{{ site.description }}">
+<link rel="canonical" href="{{ site.url }}">
+<meta property="og:site_name" content="{{ site.name }}">
+<meta property="og:title" content="{{ site.name }}">
+<meta property="og:description" content="{{ site.description }}">
+<meta property="og:url" content="{{ site.url }}">
+<meta property="og:image" content="{{ site.url }}share.png?v={{ asset_versions['share.png'] }}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:alt" content="Artificial Intelligence Benefits Database">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{ site.name }}">
+<meta name="twitter:description" content="{{ site.description }}">
+<meta name="twitter:image" content="{{ site.url }}share.png?v={{ asset_versions['share.png'] }}">
+<meta name="twitter:image:alt" content="Artificial Intelligence Benefits Database">
+<meta name="theme-color" content="#ffffff">
+<meta name="application-name" content="AIBD">
+<meta name="apple-mobile-web-app-title" content="AIBD">
+<link rel="schema.DC" href="http://purl.org/dc/elements/1.1/">
+<link rel="schema.DCTERMS" href="http://purl.org/dc/terms/">
+<meta name="DC.type" content="Dataset">
+<meta name="DC.title" content="{{ site.name }}">
+<meta name="DC.creator" content="{{ site.author.split(' ')[-1] }}, {{ site.author.rsplit(' ', 1)[0] }}">
+<meta name="DCTERMS.issued" content="{{ dataset_metadata.main.datePublished }}">
+<meta name="DC.language" content="en">
+<meta name="DC.rights" content="{{ site.license }}">
+{% include "_structured_data.html" %}
+<link rel="icon" href="favicon.ico?v={{ asset_versions['favicon.ico'] }}" sizes="16x16 32x32 48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png?v={{ asset_versions['favicon-32.png'] }}">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png?v={{ asset_versions['favicon-16.png'] }}">
+<link rel="icon" type="image/svg+xml" sizes="any" href="favicon.svg?v={{ asset_versions['favicon.svg'] }}">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png?v={{ asset_versions['apple-touch-icon.png'] }}">
+<link rel="mask-icon" href="safari-pinned-tab.svg?v={{ asset_versions['safari-pinned-tab.svg'] }}" color="#000000">
+<link rel="manifest" href="site.webmanifest">
+<link rel="preload" href="fonts/FrontSerif-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/FrontSans-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="front.css?v={{ asset_versions['front.css'] }}">
+{{ signposting.signposts(landing_links) }}
+<link rel="search" type="application/opensearchdescription+xml" title="AIBD" href="opensearch.xml">
+{# The first painting is asked for before the styles and the typefaces arrive. #}
+<link rel="preload" as="image" type="image/webp" href="front/painting-1440.webp?v={{ asset_versions['front/painting-1440.webp'] }}" imagesrcset="front/painting-1440.webp?v={{ asset_versions['front/painting-1440.webp'] }} 1440w, front/painting-2880.webp?v={{ asset_versions['front/painting-2880.webp'] }} 2880w" imagesizes="100vw" fetchpriority="high">
+{# Each domain's tones and painting and each unit's tones, for the script: a press changes the page at once. #}
+<script type="application/json" id="front-facts">{{ front_facts|safe }}</script>
+<script src="shell.js?v={{ asset_versions['shell.js'] }}" defer></script>
+<script src="front.js?v={{ asset_versions['front.js'] }}" defer></script>
+<script src="front/banner-paintings.js?v={{ asset_versions['front/banner-paintings.js'] }}" defer></script>
+<script src="front/banner.js?v={{ asset_versions['front/banner.js'] }}" defer></script>
+</head>
+<body class="front">
+<a class="skip" href="#main-content">Skip to content</a>
+<header class="top">
+  {# The name lies over the drawing as text that cannot be seen, word on word, so that a reader can select and copy it. #}
+  <h1 class="wordmark"><a class="wordmark-home" href="./"><span class="wordmark-art"><img class="wordmark-full" src="wordmark.svg?v={{ asset_versions['wordmark.svg'] }}" alt="Artificial Intelligence Benefits Database" width="490" height="119"><svg class="wordmark-text" viewBox="0 0 489.79 119.32" aria-hidden="true" focusable="false"><text font-size="46" xml:space="preserve"><tspan x="0" y="39.6" textLength="207.5" lengthAdjust="spacingAndGlyphs">Artificial </tspan><tspan x="251.5" y="39.6" textLength="238.3" lengthAdjust="spacingAndGlyphs">Intelligence </tspan><tspan x="0" y="119.2" textLength="207.5" lengthAdjust="spacingAndGlyphs">Benefits </tspan><tspan x="251.5" y="119.2" textLength="238.3" lengthAdjust="spacingAndGlyphs">Database</tspan></text></svg></span></a></h1>
+  {# One information symbol stands for the four links. A press lists them; without a script it opens About. #}
+  <nav class="top-nav" aria-label="Information">
+    <a class="info" href="about.html" role="button" data-info aria-expanded="false" aria-controls="info-list" aria-label="Information" title="Information"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10.25" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="7.4" r="1.15" fill="currentColor"/><rect x="11.15" y="10.4" width="1.7" height="6.9" fill="currentColor"/></svg></a>
+    <ul class="info-list" id="info-list" hidden>
+      <li><a href="about.html">About</a></li>
+      <li><a href="guide.html">Guide</a></li>
+      <li><a href="benefits.html?open=data">Data</a></li>
+      {% if site.contact %}<li><a href="mailto:{{ site.contact }}">Contact</a></li>{% endif %}
+    </ul>
+  </nav>
+</header>
+<main id="main-content">
+{# The band shows a painting that the page draws itself: the domains' paintings in turn, and the
+   painting of a chosen domain or unit. A still picture of the painting stands in the band first
+   and stays where a browser cannot draw. A found painting would bring its credit as the
+   browser's own tooltip and, on a screen without a pointer, as a note under the band. #}
+<figure class="art"{% if painting_note %} title="{{ painting_note }}"{% endif %} data-art>
+  <picture>
+    <source type="image/webp" srcset="front/painting-1440.webp?v={{ asset_versions['front/painting-1440.webp'] }} 1440w, front/painting-2880.webp?v={{ asset_versions['front/painting-2880.webp'] }} 2880w" sizes="100vw">
+    <img src="front/painting-1440.jpg?v={{ asset_versions['front/painting-1440.jpg'] }}" srcset="front/painting-1440.jpg?v={{ asset_versions['front/painting-1440.jpg'] }} 1440w, front/painting-2880.jpg?v={{ asset_versions['front/painting-2880.jpg'] }} 2880w" sizes="100vw" alt="{{ painting.alt }}" width="1440" height="430" fetchpriority="high">
+  </picture>
+  <canvas data-live aria-hidden="true"></canvas>
+  <canvas data-veil aria-hidden="true"></canvas>
+  {% if painting_caption %}<figcaption class="credit" id="painting-credit" data-credit>{{ painting_caption }}</figcaption>{% endif %}
+</figure>
+<div class="wrap">
+  <h2 class="lede">{{ front_text.title }}</h2>
+  <p class="say">{{ front_text.subtitle }}</p>
+  <p class="ground">{% for part in front_text.ground %}{{ part }}{% if not loop.last %} <br class="fold">{% endif %}{% endfor %}</p>
+  <div class="act">
+    <form class="find" action="benefits.html" method="get" role="search" data-find>
+      <label class="visually-hidden" for="home-search">Search the benefits</label>
+      <input id="home-search" name="q" type="search" enterkeyhint="search" placeholder="Search the benefits">
+      <button class="visually-hidden" type="submit">Search</button>
+    </form>
+    {# The Modes: each line of the menu opens the list of benefits in that view. #}
+    <div class="need"><select data-need data-list="benefits.html" aria-label="I need to"><option value="" selected disabled>{{ mode_prompt }}</option><option value="all">see every benefit</option>{% for label, modes in mode_groups %}<optgroup label="{{ label }}">{% for mode in modes %}<option value="{{ mode.slug }}" data-letter="{{ mode_letters[mode.slug] }}">{{ mode.pick }}</option>{% endfor %}</optgroup>{% endfor %}<hr><option value="data">download or cite the data</option></select></div>
+    <a class="download" href="{{ archive_file('records.csv') }}" download>Download the data</a>
+  </div>
+
+  {% if front_domains %}<section class="by-domain" aria-labelledby="by-domain-heading">
+    <h2 id="by-domain-heading">Benefits by domain</h2>
+    <ol class="domains">
+      {% for domain in front_domains %}<li>
+        <button type="button" class="domain" data-domain="{{ domain.key }}" aria-pressed="false" aria-controls="units-{{ domain.key }}"><span class="domain-icon">{{ domain.icon }}</span><span class="domain-number">{{ domain.number }}</span><span class="domain-name">{{ domain.name }}</span><span class="domain-track"><i style="--share: {{ domain.share / 100 }}; --color: {{ domain.color }}"></i><span class="domain-count">{{ domain.count }}</span></span></button>
+        <div class="units" id="units-{{ domain.key }}" hidden>{% for unit in domain.units %}<button type="button" class="unit" data-unit="{{ unit.code }}" aria-pressed="false"><i class="sq" style="--color: {{ unit.color }}"></i><span class="unit-number">{{ unit.number }}</span> {{ unit.name }} <b>{{ unit.count }}</b></button>{% endfor %}</div>
+      </li>{% endfor %}
+    </ol>
+  </section>{% endif %}
+
+  <section class="list" aria-labelledby="list-heading">
+    <div class="list-head">
+      <h2 id="list-heading" data-count aria-live="polite">{{ "{:,}".format(front_total) }} benefit{{ '' if front_total == 1 else 's' }}</h2>
+      <p class="list-order" data-order>Newest first</p>
+    </div>
+    <table class="benefits" data-benefits data-source="front.json?v={{ front_version }}" data-total="{{ front_total }}" data-search-worker="search-worker.js?v={{ asset_versions['search-worker.js'] }}&amp;s={{ asset_versions['search.js'] }}&amp;main={{ data_versions['search-main.json'] }}&amp;more={{ data_versions['search-more.json'] }}">
+      <thead>
+        <tr>
+          <th scope="col" class="col-benefit">Benefit</th>
+          <th scope="col" class="col-unit">Outcome</th>
+          <th scope="col" class="col-day" aria-sort="descending"><button type="button" data-sort="day">Reported</button></th>
+          <th scope="col" class="col-place">Place</th>
+          <th scope="col" class="col-evidence"><button type="button" data-sort="evidence">Evidence</button></th>
+          <th scope="col" class="col-depth"><button type="button" data-sort="depth">Depth</button></th>
+          <th scope="col" class="col-who">Beneficiary</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for row in front_rows[:front_first] %}{% set unit = front_units.get(row.unit) %}<tr>
+          <td class="col-benefit"><h3><a href="benefit/{{ row.id }}.html">{{ row.headline|safe }}</a></h3>{% if row.summary %}<p>{{ row.summary|safe }}</p>{% endif %}</td>
+          <td class="col-unit">{% if unit %}<i class="sq" style="--color: {{ unit[2] }}"></i><span class="unit-number">{{ unit[0] }}</span> {{ unit[1] }}{% endif %}</td>
+          <td class="col-day">{% if row.day %}<time datetime="{{ row.day }}">{{ row.shown }}</time>{% endif %}</td>
+          <td class="col-place">{% if row.flag %}<img class="flag" src="flags/{{ row.flag }}" alt="" width="18" height="12" loading="lazy" decoding="async">{% endif %}{{ row.place }}</td>
+          <td class="col-evidence">{{ row.evidence }}</td>
+          <td class="col-depth">{{ row.depth or '' }}</td>
+          <td class="col-who">{{ row.who }}</td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+    {% if front_total > front_first %}<button type="button" class="more" data-more>Show more benefits</button>{% endif %}
+    <noscript><p class="all"><a href="all-benefits.html">All benefits on one page</a></p></noscript>
+    <p class="empty" data-empty hidden>No benefits match.</p>
+    {% if not front_total %}<p>No benefits yet.</p>{% endif %}
+  </section>
+</div>
+</main>
+<footer class="foot">
+  <p class="foot-credit">Curated by <a href="https://www.linkedin.com/in/petervartanian">{{ site.author }}</a> @ <a href="https://www.linkedin.com/company/fruition">Fruition</a><img src="fruition-mark.png?v={{ asset_versions['fruition-mark.png'] }}" alt="" width="240" height="240" loading="lazy"></p>
+  <p class="foot-links">
+    <a href="privacy.html">Privacy</a>
+    {% if site.license_url %}<a href="{{ site.license_url }}" rel="license">{{ site.license }}</a>{% endif %}
+  </p>
+</footer>
+</body>
+</html>

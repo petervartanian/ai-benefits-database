@@ -1,0 +1,2669 @@
+{
+  "case_id": "AIBD-0099",
+  "catalog_version": "1.0.0",
+  "source_fingerprint": "1e7026f3ffaf31fcaf8b7e63fbe0d2b6dbba80f9b0545a126c7304a9bbd638ea",
+  "collection_refs": [
+    {
+      "collection_id": "aibd",
+      "version": "snapshot-8bf7cfec9cb185aa"
+    },
+    {
+      "collection_id": "aibd",
+      "version": "2026-10-25"
+    }
+  ],
+  "source_ids": [
+    "AIBD-0099-source-0001",
+    "AIBD-0099-source-0002",
+    "AIBD-0099-source-0003",
+    "AIBD-0099-source-0004",
+    "AIBD-0099-source-0005",
+    "AIBD-0099-source-0006"
+  ],
+  "families": {
+    "strategic assessments": {
+      "state": "unresolved",
+      "reason": "The retained profile does not establish whether this case has a relevant record in the strategic assessments category.",
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Explicit unresolved assignment from the retained structured material. No new source inspection or substantive field review is claimed.",
+        "source_refs": [
+          "AIBD-0099-source-0001",
+          "AIBD-0099-source-0002",
+          "AIBD-0099-source-0003",
+          "AIBD-0099-source-0004",
+          "AIBD-0099-source-0005"
+        ],
+        "record_fields": [],
+        "follow_up": "Establish whether a relevant strategic assessments record exists, identify its source and scope, and assess the individual questions."
+      },
+      "record_ids": []
+    },
+    "evaluations": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "records": [
+            {
+              "id": "AIBD-0099-E01",
+              "design": "three-arm randomized field study",
+              "start_date": "2021-04-26",
+              "duration_weeks": 7,
+              "sample_n": 23003,
+              "arms": [
+                {
+                  "name": "model-selected calls",
+                  "n": 7668
+                },
+                {
+                  "name": "round-robin calls",
+                  "n": 7668
+                },
+                {
+                  "name": "regular messages only",
+                  "n": 7667
+                }
+              ],
+              "outcomes": [
+                {
+                  "metric": "cumulative engagement drops",
+                  "comparison": "regular messages only",
+                  "relative_reduction_percent": 32.0,
+                  "p": 0.044
+                },
+                {
+                  "metric": "cumulative engagement drops",
+                  "comparison": "round-robin calls",
+                  "relative_reduction_percent": 28.3,
+                  "p": 0.098
+                }
+              ],
+              "clinical_outcome_measured": false,
+              "source_refs": [
+                "AIBD-0099-source-0001"
+              ],
+              "locator": "Tables 2–3"
+            },
+            {
+              "id": "AIBD-0099-E02",
+              "design": "later randomized assignment with selected, matched survey analysis",
+              "intervention_start": "2024-02-05",
+              "intervention_end": "2024-04-21",
+              "registered_n": 34453,
+              "survey_method": "Respondents who answered intervention calls were matched with surveyed controls on Whittle index.",
+              "outcomes": [
+                {
+                  "metric": "reported postpartum calcium use",
+                  "control": 0.244,
+                  "intervention": 0.306,
+                  "p": 0.041262
+                },
+                {
+                  "metric": "reported postpartum iron use",
+                  "control": 0.234,
+                  "intervention": 0.283,
+                  "p": 0.098111
+                },
+                {
+                  "metric": "birth-weight response score",
+                  "control": 0.766,
+                  "intervention": 0.836,
+                  "p": 0.007991
+                }
+              ],
+              "scope": "Reported significant findings are for cohorts 1 and 2. Cohort 3 did not show significant differences. These are survey outcomes, not measured morbidity or mortality.",
+              "source_refs": [
+                "AIBD-0099-source-0004"
+              ],
+              "locator": "§§3–4; Tables 2–5"
+            },
+            {
+              "id": "AIBD-0099-E03",
+              "design": "later deployment comparison with a matched holdout group",
+              "registration_period": "February–April 2022",
+              "follow_up_weeks": 12,
+              "intervention_n": 5000,
+              "comparison": "An equal-sized holdout group with similar initial engagement and demographic features received no live service calls.",
+              "allocation_caution": "The paper does not describe random assignment for this comparison.",
+              "outcomes": [
+                {
+                  "metric": "cumulative engagement drops",
+                  "relative_reduction_percent": 30.5
+                },
+                {
+                  "metric": "additional listening over the holdout group",
+                  "seconds_total": 59336,
+                  "seconds_per_intervention_participant_approx": 12
+                }
+              ],
+              "scope": "Later SAHELI deployment, distinct from the 2021 randomized trial. The study measures listening rather than clinical outcomes.",
+              "source_refs": [
+                "AIBD-0099-source-0005"
+              ],
+              "locator": "“Engagement results”; Table 2 and Figure 6."
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Original sources and locators are preserved with each observation.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0099-source-0001",
+          "AIBD-0099-source-0004",
+          "AIBD-0099-source-0005"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "The original evaluation and any distinct follow-up analyses."
+      },
+      "record_ids": [
+        "AIBD-0099-E01",
+        "AIBD-0099-E02",
+        "AIBD-0099-E03"
+      ]
+    },
+    "monetary observations": {
+      "state": "not_reported",
+      "provenance": {
+        "kind": "source_review",
+        "basis": "A1, study methods and results, pp. 12021–23.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0099-source-0001"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "reason": "The reviewed studies do not report a monetary cost or benefit.",
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "The reviewed studies do not report a monetary cost or benefit."
+      },
+      "record_ids": []
+    },
+    "institutional decisions": {
+      "state": "unresolved",
+      "reason": "The retained profile does not establish whether this case has a relevant record in the institutional decisions category.",
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Explicit unresolved assignment from the retained structured material. No new source inspection or substantive field review is claimed.",
+        "source_refs": [
+          "AIBD-0099-source-0001",
+          "AIBD-0099-source-0002",
+          "AIBD-0099-source-0003",
+          "AIBD-0099-source-0004",
+          "AIBD-0099-source-0005"
+        ],
+        "record_fields": [],
+        "follow_up": "Establish whether a relevant institutional decisions record exists, identify its source and scope, and assess the individual questions."
+      },
+      "record_ids": []
+    }
+  },
+  "fields": {
+    "actors[]": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "ARMMAN ran mMitra and supplied health workers. The research partners developed and evaluated the scheduler with the NGO."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Affiliations; pp. 12017–18.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0099-source-0001"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "ARMMAN ran mMitra and supplied health workers. The research partners developed and evaluated the scheduler with the NGO."
+      }
+    },
+    "actors[].ownership_control": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "ARMMAN operated the health program and held its participant records. Research partners used anonymized data."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Ethics and data discussion.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0099-source-0001"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "ARMMAN operated the health program and held its participant records. Research partners used anonymized data."
+      }
+    },
+    "ai_contribution": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "The scheduler selected who received a call. Comparing it with round-robin calling tested that selection policy."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "pp. 12021–22.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0099-source-0001"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "The scheduler selected who received a call. Comparing it with round-robin calling tested that selection policy."
+      }
+    },
+    "ai_relationship": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "Machine learning estimated listening behavior, and a bandit policy allocated staff calls."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "pp. 12019–21.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0099-source-0001"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Machine learning estimated listening behavior, and a bandit policy allocated staff calls."
+      }
+    },
+    "assessments[].alternatives": {
+      "state": "unresolved",
+      "reason": "No documented set of alternative ratings or interpretations has been assigned for this case. Ratings for different stakeholder groups are not automatically alternatives to one another.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [
+          "ratings"
+        ],
+        "source_refs": [],
+        "follow_up": "Other ratings and disagreements are recorded only where a source documents them."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "Alternative ratings have not been established."
+      }
+    },
+    "assessments[].assessor_date": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "documented_field_review_events": [
+            {
+              "target_field": "assessments[].depth",
+              "reviewed_on": "2026-10-25",
+              "recorded_reviewer": null,
+              "reviewer_attribution": "The retained basis does not identify the reviewer by name.",
+              "method": "source_review",
+              "basis": "Application of the existing AIBD depth rubric to the reported benefit.",
+              "source_refs": [
+                "AIBD-0099-source-0001"
+              ],
+              "review_coverage": "complete"
+            },
+            {
+              "target_field": "assessments[].rationale",
+              "reviewed_on": "2026-10-25",
+              "recorded_reviewer": null,
+              "reviewer_attribution": "The retained basis does not identify the reviewer by name.",
+              "method": "source_review",
+              "basis": "Benefit depth is assessed separately from strength of evidence.",
+              "source_refs": [
+                "AIBD-0099-source-0001"
+              ],
+              "review_coverage": "complete"
+            },
+            {
+              "target_field": "outcomes[].claim",
+              "reviewed_on": "2026-10-25",
+              "recorded_reviewer": null,
+              "reviewer_attribution": "The retained basis does not identify the reviewer by name.",
+              "method": "source_review",
+              "basis": "Table 3.",
+              "source_refs": [
+                "AIBD-0099-source-0001"
+              ],
+              "review_coverage": "complete"
+            },
+            {
+              "target_field": "outcomes[].status",
+              "reviewed_on": "2026-10-25",
+              "recorded_reviewer": null,
+              "reviewer_attribution": "The retained basis does not identify the reviewer by name.",
+              "method": "source_review",
+              "basis": "Table 3.",
+              "source_refs": [
+                "AIBD-0099-source-0001"
+              ],
+              "review_coverage": "complete"
+            },
+            {
+              "target_field": "claims[].evidence_strength",
+              "reviewed_on": "2026-10-25",
+              "recorded_reviewer": null,
+              "reviewer_attribution": "The retained basis does not identify the reviewer by name.",
+              "method": "source_review",
+              "basis": "Affiliations; Table 3.",
+              "source_refs": [
+                "AIBD-0099-source-0001"
+              ],
+              "review_coverage": "complete"
+            },
+            {
+              "target_field": "ai_contribution",
+              "reviewed_on": "2026-10-25",
+              "recorded_reviewer": null,
+              "reviewer_attribution": "The retained basis does not identify the reviewer by name.",
+              "method": "source_review",
+              "basis": "pp. 12021–22.",
+              "source_refs": [
+                "AIBD-0099-source-0001"
+              ],
+              "review_coverage": "complete"
+            },
+            {
+              "target_field": "ai_relationship",
+              "reviewed_on": "2026-10-25",
+              "recorded_reviewer": null,
+              "reviewer_attribution": "The retained basis does not identify the reviewer by name.",
+              "method": "source_review",
+              "basis": "pp. 12019–21.",
+              "source_refs": [
+                "AIBD-0099-source-0001"
+              ],
+              "review_coverage": "complete"
+            }
+          ],
+          "scope": "These are the existing dated reviews of the named fields. They do not identify an original legacy rating assessor or date unless the event expressly does so.",
+          "human_approval_inferred": false
+        }
+      },
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Mapped from dated review provenance already stored on the named case fields. This mapping performs no new review and does not infer human approval or original rating authorship.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0099-source-0001"
+        ]
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial",
+      "display": {
+        "answer": "Dated reviews of the listed case fields are recorded. Each event retains its target, method, and any explicitly named reviewer; original legacy-rating attribution remains unresolved where it was not recorded."
+      }
+    },
+    "assessments[].depth": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "ratings": [
+            {
+              "group": "personal",
+              "depth": 2,
+              "reason": "The study found a measurable improvement in sustained access to health information, without establishing clinical health gains."
+            },
+            {
+              "group": "organizational",
+              "depth": 2,
+              "reason": "ARMMAN improved engagement within its limited capacity for staff calls."
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Application of the existing AIBD depth rubric to the reported benefit.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0099-source-0001"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Personal: 2; Organizational: 2"
+      }
+    },
+    "assessments[].display_confidence": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "confidence": "medium",
+          "evidence_word": "studied",
+          "claim_status": "Independently studied",
+          "basis": "Sources: one independent peer-reviewed study, two peer-reviewed studies from the makers, the makers' report and two preprints from the makers. The cited evidence includes no finding by an external body."
+        }
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Derived from the corrected source inventory; authorship and original findings are documented separately.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0099-source-0001",
+          "AIBD-0099-source-0002",
+          "AIBD-0099-source-0003",
+          "AIBD-0099-source-0004",
+          "AIBD-0099-source-0005"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "The makers' claim"
+      }
+    },
+    "assessments[].rationale": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "The study found a measurable improvement in sustained access to health information, without establishing clinical health gains. ARMMAN improved engagement within its limited capacity for staff calls."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Benefit depth is assessed separately from strength of evidence.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0099-source-0001"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "The study found a measurable improvement in sustained access to health information, without establishing clinical health gains. ARMMAN improved engagement within its limited capacity for staff calls."
+      }
+    },
+    "assessments[].rubric_version": {
+      "state": "unresolved",
+      "reason": "The version of the depth rubric under which the retained assessments were made has not been recorded. The current field-catalog version does not establish that historical rubric.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [
+          "ratings"
+        ],
+        "source_refs": [],
+        "follow_up": "The version of the rating scale that was used at the time is not yet known."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The version of the assessment rubric is unknown."
+      }
+    },
+    "assessments[].status_basis": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "Observed in a randomized field study."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "pp. 12018–23, especially Tables 2–3.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0099-source-0001"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Observed in a randomized field study."
+      }
+    },
+    "assessments[].target": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "Continued listening and effective allocation of staff calls."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Table 3.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0099-source-0001"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Continued listening and effective allocation of staff calls."
+      }
+    },
+    "availability": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "The developers reported continuous SAHELI use from April 2022."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Verma et al. (2023), Table 2.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0099-source-0005"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "The developers reported continuous SAHELI use from April 2022."
+      }
+    },
+    "brief": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "answer": "mMitra’s call scheduler reduced cumulative engagement drops by 32% compared with regular messaging alone over seven weeks.",
+          "source_refs": [
+            "AIBD-0099-source-0001",
+            "AIBD-0099-source-0002",
+            "AIBD-0099-source-0003",
+            "AIBD-0099-source-0004",
+            "AIBD-0099-source-0005"
+          ],
+          "scope": "A presentation of the retained summary and available qualifications, not new evidence review or a complete synthesis of every claim."
+        }
+      },
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Curatorial presentation of the retained case summary and existing qualifications. No external source was opened and no new evidentiary judgment was made for this brief.",
+        "record_fields": [
+          "summary",
+          "title"
+        ],
+        "source_refs": [
+          "AIBD-0099-source-0001",
+          "AIBD-0099-source-0002",
+          "AIBD-0099-source-0003",
+          "AIBD-0099-source-0004",
+          "AIBD-0099-source-0005"
+        ]
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial",
+      "display": {
+        "answer": "mMitra’s call scheduler reduced cumulative engagement drops by 32% compared with regular messaging alone over seven weeks."
+      }
+    },
+    "case_kind": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "classification": "evaluation or study",
+          "answer": "The record describes a seven-week field study that compared call allocation policies.",
+          "scope": "The period and activity described in the case."
+        }
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "record_fields": [
+          "account",
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0099-source-0001"
+        ],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "The record describes a seven-week field study that compared call allocation policies."
+      }
+    },
+    "case_links[]": {
+      "state": "unresolved",
+      "reason": "No related case is recorded.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "The record links no related case.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "claims[].evidence_links": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "links": [
+            {
+              "proposition": "Original randomized field study, system details, operational constraints, and engagement results.",
+              "source_refs": [
+                "AIBD-0099-source-0001"
+              ],
+              "locator": "pp. 12018–23, especially Tables 2–3."
+            },
+            {
+              "proposition": "Reports routine weekly use after testing.",
+              "source_refs": [
+                "AIBD-0099-source-0002"
+              ],
+              "locator": "Closing deployment update."
+            },
+            {
+              "proposition": "Names the later SAHELI deployment and describes the transition to decision-focused learning.",
+              "source_refs": [
+                "AIBD-0099-source-0003"
+              ],
+              "locator": "Opening deployment history; §§3–4 and Tables 1–2."
+            },
+            {
+              "proposition": "Original report of a separate 2024 intervention and selected survey follow-up on health behaviors.",
+              "source_refs": [
+                "AIBD-0099-source-0004"
+              ],
+              "locator": "§§3–4, Tables 1–5."
+            },
+            {
+              "proposition": "The developers document routine use from April 2022, a separate comparison of engagement, changes to the deployed system, and public code and a data dictionary.",
+              "source_refs": [
+                "AIBD-0099-source-0005"
+              ],
+              "locator": "“Previous study”; “Deploying SAHELI”; “Application use and payoff,” Table 2; “Responsible AI practices”; endnote 1."
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Original-source lineage.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0099-source-0001",
+          "AIBD-0099-source-0002",
+          "AIBD-0099-source-0003",
+          "AIBD-0099-source-0004",
+          "AIBD-0099-source-0005"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "The sources are linked to the findings that they support."
+      }
+    },
+    "claims[].evidence_strength": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "answer": "The makers' claim. Sources: two peer-reviewed studies from the makers, the makers' report and two preprints from the makers. The cited evidence includes no independent source and no finding by a regulator or court.",
+          "evidence_word": "claimed",
+          "claim_status": "The makers' claim"
+        }
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "record_fields": [
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0099-source-0001",
+          "AIBD-0099-source-0002",
+          "AIBD-0099-source-0003",
+          "AIBD-0099-source-0004",
+          "AIBD-0099-source-0005"
+        ],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "The makers' claim. Sources: two peer-reviewed studies from the makers, the makers' report and two preprints from the makers. The cited evidence includes no independent source and no finding by a regulator or court."
+      }
+    },
+    "claims[].missingness": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "The trial measured weekly listening and did not measure clinical health. Every cited source comes from the developers and ARMMAN, and none is independent."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "record_fields": [
+          "account",
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0099-source-0001",
+          "AIBD-0099-source-0002",
+          "AIBD-0099-source-0003",
+          "AIBD-0099-source-0004",
+          "AIBD-0099-source-0005"
+        ],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The trial measured weekly listening and did not measure clinical health. Every cited source comes from the developers and ARMMAN, and none is independent."
+      }
+    },
+    "claims[].proposition": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "Selecting live-call recipients with the model helped sustain listening within the available staff capacity."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Table 3.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0099-source-0001"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Selecting live-call recipients with the model helped sustain listening within the available staff capacity."
+      }
+    },
+    "cross_border_flows[]": {
+      "state": "not_reported",
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Affiliations and data discussion.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0099-source-0001"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "reason": "Researchers were based in India, the United States, and Singapore. The paper does not identify where participant data were hosted or transferred.",
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Researchers were based in India, the United States, and Singapore. The paper does not identify where participant data were hosted or transferred."
+      }
+    },
+    "decisions[].action_outcome": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established institutional decisions record for this case. Applicability of action and observed consequence remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0099-source-0001",
+          "AIBD-0099-source-0002",
+          "AIBD-0099-source-0003",
+          "AIBD-0099-source-0004",
+          "AIBD-0099-source-0005"
+        ],
+        "follow_up": "First establish whether a relevant institutional decisions record exists. Then identify its source and assign action and observed consequence without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The result of an institutional decision is not established."
+      },
+      "family": "institutional decisions"
+    },
+    "decisions[].grounds": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established institutional decisions record for this case. Applicability of decision grounds and alternatives remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0099-source-0001",
+          "AIBD-0099-source-0002",
+          "AIBD-0099-source-0003",
+          "AIBD-0099-source-0004",
+          "AIBD-0099-source-0005"
+        ],
+        "follow_up": "First establish whether a relevant institutional decisions record exists. Then identify its source and assign decision grounds and alternatives without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The grounds for an institutional decision are unclear."
+      },
+      "family": "institutional decisions"
+    },
+    "decisions[].institution_task": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established institutional decisions record for this case. Applicability of institution and decision remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0099-source-0001",
+          "AIBD-0099-source-0002",
+          "AIBD-0099-source-0003",
+          "AIBD-0099-source-0004",
+          "AIBD-0099-source-0005"
+        ],
+        "follow_up": "First establish whether a relevant institutional decisions record exists. Then identify its source and assign institution and decision without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "A relevant institutional decision has not been established."
+      },
+      "family": "institutional decisions"
+    },
+    "decisions[].success_criterion": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established institutional decisions record for this case. Applicability of what would show success remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0099-source-0001",
+          "AIBD-0099-source-0002",
+          "AIBD-0099-source-0003",
+          "AIBD-0099-source-0004",
+          "AIBD-0099-source-0005"
+        ],
+        "follow_up": "First establish whether a relevant institutional decisions record exists. Then identify its source and assign what would show success without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The criterion for a successful institutional decision is unclear."
+      },
+      "family": "institutional decisions"
+    },
+    "deployment_stage": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "classification": "pilot",
+          "answer": "The system was used in a pilot. The 2021 field test was a seven-week service quality improvement study with three groups; routine use began only in April 2022.",
+          "scope": "The period and activity described in the case."
+        }
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "record_fields": [
+          "account",
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0099-source-0001"
+        ],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "The system was used in a pilot. The 2021 field test was a seven-week service quality improvement study with three groups; routine use began only in April 2022."
+      }
+    },
+    "economics[].amount": {
+      "state": "not_reported",
+      "family": "monetary observations",
+      "reason": "No cash amount is reported for the benefit or delivery cost.",
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Study methods and results, pp. 12021–23.",
+        "source_refs": [
+          "AIBD-0099-source-0001"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "No cash amount is reported for the benefit or delivery cost."
+      }
+    },
+    "economics[].costs[]": {
+      "state": "not_reported",
+      "family": "monetary observations",
+      "reason": "The resource constraint was staff capacity: about 225 calls per week in each calling group.",
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Study methods and results, pp. 12021–23.",
+        "source_refs": [
+          "AIBD-0099-source-0001"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "The resource constraint was staff capacity: about 225 calls per week in each calling group."
+      }
+    },
+    "economics[].counterfactual": {
+      "state": "not_reported",
+      "family": "monetary observations",
+      "reason": "The study compared calling policies at similar call capacity, rather than comparing cash expenditure.",
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Study methods and results, pp. 12021–23.",
+        "source_refs": [
+          "AIBD-0099-source-0001"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "The study compared calling policies at similar call capacity, rather than comparing cash expenditure."
+      }
+    },
+    "economics[].currency_price_basis": {
+      "state": "not_reported",
+      "family": "monetary observations",
+      "reason": "No monetary estimate is reported.",
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Study methods and results, pp. 12021–23.",
+        "source_refs": [
+          "AIBD-0099-source-0001"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "No monetary estimate is reported."
+      }
+    },
+    "economics[].gross_net": {
+      "state": "not_reported",
+      "family": "monetary observations",
+      "reason": "No gross or net financial benefit was calculated.",
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Study methods and results, pp. 12021–23.",
+        "source_refs": [
+          "AIBD-0099-source-0001"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "No gross or net financial benefit was calculated."
+      }
+    },
+    "economics[].measure_type": {
+      "state": "not_reported",
+      "family": "monetary observations",
+      "reason": "The study reports a limit on staff calls, not a monetary benefit.",
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Study methods and results, pp. 12021–23.",
+        "source_refs": [
+          "AIBD-0099-source-0001"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "The study reports a limit on staff calls, not a monetary benefit."
+      }
+    },
+    "economics[].period_unit": {
+      "state": "not_reported",
+      "family": "monetary observations",
+      "reason": "Resources were allocated weekly over a seven-week study.",
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Study methods and results, pp. 12021–23.",
+        "source_refs": [
+          "AIBD-0099-source-0001"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Resources were allocated weekly over a seven-week study."
+      }
+    },
+    "economics[].realization": {
+      "state": "not_reported",
+      "family": "monetary observations",
+      "reason": "The engagement improvement was observed. No monetary saving was measured.",
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Study methods and results, pp. 12021–23.",
+        "source_refs": [
+          "AIBD-0099-source-0001"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "The engagement improvement was observed. No monetary saving was measured."
+      }
+    },
+    "economics[].recipient_payer": {
+      "state": "not_reported",
+      "family": "monetary observations",
+      "reason": "ARMMAN supplied the staff calls. The paper does not report their cost.",
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Study methods and results, pp. 12021–23.",
+        "source_refs": [
+          "AIBD-0099-source-0001"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "ARMMAN supplied the staff calls. The paper does not report their cost."
+      }
+    },
+    "economics[].return_payback": {
+      "state": "not_reported",
+      "family": "monetary observations",
+      "reason": "No return or payback estimate is reported.",
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Study methods and results, pp. 12021–23.",
+        "source_refs": [
+          "AIBD-0099-source-0001"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "No return or payback estimate is reported."
+      }
+    },
+    "economics[].valuation_method": {
+      "state": "not_reported",
+      "family": "monetary observations",
+      "reason": "The authors did not assign a monetary value to the engagement improvement.",
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Study methods and results, pp. 12021–23.",
+        "source_refs": [
+          "AIBD-0099-source-0001"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "The authors did not assign a monetary value to the engagement improvement."
+      }
+    },
+    "editorial.capture_quality": {
+      "state": "not_assessed",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "editorial.inclusion_decision": {
+      "state": "not_assessed",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "editorial.information_gaps": {
+      "state": "not_assessed",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "editorial.review_state": {
+      "state": "not_assessed",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].ai_uplift": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "The comparison with round-robin calling favored the model, but its p-value was .098. The comparison with messages alone had p = .044."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Table 3.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0099-source-0001"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "The comparison with round-robin calling favored the model, but its p-value was .098. The comparison with messages alone had p = .044."
+      }
+    },
+    "evaluations[].comparator": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "Regular messages alone, and regular messages with staff calls allocated in rotation."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "p. 12021.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0099-source-0001"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Regular messages alone, and regular messages with staff calls allocated in rotation."
+      }
+    },
+    "evaluations[].design": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "Researchers randomly assigned participants to model-selected calls, round-robin calls or regular messages alone."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "p. 12021.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0099-source-0001"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Researchers randomly assigned participants to model-selected calls, round-robin calls or regular messages alone."
+      }
+    },
+    "evaluations[].effect": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "Engagement drops fell by 32.0% versus regular messages alone and 28.3% versus round-robin calling."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Table 3.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0099-source-0001"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Engagement drops fell by 32.0% versus regular messages alone and 28.3% versus round-robin calling."
+      }
+    },
+    "evaluations[].exposure": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "Each calling group received about 225 staff calls a week for seven weeks."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "pp. 12021–22.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0099-source-0001"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Each calling group received about 225 staff calls a week for seven weeks."
+      }
+    },
+    "evaluations[].id": {
+      "state": "value_present",
+      "value": {
+        "kind": "identifiers",
+        "identifiers": [
+          "AIBD-0099-E01",
+          "AIBD-0099-E02",
+          "AIBD-0099-E03"
+        ],
+        "role": "evaluations"
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Identifiers assigned to the evaluations described here.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0099-source-0001",
+          "AIBD-0099-source-0004",
+          "AIBD-0099-source-0005"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "AIBD-0099-E01, AIBD-0099-E02, AIBD-0099-E03"
+      }
+    },
+    "evaluations[].measurement_method": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "Call logs identified weeks in which a participant listened to at least one message for more than 30 seconds."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "pp. 12018, 12021–22.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0099-source-0001"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Call logs identified weeks in which a participant listened to at least one message for more than 30 seconds."
+      }
+    },
+    "evaluations[].metric": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "Cumulative weekly drops in listening engagement."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "p. 12022.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0099-source-0001"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Cumulative weekly drops in listening engagement."
+      }
+    },
+    "evaluations[].reproduction_materials": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "Public SAHELI code and a data dictionary cover the later deployed system. They do not identify the software release used in the 2021 trial."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Mate et al. (2022), p. 12023; Verma et al. (2023), endnote 1; the linked repository README and data dictionary.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0099-source-0001",
+          "AIBD-0099-source-0005"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Public SAHELI code and a data dictionary cover the later deployed system. They do not identify the software release used in the 2021 trial."
+      }
+    },
+    "evaluations[].setting_sample": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "The groups contained 7,668, 7,668, and 7,667 participants, respectively."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Table 2.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0099-source-0001"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "The groups contained 7,668, 7,668, and 7,667 participants, respectively."
+      }
+    },
+    "evaluations[].uncertainty_limitations": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "The study measured listening. It did not measure clinical health. Cumulative drops can count the same participant in more than one week."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "pp. 12021–23; Table 3.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0099-source-0001"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "The study measured listening. It did not measure clinical health. Cumulative drops can count the same participant in more than one week."
+      }
+    },
+    "external_references[]": {
+      "state": "unresolved",
+      "reason": "The revised record no longer states this information.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "The record revision removed the mapped value.",
+        "record_fields": [
+          "registry_ids",
+          "source_collection",
+          "source_entry",
+          "paired_incident"
+        ],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "follow_up[]": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "later": {
+            "status": "scaled",
+            "date": "2022-04-01",
+            "note": "The developers report that SAHELI ran in deployment from April 2022 and benefited more than 350,000 mothers. The project lasted until the summer of 2025.",
+            "quote": "SAHELI operated in actual deployment from April of 2022 and benefited over 350,000+ mothers.",
+            "url": "https://arxiv.org/pdf/2604.07384"
+          }
+        }
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "record_fields": [
+          "later"
+        ],
+        "source_refs": [
+          "https://arxiv.org/pdf/2604.07384"
+        ],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The developers report that SAHELI ran in deployment from April 2022 and benefited more than 350,000 mothers. The project lasted until the summer of 2025."
+      }
+    },
+    "human_oversight": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "ARMMAN staff made the calls without knowing the participants’ assigned study group."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "p. 12021.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0099-source-0001"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "ARMMAN staff made the calls without knowing the participants’ assigned study group."
+      }
+    },
+    "id": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "id": "AIBD-0099"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "id"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "infrastructure_dependencies[]": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "The program needed telephone access, listening logs, registration records, and staff who could place live calls."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "pp. 12018–21.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0099-source-0001"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "The program needed telephone access, listening logs, registration records, and staff who could place live calls."
+      }
+    },
+    "outcomes[].beneficiaries": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "Pregnant women and new mothers enrolled in the program."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "pp. 12017–18.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0099-source-0001"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Pregnant women and new mothers enrolled in the program."
+      }
+    },
+    "outcomes[].beneficiary_count": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "outcomes[].benefit_type": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "Continued access to maternal and child health information."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "pp. 12017–18, 12022.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0099-source-0001"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Continued access to maternal and child health information."
+      }
+    },
+    "outcomes[].claim": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "The scheduling policy reduced loss of engagement with health messages."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Table 3.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0099-source-0001"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "The scheduling policy reduced loss of engagement with health messages."
+      }
+    },
+    "outcomes[].distribution": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "Limited staff time meant that only some participants received calls. The measured benefit was an aggregate change in listening."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "pp. 12021–22.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0099-source-0001"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Limited staff time meant that only some participants received calls. The measured benefit was an aggregate change in listening."
+      }
+    },
+    "outcomes[].duration": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "The trial measured listening over seven weeks from 26 April 2021. The developers report that SAHELI ran in deployment from April 2022 and that the project lasted until the summer of 2025."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "record_fields": [
+          "account",
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0099-source-0001",
+          "AIBD-0099-source-0002",
+          "AIBD-0099-source-0003",
+          "AIBD-0099-source-0004",
+          "AIBD-0099-source-0005"
+        ],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The trial measured listening over seven weeks from April 26, 2021. The developers report that SAHELI ran in deployment from April 2022 and that the project lasted until the summer of 2025."
+      }
+    },
+    "outcomes[].id": {
+      "state": "unresolved",
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "reason": "The case has not been divided into separately identified stakeholder-specific outcomes. Its case identifier names the entry, not an enumerated benefit; outcome boundaries and stable identifiers need an explicit editorial decision.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Not yet checked against the sources.",
+        "record_fields": [
+          "summary"
+        ],
+        "source_refs": [],
+        "follow_up": "An editorial decision is needed that delineates distinct outcomes before assigning identifiers; case and stakeholder counts are not outcome counts."
+      }
+    },
+    "outcomes[].stakeholder_group": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "Mothers enrolled in mMitra and ARMMAN’s outreach program."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "pp. 12017–18.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0099-source-0001"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Mothers enrolled in mMitra and ARMMAN’s outreach program."
+      }
+    },
+    "outcomes[].status": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "A randomized field study measured the gain in listening."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Table 3.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0099-source-0001"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "A randomized field study measured the gain in listening."
+      }
+    },
+    "outcomes[].tradeoffs": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "Health workers could call only a small share of participants each week. The sources do not show which clinical outcomes followed."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "pp. 12021–23.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0099-source-0001"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Health workers could call only a small share of participants each week. The sources do not show which clinical outcomes followed."
+      }
+    },
+    "outcomes[].unexpected": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "Sustained listening was the intended benefit."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "pp. 12017–18.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0099-source-0001"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Sustained listening was the intended benefit."
+      }
+    },
+    "places[]": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "The field study took place in ARMMAN’s mMitra program in India."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "pp. 12017–18.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0099-source-0001"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "The field study took place in ARMMAN’s mMitra program in India."
+      }
+    },
+    "publication_terms": {
+      "state": "not_assessed",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "purpose": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "The system selected mothers for limited staff calls to encourage continued listening to mMitra messages."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "pp. 12017–18.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0099-source-0001"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "The system selected mothers for limited staff calls to encourage continued listening to mMitra messages."
+      }
+    },
+    "record_dates": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "date_observed": "2021-06-01",
+          "date_basis": "event",
+          "date_precision": "month"
+        }
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "record_fields": [
+          "date_observed",
+          "date_basis",
+          "date_precision"
+        ],
+        "source_refs": [
+          "https://arxiv.org/pdf/2109.08075"
+        ],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Observed June 2021. The study started on April 26, 2021, and ran for seven weeks, so its results date to mid-June 2021."
+      }
+    },
+    "replication.attempts[]": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "A 2022 deployment study also found fewer engagement drops. A 2024 study reported some better health behaviors among selected survey respondents."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Verma et al. (2023), “Engagement results”; 2025 preprint, §§3–4 and Tables 2–5.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0099-source-0005",
+          "AIBD-0099-source-0004"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "A 2022 deployment study also found fewer engagement drops. A 2024 study reported some better health behaviors among selected survey respondents."
+      }
+    },
+    "replication.conditions": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "The scheduler needs usable listening histories, current registration details, and a known limit on staff calls."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "pp. 12018–21.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0099-source-0001"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "The scheduler needs usable listening histories, current registration details, and a known limit on staff calls."
+      }
+    },
+    "revision_history[]": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "revisions": [
+            {
+              "date": "2026-10-20",
+              "change": "Record drafted from the cited sources.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-10-20",
+              "change": "Linked a related incident.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-10-20",
+              "change": "Matched the p-values to Table 3 of the paper (0.044 against standard care, 0.098 against round robin), marked ARMMAN's page as written by a co-developer, and admitted the record on the strength of the peer-reviewed paper in the Proceedings of the AAAI Conference on Artificial Intelligence.",
+              "source": "https://ojs.aaai.org/index.php/AAAI/article/view/21460",
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-10-21",
+              "change": "Added what happened since from the cited sources.",
+              "source": "https://research.google/blog/using-ml-to-boost-engagement-with-a-maternal-and-child-health-program-in-india/",
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-10-21",
+              "change": "Country of the developer and the deployer added from the organization's own site or a registry.",
+              "source": "https://research.google/locations/india/; https://armman.org/contact-us/",
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-10-21",
+              "change": "Rewrote the account and the statement of the system's part in shorter sentences and expanded the abbreviations, leaving the facts and quotations unchanged.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-10-22",
+              "change": "Organization name standardized to Google.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-10-25",
+              "change": "Updated the system details, methods, outcomes, limitations, costs and source lineage from the original evidence and supporting material.",
+              "source": "https://ojs.aaai.org/index.php/AAAI/article/view/21460",
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-10-29",
+              "change": "Restated why the related incident is comparable.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-10-29",
+              "change": "Corrected the details of one cited source; recorded what happened later (scaled).",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-10-29",
+              "change": "Edited the headline, metric, account of events for accuracy and clarity; restated earlier revision notes.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-10-29",
+              "change": "Classified the record as an aggregate result, a benefit measured across many people or cases.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-10-30",
+              "change": "Rewrote the prose in plain sentences, with its facts, figures and quotations unchanged.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-10-31",
+              "change": "Removed the references to other databases.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-10-31",
+              "change": "Linked the record to its broad benefits, the O*NET work activities that the AI performed.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-10-31",
+              "change": "Rewrote the prose in plain sentences, with its facts, figures and quotations unchanged.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-01",
+              "change": "Placed the benefit under its broad categories and recorded its reach, duration, distribution and frequency from its sources.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-03",
+              "change": "Reworded the account in the house style. No fact changed.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-11",
+              "change": "Added a review by outside authors that states the result.",
+              "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13683762/",
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-12-13",
+              "change": "Rewrote the headline and the description for a reader who knows none of the names in them. The facts and figures are unchanged.",
+              "source": null,
+              "editor": "AIBD"
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "revisions"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "sector": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "Maternal and child health information."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "pp. 12017–18.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0099-source-0001"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Maternal and child health information."
+      }
+    },
+    "sources[].access_version": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "previous_review": {
+            "text": "The original studies, deployment account, SAHELI chapter sections, and linked code documentation were read within the scopes recorded in the source notes.",
+            "provenance": {
+              "kind": "source_review",
+              "basis": "Individual source access statements.",
+              "record_fields": [],
+              "source_refs": [
+                "AIBD-0099-source-0001",
+                "AIBD-0099-source-0002",
+                "AIBD-0099-source-0003",
+                "AIBD-0099-source-0004",
+                "AIBD-0099-source-0005"
+              ],
+              "reviewed_on": "2026-10-25"
+            }
+          },
+          "reviewed_on": "2026-10-27",
+          "latest_inspections": [
+            {
+              "url": "https://ojs.aaai.org/index.php/AAAI/article/view/21460",
+              "source_refs": [
+                "AIBD-0099-source-0001"
+              ],
+              "title": "original",
+              "relationship": "original",
+              "contribution": "RMAB allocates scarce live staff calls; 23,003 participants over seven weeks; engagement is the measured outcome.",
+              "locator": "Abstract",
+              "access_status": "content inspected"
+            }
+          ],
+          "latest_limitations": "The abstract’s general significance wording is less precise than the retained comparison-specific p-values; no overwrite is proposed."
+        }
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "record_fields": [
+          "account",
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0099-source-0001",
+          "AIBD-0099-source-0002",
+          "AIBD-0099-source-0003",
+          "AIBD-0099-source-0004",
+          "AIBD-0099-source-0005"
+        ],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The abstract of the 2022 paper states the significance of the result in general terms. The record follows the paper's p-values for each comparison: .044 against messaging alone and .098 against rotation."
+      }
+    },
+    "sources[].citation_locator": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "The published seven-week trial supplies the engagement result. Dated developer reports cover deployment. The 2025 preprint is the original source for later health-behavior findings."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "pp. 12018–23, especially Tables 2–3.; Closing deployment update.; Opening deployment history; §§3–4 and Tables 1–2.; §§3–4, Tables 1–5.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0099-source-0001",
+          "AIBD-0099-source-0002",
+          "AIBD-0099-source-0003",
+          "AIBD-0099-source-0004"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "The published seven-week trial supplies the engagement result. Dated developer reports cover deployment. The 2025 preprint is the original source for later health-behavior findings."
+      }
+    },
+    "sources[].id": {
+      "state": "value_present",
+      "value": {
+        "kind": "identifiers",
+        "identifiers": [
+          "AIBD-0099-source-0001",
+          "AIBD-0099-source-0002",
+          "AIBD-0099-source-0003",
+          "AIBD-0099-source-0004",
+          "AIBD-0099-source-0005",
+          "AIBD-0099-source-0006"
+        ],
+        "role": "Existing evidence items, in their original order"
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Retained evidence in the reviewed order.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0099-source-0001",
+          "AIBD-0099-source-0002",
+          "AIBD-0099-source-0003",
+          "AIBD-0099-source-0004",
+          "AIBD-0099-source-0005"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "AIBD-0099-source-0001, AIBD-0099-source-0002, AIBD-0099-source-0003, AIBD-0099-source-0004, AIBD-0099-source-0005"
+      }
+    },
+    "sources[].language": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "English."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "pp. 12018–23, especially Tables 2–3.; Closing deployment update.; Opening deployment history; §§3–4 and Tables 1–2.; §§3–4, Tables 1–5.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0099-source-0001",
+          "AIBD-0099-source-0002",
+          "AIBD-0099-source-0003",
+          "AIBD-0099-source-0004"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "English."
+      }
+    },
+    "sources[].relationship": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "The sources come from the development and implementation partnership. Repeated trial results are not independent corroboration."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "pp. 12018–23, especially Tables 2–3.; Closing deployment update.; Opening deployment history; §§3–4 and Tables 1–2.; §§3–4, Tables 1–5.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0099-source-0001",
+          "AIBD-0099-source-0002",
+          "AIBD-0099-source-0003",
+          "AIBD-0099-source-0004"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "The sources come from the development and implementation partnership. Repeated trial results are not independent corroboration."
+      }
+    },
+    "sources[].upstream_sources": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "reviewed_on": "2026-10-27",
+          "lead_source_ref": "AIBD-0099-source-0001",
+          "retained_source_order": [
+            "AIBD-0099-source-0001",
+            "AIBD-0099-source-0002",
+            "AIBD-0099-source-0003",
+            "AIBD-0099-source-0004",
+            "AIBD-0099-source-0005",
+            "AIBD-0099-source-0006"
+          ],
+          "origins": [
+            {
+              "url": "https://ojs.aaai.org/index.php/AAAI/article/view/21460",
+              "title": "Field Study in Deploying Restless Multi-Armed Bandits: Assisting Non-Profits in Improving Maternal and Child Health",
+              "locator": "pp. 12018–23, especially Tables 2–3.",
+              "contribution": "Original randomized field study, system details, operational constraints, and engagement results.",
+              "relationship": "Primary study by the developers and implementing NGO, with Google Research, Harvard, ARMMAN, and Singapore Management University affiliations.",
+              "source_refs": [
+                "AIBD-0099-source-0001"
+              ],
+              "access": "Original publisher PDF downloaded. Methods, system description, evaluation, results, and limitations were read.",
+              "publication_date": "2022-06-28",
+              "latest_inspection": {
+                "title": "original",
+                "relationship": "original",
+                "contribution": "RMAB allocates scarce live staff calls; 23,003 participants over seven weeks; engagement is the measured outcome.",
+                "locator": "Abstract",
+                "access_status": "content inspected"
+              }
+            },
+            {
+              "url": "https://ojs.aaai.org/index.php/AAAI/article/download/21460/21209",
+              "locator": "Published nine-page paper.",
+              "contribution": "Published nine-page paper.",
+              "relationship": "Access copy, supplement, or earlier version of the same work.",
+              "source_refs": [
+                "AIBD-0099-source-0001"
+              ]
+            },
+            {
+              "url": "https://arxiv.org/abs/2109.08075",
+              "locator": "Earlier preprint, first submitted 16 September 2021, revised 27 October 2021.",
+              "contribution": "Earlier preprint, first submitted 16 September 2021, revised 27 October 2021.",
+              "relationship": "Access copy, supplement, or earlier version of the same work.",
+              "source_refs": [
+                "AIBD-0099-source-0001"
+              ]
+            },
+            {
+              "url": "https://research.google/blog/using-ml-to-boost-engagement-with-a-maternal-and-child-health-program-in-india/",
+              "title": "Using ML to Boost Engagement with a Maternal and Child Health Program in India",
+              "locator": "Closing deployment update.",
+              "contribution": "Reports routine weekly use after testing.",
+              "relationship": "Original follow-up from the developers; the experimental figures repeat A1.",
+              "source_refs": [
+                "AIBD-0099-source-0002"
+              ],
+              "access": "Original page retrieved. The deployment update and relevant system and privacy passages were read.",
+              "publication_date": "2022-08-24"
+            },
+            {
+              "url": "https://arxiv.org/abs/2604.07384",
+              "title": "Decisions and Deployment: The Five-Year SAHELI Project (2020–2025) on Restless Multi-Armed Bandits for Improving Maternal and Child Health Behaviors",
+              "locator": "Opening deployment history; §§3–4 and Tables 1–2.",
+              "contribution": "Names the later SAHELI deployment and describes the transition to decision-focused learning.",
+              "relationship": "Retrospective chapter by developers and ARMMAN. Its older trial and later health-behavior findings derive from earlier studies.",
+              "source_refs": [
+                "AIBD-0099-source-0003"
+              ],
+              "access": "Original arXiv HTML was read in the deployment-history, empirical-evaluation, architecture, and reference sections.",
+              "publication_date": "2026-04-08"
+            },
+            {
+              "url": "https://arxiv.org/abs/2507.20755",
+              "title": "Beyond Listenership: AI-Predicted Interventions Drive Improvements in Maternal Health Behaviours",
+              "locator": "§§3–4, Tables 1–5.",
+              "contribution": "Original report of a separate 2024 intervention and selected survey follow-up on health behaviors.",
+              "relationship": "Primary preprint by developers and ARMMAN. The analysis uses selected respondents and matching, not a complete randomized-cohort outcome comparison.",
+              "source_refs": [
+                "AIBD-0099-source-0004"
+              ],
+              "access": "Original HTML methods, tables, results, ethics, and references were read.",
+              "publication_date": "2025-07-28"
+            },
+            {
+              "url": "https://doi.org/10.1002/aaai.12126",
+              "title": "Expanding impact of mobile health programs: SAHELI for maternal and child care",
+              "locator": "“Previous study”; “Deploying SAHELI”; “Application use and payoff,” Table 2; “Responsible AI practices”; endnote 1.",
+              "contribution": "The developers document routine use from April 2022, a separate comparison of engagement, changes to the deployed system, and public code and a data dictionary.",
+              "relationship": "Original account of later deployment by the development and implementation partnership. Its repetition of the 2021 trial is not independent corroboration.",
+              "source_refs": [
+                "AIBD-0099-source-0005"
+              ],
+              "access": "The original publisher HTML was read in the sections covering the previous study, system architecture and pipeline, resource requirements, deployment results, fairness and responsible AI, and endnote 1. The linked repository README and data dictionary were read; code was not executed.",
+              "publication_date": "2023-10-12"
+            },
+            {
+              "url": "https://github.com/armman-projects/SAHELI",
+              "title": "SAHELI source code",
+              "locator": "README, data_description.md, and repository file listing.",
+              "contribution": "Original implementation repository linked in endnote 1. It contains a pipeline, Whittle-index functions, and a data dictionary for the later system; it does not identify the exact release used in the 2021 trial.",
+              "relationship": "Original implementation repository linked in endnote 1. It contains a pipeline, Whittle-index functions, and a data dictionary for the later system; it does not identify the exact release used in the 2021 trial.",
+              "source_refs": [
+                "AIBD-0099-source-0005"
+              ]
+            }
+          ],
+          "excluded_or_consolidated_sources": [
+            {
+              "old_source_ref": "AIBD-0099-source-0002",
+              "url": "https://arxiv.org/pdf/2109.08075",
+              "retained_source_ref": "AIBD-0099-source-0001",
+              "reason": "Mirror or version consolidated into the original work."
+            },
+            {
+              "old_source_ref": "AIBD-0099-source-0003",
+              "url": "https://armman.org/mmitra/",
+              "reason": "A summary or secondary account was replaced by the original evidence. Any unique earlier quotation remains in the audit artifact."
+            }
+          ],
+          "review_scope": "Original evidence, systems, evaluation methods and results, costs, chronology, human roles, limitations, and follow-up.",
+          "chronology_source": {
+            "url": "https://arxiv.org/abs/2109.08075v1",
+            "title": "Field Study in Deploying Restless Multi-Armed Bandits: Assisting Non-Profits in Improving Maternal and Child Health",
+            "date": "2021-09-16",
+            "role": "First public version of A1. The trial itself began 26 April 2021."
+          },
+          "source_relationship_note": "Versions, supplements, reanalyses, and repeated developer statements are not independent replications.",
+          "latest_review": {
+            "reviewed_on": "2026-10-27",
+            "status": "partial_original",
+            "source_inspections": [
+              {
+                "url": "https://ojs.aaai.org/index.php/AAAI/article/view/21460",
+                "source_refs": [
+                  "AIBD-0099-source-0001"
+                ],
+                "title": "original",
+                "relationship": "original",
+                "contribution": "RMAB allocates scarce live staff calls; 23,003 participants over seven weeks; engagement is the measured outcome.",
+                "locator": "Abstract",
+                "access_status": "content inspected"
+              }
+            ],
+            "limitations": "The abstract’s general significance wording is less precise than the retained comparison-specific p-values; no overwrite is proposed.",
+            "origin_chain": "Retained citation to the original report or research article."
+          },
+          "scope": "The listed original sources or intermediaries were inspected for the identified claims. Access limits remain explicit.",
+          "ordering_basis": "The existing lead supports the central case account. Additional material records the original evidence and its qualifications; source independence is assessed separately."
+        }
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "record_fields": [
+          "account",
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0099-source-0001",
+          "AIBD-0099-source-0002",
+          "AIBD-0099-source-0003",
+          "AIBD-0099-source-0004",
+          "AIBD-0099-source-0005"
+        ],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The developers report the trial in their 2022 paper at the AAAI Conference on Artificial Intelligence. They describe the same work in the Google Research blog post of August 24, 2022. The 2023 deployment paper in AI Magazine links code. The 2026 preprint takes its findings on health behavior from the 2025 preprint. Every cited source comes from the developers and ARMMAN."
+      }
+    },
+    "strategic_assessments[]": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established strategic assessments record for this case. Applicability of geopolitical interpretation remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0099-source-0001",
+          "AIBD-0099-source-0002",
+          "AIBD-0099-source-0003",
+          "AIBD-0099-source-0004",
+          "AIBD-0099-source-0005"
+        ],
+        "follow_up": "First establish whether a relevant strategic assessments record exists. Then identify its source and assign geopolitical interpretation without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The geopolitical implications are unclear."
+      },
+      "family": "strategic assessments"
+    },
+    "summary": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "mMitra’s call scheduler reduced cumulative engagement drops by 32% compared with regular messaging alone over seven weeks."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "pp. 12018–23, especially Tables 2–3.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0099-source-0001"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "mMitra’s call scheduler reduced cumulative engagement drops by 32% compared with regular messaging alone over seven weeks."
+      }
+    },
+    "systems[].autonomy_permissions": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "The model selected call recipients. ARMMAN staff placed the calls and supported participants."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "pp. 12021–22.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0099-source-0001"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "The model selected call recipients. ARMMAN staff placed the calls and supported participants."
+      }
+    },
+    "systems[].component_role": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "The model ranked participants for staff calls within the weekly calling limit."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "pp. 12018–21.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0099-source-0001"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "The model ranked participants for staff calls within the weekly calling limit."
+      }
+    },
+    "systems[].deployment_configuration": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "The system modeled two weekly listening states and used 40 groups derived from historical data."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "pp. 12019–21.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0099-source-0001"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "The system modeled two weekly listening states and used 40 groups derived from historical data."
+      }
+    },
+    "systems[].inputs_outputs": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "Registration details and listening logs produced a weekly list of participants for staff to call."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "pp. 12018–21.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0099-source-0001"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Registration details and listening logs produced a weekly list of participants for staff to call."
+      }
+    },
+    "systems[].model_name": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "A restless multi-armed bandit policy used Whittle indices. K-means grouped past listening patterns, and a random forest assigned new participants to groups."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "pp. 12019–21.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0099-source-0001"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "A restless multi-armed bandit policy used Whittle indices. K-means grouped past listening patterns, and a random forest assigned new participants to groups."
+      }
+    },
+    "systems[].model_version": {
+      "state": "not_reported",
+      "provenance": {
+        "kind": "source_review",
+        "basis": "System description.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0099-source-0001"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "reason": "The 2021 paper identifies the algorithms and training approach, but not a numbered software release.",
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "The 2021 paper identifies the algorithms and training approach, but not a numbered software release."
+      }
+    },
+    "systems[].product_name": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "The mMitra service-call scheduler."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "pp. 12017–18.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0099-source-0001"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "The mMitra service-call scheduler."
+      }
+    },
+    "systems[].provider": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "Researchers from Google Research, Harvard, and Singapore Management University worked with ARMMAN."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Author affiliations.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0099-source-0001"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Researchers from Google Research, Harvard, and Singapore Management University worked with ARMMAN."
+      }
+    },
+    "taxonomy_crosswalks[]": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "mapping": [
+            {
+              "taxonomy": "Trustible AI Benefits Framework",
+              "version": "2024-05-01",
+              "dimension": "Benefit type",
+              "category": "Improved Customer Retention",
+              "relationship": "exact retained category",
+              "inferred": false,
+              "source_url": "https://trustible.ai/ai-benefits/improved-customer-retention/",
+              "basis_field": "benefit_type"
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "derivation",
+        "basis": "The retained benefit category is linked to its published definition. OECD task correspondences are qualified inferences from the stated system and purpose, with their textual basis retained.",
+        "record_fields": [
+          "benefit_type",
+          "system",
+          "purpose",
+          "ai_role"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial",
+      "display": {
+        "answer": "The benefit falls under Trustible’s “Improved Customer Retention” category.",
+        "inferred": false
+      }
+    },
+    "title": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "Targeted staff calls help mothers keep listening to mMitra health messages"
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "pp. 12018–23, especially Tables 2–3.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0099-source-0001"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Targeted staff calls help mothers keep listening to mMitra health messages"
+      }
+    },
+    "version": {
+      "state": "value_present",
+      "value": {
+        "kind": "identifiers",
+        "identifiers": [
+          "1e7026f3ffaf31fcaf8b7e63fbe0d2b6dbba80f9b0545a126c7304a9bbd638ea"
+        ],
+        "role": "SHA-256 of normalized original case data"
+      },
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Deterministic content version assigned by the local migration.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "complete"
+    },
+    "workflow": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "Participants received recorded health messages. Each week, the scheduler selected a subset for live calls that encouraged continued listening."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "pp. 12018, 12021–22.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0099-source-0001"
+        ],
+        "reviewed_on": "2026-10-25"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Participants received recorded health messages. Each week, the scheduler selected a subset for live calls that encouraged continued listening."
+      }
+    }
+  },
+  "curation_complete": false
+}

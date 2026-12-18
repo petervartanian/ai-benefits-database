@@ -1,0 +1,8 @@
+<li id="source-{{ source_number }}">
+  {% if s.kind %}<p class="source-role">{{ s.kind|capitalize }}{% if s.authorship_label %}, {{ s.authorship_label[0]|lower }}{{ s.authorship_label[1:] }}{% endif %}.{% if s.supports_benefit is defined and not s.supports_benefit %} <span>It does not support the benefit.</span>{% endif %}</p>{% endif %}
+  <p>{% if s.url and s.title and s.title in s.citation %}{% set citation_parts = s.citation.split(s.title, 1) %}{{ citation_parts[0] }}<a href="{{ s.url }}" rel="noopener">{{ s.title }}</a>{{ citation_parts[1] }}{% elif s.url and s.title and not (s.citation|title_shown(s.title)) %}<a href="{{ s.url }}" rel="noopener">{{ s.title }}</a>{% if not s.title.endswith(('.', '!', '?')) %}.{% endif %} {{ s.citation }}{% elif s.url %}<a href="{{ s.url }}" rel="noopener">{{ s.citation }}</a>{% else %}{{ s.citation }}{% endif %}</p>
+  {% for note in s.origin_notes %}
+  <p class="source-note">{% if note.url and note.url != s.url %}<a href="{{ note.url }}" rel="noopener">{{ note.title }}</a>{% if not note.title.endswith(('.', '!', '?')) %}.{% endif %} {% endif %}{% if note.contribution %}{{ note.contribution }}{% endif %}{% if note.locator %} <span class="source-locator">{{ note.locator }}</span>{% endif %}{% if note.access_url and note.access_url not in [note.url, s.url] %} <a href="{{ note.access_url }}" rel="noopener">Access copy</a>{% endif %}</p>
+  {% endfor %}
+  {% if s.quotes %}<div class="source-passages" data-source-passages>{% for quote in s.quotes|unique %}<blockquote>{{ quote }}{% if s.translations and s.translations.get(quote) %}<span class="quote-translation">Translation: {{ s.translations[quote] }}</span>{% endif %}</blockquote>{% endfor %}</div>{% endif %}
+</li>

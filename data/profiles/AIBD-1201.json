@@ -1,0 +1,1621 @@
+{
+  "case_id": "AIBD-1201",
+  "catalog_version": "1.0.0",
+  "source_fingerprint": "87ad11ed3bba6164c9f09a5289091ec0a43d86d925a22eb82b544c9cfbf4dd8d",
+  "collection_refs": [
+    {
+      "collection_id": "aibd",
+      "version": "2026-10-31"
+    }
+  ],
+  "source_ids": [
+    "AIBD-1201-source-0001",
+    "AIBD-1201-source-0002",
+    "AIBD-1201-source-0003",
+    "AIBD-1201-source-0004"
+  ],
+  "families": {
+    "strategic assessments": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established strategic assessments record for this case.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "record_ids": []
+    },
+    "evaluations": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established evaluations record for this case.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "record_ids": []
+    },
+    "monetary observations": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established monetary observations record for this case.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "record_ids": []
+    },
+    "institutional decisions": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established institutional decisions record for this case.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "record_ids": []
+    }
+  },
+  "fields": {
+    "actors[]": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "developer": "ShotSpotter, Inc. (renamed SoundThinking, Inc. in 2023)",
+          "deployer": "Kansas City Police Department and Chicago Police Department"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "developer",
+          "deployer"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "actors[].ownership_control": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "ai_contribution": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "ai_role": {
+            "status": "assessed",
+            "statement": "The evaluation compared responses to alerts with responses to citizen calls and compared covered areas and incidents with weighted controls, so it isolates the system's part in the procedural gains. The system includes acoustic experts who confirm each alert, and the report does not separate the classifier from the reviewers."
+          }
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "ai_role"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "ai_relationship": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "category": "aggregate result",
+          "ai_role": {
+            "status": "assessed",
+            "statement": "The evaluation compared responses to alerts with responses to citizen calls and compared covered areas and incidents with weighted controls, so it isolates the system's part in the procedural gains. The system includes acoustic experts who confirm each alert, and the report does not separate the classifier from the reviewers."
+          }
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "ai_role",
+          "category"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "assessments[].alternatives": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "assessments[].assessor_date": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "assessments[].depth": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "ratings": [
+            {
+              "group": "organizational",
+              "depth": 2,
+              "reason": "Kansas City officers reached shots-fired alerts about two minutes sooner than citizen calls and stopped closer to the gunfire, and NIBIN evidence collection was 30.4% higher in the covered area."
+            },
+            {
+              "group": "societal",
+              "depth": null,
+              "reason": "Shootings and case clearance did not improve in either city, so no gain for residents is established."
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 6 November 2026.",
+        "record_fields": [
+          "ratings"
+        ],
+        "source_refs": [
+          "AIBD-1201-source-0001",
+          "AIBD-1201-source-0002",
+          "AIBD-1201-source-0003",
+          "AIBD-1201-source-0004"
+        ],
+        "reviewed_on": "2026-11-06"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Organizations: 2. Society: Not assessed."
+      }
+    },
+    "assessments[].display_confidence": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "confidence": "high",
+          "evidence_word": "found",
+          "claim_status": "Found by an evaluation office",
+          "basis": "Sources: one independent evaluation report and the makers' other source. For the benefit itself, the cited sources include no independent study or research report.",
+          "interpretation": "Existing display rule preserved; the richer outcome-specific confidence question still needs review."
+        }
+      },
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Derived from the existing case display properties; not a new evidentiary judgment.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "assessments[].rationale": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "ratings": [
+            {
+              "group": "organizational",
+              "depth": 2,
+              "reason": "Kansas City officers reached shots-fired alerts about two minutes sooner than citizen calls and stopped closer to the gunfire, and NIBIN evidence collection was 30.4% higher in the covered area."
+            },
+            {
+              "group": "societal",
+              "depth": null,
+              "reason": "Shootings and case clearance did not improve in either city, so no gain for residents is established."
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "ratings"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "assessments[].rubric_version": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "assessments[].status_basis": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "assessments[].target": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "ratings": [
+            {
+              "group": "organizational",
+              "depth": 2,
+              "reason": "Kansas City officers reached shots-fired alerts about two minutes sooner than citizen calls and stopped closer to the gunfire, and NIBIN evidence collection was 30.4% higher in the covered area."
+            },
+            {
+              "group": "societal",
+              "depth": null,
+              "reason": "Shootings and case clearance did not improve in either city, so no gain for residents is established."
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "ratings"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "availability": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "brief": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "case_kind": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "case_links[]": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "claims[].evidence_links": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "claims[].evidence_strength": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "answer": "Found by an evaluation office. Sources: one independent evaluation report and the makers' other source. For the benefit itself, the cited sources include no independent study or research report.",
+          "evidence_word": "found",
+          "claim_status": "Found by an evaluation office"
+        }
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 6 November 2026.",
+        "record_fields": [
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-1201-source-0001",
+          "AIBD-1201-source-0002",
+          "AIBD-1201-source-0003",
+          "AIBD-1201-source-0004"
+        ],
+        "reviewed_on": "2026-11-06"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Found by an evaluation office. Sources: one independent evaluation report and the makers' other source. For the benefit itself, the cited sources include no independent study or research report."
+      }
+    },
+    "claims[].missingness": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "The authors recommend caution because of methodological limitations. ShotSpotter covers only about 1% of Kansas City, and Chicago's phased rollout left a 5-month intervention period with a very low baseline of crime events. In Kansas City the system did not significantly change evidence collection or the clearance of shootings. The study was a quasi-experiment, not a randomized trial."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 6 November 2026.",
+        "record_fields": [
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-1201-source-0001"
+        ],
+        "reviewed_on": "2026-11-06"
+      },
+      "review_state": "reviewed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The authors recommend caution because of methodological limitations. ShotSpotter covers only about 1% of Kansas City, and Chicago's phased rollout left a 5-month intervention period with a very low baseline of crime events. In Kansas City the system did not significantly change evidence collection or the clearance of shootings. The study was a quasi-experiment, not a randomized trial."
+      }
+    },
+    "claims[].proposition": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "cross_border_flows[]": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "decisions[].action_outcome": {
+      "state": "unresolved",
+      "family": "institutional decisions",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "decisions[].grounds": {
+      "state": "unresolved",
+      "family": "institutional decisions",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "decisions[].institution_task": {
+      "state": "unresolved",
+      "family": "institutional decisions",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "decisions[].success_criterion": {
+      "state": "unresolved",
+      "family": "institutional decisions",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "deployment_stage": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "classification": "routine use",
+          "answer": "The system was in routine use. Both cities have run the system since 2012, and Chicago expanded it to about 100 square miles in 2017 and 2018.",
+          "scope": "The period and activity described in the case."
+        }
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "record_fields": [
+          "account",
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-1201-source-0001"
+        ],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "The system was in routine use. Both cities have run the system since 2012, and Chicago expanded it to about 100 square miles in 2017 and 2018."
+      }
+    },
+    "economics[].amount": {
+      "state": "unresolved",
+      "family": "monetary observations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "economics[].costs[]": {
+      "state": "unresolved",
+      "family": "monetary observations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "economics[].counterfactual": {
+      "state": "unresolved",
+      "family": "monetary observations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "economics[].currency_price_basis": {
+      "state": "unresolved",
+      "family": "monetary observations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "economics[].gross_net": {
+      "state": "unresolved",
+      "family": "monetary observations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "economics[].measure_type": {
+      "state": "unresolved",
+      "family": "monetary observations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "economics[].period_unit": {
+      "state": "unresolved",
+      "family": "monetary observations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "economics[].realization": {
+      "state": "unresolved",
+      "family": "monetary observations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "economics[].recipient_payer": {
+      "state": "unresolved",
+      "family": "monetary observations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "economics[].return_payback": {
+      "state": "unresolved",
+      "family": "monetary observations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "economics[].valuation_method": {
+      "state": "unresolved",
+      "family": "monetary observations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "editorial.capture_quality": {
+      "state": "not_assessed",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "editorial.inclusion_decision": {
+      "state": "not_assessed",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "editorial.information_gaps": {
+      "state": "not_assessed",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "editorial.review_state": {
+      "state": "not_assessed",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].ai_uplift": {
+      "state": "unresolved",
+      "family": "evaluations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].comparator": {
+      "state": "unresolved",
+      "family": "evaluations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].design": {
+      "state": "unresolved",
+      "family": "evaluations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].effect": {
+      "state": "unresolved",
+      "family": "evaluations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].exposure": {
+      "state": "unresolved",
+      "family": "evaluations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].id": {
+      "state": "unresolved",
+      "family": "evaluations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].measurement_method": {
+      "state": "unresolved",
+      "family": "evaluations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].metric": {
+      "state": "unresolved",
+      "family": "evaluations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].reproduction_materials": {
+      "state": "unresolved",
+      "family": "evaluations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].setting_sample": {
+      "state": "unresolved",
+      "family": "evaluations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].uncertainty_limitations": {
+      "state": "unresolved",
+      "family": "evaluations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "external_references[]": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "paired_incident": {
+            "source": "City of Chicago Office of Inspector General",
+            "date": "2021-08-24",
+            "title": "The Chicago Police Department’s Use of ShotSpotter Technology",
+            "url": "https://igchicago.org/wp-content/uploads/2021/08/Chicago-Police-Departments-Use-of-ShotSpotter-Technology.pdf",
+            "severity": null,
+            "group": "organizational",
+            "basis": "Named by the benefit's sources: Chicago's Office of Inspector General found that of 41,830 ShotSpotter alerts with a recorded disposition between January 2020 and May 2021, 9.1% produced evidence of a gun-related criminal offense, and that the technology changed how some officers perceive and interact with people in the areas it covers. The NIJ-funded evaluation of the same Chicago deployment lists this report among its references, and found faster responses and more evidence collection but no fall in crime."
+          }
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Mapped from the revised AIBD record; see its revision history for the sources of the revision.",
+        "record_fields": [
+          "paired_incident"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "follow_up[]": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "later": {
+            "status": "withdrawn",
+            "date": "2026-11-02",
+            "note": "Chicago took ShotSpotter offline in 2024, as The Center Square reported in November 2026 while the city weighed a new pilot. No report was found on whether Kansas City kept its contract.",
+            "quote": "In 2024, the ShotSpotter technology around the city was taken offline as a fulfillment of a campaign promise from the mayor.",
+            "url": "https://www.thecentersquare.com/illinois/article_f3cae6f6-c6fd-4685-8f62-41379238db4b.html"
+          }
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Mapped from the revised AIBD record; see its revision history for the sources of the revision.",
+        "record_fields": [
+          "later"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "human_oversight": {
+      "state": "value_present",
+      "review_state": "reviewed",
+      "coverage": "partial",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Read from the benefit's account, the editor's statement of the system's part and the quoted sources on 7 November 2026.",
+        "record_fields": [
+          "account",
+          "ai_role",
+          "evidence"
+        ],
+        "source_refs": [],
+        "reviewed_on": "2026-11-07"
+      },
+      "display": {
+        "answer": "Staff at the Incident Review Center confirm each alert before it reaches police. Officers then respond to the confirmed alert."
+      },
+      "value": {
+        "kind": "text",
+        "text": "Staff at the Incident Review Center confirm each alert before it reaches police. Officers then respond to the confirmed alert."
+      }
+    },
+    "id": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "id": "AIBD-1201"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "id"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "infrastructure_dependencies[]": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "outcomes[].beneficiaries": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "outcomes[].beneficiary_count": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "outcomes[].benefit_type": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "benefit_type": "Reduced Task Time",
+          "taxonomy_note": "The gains found are sooner and closer arrival and more evidence collected, with no reduction in shootings."
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "benefit_type",
+          "taxonomy_note"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "outcomes[].claim": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "account": "ShotSpotter, now SoundThinking, sells gunshot detection with acoustic sensors and a machine-learning classifier. Staff at its Incident Review Center confirm each alert. Kansas City installed it over about 3.5 square miles in October 2012. Chicago reached about 100 square miles by May 2018. Eric Piza's team at Northeastern University evaluated both deployments for the National Institute of Justice in a report received in January 2024. The team compared locator data for alerts and citizen calls. It built synthetic control areas. It matched incidents with and without coverage. In Kansas City, officers reached shots-fired alerts in 266.82 s against 390.87 s for calls. They stopped 35.66 m from the gunfire against 54.62 m. NIBIN evidence collection was 30.4% higher in the covered area than in its control. In Chicago, firearms were 45% more likely to be recovered from fatal shootings in covered areas. Shootings did not fall in either city. Chicago's covered areas saw more shootings than their controls. Case clearance did not improve. The authors write that the procedural benefits did not translate to any meaningful improvements to crime control outcomes.",
+          "benefit_type": "Reduced Task Time"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "account",
+          "benefit_type"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "outcomes[].distribution": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "outcomes[].duration": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "outcomes[].id": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "outcomes[].stakeholder_group": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "ratings": [
+            {
+              "group": "organizational",
+              "depth": 2,
+              "reason": "Kansas City officers reached shots-fired alerts about two minutes sooner than citizen calls and stopped closer to the gunfire, and NIBIN evidence collection was 30.4% higher in the covered area."
+            },
+            {
+              "group": "societal",
+              "depth": null,
+              "reason": "Shootings and case clearance did not improve in either city, so no gain for residents is established."
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "ratings"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "outcomes[].status": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "benefit_status": "mixed"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "benefit_status"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "outcomes[].tradeoffs": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "ShotSpotter costs Kansas City between $227,500 and $315,000 a year and cost Chicago between $8.8M and $12.3M a year. In Kansas City, shots-fired calls in the covered area were 18% more likely to be classified as unfounded. In Chicago, covered areas saw on average 15.6 more fatal shootings than their controls over the intervention period."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 6 November 2026.",
+        "record_fields": [
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-1201-source-0001"
+        ],
+        "reviewed_on": "2026-11-06"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "ShotSpotter costs Kansas City between $227,500 and $315,000 a year and cost Chicago between $8.8M and $12.3M a year. In Kansas City, shots-fired calls in the covered area were 18% more likely to be classified as unfounded. In Chicago, covered areas saw on average 15.6 more fatal shootings than their controls over the intervention period."
+      }
+    },
+    "outcomes[].unexpected": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "unexpected": false,
+          "purpose": "ShotSpotter built its gunshot detection system to detect and locate outdoor gunfire with acoustic sensors and send police an alert for each confirmed incident."
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "unexpected",
+          "purpose"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "places[]": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "location": "Kansas City, Missouri and Chicago, Illinois, United States",
+          "developer_country": "United States",
+          "deployer_country": "United States"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "location",
+          "developer_country",
+          "deployer_country"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "publication_terms": {
+      "state": "not_assessed",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "purpose": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "purpose": "ShotSpotter built its gunshot detection system to detect and locate outdoor gunfire with acoustic sensors and send police an alert for each confirmed incident."
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "purpose"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "record_dates": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "date_observed": "2012-10-01",
+          "date_basis": "event",
+          "date_precision": "month",
+          "revisions": [
+            {
+              "date": "2026-11-01",
+              "change": "Added the record from the finding of Eric Piza's team at Northeastern University, reporting to the National Institute of Justice.",
+              "source": "https://www.ojp.gov/pdffiles1/nij/grants/308357.pdf",
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-01",
+              "change": "Placed the benefit under its broad categories and recorded its reach, duration, distribution and frequency from its sources.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-03",
+              "change": "Reworded the account in the house style. No fact changed.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-05",
+              "change": "Recorded the distribution of the benefit from its sources.",
+              "source": "https://www.ojp.gov/pdffiles1/nij/grants/308357.pdf",
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-06",
+              "change": "Recorded what happened later (unknown).",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-06",
+              "change": "Reworded a sentence that the second reading flagged.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-06",
+              "change": "Second reading: corrected the summary.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-12",
+              "change": "Dated the benefit by the day, month or year that its own text gives for the event.",
+              "source": "Editor's review",
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-12",
+              "change": "Recorded the later outcome in Chicago: The city took the system offline in 2024.",
+              "source": "https://www.thecentersquare.com/illinois/article_f3cae6f6-c6fd-4685-8f62-41379238db4b.html",
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-12-13",
+              "change": "Rewrote the headline and the description for a reader who knows none of the names in them. The facts and figures are unchanged.",
+              "source": null,
+              "editor": "AIBD"
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "date_observed",
+          "date_basis",
+          "date_precision",
+          "revisions"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "replication.attempts[]": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "replication.conditions": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "replication": {
+            "produced_by": [
+              "Acoustic sensors covered about 3.5 square miles of Kansas City from October 2012 and about 100 square miles of Chicago by May 2018.",
+              "ShotSpotter's acoustic experts reviewed each detection before an alert went to police.",
+              "Officers were dispatched to alerts as they were to citizen calls, and patrol-car locator data recorded their movements."
+            ],
+            "must_hold": [
+              "Sensors must cover the area where the gunfire occurs.",
+              "Police must dispatch officers to the alerts and collect evidence at the scene."
+            ],
+            "echoes": []
+          }
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "replication"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "revision_history[]": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "revisions": [
+            {
+              "date": "2026-11-01",
+              "change": "Added the record from the finding of Eric Piza's team at Northeastern University, reporting to the National Institute of Justice.",
+              "source": "https://www.ojp.gov/pdffiles1/nij/grants/308357.pdf",
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-01",
+              "change": "Placed the benefit under its broad categories and recorded its reach, duration, distribution and frequency from its sources.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-03",
+              "change": "Reworded the account in the house style. No fact changed.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-05",
+              "change": "Recorded the distribution of the benefit from its sources.",
+              "source": "https://www.ojp.gov/pdffiles1/nij/grants/308357.pdf",
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-06",
+              "change": "Recorded what happened later (unknown).",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-06",
+              "change": "Reworded a sentence that the second reading flagged.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-06",
+              "change": "Second reading: corrected the summary.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-12",
+              "change": "Dated the benefit by the day, month or year that its own text gives for the event.",
+              "source": "Editor's review",
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-12",
+              "change": "Recorded the later outcome in Chicago: The city took the system offline in 2024.",
+              "source": "https://www.thecentersquare.com/illinois/article_f3cae6f6-c6fd-4685-8f62-41379238db4b.html",
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-12-13",
+              "change": "Rewrote the headline and the description for a reader who knows none of the names in them. The facts and figures are unchanged.",
+              "source": null,
+              "editor": "AIBD"
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "revisions"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "sector": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "domain": "Policing (gunfire detection)"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "domain"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "sources[].access_version": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "sources[].citation_locator": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "evidence": [
+            {
+              "kind": "evaluation report",
+              "citation": "Piza, Eric L., George O. Mohler, Jeremy G. Carter, David N. Hatten, Nathan T. Connealy, Rachael Arietti, Jisoo Cho and Emily Castillo. The Impact of Gunshot Detection Technology on Gun Violence in Kansas City and Chicago: A Multi-Pronged Evaluation. Final report to the National Institute of Justice, award 2019-R2-CX-0004, document 308357, January 2024.",
+              "title": "The Impact of Gunshot Detection Technology on Gun Violence in Kansas City and Chicago: A Multi-Pronged Evaluation",
+              "url": "https://www.ojp.gov/pdffiles1/nij/grants/308357.pdf",
+              "date": "2024-01-01",
+              "written_by": "independent",
+              "quote": "GDT seems to positively impact a number of procedural aspects of police response to gun fire. GDT further demonstrates a positive influence on evidence collection. Unfortunately, these procedural benefits did not translate to any meaningful improvements to crime control outcomes."
+            },
+            {
+              "kind": "evaluation report",
+              "citation": "Piza, Eric L., George O. Mohler, Jeremy G. Carter, David N. Hatten, Nathan T. Connealy, Rachael Arietti, Jisoo Cho and Emily Castillo. The Impact of Gunshot Detection Technology on Gun Violence in Kansas City and Chicago: A Multi-Pronged Evaluation. Final report to the National Institute of Justice, award 2019-R2-CX-0004, document 308357, January 2024.",
+              "title": "The Impact of Gunshot Detection Technology on Gun Violence in Kansas City and Chicago: A Multi-Pronged Evaluation",
+              "url": "https://www.ojp.gov/pdffiles1/nij/grants/308357.pdf",
+              "date": "2024-01-01",
+              "written_by": "independent",
+              "quote": "NIBIN evidence collection was 30.4% higher in the GDT target area than the weighted control area."
+            },
+            {
+              "kind": "evaluation report",
+              "citation": "Piza, Eric L., George O. Mohler, Jeremy G. Carter, David N. Hatten, Nathan T. Connealy, Rachael Arietti, Jisoo Cho and Emily Castillo. The Impact of Gunshot Detection Technology on Gun Violence in Kansas City and Chicago: A Multi-Pronged Evaluation. Final report to the National Institute of Justice, award 2019-R2-CX-0004, document 308357, January 2024.",
+              "title": "The Impact of Gunshot Detection Technology on Gun Violence in Kansas City and Chicago: A Multi-Pronged Evaluation",
+              "url": "https://www.ojp.gov/pdffiles1/nij/grants/308357.pdf",
+              "date": "2024-01-01",
+              "written_by": "independent",
+              "quote": "Firearms were 45% more likely to be recovered from fatal shooting incidents occurring within the GDT target area as compared to the control area."
+            },
+            {
+              "kind": "other",
+              "citation": "SoundThinking. ShotSpotter Gunshot Detection System, product page.",
+              "title": "ShotSpotter Gunshot Detection System",
+              "url": "https://www.soundthinking.com/law-enforcement/gunshot-detection-technology/",
+              "date": null,
+              "written_by": "makers",
+              "quote": "If an incident is created and sent to our Incident Review Center the short audio snippet is stored permanently for evidentiary purposes as well as to train the machine learning model.",
+              "supports_benefit": false
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "evidence"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "sources[].id": {
+      "state": "value_present",
+      "value": {
+        "kind": "identifiers",
+        "identifiers": [
+          "AIBD-1201-source-0001",
+          "AIBD-1201-source-0002",
+          "AIBD-1201-source-0003",
+          "AIBD-1201-source-0004"
+        ],
+        "role": "Existing evidence items, in their original order"
+      },
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Stable within the fingerprinted record version; no source content or source review has been added.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "complete"
+    },
+    "sources[].language": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "sources[].relationship": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "evidence": [
+            {
+              "kind": "evaluation report",
+              "citation": "Piza, Eric L., George O. Mohler, Jeremy G. Carter, David N. Hatten, Nathan T. Connealy, Rachael Arietti, Jisoo Cho and Emily Castillo. The Impact of Gunshot Detection Technology on Gun Violence in Kansas City and Chicago: A Multi-Pronged Evaluation. Final report to the National Institute of Justice, award 2019-R2-CX-0004, document 308357, January 2024.",
+              "title": "The Impact of Gunshot Detection Technology on Gun Violence in Kansas City and Chicago: A Multi-Pronged Evaluation",
+              "url": "https://www.ojp.gov/pdffiles1/nij/grants/308357.pdf",
+              "date": "2024-01-01",
+              "written_by": "independent",
+              "quote": "GDT seems to positively impact a number of procedural aspects of police response to gun fire. GDT further demonstrates a positive influence on evidence collection. Unfortunately, these procedural benefits did not translate to any meaningful improvements to crime control outcomes."
+            },
+            {
+              "kind": "evaluation report",
+              "citation": "Piza, Eric L., George O. Mohler, Jeremy G. Carter, David N. Hatten, Nathan T. Connealy, Rachael Arietti, Jisoo Cho and Emily Castillo. The Impact of Gunshot Detection Technology on Gun Violence in Kansas City and Chicago: A Multi-Pronged Evaluation. Final report to the National Institute of Justice, award 2019-R2-CX-0004, document 308357, January 2024.",
+              "title": "The Impact of Gunshot Detection Technology on Gun Violence in Kansas City and Chicago: A Multi-Pronged Evaluation",
+              "url": "https://www.ojp.gov/pdffiles1/nij/grants/308357.pdf",
+              "date": "2024-01-01",
+              "written_by": "independent",
+              "quote": "NIBIN evidence collection was 30.4% higher in the GDT target area than the weighted control area."
+            },
+            {
+              "kind": "evaluation report",
+              "citation": "Piza, Eric L., George O. Mohler, Jeremy G. Carter, David N. Hatten, Nathan T. Connealy, Rachael Arietti, Jisoo Cho and Emily Castillo. The Impact of Gunshot Detection Technology on Gun Violence in Kansas City and Chicago: A Multi-Pronged Evaluation. Final report to the National Institute of Justice, award 2019-R2-CX-0004, document 308357, January 2024.",
+              "title": "The Impact of Gunshot Detection Technology on Gun Violence in Kansas City and Chicago: A Multi-Pronged Evaluation",
+              "url": "https://www.ojp.gov/pdffiles1/nij/grants/308357.pdf",
+              "date": "2024-01-01",
+              "written_by": "independent",
+              "quote": "Firearms were 45% more likely to be recovered from fatal shooting incidents occurring within the GDT target area as compared to the control area."
+            },
+            {
+              "kind": "other",
+              "citation": "SoundThinking. ShotSpotter Gunshot Detection System, product page.",
+              "title": "ShotSpotter Gunshot Detection System",
+              "url": "https://www.soundthinking.com/law-enforcement/gunshot-detection-technology/",
+              "date": null,
+              "written_by": "makers",
+              "quote": "If an incident is created and sent to our Incident Review Center the short audio snippet is stored permanently for evidentiary purposes as well as to train the machine learning model.",
+              "supports_benefit": false
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "evidence"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "sources[].upstream_sources": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "strategic_assessments[]": {
+      "state": "unresolved",
+      "family": "strategic assessments",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "summary": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "summary": "In an evaluation funded by the National Institute of Justice, Kansas City police reached alerts from the gunshot detector ShotSpotter in 266.82 seconds against 390.87 seconds for citizen calls. Collection for NIBIN (a ballistic evidence network) ran 30.4% above control, although crime did not fall.",
+          "account": "ShotSpotter, now SoundThinking, sells gunshot detection with acoustic sensors and a machine-learning classifier. Staff at its Incident Review Center confirm each alert. Kansas City installed it over about 3.5 square miles in October 2012. Chicago reached about 100 square miles by May 2018. Eric Piza's team at Northeastern University evaluated both deployments for the National Institute of Justice in a report received in January 2024. The team compared locator data for alerts and citizen calls. It built synthetic control areas. It matched incidents with and without coverage. In Kansas City, officers reached shots-fired alerts in 266.82 s against 390.87 s for calls. They stopped 35.66 m from the gunfire against 54.62 m. NIBIN evidence collection was 30.4% higher in the covered area than in its control. In Chicago, firearms were 45% more likely to be recovered from fatal shootings in covered areas. Shootings did not fall in either city. Chicago's covered areas saw more shootings than their controls. Case clearance did not improve. The authors write that the procedural benefits did not translate to any meaningful improvements to crime control outcomes."
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "summary",
+          "account"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "systems[].autonomy_permissions": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "systems[].component_role": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "systems[].deployment_configuration": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "systems[].inputs_outputs": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "systems[].model_name": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "systems[].model_version": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "systems[].product_name": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "system": "ShotSpotter gunshot detection technology (GDT), with alerts confirmed at the Real-Time Incident Review Center"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "system"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "systems[].provider": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "taxonomy_crosswalks[]": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "title": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "title": "An NIJ-funded evaluation shows that ShotSpotter alerts brought Kansas City police to gunfire sooner and raised evidence recovery in both cities, with no gain in crime control",
+          "headline": "AI gunshot detection gets police to gunfire sooner but crime does not fall"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "title",
+          "headline"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "version": {
+      "state": "value_present",
+      "value": {
+        "kind": "identifiers",
+        "identifiers": [
+          "87ad11ed3bba6164c9f09a5289091ec0a43d86d925a22eb82b544c9cfbf4dd8d"
+        ],
+        "role": "SHA-256 of normalized original case data"
+      },
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Deterministic content version assigned by the local migration.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "complete"
+    },
+    "workflow": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "account": "ShotSpotter, now SoundThinking, sells gunshot detection with acoustic sensors and a machine-learning classifier. Staff at its Incident Review Center confirm each alert. Kansas City installed it over about 3.5 square miles in October 2012. Chicago reached about 100 square miles by May 2018. Eric Piza's team at Northeastern University evaluated both deployments for the National Institute of Justice in a report received in January 2024. The team compared locator data for alerts and citizen calls. It built synthetic control areas. It matched incidents with and without coverage. In Kansas City, officers reached shots-fired alerts in 266.82 s against 390.87 s for calls. They stopped 35.66 m from the gunfire against 54.62 m. NIBIN evidence collection was 30.4% higher in the covered area than in its control. In Chicago, firearms were 45% more likely to be recovered from fatal shootings in covered areas. Shootings did not fall in either city. Chicago's covered areas saw more shootings than their controls. Case clearance did not improve. The authors write that the procedural benefits did not translate to any meaningful improvements to crime control outcomes.",
+          "replication": {
+            "produced_by": [
+              "Acoustic sensors covered about 3.5 square miles of Kansas City from October 2012 and about 100 square miles of Chicago by May 2018.",
+              "ShotSpotter's acoustic experts reviewed each detection before an alert went to police.",
+              "Officers were dispatched to alerts as they were to citizen calls, and patrol-car locator data recorded their movements."
+            ],
+            "must_hold": [
+              "Sensors must cover the area where the gunfire occurs.",
+              "Police must dispatch officers to the alerts and collect evidence at the scene."
+            ],
+            "echoes": []
+          }
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "account",
+          "replication"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    }
+  },
+  "curation_complete": false
+}

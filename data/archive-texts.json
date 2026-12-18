@@ -1,0 +1,168 @@
+{
+  "_note": "Descriptions of the AIBD for its archive copies and its data descriptors. Each fact has one key, and each page is assembled from whole keys, so that no page says a thing twice. Sentences are kept one per item.",
+  "abstract": "The Artificial Intelligence Benefits Database (AIBD) documents the benefits of artificial intelligence around the world.",
+  "abstract_count": "It contains {count} benefits, located in {countries} countries, dated from {first} to {last}.",
+  "origin": [
+    "A benefit of AI is a good that a beneficiary received with the help of an identifiable AI system.",
+    "A good that a beneficiary is meant to receive is admitted as well, and its status is then marked as intended.",
+    "A system counts as AI when it learned from data how to produce its outputs, which excludes software that only follows rules written by people.",
+    "A benefit is admitted only when its sources show what the system contributed to the good.",
+    "Candidates are found through searches, among the sources of benefits already admitted, and in collections that others have published.",
+    "Readers may propose a benefit as well.",
+    "Each claim is then followed back to the study or report in which it first appeared, and a study that is repeated in several sources is counted once.",
+    "A further source is retained only for a fact that is absent from the others.",
+    "Where an original cannot be read, the work through which it is known is cited in its place."
+  ],
+  "raw_data": [
+    "The sources of each benefit are given in the field evidence."
+  ],
+  "characteristic": [
+    "Each source is marked according to its author.",
+    "The parties to a benefit include the makers of its system, and any author who is not a party counts as independent.",
+    "An author whose ties are unknown is never treated as independent.",
+    "A source supports a benefit only when its authors credit the AI system with at least part of it.",
+    "The grade of a benefit derives from its strongest source.",
+    "The grade “found” means that a body with authority found the benefit.",
+    "The grade “studied” means that independent researchers studied the benefit.",
+    "The grade “reported” means that an independent outlet reported the benefit.",
+    "The grade “claimed” means that only the parties support the benefit.",
+    "Each benefit is one of five kinds, which are defined in the guide.",
+    "Each benefit has a status, from intended to realized, according to how far it has happened, and a stage of use, from proposed to retired.",
+    "What the system contributed is assessed separately from whether the benefit happened.",
+    "The depth of a benefit is rated from 1 to 5 for each kind of beneficiary, with a stated reason.",
+    "A beneficiary is a person, an organization or society.",
+    "The benefits are drawn from many sectors.",
+    "Magnitude is computed within the framework of SCSP and Johns Hopkins APL (2023, Appendix 2), from six inputs, each of which is a fact quoted from the benefit’s own sources.",
+    "A benefit is dated to when it happened, if that date is in a source.",
+    "The place of each benefit, where it is known, is given in the field location.",
+    "Sources about the same benefit are kept together under that benefit."
+  ],
+  "missing_data": [
+    "An outcome that the sources do not show as realized receives no depth.",
+    "Magnitude appears only where all six of its inputs are documented.",
+    "Where the date of a benefit is in no source, it is dated by the first available date on a fixed list, which is in the guide, and the kind of date is stated for each benefit."
+  ],
+  "limitations": [
+    "A count of benefits is not a count of people.",
+    "Since the AIBD contains only benefits, it has no denominator: Nobody can infer from it how often AI succeeds, what AI is worth in total, or whether the goods of AI outweigh its harms.",
+    "Nor were the benefits sampled uniformly: Since they come from published sources, a benefit that nobody wrote about is missing."
+  ],
+  "preprocessing": [
+    "Before an edition is published, it passes automated checks: Every quotation is matched to its source by a program, and the data files are validated against schema.json."
+  ],
+  "biases": [
+    "Of the {benefits} benefits, {claimed} are supported only by their own parties.",
+    "{places}",
+    "{sector} is the largest sector, with {sector_count} benefits.",
+    "Of the {sources} sources, {translated} are quoted in translation from another language."
+  ],
+  "biases_places": {
+    "majority": "More than half of the benefits whose place is known happened in {names}.",
+    "count": "Of the {placed} benefits whose place is known, {count} happened in {names}."
+  },
+  "use_cases": [
+    "The AIBD is meant for finding benefits of AI and for checking each one against its sources.",
+    "The benefits can be filtered by sector, place, beneficiary and grade."
+  ],
+  "social_impact": [
+    "Making the good of AI visible can show which uses work, and for whom.",
+    "A list of benefits can also be read as praise for the systems on it.",
+    "For that reason the grade of each benefit shows who supports it, and a maker’s own account never passes for independent evidence."
+  ],
+  "personal_information": [
+    "Since 31 October 2026, private individuals have not been named in the benefits.",
+    "Each such person is described by role, for instance as “the patient.”",
+    "For people in the European Union and the United Kingdom, the legal basis is legitimate interests, under Article 6(1)(f) of the General Data Protection Regulation.",
+    "Each benefit includes only the details that are needed."
+  ],
+  "communities": [
+    "Some benefits concern Indigenous peoples.",
+    "A community that is described in a benefit can ask for a correction or for the removal of that benefit, and the editor follows the community’s request."
+  ],
+  "preservation": [
+    "Every file of each edition has a checksum.",
+    "The number and the address of a benefit never change."
+  ],
+  "citations": [
+    "Each source has a citation with its web address, and most have a quotation from the work.",
+    "Some links to sources have a person’s name in their address, and these links are kept so that readers can check the source."
+  ],
+  "requests": [
+    "A person who can be recognized in a benefit can ask for a change in the way that is described on the privacy page of the AIBD.",
+    "When such a request concerns this archive, the version that has the name is withdrawn from public view."
+  ],
+  "formats": [
+    "The data come as JSON, and each table comes as CSV.",
+    "Every benefit conforms to the JSON Schema in schema.json, and the definition of each field is in the file requirements.json.",
+    "Each row of records.csv is one benefit, and each row of ratings.csv has the depth of one benefit for one kind of beneficiary.",
+    "Each field and its meaning are on the page “What the fields mean.”",
+    "The file manifest.json has a SHA-256 checksum for each file of the edition, together with a code for the version of each benefit, which changes whenever the content of that benefit changes."
+  ],
+  "editions": [
+    "The name of each edition is its date, followed by a checksum of its files.",
+    "Each new edition replaces the one before it as the public version of this archive copy.",
+    "Each benefit has one number, which stays the same when the benefit is corrected."
+  ],
+  "license": [
+    "The license is CC BY 4.0.",
+    "The marks of other organizations in the files of the website belong to those organizations."
+  ],
+  "data_sources": [
+    "Published works about AI systems. The sources of each benefit are given in the field evidence.",
+    "International Telecommunication Union. AI for Good: Innovate for Impact. Reports of 2024, 2025 and 2026.",
+    "International Telecommunication Union. 2025. United Nations Activities on Artificial Intelligence (AI) 2024.",
+    "International Research Centre on Artificial Intelligence under the auspices of UNESCO. IRCAI Global Top 100. Rounds of 2021, 2022 and 2025.",
+    "IndiaAI Mission, Government of India. 2026. Casebooks on the impact of AI in agriculture, gender empowerment, accessibility, energy, health and education. India AI Impact Summit.",
+    "GSMA. 2024. AI for Africa: Use cases delivering impact.",
+    "Local Government Association. AI case studies by councils in the United Kingdom.",
+    "University of Texas. AI Opportunity Inventory.",
+    "The sources of the deployments and studies that are named in McKinsey’s two reports on AI for social good."
+  ],
+  "derived_from": [
+    {
+      "name": "Published works about AI systems"
+    },
+    {
+      "name": "AI for Good Innovate for Impact Final Report 2024",
+      "author": "International Telecommunication Union",
+      "datePublished": "2024"
+    },
+    {
+      "name": "AI for Good: Innovate for Impact",
+      "author": "International Telecommunication Union",
+      "datePublished": "2025"
+    },
+    {
+      "name": "AI for Good Innovate for Impact Interim Report 2026",
+      "author": "International Telecommunication Union",
+      "datePublished": "2026"
+    },
+    {
+      "name": "United Nations Activities on Artificial Intelligence (AI) 2024",
+      "author": "International Telecommunication Union",
+      "datePublished": "2025"
+    },
+    {
+      "name": "IRCAI Global Top 100",
+      "author": "International Research Centre on Artificial Intelligence under the auspices of UNESCO"
+    },
+    {
+      "name": "Casebooks on the impact of AI, India AI Impact Summit",
+      "author": "IndiaAI Mission, Government of India",
+      "datePublished": "2026"
+    },
+    {
+      "name": "AI for Africa: Use cases delivering impact",
+      "author": "GSMA",
+      "datePublished": "2024"
+    },
+    {
+      "name": "AI case studies by councils in the United Kingdom",
+      "publisher": "Local Government Association"
+    },
+    {
+      "name": "AI Opportunity Inventory",
+      "publisher": "University of Texas"
+    }
+  ]
+}

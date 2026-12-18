@@ -1,0 +1,157 @@
+/* Field definitions and public assessments. */
+.fields-document{max-width:800px;margin:54px auto 90px;font-size:1.04rem;line-height:1.65}
+.fields-document h1{font-family:var(--serif,Newsreader,Georgia,serif);font-size:clamp(2.5rem,6vw,4rem);font-weight:400;line-height:1.08;margin:14px 0 20px}
+.fields-eyebrow{font-size:.8rem;color:#666}
+.fields-document .fields-lede{font-size:1.55rem;line-height:1.45;max-width:650px}
+.fields-document h2{font-size:1.35rem;margin:46px 0 16px}
+.fields-states>div,.field-catalog-group dl>div{padding:14px 0;border-bottom:var(--rule-width) solid var(--rule)}
+.fields-states dt,.field-catalog-group dt{font-weight:600;font-size:.95rem}
+.fields-states dd,.field-catalog-group dd{margin:5px 0 0;font-size:.95rem;color:#4b4b4b}
+.field-catalog-group{margin:34px 0}
+.field-catalog-group h3{font:400 1.55rem var(--serif)}
+.field-catalog-group h3 span{font:400 .8rem var(--sans);color:var(--ink-3);padding-left:8px}
+.profile-intro,.profile-definition,.profile-explanation{font-size:.86rem;line-height:1.6;color:#555}
+.assessment-heading{padding-bottom:20px;border-bottom:var(--rule-width) solid var(--rule)}
+.assessment-states{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px 24px;margin:20px 0;font-size:.86rem}
+.assessment-states>div{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+.assessment-states dt{color:#555}
+.assessment-states dd{margin:0;font-family:var(--sans)}
+.assessment-case{font:400 clamp(1.35rem,3vw,1.8rem)/1.3 var(--serif)}
+.assessment-case a{color:inherit}
+.profile-group h2{font:400 1.65rem/1.3 var(--serif);margin-top:42px}
+.profile-field{padding:20px 0;border-top:var(--rule-width) solid var(--rule);scroll-margin-top:24px}
+.profile-field-heading{display:flex;align-items:baseline;justify-content:space-between;gap:20px;margin-bottom:8px}
+.profile-field-heading h3{font:600 .95rem/1.45 var(--sans);margin:0}
+.profile-state{font-size:.75rem;line-height:1.45;color:#696969;max-width:165px;text-align:right;flex-shrink:0}
+.state-value_present{color:#315748}
+.state-unresolved{color:#815519}
+.profile-definition{margin:0 0 12px}
+.profile-values{font-size:.88rem;line-height:1.55;margin:8px 0 16px}
+.profile-values>div{margin:10px 0}
+.profile-values dt{font-size:.74rem;color:#666}
+.profile-values dd{margin:3px 0 0;overflow-wrap:anywhere}
+.profile-values .profile-values{margin:4px 0 12px;padding-left:14px;border-left:var(--rule-width) solid var(--rule)}
+.profile-list{padding-left:20px;margin:8px 0}
+.profile-list>li{margin:9px 0}
+.profile-answer{font-size:.95rem;line-height:1.6;margin:12px 0 18px;overflow-wrap:anywhere}
+.profile-review{display:flex;flex-wrap:wrap;gap:8px 24px;margin:14px 0;font-size:.76rem;line-height:1.5}
+.profile-review>div{display:flex;gap:8px}
+.profile-review dt{color:#666}
+.profile-review dd{margin:0}
+.profile-evidence{margin-top:16px}
+.profile-evidence h4{font:500 .75rem/1.5 var(--sans);margin:0;color:#666}
+.profile-evidence .profile-values{font-size:.8rem;margin:4px 0 0}
+.profile-evidence .profile-values dt{font-size:.72rem}
+.profile-return{border-top:var(--rule-width) solid var(--rule);padding-top:24px;margin-top:36px}
+@media(max-width:600px){
+  .fields-document{margin:30px 0 54px}
+  .fields-document .fields-lede{font-size:1.3rem}
+  .profile-field-heading{display:block}
+  .profile-state{display:block;margin-top:5px;max-width:none;text-align:left}
+  .profile-values .profile-values{padding-left:10px}
+}
+
+/* Review states and qualifications, defined in words on the fields page. */
+.review-qualification-legend { margin:18px 0; }
+.review-qualification-legend>div { display:grid; grid-template-columns:11rem minmax(0,1fr); gap:20px; margin:12px 0; }
+.review-qualification-legend dt { font-weight:500; }
+.review-qualification-legend dd { margin:0; }
+@media(max-width:600px) {
+ .review-qualification-legend>div { grid-template-columns:minmax(0,1fr); gap:3px; }
+}
+
+/* A record page opens with its findings and the evidence for them, then the
+   facts, the account, the sources and the remaining fields that hold answers. */
+.record-fields-page .record-head { padding:24px 0 22px; }
+.record-fields-page .record-head h1 { max-width:30ch; margin:0 0 14px; font-size:clamp(30px,3vw,42px); line-height:1.16; text-wrap:balance; overflow-wrap:break-word; }
+.record-fields-page .record-head .sum { max-width:62ch; margin:0; color:var(--ink-2); font:19px/1.5 var(--serif); text-wrap:pretty; }
+.record-findings,.record-verdict,.record-links,.record-facts,.record-account,.record-references,.record-details,.record-cite { border-top:var(--rule-width) solid var(--rule); }
+.record-findings { padding:16px 0 14px; }
+.findings { margin:0; padding:0; list-style:none; }
+.finding,.record-verdict>div,.field-row { display:grid; grid-template-columns:minmax(150px,11.5rem) minmax(0,1fr); gap:24px; }
+.finding { grid-template-columns:minmax(150px,max-content) minmax(0,1fr); }
+.finding-mark { white-space:nowrap; }
+.finding { padding:8px 0; scroll-margin-top:24px; }
+.finding-marks { min-width:0; }
+.finding-mark { display:flex; align-items:center; gap:8px; max-width:none; margin:0; font:15px/25px var(--sans); }
+.finding-mark .mk { flex:none; }
+.finding-depth { font-weight:600; }
+.finding-group { color:var(--ink-2); }
+.finding-text { max-width:68ch; margin:0; font:16px/25px var(--sans); text-wrap:pretty; }
+.finding-text strong { font-weight:600; }
+.source-number,.field-source-links a { color:var(--accent); font-size:12px; line-height:1; vertical-align:super; text-decoration:none; white-space:nowrap; }
+.depth-key { margin:8px 0 0; color:var(--ink-3); font:13px/20px var(--sans); max-width:none; }
+.depth-key a,.record-verdict dt a { color:inherit; }
+.record-verdict { margin:0; padding:12px 0 10px; }
+.record-verdict>div { padding:7px 0; }
+.record-verdict dt { color:var(--ink-2); font:500 14px/24px var(--sans); }
+.record-verdict dd { min-width:0; max-width:68ch; margin:0; font:15px/24px var(--sans); text-wrap:pretty; overflow-wrap:break-word; }
+.record-verdict dd p { max-width:none; margin:0; }
+.grade-scale { display:flex; flex-wrap:wrap; gap:2px 18px; }
+.grade { color:#696969; }
+.grade-current { color:var(--ink); font-weight:600; }
+.comparison-basis { color:var(--ink-2); }
+.record-links { display:flex; flex-wrap:wrap; align-items:center; gap:4px 24px; max-width:none; margin:0; padding:4px 0; font:14px/22px var(--sans); }
+.record-links a,.record-links button,.cite-tools a,.cite-tools button { display:inline-flex; align-items:center; min-height:44px; color:var(--accent); }
+.record-facts { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); column-gap:40px; margin:0; padding:14px 0; }
+.record-facts>div { display:grid; grid-template-columns:minmax(110px,9rem) minmax(0,1fr); gap:16px; padding:6px 0; }
+.record-facts dt { color:var(--ink-2); font:500 14px/23px var(--sans); }
+.record-facts dd { min-width:0; margin:0; font:15px/23px var(--sans); overflow-wrap:break-word; }
+.record-account,.record-references,.record-details,.record-cite { padding:28px 0; }
+.record-account h2,.record-references h2,.record-details h2,.record-cite h2 { margin:0 0 16px; font:500 24px/32px var(--serif); }
+.record-account>p { max-width:68ch; font:16px/26px var(--sans); text-wrap:pretty; }
+.record-fields-body { min-width:0; }
+.details-group { margin:24px 0 4px; font:600 15px/24px var(--sans); }
+.details-group:first-of-type { margin-top:0; }
+.field-rows { margin:0; }
+.field-row { padding:8px 0; scroll-margin-top:24px; }
+.field-row dt { color:var(--ink-2); font:500 14px/23px var(--sans); overflow-wrap:break-word; }
+.field-row dd { min-width:0; margin:0; }
+.field-row p { max-width:68ch; margin:0; text-wrap:pretty; }
+.field-answer { font:15px/24px var(--sans); overflow-wrap:break-word; }
+.field-row .field-editor-note { margin-top:6px; color:var(--ink-2); font-size:13px; line-height:21px; }
+.field-editor-note em { font-style:italic; }
+.field-row .field-related-link { margin-top:6px; font-size:14px; line-height:22px; overflow-wrap:anywhere; }
+.field-identity { display:inline-flex; align-items:center; gap:8px; max-width:100%; vertical-align:middle; line-height:24px; }
+.field-identity img { display:block; flex:none; object-fit:contain; margin:0; }
+.field-identity>span { min-width:0; }
+.open-questions { max-width:72ch; margin:16px 0 0; color:var(--ink-3); font:14px/22px var(--sans); }
+.compact-sources { margin:0; padding-left:26px; font-size:14px; line-height:23px; }
+.compact-sources li { padding:0 0 18px 8px; scroll-margin-top:24px; }
+.compact-sources p { max-width:78ch; margin:0; overflow-wrap:anywhere; text-wrap:pretty; }
+.compact-sources .source-note { margin-top:6px; color:var(--ink-2); }
+.compact-sources li::marker { color:var(--ink-3); font:12px/23px var(--mono); }
+.source-passages blockquote { max-width:72ch; margin:8px 0 0; padding-left:14px; border-left:var(--rule-width) solid var(--rule); color:var(--ink-2); font:15px/23px var(--serif); }
+.cite-text { max-width:72ch; margin:0 0 4px; font:15px/24px var(--sans); overflow-wrap:anywhere; }
+.cite-tools { display:flex; flex-wrap:wrap; align-items:center; gap:2px 22px; max-width:none; margin:0; font:14px/22px var(--sans); }
+.copy-status { min-height:22px; margin:0; color:var(--ink-2); font:14px/22px var(--sans); }
+.sidenotes li { overflow-wrap:anywhere; }
+@media(max-width:800px) {
+ .record-facts { grid-template-columns:minmax(0,1fr); }
+ .finding,.record-verdict>div,.field-row { grid-template-columns:minmax(120px,9rem) minmax(0,1fr); gap:20px; }
+ .finding-mark { white-space:normal; }
+}
+@media(max-width:600px) {
+ .record-fields-page .record-head { padding:16px 0 20px; }
+ .record-fields-page .record-head h1 { font-size:clamp(28px,7.4vw,34px); line-height:1.18; }
+ .record-fields-page .record-head .sum { font-size:clamp(1rem,4.35vw,1.125rem); line-height:1.55; }
+ .finding,.record-verdict>div,.record-facts>div,.field-row { grid-template-columns:minmax(0,1fr); gap:2px; }
+ .finding { padding:10px 0; }
+ .finding-marks { display:flex; flex-wrap:wrap; gap:0 18px; }
+ .record-account h2,.record-references h2,.record-details h2,.record-cite h2 { margin-bottom:14px; font-size:22px; line-height:29px; }
+ .record-account,.record-references,.record-details,.record-cite { padding:24px 0; }
+ .compact-sources { padding-left:21px; }
+ .compact-sources li { padding-left:5px; }
+}
+@media print {
+ .record-links,.cite-tools,.copy-status { display:none !important; }
+ .finding,.record-verdict>div,.record-facts>div,.field-row { break-inside:avoid; }
+ .record-account h2,.record-references h2,.record-details h2,.record-cite h2 { break-after:avoid; }
+}
+.comparison-figures { margin:6px 0 0; }
+.comparison-figures>div { display:grid; grid-template-columns:9.5rem minmax(0,1fr); gap:12px; }
+.comparison-figures dt { color:var(--ink-2); font:14px/24px var(--sans); }
+.comparison-figures dd { margin:0; }
+@media(max-width:600px) { .comparison-figures>div { grid-template-columns:minmax(0,1fr); gap:0; } }
+.nowrap { white-space: nowrap; }
+

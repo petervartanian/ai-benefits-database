@@ -1,0 +1,69 @@
+{% extends "base.html" %}
+{% set page = page_key|default('broad') %}
+{% import "_formulas.html" as formula %}
+{% set page_description = page_words|default("The kinds of good that AI did, with the magnitude of each.") %}
+{% block title %}{{ page_heading|default('Broad benefits') }} - {{ site.name }}{% endblock %}
+{% block styles %}
+<style>
+.broad { max-width: 52rem; margin: 0 auto; padding: 24px 0 12px; }
+.broad h1 { font-size: var(--t-h1); line-height: var(--l-h1); margin-bottom: 16px; }
+.broad-lede { font-family: var(--serif); font-size: var(--t-lede); line-height: var(--l-lede); color: var(--ink); margin-bottom: 28px; }
+.broad-lens-note { margin: 0 0 16px; color: var(--ink-2); font: 14px/22px var(--sans); max-width: 44rem; }
+.broad-table { width: 100%; border-collapse: collapse; margin: 0 0 8px; font-size: 0.95em; }
+.broad-table th, .broad-table td { padding: 9px 0; border-bottom: var(--rule-width) solid var(--rule); text-align: left; vertical-align: baseline; font: 400 15px/22px var(--sans); }
+.broad-table thead th { color: var(--ink-2); font-size: 13px; }
+.broad-table tbody th { padding-right: 16px; }
+.broad-table .num { text-align: right; white-space: nowrap; padding-left: 16px; font-variant-numeric: tabular-nums; }
+.broad-table tr { scroll-margin-top: 24px; }
+.broad-none { color: var(--ink-3); }
+.broad-formula { margin: -6px 0 2px; overflow-x: auto; }
+.broad-formula math { font-size: clamp(14px, 3.9vw, 18px); }
+.broad-formula-note { margin: 0 0 24px; color: var(--ink-2); font: 14px/22px var(--sans); max-width: 44rem; }
+.broad-formula-note a { white-space: nowrap; }
+.broad-table td.magnitude { font-weight: 600; color: var(--ink); }
+.broad-name { color: var(--ink); text-decoration: none; font-weight: 500; }
+.broad-name:hover { color: var(--accent); text-decoration: underline; }
+.broad-table .num a { display: inline-block; min-width: 32px; min-height: 28px; }
+@media (max-width: 600px) {
+  .broad-table thead { display: none; }
+  .broad-table tr { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 4px 10px; padding: 12px 0; border-bottom: var(--rule-width) solid var(--rule); }
+  .broad-table th[scope="row"], .broad-table td { border: 0; padding: 0; }
+  .broad-table th[scope="row"] { grid-column: 1 / -1; }
+  .broad-table .num { text-align: left; padding-left: 0; white-space: normal; }
+  .broad-table td::before { content: attr(data-label); display: block; color: var(--ink-3); font-size: 12px; line-height: 16px; }
+}
+.broad-description { display: block; margin-top: 2px; color: var(--ink-2); font: 400 14px/20px var(--sans); }
+.broad-aside { display: block; margin-top: 2px; color: var(--ink-3); font: 400 13px/20px var(--sans); }
+.broad-source { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 22px; margin: 0 0 16px; }
+.broad-source > a { display: inline-flex; align-items: center; gap: 18px; }
+.broad-source img { display: block; height: 32px; width: auto; }
+.broad-source .broad-lens-note { margin: 0; flex: 1 1 22rem; }
+.broad-method { margin-top: 36px; color: var(--ink-2); font: 14px/22px var(--sans); max-width: 44rem; }
+.broad-method h2 { font: 500 17px/24px var(--sans); color: var(--ink); margin: 0 0 6px; }
+.broad-method code { font: 13px/20px var(--mono); }
+</style>
+{% endblock %}
+{% block main %}
+<div class="broad">
+<h1>{{ page_heading|default('Broad benefits') }}</h1>
+<p class="broad-lede">{{ page_lede|default('The kinds of good that AI did.') }}</p>
+{% if page_key != 'policy' %}<div class="broad-formula">{{ formula.formulas() }}</div>
+<p class="broad-formula-note">Each input runs from 1 to 5. In the last formula, <i>n</i> counts the category’s benefits that have a magnitude. The page of each specific benefit shows its own numbers. <a href="guide.html#size">How each input is scored</a></p>{% endif %}
+{% for lens in broad %}
+<section data-lens="{{ lens.key }}" aria-label="{{ lens.label }}">
+{% if lens.key == 'scsp' %}<div class="broad-source"><a href="{{ scsp_report_url }}"><img src="scsp-mark.png?v={{ asset_versions['scsp-mark.png'] }}" alt="SCSP" width="24" height="32"><img src="apl-mark.svg?v={{ asset_versions['apl-mark.svg'] }}" alt="Johns Hopkins APL" width="30" height="32"></a><p class="broad-lens-note">SCSP and Johns Hopkins APL named these categories in their <a href="{{ scsp_report_url }}">Framework for Identifying Highly Consequential AI Use Cases</a> (2023). The editor wrote the definitions. He added four categories, each marked.{% if lens.unplaced %} {{ "{:,}".format(lens.unplaced) }} benefits are not yet placed.{% endif %}</p></div>
+{% elif lens.key == 'cap' %}<p class="broad-lens-note">The areas are the major topics of the <a href="https://www.comparativeagendas.net/pages/master-codebook">Master Codebook</a> of the Comparative Agendas Project. Each benefit has one area, the field of public policy in which it did its good. Under each area stand its subtopics that have benefits.</p>
+<p class="broad-lens-note">The codebook was first made for the United States, and three of its placements may surprise a reader: Indigenous affairs stand under Public Lands, relief after a disaster at home under Domestic Commerce, and weather forecasting under Technology. Relief that an international body brings to another country stands under International Affairs, and the work of tax agencies under Government Operations.</p>
+{% endif %}
+<table class="broad-table">
+<caption class="visually-hidden">{{ page_heading|default('Broad benefits') }}, with {% if page_key != 'policy' %}the magnitude and {% endif %}the number of benefits in each</caption>
+<thead><tr><th scope="col">{{ lens.head|default('Broad benefit') }}</th>{% if lens.key != 'cap' %}<th scope="col" class="num" title="The magnitude in SCSP’s framework, averaged over the benefits whose six inputs are all documented">Magnitude</th>{% endif %}<th scope="col" class="num">Benefits</th><th scope="col" class="num">Independent</th><th scope="col" class="num">Found</th></tr></thead>
+<tbody>{% for a in lens.rows %}
+<tr id="{{ lens.key }}-{{ a.key|replace('.', '-')|replace(' ', '-')|lower }}"><th scope="row">{% if a.count %}<a class="broad-name" href="benefits.html?{{ lens.param }}={{ a.key|urlencode }}">{{ a.name }}</a>{% else %}{{ a.name }}{% endif %}<span class="broad-description">{{ a.description }}</span>{% if a.harm %}<span class="broad-aside">SCSP’s matching harm: {{ a.harm|lower }}</span>{% elif a.added %}<span class="broad-aside">Added by the editor</span>{% elif a.category %}<span class="broad-aside">{{ a.category }}</span>{% endif %}</th>{% if lens.key != 'cap' %}<td class="num magnitude" data-label="Magnitude"{% if a.magnitude is not none %} title="Mean of {{ a.magnitude_n }} benefit{{ 's' if a.magnitude_n != 1 }}"{% endif %}>{% if a.magnitude is not none %}{{ a.magnitude|two_places }}<span class="broad-aside"><i>n</i> = {{ a.magnitude_n }}</span>{% else %}<span class="broad-none">none yet</span>{% endif %}</td>{% endif %}<td class="num" data-label="Benefits">{% if a.count %}<a href="benefits.html?{{ lens.param }}={{ a.key|urlencode }}">{{ "{:,}".format(a.count) }}</a>{% else %}<span class="broad-none">0</span>{% endif %}</td><td class="num" data-label="Independent">{% if a.independent %}<a href="benefits.html?{{ lens.param }}={{ a.key|urlencode }}&amp;independent=yes">{{ "{:,}".format(a.independent) }}</a>{% else %}<span class="broad-none">0</span>{% endif %}</td><td class="num" data-label="Found">{% if a.high %}<a href="benefits.html?{{ lens.param }}={{ a.key|urlencode }}&amp;evidence=found">{{ "{:,}".format(a.high) }}</a>{% else %}<span class="broad-none">0</span>{% endif %}</td></tr>{% endfor %}
+</tbody>
+</table>
+</section>
+{% endfor %}
+
+</div>
+{% endblock %}

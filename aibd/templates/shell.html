@@ -1,0 +1,75 @@
+<!doctype html>
+{# The shell of the pages in the manner of the front page: the wordmark, one information symbol, the page, the credit. #}
+<html lang="en"{% if theme %} data-accent style="--accent: {{ theme.accent }}; --ground: {{ theme.ground }}; --surface: {{ theme.surface }}; --rule: {{ theme.rule }}; --ink: {{ theme.ink }}"{% endif %}>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>{% block title %}{{ site.name }}{% endblock %}</title>
+{% set page_description = page_description|default(site.description) %}
+<meta name="description" content="{{ page_description }}">
+<link rel="canonical" href="{{ site.url }}{{ path }}">
+{% if not dataset_page|default(false) %}<meta property="og:type" content="website">
+{% endif %}<meta property="og:site_name" content="{{ site.name }}">
+<meta property="og:title" content="{{ self.title() }}">
+<meta property="og:description" content="{{ page_description }}">
+<meta property="og:url" content="{{ site.url }}{{ path }}">
+<meta property="og:image" content="{{ site.url }}share.png?v={{ asset_versions['share.png'] }}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:alt" content="Artificial Intelligence Benefits Database">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{ self.title() }}">
+<meta name="twitter:description" content="{{ page_description }}">
+<meta name="twitter:image" content="{{ site.url }}share.png?v={{ asset_versions['share.png'] }}">
+<meta name="twitter:image:alt" content="Artificial Intelligence Benefits Database">
+<meta name="theme-color" content="{{ theme.ground if theme else '#ffffff' }}">
+<meta name="application-name" content="AIBD">
+<meta name="apple-mobile-web-app-title" content="AIBD">
+{% include "_structured_data.html" %}
+<link rel="icon" href="{{ root }}favicon.ico?v={{ asset_versions['favicon.ico'] }}" sizes="16x16 32x32 48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="{{ root }}favicon-32.png?v={{ asset_versions['favicon-32.png'] }}">
+<link rel="icon" type="image/png" sizes="16x16" href="{{ root }}favicon-16.png?v={{ asset_versions['favicon-16.png'] }}">
+<link rel="icon" type="image/svg+xml" sizes="any" href="{{ root }}favicon.svg?v={{ asset_versions['favicon.svg'] }}">
+<link rel="apple-touch-icon" sizes="180x180" href="{{ root }}apple-touch-icon.png?v={{ asset_versions['apple-touch-icon.png'] }}">
+<link rel="mask-icon" href="{{ root }}safari-pinned-tab.svg?v={{ asset_versions['safari-pinned-tab.svg'] }}" color="#000000">
+<link rel="manifest" href="{{ root }}site.webmanifest">
+<link rel="preload" href="{{ root }}fonts/FrontSerif-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{{ root }}fonts/FrontSans-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{{ root }}front.css?v={{ asset_versions['front.css'] }}">
+{% block meta %}{% endblock %}
+<link rel="search" type="application/opensearchdescription+xml" title="AIBD" href="{{ root }}opensearch.xml">
+{% block styles %}{% endblock %}
+<script src="{{ root }}shell.js?v={{ asset_versions['shell.js'] }}" defer></script>
+{% block scripts %}{% endblock %}
+</head>
+<body class="{% block bodyclass %}{% endblock %}">
+<a class="skip" href="#main-content">Skip to content</a>
+<header class="top">
+  {# The name lies over the drawing as text that cannot be seen, word on word, so that a reader can select and copy it. #}
+  <a class="wordmark wordmark-home" href="{{ root or './' }}"><span class="wordmark-art"><img class="wordmark-full" src="{{ root }}wordmark.svg?v={{ asset_versions['wordmark.svg'] }}" alt="Artificial Intelligence Benefits Database" width="490" height="119"><svg class="wordmark-text" viewBox="0 0 489.79 119.32" aria-hidden="true" focusable="false"><text font-size="46" xml:space="preserve"><tspan x="0" y="39.6" textLength="207.5" lengthAdjust="spacingAndGlyphs">Artificial </tspan><tspan x="251.5" y="39.6" textLength="238.3" lengthAdjust="spacingAndGlyphs">Intelligence </tspan><tspan x="0" y="119.2" textLength="207.5" lengthAdjust="spacingAndGlyphs">Benefits </tspan><tspan x="251.5" y="119.2" textLength="238.3" lengthAdjust="spacingAndGlyphs">Database</tspan></text></svg></span></a>
+  {# One information symbol stands for the four links. A press lists them; without a script it opens About. #}
+  <nav class="top-nav" aria-label="Information">
+    <a class="info" href="{{ root }}about.html" role="button" data-info aria-expanded="false" aria-controls="info-list" aria-label="Information" title="Information"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10.25" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="7.4" r="1.15" fill="currentColor"/><rect x="11.15" y="10.4" width="1.7" height="6.9" fill="currentColor"/></svg></a>
+    <ul class="info-list" id="info-list" hidden>
+      <li><a href="{{ root }}about.html">About</a></li>
+      <li><a href="{{ root }}guide.html">Guide</a></li>
+      <li><a href="{{ root }}benefits.html?open=data">Data</a></li>
+      {% if site.contact %}<li><a href="mailto:{{ site.contact }}">Contact</a></li>{% endif %}
+    </ul>
+  </nav>
+</header>
+<main id="main-content" class="{% block mainclass %}wrap{% endblock %}">
+{% block main %}{% endblock %}
+</main>
+<footer class="foot">
+  <p class="foot-credit">Curated by <a href="https://www.linkedin.com/in/petervartanian">{{ site.author }}</a> @ <a href="https://www.linkedin.com/company/fruition">Fruition</a><img src="{{ root }}fruition-mark.png?v={{ asset_versions['fruition-mark.png'] }}" alt="" width="240" height="240" loading="lazy"></p>
+  <p class="foot-links">
+    <a href="{{ root }}privacy.html">Privacy</a>
+    {% if site.license_url %}<a href="{{ site.license_url }}" rel="license">{{ site.license }}</a>{% endif %}
+  </p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+{% import "_signposts.html" as signposting %}
+{% set page = 'home' %}
+{% set dataset_page = true %}
+{% block meta %}{{ signposting.signposts(landing_links) }}{% endblock %}
+{% block bodyclass %}door{% endblock %}
+{% block mainclass %}stack{% endblock %}
+{% block main %}
+<section class="sheet door" data-door aria-labelledby="door-purpose-heading">
+  <div class="door-welcome">
+    <h2 class="lede" id="door-purpose-heading">{{ site.lede }}</h2>
+    {% if site.sub %}
+    {% set purpose = site.sub.split(': ', 1) %}
+    <p class="door-purpose">{% if purpose|length == 2 %}{{ purpose[0] }}:<br><span class="door-purpose-benefit">{{ purpose[1] }}</span>{% else %}{{ site.sub }}{% endif %}</p>
+    {% endif %}
+    <form class="door-find" action="benefits.html" method="get" role="search">
+      <label class="visually-hidden" for="home-search">Search the specific benefits</label>
+      <div class="door-search-control">
+        <input id="home-search" name="q" type="search" enterkeyhint="search" placeholder="Search the benefits">
+        <button type="submit">Search</button>
+      </div>
+    </form>
+    <div class="door-split">
+      <section class="door-way" aria-labelledby="door-specific">
+        <h3 class="door-way-title" id="door-specific"><a href="benefits.html">{{ "{:,}".format(records|length) }} <em class="door-kind">specific</em> benefits</a></h3>
+        <p class="door-way-note">Each is one good <em>thing</em><br>that an AI system <strong>has done</strong>.</p>
+      </section>
+      <section class="door-way door-way-broad" aria-labelledby="door-broad">
+        <h3 class="door-way-title" id="door-broad"><a href="broad-benefits.html">{{ broad_total }} <em class="door-kind">broad</em> benefits</a></h3>
+        <p class="door-way-note">Each is one <em>kind</em> of good<br>that AI systems <strong>can do</strong>.</p>
+      </section>
+    </div>
+    {% if door_areas %}<section class="door-way door-way-policy" aria-labelledby="door-policy">
+      <h3 class="door-way-title" id="door-policy"><a href="policy-areas.html">{{ door_areas|length }} <em class="door-kind">policy</em> areas</a></h3>
+      <p class="door-way-note">Each is one <em>field</em> of public policy<br>in which AI <strong>has helped</strong>.</p>
+    </section>{% endif %}
+    {% if not records %}<p class="ink3">No benefits yet.</p>{% endif %}
+  </div>
+</section>
+{% endblock %}

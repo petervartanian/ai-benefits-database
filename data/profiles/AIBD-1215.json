@@ -1,0 +1,1609 @@
+{
+  "case_id": "AIBD-1215",
+  "catalog_version": "1.0.0",
+  "source_fingerprint": "e50704b0c8441244042559b5883ef0949c28bbe26cad58441bc581adb9aa6b9e",
+  "collection_refs": [
+    {
+      "collection_id": "aibd",
+      "version": "2026-10-31"
+    }
+  ],
+  "source_ids": [
+    "AIBD-1215-source-0001",
+    "AIBD-1215-source-0002",
+    "AIBD-1215-source-0003",
+    "AIBD-1215-source-0004",
+    "AIBD-1215-source-0005"
+  ],
+  "families": {
+    "strategic assessments": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established strategic assessments record for this case.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "record_ids": []
+    },
+    "evaluations": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established evaluations record for this case.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "record_ids": []
+    },
+    "monetary observations": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established monetary observations record for this case.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "record_ids": []
+    },
+    "institutional decisions": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established institutional decisions record for this case.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "record_ids": []
+    }
+  },
+  "fields": {
+    "actors[]": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "developer": "ShotSpotter, Inc. (renamed SoundThinking, Inc. in 2023)",
+          "deployer": "Camden County Police Department"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "developer",
+          "deployer"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "actors[].ownership_control": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "ai_contribution": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "ai_role": {
+            "status": "assessed",
+            "statement": "The study compared shootings with and without ShotSpotter activation, which isolates the system's association with response and transport times. The comparison is observational. Victims in activated shootings were more severely injured, and the abstract does not describe the detection software or separate it from the human review of alerts."
+          }
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "ai_role"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "ai_relationship": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "category": "aggregate result",
+          "ai_role": {
+            "status": "assessed",
+            "statement": "The study compared shootings with and without ShotSpotter activation, which isolates the system's association with response and transport times. The comparison is observational. Victims in activated shootings were more severely injured, and the abstract does not describe the detection software or separate it from the human review of alerts."
+          }
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "ai_role",
+          "category"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "assessments[].alternatives": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "assessments[].assessor_date": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "assessments[].depth": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "ratings": [
+            {
+              "group": "organizational",
+              "depth": 2,
+              "reason": "Police and EMS response and transport times were shorter in shootings that activated ShotSpotter, with p < 0.05 for each comparison."
+            },
+            {
+              "group": "personal",
+              "depth": 1,
+              "reason": "Gunshot victims reached the trauma center sooner, and mortality adjusted for injury severity did not differ between the groups."
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 6 November 2026.",
+        "record_fields": [
+          "ratings"
+        ],
+        "source_refs": [
+          "AIBD-1215-source-0001",
+          "AIBD-1215-source-0002",
+          "AIBD-1215-source-0003",
+          "AIBD-1215-source-0004"
+        ],
+        "reviewed_on": "2026-11-06"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Organizations: 2. People: 1."
+      }
+    },
+    "assessments[].display_confidence": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "confidence": "medium",
+          "evidence_word": "reported",
+          "claim_status": "Independently reported",
+          "basis": "Sources: one independent descriptive report, the makers' other source and the deployer's peer-reviewed study. For the benefit itself, the cited sources include no independent study of the benefit and no finding by an external body.",
+          "interpretation": "Existing display rule preserved; the richer outcome-specific confidence question still needs review."
+        }
+      },
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Derived from the existing case display properties; not a new evidentiary judgment.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "assessments[].rationale": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "ratings": [
+            {
+              "group": "organizational",
+              "depth": 2,
+              "reason": "Police and EMS response and transport times were shorter in shootings that activated ShotSpotter, with p < 0.05 for each comparison."
+            },
+            {
+              "group": "personal",
+              "depth": 1,
+              "reason": "Gunshot victims reached the trauma center sooner, and mortality adjusted for injury severity did not differ between the groups."
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "ratings"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "assessments[].rubric_version": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "assessments[].status_basis": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "assessments[].target": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "ratings": [
+            {
+              "group": "organizational",
+              "depth": 2,
+              "reason": "Police and EMS response and transport times were shorter in shootings that activated ShotSpotter, with p < 0.05 for each comparison."
+            },
+            {
+              "group": "personal",
+              "depth": 1,
+              "reason": "Gunshot victims reached the trauma center sooner, and mortality adjusted for injury severity did not differ between the groups."
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "ratings"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "availability": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "brief": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "case_kind": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "case_links[]": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "claims[].evidence_links": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "claims[].evidence_strength": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "answer": "The deployer's account. Sources: the makers' other source and the deployer's peer-reviewed study. For the benefit itself, the cited sources include no independent source and no finding by an external body.",
+          "evidence_word": "claimed",
+          "claim_status": "The deployer's account"
+        }
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 6 November 2026.",
+        "record_fields": [
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-1215-source-0001",
+          "AIBD-1215-source-0002",
+          "AIBD-1215-source-0003",
+          "AIBD-1215-source-0004"
+        ],
+        "reviewed_on": "2026-11-06"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "The deployer's account. Sources: the makers' other source and the deployer's peer-reviewed study. For the benefit itself, the cited sources include no independent source and no finding by an external body."
+      }
+    },
+    "claims[].missingness": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "The Cooper University Hospital surgeons reviewed Camden shootings retrospectively from medical and police files, with no randomization. Victims in ShotSpotter shootings were more severely injured and more often transported by police, so the groups differed. The abstract gives no response or transport times. Adjusted mortality did not differ. One author is at the Camden County Police Department, which receives the alerts."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 6 November 2026.",
+        "record_fields": [
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-1215-source-0001"
+        ],
+        "reviewed_on": "2026-11-06"
+      },
+      "review_state": "reviewed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The Cooper University Hospital surgeons reviewed Camden shootings retrospectively from medical and police files, with no randomization. Victims in ShotSpotter shootings were more severely injured and more often transported by police, so the groups differed. The abstract gives no response or transport times. Adjusted mortality did not differ. One author is at the Camden County Police Department, which receives the alerts."
+      }
+    },
+    "claims[].proposition": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "cross_border_flows[]": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "decisions[].action_outcome": {
+      "state": "unresolved",
+      "family": "institutional decisions",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "decisions[].grounds": {
+      "state": "unresolved",
+      "family": "institutional decisions",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "decisions[].institution_task": {
+      "state": "unresolved",
+      "family": "institutional decisions",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "decisions[].success_criterion": {
+      "state": "unresolved",
+      "family": "institutional decisions",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "deployment_stage": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "classification": "routine use",
+          "answer": "The system was in routine use. The system was in service across the nine years of Camden shootings that the surgeons reviewed.",
+          "scope": "The period and activity described in the case."
+        }
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "record_fields": [
+          "account",
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-1215-source-0001"
+        ],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "The system was in routine use. The system was in service across the nine years of Camden shootings that the surgeons reviewed."
+      }
+    },
+    "economics[].amount": {
+      "state": "unresolved",
+      "family": "monetary observations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "economics[].costs[]": {
+      "state": "unresolved",
+      "family": "monetary observations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "economics[].counterfactual": {
+      "state": "unresolved",
+      "family": "monetary observations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "economics[].currency_price_basis": {
+      "state": "unresolved",
+      "family": "monetary observations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "economics[].gross_net": {
+      "state": "unresolved",
+      "family": "monetary observations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "economics[].measure_type": {
+      "state": "unresolved",
+      "family": "monetary observations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "economics[].period_unit": {
+      "state": "unresolved",
+      "family": "monetary observations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "economics[].realization": {
+      "state": "unresolved",
+      "family": "monetary observations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "economics[].recipient_payer": {
+      "state": "unresolved",
+      "family": "monetary observations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "economics[].return_payback": {
+      "state": "unresolved",
+      "family": "monetary observations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "economics[].valuation_method": {
+      "state": "unresolved",
+      "family": "monetary observations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "editorial.capture_quality": {
+      "state": "not_assessed",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "editorial.inclusion_decision": {
+      "state": "not_assessed",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "editorial.information_gaps": {
+      "state": "not_assessed",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "editorial.review_state": {
+      "state": "not_assessed",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].ai_uplift": {
+      "state": "unresolved",
+      "family": "evaluations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].comparator": {
+      "state": "unresolved",
+      "family": "evaluations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].design": {
+      "state": "unresolved",
+      "family": "evaluations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].effect": {
+      "state": "unresolved",
+      "family": "evaluations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].exposure": {
+      "state": "unresolved",
+      "family": "evaluations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].id": {
+      "state": "unresolved",
+      "family": "evaluations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].measurement_method": {
+      "state": "unresolved",
+      "family": "evaluations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].metric": {
+      "state": "unresolved",
+      "family": "evaluations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].reproduction_materials": {
+      "state": "unresolved",
+      "family": "evaluations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].setting_sample": {
+      "state": "unresolved",
+      "family": "evaluations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].uncertainty_limitations": {
+      "state": "unresolved",
+      "family": "evaluations",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "external_references[]": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "paired_incident": {
+            "source": "City of Chicago Office of Inspector General",
+            "date": "2021-08-24",
+            "title": "The Chicago Police Department’s Use of ShotSpotter Technology",
+            "url": "https://igchicago.org/wp-content/uploads/2021/08/Chicago-Police-Departments-Use-of-ShotSpotter-Technology.pdf",
+            "severity": null,
+            "group": "organizational",
+            "basis": "A comparable harm: Chicago's Office of Inspector General found that police responses to ShotSpotter alerts rarely produce documented evidence of a gun-related crime, an investigatory stop or a recovered firearm, with 9.1% of 41,830 responses yielding such evidence. The Camden study of police and EMS response times does not cite Chicago's findings."
+          }
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Mapped from the revised AIBD record; see its revision history for the sources of the revision.",
+        "record_fields": [
+          "paired_incident"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "follow_up[]": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "later": {
+            "status": "persisted",
+            "date": "2026-01-06",
+            "note": "On January 6, 2026, 6abc reported that Camden County police still used ShotSpotter and credited it, with drones and community policing, for lower violent crime in 2025.",
+            "quote": "Camden officials credit local reductions to combinations of new technologies, including drones and ShotSpotter systems, and community-centered policing strategies.",
+            "url": "https://6abc.com/post/camden-nj-police-expand-drone-program-violent-crime-declines/18363535/"
+          }
+        }
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 6 November 2026.",
+        "record_fields": [
+          "later"
+        ],
+        "source_refs": [
+          "https://6abc.com/post/camden-nj-police-expand-drone-program-violent-crime-declines/18363535/"
+        ],
+        "reviewed_on": "2026-11-06"
+      },
+      "review_state": "reviewed",
+      "coverage": "partial",
+      "display": {
+        "answer": "On January 6, 2026, 6abc reported that Camden County police still used ShotSpotter and credited it, with drones and community policing, for lower violent crime in 2025."
+      }
+    },
+    "human_oversight": {
+      "state": "value_present",
+      "review_state": "reviewed",
+      "coverage": "partial",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Read from the benefit's account, the editor's statement of the system's part and the quoted sources on 7 November 2026.",
+        "record_fields": [
+          "account",
+          "ai_role",
+          "evidence"
+        ],
+        "source_refs": [],
+        "reviewed_on": "2026-11-07"
+      },
+      "display": {
+        "answer": "Alerts are sent to ShotSpotter's Incident Review Center, and police and EMS then respond to them. The study does not separate the detection software from the human review of alerts."
+      },
+      "value": {
+        "kind": "text",
+        "text": "Alerts are sent to ShotSpotter's Incident Review Center, and police and EMS then respond to them. The study does not separate the detection software from the human review of alerts."
+      }
+    },
+    "id": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "id": "AIBD-1215"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "id"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "infrastructure_dependencies[]": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "outcomes[].beneficiaries": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "outcomes[].beneficiary_count": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "outcomes[].benefit_type": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "benefit_type": "Reduced Task Time"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "benefit_type"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "outcomes[].claim": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "account": "ShotSpotter, now SoundThinking, sells gunshot detection that triangulates the location of gunfire with acoustic sensors. The service alerts police. Trauma surgeons at Cooper University Hospital in Camden, New Jersey, reviewed all shootings in Camden from 2010 to 2018 in a study published in December 2019. They drew response, transport, and clinical data from medical and police records. Of 627 shootings that met the inclusion criteria, 190 (30%) activated the ShotSpotter system. Victims in those shootings were more severely injured. They were more likely to be transported by police. A larger share of them received blood products. For police and for EMS, ShotSpotter activation reduced response time. It reduced transport time (all p < 0.05). Mortality adjusted for distance, injury severity, and shock index did not differ between the two groups. The authors conclude that the technology may help the care of victims of penetrating trauma. The comparison is observational. The abstract gives no time figures. One author is at the Camden County Police Department, which receives the alerts, so the study is in part the deployer's account.",
+          "benefit_type": "Reduced Task Time"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "account",
+          "benefit_type"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "outcomes[].distribution": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "outcomes[].duration": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "outcomes[].id": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "outcomes[].stakeholder_group": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "ratings": [
+            {
+              "group": "organizational",
+              "depth": 2,
+              "reason": "Police and EMS response and transport times were shorter in shootings that activated ShotSpotter, with p < 0.05 for each comparison."
+            },
+            {
+              "group": "personal",
+              "depth": 1,
+              "reason": "Gunshot victims reached the trauma center sooner, and mortality adjusted for injury severity did not differ between the groups."
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "ratings"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "outcomes[].status": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "benefit_status": "reported"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "benefit_status"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "outcomes[].tradeoffs": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "The study reports no costs or harms for Camden. SoundThinking's page reports a customer-reported false positive rate under 0.5 percent across all its customers in 2019 to 2021, a general claim that is not specific to Camden."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 6 November 2026.",
+        "record_fields": [
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-1215-source-0004"
+        ],
+        "reviewed_on": "2026-11-06"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "The study reports no costs or harms for Camden. SoundThinking's page reports a customer-reported false positive rate under 0.5 percent across all its customers in 2019 to 2021, a general claim that is not specific to Camden."
+      }
+    },
+    "outcomes[].unexpected": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "unexpected": false,
+          "purpose": "ShotSpotter built its gunshot detection system to locate outdoor gunfire with acoustic sensors and alert police to each incident."
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "unexpected",
+          "purpose"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "places[]": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "location": "Camden, New Jersey, United States",
+          "developer_country": "United States",
+          "deployer_country": "United States"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "location",
+          "developer_country",
+          "deployer_country"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "publication_terms": {
+      "state": "not_assessed",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "purpose": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "purpose": "ShotSpotter built its gunshot detection system to locate outdoor gunfire with acoustic sensors and alert police to each incident."
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "purpose"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "record_dates": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "date_observed": "2019-12-01",
+          "date_basis": "source publication",
+          "date_precision": "month",
+          "revisions": [
+            {
+              "date": "2026-11-01",
+              "change": "Added the record from the finding of trauma surgeons at Cooper University Hospital in Camden, published in the Journal of Trauma and Acute Care Surgery.",
+              "source": "https://pubmed.ncbi.nlm.nih.gov/31425474/",
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-01",
+              "change": "Placed the benefit under its broad categories and recorded its reach, duration, distribution and frequency from its sources.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-03",
+              "change": "Reworded the account in the house style. No fact changed.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-06",
+              "change": "Recorded what happened later (persisted).",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-11",
+              "change": "Added an article by outside authors that states the result in passing.",
+              "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13559981/",
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-11",
+              "change": "Set the authors' names of an added source in ordinary capitals.",
+              "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13559981/",
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-12-13",
+              "change": "Rewrote the headline and the description for a reader who knows none of the names in them. The facts and figures are unchanged.",
+              "source": null,
+              "editor": "AIBD"
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "date_observed",
+          "date_basis",
+          "date_precision",
+          "revisions"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "replication.attempts[]": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "replication.conditions": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "replication": {
+            "produced_by": [
+              "Acoustic sensors covered parts of Camden, and alerts went to the police when the system detected gunfire.",
+              "The surgeons compared shootings with and without ShotSpotter activation, using medical and police records from 2010 to 2018."
+            ],
+            "must_hold": [
+              "The shooting must occur where sensors can detect it.",
+              "Police must respond to alerts and transport victims or call EMS."
+            ],
+            "echoes": []
+          }
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "replication"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "revision_history[]": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "revisions": [
+            {
+              "date": "2026-11-01",
+              "change": "Added the record from the finding of trauma surgeons at Cooper University Hospital in Camden, published in the Journal of Trauma and Acute Care Surgery.",
+              "source": "https://pubmed.ncbi.nlm.nih.gov/31425474/",
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-01",
+              "change": "Placed the benefit under its broad categories and recorded its reach, duration, distribution and frequency from its sources.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-03",
+              "change": "Reworded the account in the house style. No fact changed.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-06",
+              "change": "Recorded what happened later (persisted).",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-11",
+              "change": "Added an article by outside authors that states the result in passing.",
+              "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13559981/",
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-11",
+              "change": "Set the authors' names of an added source in ordinary capitals.",
+              "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13559981/",
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-12-13",
+              "change": "Rewrote the headline and the description for a reader who knows none of the names in them. The facts and figures are unchanged.",
+              "source": null,
+              "editor": "AIBD"
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "revisions"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "sector": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "domain": "Policing and emergency medical response (gunfire detection)"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "domain"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "sources[].access_version": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "sources[].citation_locator": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "evidence": [
+            {
+              "kind": "peer-reviewed study",
+              "citation": "Goldenberg A, Rattigan D, Dalton M, Gaughan JP, Thomson JS, Remick K, Butts C, Hazelton JP. Use of ShotSpotter detection technology decreases prehospital time for patients sustaining gunshot wounds. Journal of Trauma and Acute Care Surgery 2019;87(6):1253-1259. doi:10.1097/TA.0000000000002483.",
+              "title": "Use of ShotSpotter detection technology decreases prehospital time for patients sustaining gunshot wounds",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/31425474/",
+              "date": "2019-12-01",
+              "written_by": "deployer",
+              "quote": "The activation of the ShotSpotter technology increased the likelihood of police transport of gunshot victims. Furthermore, the use of this technology resulted in shorter response times as well as transport times for both police and EMS."
+            },
+            {
+              "kind": "peer-reviewed study",
+              "citation": "Goldenberg A, Rattigan D, Dalton M, Gaughan JP, Thomson JS, Remick K, Butts C, Hazelton JP. Use of ShotSpotter detection technology decreases prehospital time for patients sustaining gunshot wounds. Journal of Trauma and Acute Care Surgery 2019;87(6):1253-1259. doi:10.1097/TA.0000000000002483.",
+              "title": "Use of ShotSpotter detection technology decreases prehospital time for patients sustaining gunshot wounds",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/31425474/",
+              "date": "2019-12-01",
+              "written_by": "deployer",
+              "quote": "ShotSpotter activation significantly reduced both the response time as well as transport time for both police and EMS (all p < 0.05)."
+            },
+            {
+              "kind": "peer-reviewed study",
+              "citation": "Goldenberg A, Rattigan D, Dalton M, Gaughan JP, Thomson JS, Remick K, Butts C, Hazelton JP. Use of ShotSpotter detection technology decreases prehospital time for patients sustaining gunshot wounds. Journal of Trauma and Acute Care Surgery 2019;87(6):1253-1259. doi:10.1097/TA.0000000000002483.",
+              "title": "Use of ShotSpotter detection technology decreases prehospital time for patients sustaining gunshot wounds",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/31425474/",
+              "date": "2019-12-01",
+              "written_by": "deployer",
+              "quote": "Mortality, when adjusted for distance, Trauma, and Injury Severity Score, Injury Severity Score, and shock index, was not significantly different between ShotSpotter and non-ShotSpotter incidents.",
+              "supports_benefit": false
+            },
+            {
+              "kind": "other",
+              "citation": "SoundThinking. ShotSpotter Gunshot Detection System, product page.",
+              "title": "ShotSpotter Gunshot Detection System",
+              "url": "https://www.soundthinking.com/law-enforcement/gunshot-detection-technology/",
+              "date": null,
+              "written_by": "makers",
+              "quote": "If an incident is created and sent to our Incident Review Center the short audio snippet is stored permanently for evidentiary purposes as well as to train the machine learning model.",
+              "supports_benefit": false
+            },
+            {
+              "kind": "descriptive report",
+              "citation": "Rimányi E, Quick JD, Hargarten SW, Branas CC, Galea S, Maani N, et al. Firearms as a Market-Driven Epidemic: Potential Pathways to Reduce Preventable Firearm-Related Harm in the United States. The Milbank Quarterly, 17 June 2026. doi:10.1111/1468-0009.70100. The first listed author works at Karolinska Institutet. None of the authors wrote the study by Goldenberg and others (2019). The article reviews ways to reduce harm from firearms and gives this result in one sentence. The same sentence says that a longitudinal analysis found no fall in firearm homicides.",
+              "title": "Firearms as a Market-Driven Epidemic: Potential Pathways to Reduce Preventable Firearm-Related Harm in the United States",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13559981/",
+              "written_by": "independent",
+              "quote": "ShotSpotter/gunshot detection has been shown to improve police/EMS response times",
+              "date": "2026-06-17"
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "evidence"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "sources[].id": {
+      "state": "value_present",
+      "value": {
+        "kind": "identifiers",
+        "identifiers": [
+          "AIBD-1215-source-0001",
+          "AIBD-1215-source-0002",
+          "AIBD-1215-source-0003",
+          "AIBD-1215-source-0004",
+          "AIBD-1215-source-0005"
+        ],
+        "role": "Existing evidence items, in their original order"
+      },
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Stable within the fingerprinted record version; no source content or source review has been added.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "complete"
+    },
+    "sources[].language": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "sources[].relationship": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "evidence": [
+            {
+              "kind": "peer-reviewed study",
+              "citation": "Goldenberg A, Rattigan D, Dalton M, Gaughan JP, Thomson JS, Remick K, Butts C, Hazelton JP. Use of ShotSpotter detection technology decreases prehospital time for patients sustaining gunshot wounds. Journal of Trauma and Acute Care Surgery 2019;87(6):1253-1259. doi:10.1097/TA.0000000000002483.",
+              "title": "Use of ShotSpotter detection technology decreases prehospital time for patients sustaining gunshot wounds",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/31425474/",
+              "date": "2019-12-01",
+              "written_by": "deployer",
+              "quote": "The activation of the ShotSpotter technology increased the likelihood of police transport of gunshot victims. Furthermore, the use of this technology resulted in shorter response times as well as transport times for both police and EMS."
+            },
+            {
+              "kind": "peer-reviewed study",
+              "citation": "Goldenberg A, Rattigan D, Dalton M, Gaughan JP, Thomson JS, Remick K, Butts C, Hazelton JP. Use of ShotSpotter detection technology decreases prehospital time for patients sustaining gunshot wounds. Journal of Trauma and Acute Care Surgery 2019;87(6):1253-1259. doi:10.1097/TA.0000000000002483.",
+              "title": "Use of ShotSpotter detection technology decreases prehospital time for patients sustaining gunshot wounds",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/31425474/",
+              "date": "2019-12-01",
+              "written_by": "deployer",
+              "quote": "ShotSpotter activation significantly reduced both the response time as well as transport time for both police and EMS (all p < 0.05)."
+            },
+            {
+              "kind": "peer-reviewed study",
+              "citation": "Goldenberg A, Rattigan D, Dalton M, Gaughan JP, Thomson JS, Remick K, Butts C, Hazelton JP. Use of ShotSpotter detection technology decreases prehospital time for patients sustaining gunshot wounds. Journal of Trauma and Acute Care Surgery 2019;87(6):1253-1259. doi:10.1097/TA.0000000000002483.",
+              "title": "Use of ShotSpotter detection technology decreases prehospital time for patients sustaining gunshot wounds",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/31425474/",
+              "date": "2019-12-01",
+              "written_by": "deployer",
+              "quote": "Mortality, when adjusted for distance, Trauma, and Injury Severity Score, Injury Severity Score, and shock index, was not significantly different between ShotSpotter and non-ShotSpotter incidents.",
+              "supports_benefit": false
+            },
+            {
+              "kind": "other",
+              "citation": "SoundThinking. ShotSpotter Gunshot Detection System, product page.",
+              "title": "ShotSpotter Gunshot Detection System",
+              "url": "https://www.soundthinking.com/law-enforcement/gunshot-detection-technology/",
+              "date": null,
+              "written_by": "makers",
+              "quote": "If an incident is created and sent to our Incident Review Center the short audio snippet is stored permanently for evidentiary purposes as well as to train the machine learning model.",
+              "supports_benefit": false
+            },
+            {
+              "kind": "descriptive report",
+              "citation": "Rimányi E, Quick JD, Hargarten SW, Branas CC, Galea S, Maani N, et al. Firearms as a Market-Driven Epidemic: Potential Pathways to Reduce Preventable Firearm-Related Harm in the United States. The Milbank Quarterly, 17 June 2026. doi:10.1111/1468-0009.70100. The first listed author works at Karolinska Institutet. None of the authors wrote the study by Goldenberg and others (2019). The article reviews ways to reduce harm from firearms and gives this result in one sentence. The same sentence says that a longitudinal analysis found no fall in firearm homicides.",
+              "title": "Firearms as a Market-Driven Epidemic: Potential Pathways to Reduce Preventable Firearm-Related Harm in the United States",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13559981/",
+              "written_by": "independent",
+              "quote": "ShotSpotter/gunshot detection has been shown to improve police/EMS response times",
+              "date": "2026-06-17"
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "evidence"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "sources[].upstream_sources": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "strategic_assessments[]": {
+      "state": "unresolved",
+      "family": "strategic assessments",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "summary": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "summary": "Trauma surgeons found that in 627 shootings in Camden, New Jersey, from 2010 to 2018, those that activated the gunshot detection system ShotSpotter had faster responses from police and from emergency medical services and faster transport (all p < 0.05), while adjusted mortality did not differ.",
+          "account": "ShotSpotter, now SoundThinking, sells gunshot detection that triangulates the location of gunfire with acoustic sensors. The service alerts police. Trauma surgeons at Cooper University Hospital in Camden, New Jersey, reviewed all shootings in Camden from 2010 to 2018 in a study published in December 2019. They drew response, transport, and clinical data from medical and police records. Of 627 shootings that met the inclusion criteria, 190 (30%) activated the ShotSpotter system. Victims in those shootings were more severely injured. They were more likely to be transported by police. A larger share of them received blood products. For police and for EMS, ShotSpotter activation reduced response time. It reduced transport time (all p < 0.05). Mortality adjusted for distance, injury severity, and shock index did not differ between the two groups. The authors conclude that the technology may help the care of victims of penetrating trauma. The comparison is observational. The abstract gives no time figures. One author is at the Camden County Police Department, which receives the alerts, so the study is in part the deployer's account."
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "summary",
+          "account"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "systems[].autonomy_permissions": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "systems[].component_role": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "systems[].deployment_configuration": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "systems[].inputs_outputs": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "systems[].model_name": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "systems[].model_version": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "systems[].product_name": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "system": "ShotSpotter gunshot detection system"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "system"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "systems[].provider": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "taxonomy_crosswalks[]": {
+      "state": "unresolved",
+      "reason": "This is an explicit unresolved assignment: the sources on record do not settle this question.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "title": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "title": "Trauma surgeons at Cooper University Hospital find that ShotSpotter activation shortened EMS response times in Camden shootings",
+          "headline": "Surgeons find that AI gunshot detection gets shooting victims to a hospital sooner"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "title",
+          "headline"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "version": {
+      "state": "value_present",
+      "value": {
+        "kind": "identifiers",
+        "identifiers": [
+          "e50704b0c8441244042559b5883ef0949c28bbe26cad58441bc581adb9aa6b9e"
+        ],
+        "role": "SHA-256 of normalized original case data"
+      },
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Deterministic content version assigned by the local migration.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "complete"
+    },
+    "workflow": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "account": "ShotSpotter, now SoundThinking, sells gunshot detection that triangulates the location of gunfire with acoustic sensors. The service alerts police. Trauma surgeons at Cooper University Hospital in Camden, New Jersey, reviewed all shootings in Camden from 2010 to 2018 in a study published in December 2019. They drew response, transport, and clinical data from medical and police records. Of 627 shootings that met the inclusion criteria, 190 (30%) activated the ShotSpotter system. Victims in those shootings were more severely injured. They were more likely to be transported by police. A larger share of them received blood products. For police and for EMS, ShotSpotter activation reduced response time. It reduced transport time (all p < 0.05). Mortality adjusted for distance, injury severity, and shock index did not differ between the two groups. The authors conclude that the technology may help the care of victims of penetrating trauma. The comparison is observational. The abstract gives no time figures. One author is at the Camden County Police Department, which receives the alerts, so the study is in part the deployer's account.",
+          "replication": {
+            "produced_by": [
+              "Acoustic sensors covered parts of Camden, and alerts went to the police when the system detected gunfire.",
+              "The surgeons compared shootings with and without ShotSpotter activation, using medical and police records from 2010 to 2018."
+            ],
+            "must_hold": [
+              "The shooting must occur where sensors can detect it.",
+              "Police must respond to alerts and transport victims or call EMS."
+            ],
+            "echoes": []
+          }
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "account",
+          "replication"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    }
+  },
+  "curation_complete": false
+}

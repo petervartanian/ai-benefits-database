@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+{% set page = 'fields' %}
+{% set page_description = "How the AI Benefits Database assesses evidence for reported benefits." %}
+{% block title %}What the fields mean - {{ site.name }}{% endblock %}
+{% block bodyclass %}fields-page{% endblock %}
+{% block main %}
+<div class="fields-document">
+<p class="fields-eyebrow">AI Benefits Database / Method</p>
+<h1>What the fields mean</h1>
+<p class="fields-lede">What each benefit holds.</p>
+<h2>Seven ways to state what is known</h2>
+<dl class="fields-states">{% for key, item in assessment_states.items() %}<div><dt>{{ item.label }}</dt><dd>{{ item.description }}</dd></div>{% endfor %}</dl>
+<h2>The public fields of a benefit</h2>
+{% for group in catalog_groups %}<section class="field-catalog-group"><h3>{{ group.display_name or group.name }} <span>{{ group.fields|length }}</span></h3><dl>{% for field in group.fields %}<div><dt>{{ field.display_label or field.label }}</dt><dd>{{ (field_descriptions or {}).get(field.key, field.definition) }}</dd></div>{% endfor %}</dl></section>{% endfor %}
+<h2>When a question depends on another entry</h2>
+<p>Some questions can have several entries. The fields of such an entry apply only when the entry exists.</p>
+<h2>How the collections are assembled</h2>
+{% for collection in collection_profiles %}<section class="field-catalog-group" id="collection-{{ collection.id }}"><h3>{{ collection.name }}</h3><dl>{% for field in collection.rows %}<div><dt>{{ field.label }}</dt><dd>{{ field.answer }}</dd></div>{% endfor %}</dl></section>{% endfor %}
+<h2>The fields of a collection</h2>
+<dl class="fields-states">{% for field in collection_definitions %}<div><dt>{{ field.display_label or field.label }}</dt><dd>{{ (field_descriptions or {}).get(field.key, field.definition) }}</dd></div>{% endfor %}</dl>
+<h2>Download</h2>
+<ul>
+<li><a href="{{ archive_file('records.json') }}">The benefits</a></li>
+<li><a href="{{ archive_file('requirements.json') }}">The definitions of the fields</a></li>
+<li><a href="{{ archive_file('collections.json') }}">The profiles of the collections</a></li>
+</ul>
+<p>Financial observations also have their own download: <a href="benefits.html?m={{ monetary_letter }}">the monetary outcomes of AI</a>.</p>
+</div>
+{% endblock %}

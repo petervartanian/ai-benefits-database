@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% set page = 'evidence' %}
+{% block title %}Results across many people – {{ site.name }}{% endblock %}
+{% block main %}
+<div class="page-head"><h1>Results across many people</h1><p class="ink2">For example, the results of a trial.</p></div>
+{% if evidence_base %}
+<table class="records evidence">
+  <thead><tr><th>Date</th><th>Entry</th><th>System</th><th>Domain</th><th>Location</th><th>Src</th></tr></thead>
+  <tbody>
+    {% for r in evidence_base %}
+    <tr>
+      <td class="when">{{ r.date_observed|fmt_date }}</td>
+      <td class="rec"><a href="benefit/{{ r.id }}.html">{{ (r.headline or r.title)|headline_html }}</a><span class="sum ink2">{{ r.summary }}</span></td>
+      <td>{{ r.system }}</td><td>{{ r.domain }}</td><td>{{ r.location or '' }}</td><td class="num">{{ r.source_count }}</td>
+    </tr>
+    {% endfor %}
+  </tbody>
+</table>
+{% else %}
+<p class="ink3">No entries yet.</p>
+{% endif %}
+{% endblock %}

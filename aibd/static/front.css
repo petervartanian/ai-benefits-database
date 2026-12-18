@@ -1,0 +1,196 @@
+/* The front page: one painting in full color, and everything else black on white. */
+@font-face { font-family: "Front Serif"; src: url("fonts/FrontSerif-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Front Serif"; src: url("fonts/FrontSerif-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Front Serif"; src: url("fonts/FrontSerif-Semibold.woff2") format("woff2"); font-weight: 600; font-style: normal; font-display: swap; }
+@font-face { font-family: "Front Serif"; src: url("fonts/FrontSerif-SemiboldItalic.woff2") format("woff2"); font-weight: 600; font-style: italic; font-display: swap; }
+@font-face { font-family: "Front Sans"; src: url("fonts/FrontSans-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Front Sans"; src: url("fonts/FrontSans-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Front Sans"; src: url("fonts/FrontSans-Semibold.woff2") format("woff2"); font-weight: 600; font-style: normal; font-display: swap; }
+
+:root {
+  --ink: #000;
+  --rule: #d9d9d9;
+  /* The page's ground and the surface of a button. A chosen domain or unit sets these and the two above. */
+  --ground: #fff;
+  --surface: #fff;
+  --serif: "Front Serif", Georgia, serif;
+  --sans: "Front Sans", system-ui, sans-serif;
+  /* The twelve tones of the wordmark, in its order. */
+  --medley: linear-gradient(90deg, #4a4466, #2e2e2e, #2c6474, #454545, #3a6642, #5a5a5a, #6e5d1c, #383838, #8a3a36, #4f4f4f, #84405a, #626262);
+  --edge: 96px;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; background: var(--ground); }
+body { margin: 0; background: var(--ground); color: var(--ink); font: 17px/1.45 var(--sans); font-variant-numeric: lining-nums tabular-nums; hyphens: manual; }
+a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
+.skip { position: absolute; left: var(--edge); top: 8px; padding: 6px 10px; background: var(--ground); clip-path: inset(50%); }
+.skip:focus { clip-path: none; z-index: 5; }
+
+.top { display: flex; justify-content: space-between; align-items: center; gap: 24px; padding: 22px var(--edge) 18px; }
+.wordmark { margin: 0; font: inherit; line-height: 0; }
+.wordmark-home { display: block; text-decoration: none; }
+.wordmark-art { position: relative; display: block; width: 239px; }
+.wordmark-full { display: block; width: 100%; height: auto; }
+.wordmark-text { position: absolute; inset: 0; width: 100%; height: 100%; fill: transparent; font-family: var(--serif); }
+/* One information symbol at the upper right. Its list hangs below it. */
+.top-nav { position: relative; }
+.info { display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; margin-right: -9px; color: var(--ink); }
+.info svg { display: block; }
+.info-list { position: absolute; right: 0; top: 100%; z-index: 10; min-width: 150px; margin: 4px 0 0; padding: 8px 0; border: 1px solid var(--ink); background: var(--ground); list-style: none; }
+.info-list[hidden] { display: none; }
+.info-list a { display: block; padding: 8px 18px; text-decoration: none; }
+.info-list a:hover { text-decoration: underline; }
+
+.art { position: relative; margin: 0; height: clamp(190px, 29.86vw, 430px); overflow: hidden; background: #e9e9e9; }
+.art picture, .art img { display: block; width: 100%; height: 100%; }
+.art img { object-fit: cover; object-position: center; }
+/* The page draws the painting over its still picture; the painting that leaves fades from a veil. */
+.art canvas { position: absolute; left: 0; top: 0; display: block; width: 100%; height: clamp(190px, 29.86vw, 430px); opacity: 0; pointer-events: none; }
+.art [data-live] { transition: opacity 0.6s ease; }
+.art.is-live [data-live] { opacity: 1; }
+@media (prefers-reduced-motion: reduce) { .art [data-live], .art [data-veil] { transition: none !important; } }
+/* The credit is the browser's own tooltip, from the painting's title. */
+.art .credit { display: none; }
+@media (hover: none) {
+  /* A screen without a pointer cannot hover, so the credit stands under the painting. */
+  .art { height: auto; overflow: visible; background: none; }
+  .art picture { height: clamp(190px, 29.86vw, 430px); }
+  .art .credit { display: block; padding: 6px var(--edge) 0; font-size: 13.5px; line-height: 1.4; overflow-wrap: anywhere; }
+  /* On a phone the title is the link, and the long address is left out. */
+  .art .credit-address { display: none; }
+}
+
+.wrap { padding: 0 var(--edge) 40px; }
+/* The question, its two lines, the search and the download stand centered. */
+.lede { font: 400 58px/1.1 var(--serif); letter-spacing: -.01em; margin: 44px 0 16px; text-align: center; text-wrap: balance; }
+.say { font-size: 22px; line-height: 1.4; margin: 0 0 10px; text-align: center; text-wrap: balance; }
+/* The ground for the answer stands smaller under it. Neither sentence has a width of its own, so each runs
+   as far as the page allows before it breaks. */
+.ground { font-size: 16px; line-height: 1.45; margin: 0 0 28px; text-align: center; text-wrap: balance; }
+.act { display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; align-items: stretch; margin-bottom: 60px; }
+.find { flex: 0 1 560px; padding: 2px; background: var(--medley); }
+.find input { display: block; width: 100%; height: 100%; min-height: 50px; padding: 12px 16px; border: 0; border-radius: 0; background: #fff; color: var(--ink); font: inherit; font-size: 18px; -webkit-appearance: none; appearance: none; }
+.find input::placeholder { color: #5c5c5c; opacity: 1; }
+.find input:focus-visible { outline-offset: 4px; }
+/* The menu of the Modes has the search field's frame and height. Its arrow is a chevron of two strokes. */
+.need { flex: 0 1 270px; padding: 2px; background: var(--medley); }
+.need select { display: block; width: 100%; height: 100%; min-height: 50px; padding: 12px 44px 12px 16px; border: 0; border-radius: 0; background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 10'%3E%3Cpath d='M1.5 1.5 8 8l6.5-6.5' fill='none' stroke='%23000' stroke-width='1.6'/%3E%3C/svg%3E") right 16px center / 14px 9px no-repeat; color: var(--ink); font: inherit; font-size: 18px; text-overflow: ellipsis; cursor: pointer; -webkit-appearance: none; appearance: none; }
+.need select:focus-visible { outline-offset: 4px; }
+.download { display: flex; align-items: center; padding: 14px 26px; background: var(--medley); color: #fff; font-weight: 600; font-size: 18px; text-decoration: none; }
+.download:hover { text-decoration: underline; }
+
+.by-domain h2, .list h2 { font: 600 26px/1.2 var(--sans); margin: 0 0 14px; }
+.domains { list-style: none; margin: 0; padding: 0; }
+.domain { display: grid; grid-template-columns: 26px 30px 300px minmax(0, 700px); align-items: center; width: 100%; min-height: 34px; padding: 0; border: 0; background: none; color: inherit; font: inherit; text-align: left; cursor: pointer; }
+.domain-icon { display: flex; }
+.domain-icon svg { width: 17px; height: 17px; fill: currentColor; }
+.domain-track { display: flex; align-items: center; }
+.domain-track i { display: block; flex: none; width: calc((100% - 60px) * var(--share)); height: 16px; min-width: 2px; background: var(--color, #000); }
+.domain-count { padding-left: 10px; }
+@media (hover: hover) { .domain:hover .domain-name { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; } }
+.domain[aria-pressed="true"] { font-weight: 600; }
+.domain[aria-pressed="true"] .domain-name { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
+.units { display: flex; flex-wrap: wrap; gap: 4px 30px; margin: 8px 0 16px 56px; }
+.units[hidden] { display: none; }
+.unit { padding: 3px 0; border: 0; border-bottom: 2px solid transparent; background: none; color: inherit; font: inherit; font-size: 16px; text-align: left; cursor: pointer; }
+.unit b { font-weight: 600; padding-left: 4px; }
+@media (hover: hover) { .unit:hover { border-bottom-color: var(--ink); } }
+.unit[aria-pressed="true"] { border-bottom-color: var(--ink); font-weight: 600; }
+/* A unit's square, in the unit's own color of its domain's family. */
+.sq { display: inline-block; width: 11px; height: 11px; margin-right: 8px; background: var(--color); outline: 1px solid var(--ink); outline-offset: -1px; vertical-align: -1px; }
+
+.list { margin-top: 56px; }
+.list-head { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; margin-bottom: 10px; }
+.list-head h2 { margin: 0; }
+.list-order { margin: 0; font-size: 16px; }
+/* A page that shows one domain or one unit takes that color: a light ground, a light surface for the button,
+   and a dark ink of the same hue for the text, the rules and the wordmark. aibd/tones.py makes the tones,
+   and the ink stands at 7 to 1 or more against the ground and the surface. */
+:root[data-accent] { --medley: linear-gradient(90deg, var(--ink), var(--ink)); }
+:root[data-accent] .download { background: var(--surface); color: var(--ink); box-shadow: inset 0 0 0 2px var(--ink); }
+:root[data-accent] .benefits th { border-top-color: var(--accent); border-top-width: 3px; }
+/* The wordmark's letters and bars take the ink: the drawing serves as the mask of a field in that color. */
+:root[data-accent] .wordmark-art { background: var(--ink); -webkit-mask: url("wordmark.svg") center / 100% 100% no-repeat; mask: url("wordmark.svg") center / 100% 100% no-repeat; }
+:root[data-accent] .wordmark-full { opacity: 0; }
+@media (prefers-reduced-motion: no-preference) { html, body { transition: background-color .2s ease, color .2s ease; } }
+.benefits { width: 100%; border-collapse: collapse; }
+.benefits th { padding: 10px 20px 10px 0; border-top: 1.5px solid var(--ink); border-bottom: 1px solid var(--ink); font: 600 15px/1.2 var(--sans); text-align: left; white-space: nowrap; vertical-align: bottom; }
+.benefits th button { padding: 0; border: 0; background: none; color: inherit; font: inherit; cursor: pointer; }
+.benefits th button:hover, .benefits th[aria-sort] button { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+.benefits td { padding: 14px 20px 14px 0; border-bottom: 1px solid var(--rule); font-size: 16px; vertical-align: top; }
+.benefits th:last-child, .benefits td:last-child { padding-right: 0; }
+.col-benefit { width: 44%; }
+.benefits h3 { font: 600 20px/1.25 var(--serif); margin: 0 0 3px; }
+.benefits h3 a { text-decoration: none; }
+.benefits h3 a:hover { text-decoration: underline; }
+.benefits td p { margin: 0; line-height: 1.4; }
+.benefits .ai-system { font-style: italic; }
+.benefits td.col-day, .benefits td.col-place, .benefits td.col-who { white-space: nowrap; }
+.benefits .flag { width: 18px; height: 12px; margin-right: 8px; vertical-align: -1px; outline: 1px solid #d0d0d0; }
+.more { display: block; margin: 22px 0 0; padding: 12px 22px; border: 1.5px solid var(--ink); border-radius: 0; background: var(--ground); color: var(--ink); font: 600 17px/1.2 var(--sans); cursor: pointer; }
+.more:hover { background: var(--ink); color: var(--ground); }
+.more[hidden] { display: none; }
+.empty { margin: 18px 0 0; }
+.empty[hidden] { display: none; }
+
+.foot { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px 24px; margin: 0 var(--edge); padding: 22px 0 34px; border-top: 1px solid var(--rule); font-size: 15px; }
+.foot p { margin: 0; }
+.foot-credit img { width: 22px; height: 22px; margin-left: 6px; vertical-align: -5px; }
+.foot-links { display: flex; gap: 24px; }
+
+@media (max-width: 1180px) {
+  :root { --edge: 40px; }
+  .lede { font-size: 46px; }
+  .domain { grid-template-columns: 26px 30px 250px minmax(0, 1fr); }
+  .benefits .col-who { display: none; }
+}
+@media (max-width: 860px) {
+  :root { --edge: 20px; }
+  body { font-size: 16px; }
+  .top { padding-top: 16px; padding-bottom: 14px; }
+  .wordmark-art { width: 176px; }
+  .lede { font-size: 34px; margin-top: 28px; }
+  .say { font-size: 18px; }
+  .ground { font-size: 15px; }
+  /* A narrow screen breaks the line where it must, so the fold is left out. */
+  .ground .fold { display: none; }
+  .act { margin-bottom: 44px; }
+  .find { flex-basis: 100%; }
+  .need { flex-basis: 100%; }
+  .download { width: 100%; justify-content: center; }
+  .by-domain h2, .list h2 { font-size: 22px; }
+  /* The bar stands under its domain's name, so that a long name keeps its line. */
+  .domain { grid-template-columns: 24px 26px minmax(0, 1fr); row-gap: 3px; padding: 7px 0; }
+  .domain-track { grid-column: 3; grid-row: 2; }
+  .domain-track i { height: 10px; }
+  .units { margin-left: 50px; gap: 2px 22px; }
+  /* Each benefit becomes a block: the headline, the description, then its facts on one line. */
+  .benefits thead tr { display: flex; flex-wrap: wrap; gap: 0 18px; border-top: 1.5px solid var(--ink); border-bottom: 1px solid var(--ink); }
+  .benefits th { border: 0; padding: 9px 0; }
+  :root[data-accent] .benefits th { border-top-width: 0; }
+  :root[data-accent] .benefits thead tr { border-top: 3px solid var(--accent); }
+  .benefits th.col-benefit, .benefits th.col-unit, .benefits th.col-place, .benefits th.col-who { display: none; }
+  .benefits tbody tr { display: block; padding: 14px 0; border-bottom: 1px solid var(--rule); }
+  .benefits td { display: inline-block; margin-right: 1.1em; padding: 0; border: 0; font-size: 15px; white-space: nowrap; }
+  .benefits td:empty { display: none; }
+  .benefits td.col-benefit { display: block; width: auto; margin: 0 0 8px; font-size: 16px; white-space: normal; }
+  .benefits td.col-unit { display: block; margin: 0 0 2px; white-space: normal; }
+  .benefits td.col-depth:not(:empty)::before { content: "Depth "; }
+  .benefits .col-who { display: none; }
+  .benefits h3 { font-size: 19px; }
+  .foot { padding-bottom: 26px; }
+}
+/* A tablet held upright has room for the search beside the button and for each bar beside its domain's name. */
+@media (min-width: 600px) and (max-width: 860px) {
+  :root { --edge: 32px; }
+  .lede { font-size: 40px; }
+  /* The search keeps a line of its own, and the menu stands beside the button. */
+  .find { flex: 1 1 100%; }
+  .need { flex: 1 1 260px; }
+  .download { width: auto; }
+  .domain { grid-template-columns: 24px 26px 250px minmax(0, 1fr); row-gap: 0; padding: 4px 0; }
+  .domain-track { grid-column: 4; grid-row: 1; }
+  .domain-track i { height: 14px; }
+}

@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+{% set page = 'records' %}
+{% block title %}Table – {{ site.name }}{% endblock %}
+{% block main %}
+<div class="page-head"><h1>Table</h1></div>
+<div data-explorer>
+{% include "_browse.html" %}
+<div class="list-head"><div class="active" data-active hidden></div><span class="mono ink3" data-count></span><button type="button" class="textbtn" data-clear>Clear</button><a href="{{ archive_file('records.csv') }}">Download CSV</a></div>
+<div class="table-scroll"><table class="records">
+  <thead>
+    <tr>
+      <th data-sort>Benefit</th>
+      <th data-sort>Date</th>
+      <th data-col="system" data-sort>System</th>
+      <th data-col="depth" data-sort>Depth</th>
+      <th data-col="groups" data-sort>Groups</th>
+      <th data-col="domain" data-sort>Sector</th>
+      <th data-col="location" data-sort>Location</th>
+      <th data-col="sources" class="num" data-sort>Sources</th>
+      <th data-col="sources" data-sort>Evidence</th>
+      <th data-col="echoes" class="num" data-sort>Replications</th>
+    </tr>
+  </thead>
+  <tbody>
+    {% for r in newest %}
+    <tr data-row data-text="{{ r|blob }}" data-type="{{ r.benefit_type }}" data-group="{{ r.ratings|map(attribute='group.value')|join('|') }}" data-depth="{{ 'n/a' if r.deepest is none else r.deepest }}" data-sector="{{ r|sector }}" data-country="{{ r|country }}" data-year="{{ r.date_observed.year }}" data-unexpected="{{ 'yes' if r.unexpected else 'no' }}" data-evidence="{{ r|evidence }}" data-developer="{{ r|developer }}" data-broad="{{ r.work_activities|join('|') }}">
+      <td class="rec"><a href="{{ r.id }}.html" title="{{ r.title }}">{{ (r.headline or r.title)|headline_html }}</a>{% if r.metric %}<span class="sum mono">{{ r.metric }}</span>{% endif %}</td>
+      <td class="when" data-sort="{{ r.date_observed.isoformat() }}">{{ r.date_observed|fmt_date }}</td>
+      <td data-col="system"><span title="{{ r.system }}">{{ r.system }}</span></td>
+      <td data-col="depth" data-sort="{{ r.deepest if r.deepest is not none else 0 }}">{% if r.deepest is none %}<span class="depth">{{ mark(r.deepest_group, none, r.evidence_word) }} not rated</span>{% else %}{% for rt in r.ratings if rt.depth is not none %}<span class="depth" title="{{ rt.group.value }}">{{ mark(rt.group.value, rt.depth, r.evidence_word) }} {{ rt.depth }}</span>{% if not loop.last %}<br>{% endif %}{% endfor %}{% endif %}</td>
+      <td data-col="groups">{% if r.deepest is not none %}{{ r.ratings|rejectattr('depth', 'none')|map(attribute='group.value')|join(', ') }}{% endif %}</td>
+      <td data-col="domain">{{ r|sector }}</td>
+      <td data-col="location">{{ r.location or '' }}</td>
+      <td data-col="sources" class="num">{{ r|sources|length }}</td>
+      <td data-col="sources">{{ r.confidence }}</td>
+      <td data-col="echoes" class="num">{{ r.replication.echoes|length }}</td>
+    </tr>
+    {% endfor %}
+  </tbody>
+</table></div>
+<button type="button" class="textbtn more-rows" data-more-rows hidden></button>
+</div>
+{% if not records %}<p class="ink3">No benefits yet.</p>{% endif %}
+{% endblock %}

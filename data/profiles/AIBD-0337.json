@@ -1,0 +1,2999 @@
+{
+  "case_id": "AIBD-0337",
+  "catalog_version": "1.0.0",
+  "source_fingerprint": "388bba3b04caa7dc7389700b0f88f1bbd24d020665874c3562cd3fad070a5c08",
+  "collection_refs": [
+    {
+      "collection_id": "aibd",
+      "version": "snapshot-8bf7cfec9cb185aa"
+    },
+    {
+      "collection_id": "aibd",
+      "version": "2026-10-25"
+    },
+    {
+      "collection_id": "fructus",
+      "version": "2026-10-25"
+    }
+  ],
+  "source_ids": [
+    "AIBD-0337-source-0001",
+    "AIBD-0337-source-0002",
+    "AIBD-0337-source-0003",
+    "AIBD-0337-source-0004",
+    "AIBD-0337-source-0005",
+    "AIBD-0337-source-0006",
+    "AIBD-0337-source-0007",
+    "AIBD-0337-source-0008"
+  ],
+  "families": {
+    "strategic assessments": {
+      "state": "unresolved",
+      "reason": "The retained profile does not establish whether this case has a relevant record in the strategic assessments category.",
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Explicit unresolved assignment from the retained structured material. No new source inspection or substantive field review is claimed.",
+        "source_refs": [
+          "AIBD-0337-source-0001",
+          "AIBD-0337-source-0002",
+          "AIBD-0337-source-0003",
+          "AIBD-0337-source-0004",
+          "AIBD-0337-source-0005",
+          "AIBD-0337-source-0006"
+        ],
+        "record_fields": [],
+        "follow_up": "Establish whether a relevant strategic assessments record exists, identify its source and scope, and assess the individual questions."
+      },
+      "record_ids": []
+    },
+    "evaluations": {
+      "state": "value_present",
+      "value": {
+        "kind": "identifiers",
+        "identifiers": [
+          "AIBD-0337-evaluation-1"
+        ],
+        "role": "Evaluations of the benefit"
+      },
+      "record_ids": [
+        "AIBD-0337-evaluation-1"
+      ],
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "source_refs": [
+          "AIBD-0337-source-0008"
+        ],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "partial"
+    },
+    "monetary observations": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "An existing source-stated monetary observation is present in the original value object."
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Existing value object only; its financial interpretation has not been reverified.",
+        "record_fields": [
+          "value"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial",
+      "record_ids": [
+        "AIBD-0337-legacy-value"
+      ]
+    },
+    "institutional decisions": {
+      "state": "unresolved",
+      "reason": "The retained profile does not establish whether this case has a relevant record in the institutional decisions category.",
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Explicit unresolved assignment from the retained structured material. No new source inspection or substantive field review is claimed.",
+        "source_refs": [
+          "AIBD-0337-source-0001",
+          "AIBD-0337-source-0002",
+          "AIBD-0337-source-0003",
+          "AIBD-0337-source-0004",
+          "AIBD-0337-source-0005",
+          "AIBD-0337-source-0006"
+        ],
+        "record_fields": [],
+        "follow_up": "Establish whether a relevant institutional decisions record exists, identify its source and scope, and assess the individual questions."
+      },
+      "record_ids": []
+    }
+  },
+  "fields": {
+    "actors[]": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "developer": "Australian Taxation Office (in-house data and analytics)",
+          "deployer": "Australian Taxation Office"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "developer",
+          "deployer"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "actors[].ownership_control": {
+      "state": "unresolved",
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "reason": "Ownership and control for Australian Taxation Office (in-house data and analytics) are not separately documented. A dated registry or organizational source is needed where control is material; headquarters alone does not establish ownership, nationality, or state control.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Not yet checked against the sources.",
+        "record_fields": [
+          "summary"
+        ],
+        "source_refs": [],
+        "follow_up": "Dated corporate, registry, or institutional documents are needed where ownership or control matters to this case."
+      }
+    },
+    "ai_contribution": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "ai_role": {
+            "status": "assessed",
+            "statement": "The models compare each claim with the claims of similar taxpayers and decide which claims trigger a message. The taxpayer then decides whether to change the figure. In its randomized trial, the ATO compares taxpayers who received a message with taxpayers who did not, so it measures the effect of the message. It does not compare prompts selected by the model with prompts chosen by simple rules. The ANAO found that the ATO did not document the weights behind the real-time analytics model, and the ANAO did not test the revenue estimates in its audit."
+          }
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Mapped from the revised AIBD record; see its revision history for the sources of the revision.",
+        "record_fields": [
+          "ai_role"
+        ],
+        "source_refs": [
+          "AIBD-0337-source-0001",
+          "AIBD-0337-source-0002",
+          "AIBD-0337-source-0003",
+          "AIBD-0337-source-0004",
+          "AIBD-0337-source-0005",
+          "AIBD-0337-source-0006",
+          "AIBD-0337-source-0007",
+          "AIBD-0337-source-0008"
+        ]
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "ai_relationship": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "ai_role": {
+            "status": "assessed",
+            "statement": "The models compare each claim with the claims of similar taxpayers and decide which claims trigger a message. The taxpayer then decides whether to change the figure. In its randomized trial, the ATO compares taxpayers who received a message with taxpayers who did not, so it measures the effect of the message. It does not compare prompts selected by the model with prompts chosen by simple rules. The ANAO found that the ATO did not document the weights behind the real-time analytics model, and the ANAO did not test the revenue estimates in its audit."
+          },
+          "category": "aggregate result"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "ai_role",
+          "category"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "assessments[].alternatives": {
+      "state": "unresolved",
+      "reason": "No documented set of alternative ratings or interpretations has been assigned for this case. Ratings for different stakeholder groups are not automatically alternatives to one another.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [
+          "ratings"
+        ],
+        "source_refs": [],
+        "follow_up": "Other ratings and disagreements are recorded only where a source documents them."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "Alternative ratings have not been established."
+      }
+    },
+    "assessments[].assessor_date": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "documented_field_review_events": [
+            {
+              "target_field": "outcomes[].status",
+              "reviewed_on": "2026-10-27",
+              "recorded_reviewer": "The editor",
+              "reviewer_attribution": "Explicitly named in the retained basis.",
+              "method": "curatorial",
+              "basis": "The editor individually reviewed the retained case account, its description of the AI contribution, and the cited evidence excerpts. This is a partial editorial assessment of that material. Original-source verification remains incomplete, and no independent human approval is recorded.",
+              "source_refs": [
+                "AIBD-0337-source-0001"
+              ],
+              "review_coverage": "partial"
+            },
+            {
+              "target_field": "claims[].missingness",
+              "reviewed_on": "2026-10-27",
+              "recorded_reviewer": "The editor",
+              "reviewer_attribution": "Explicitly named in the retained basis.",
+              "method": "curatorial",
+              "basis": "The editor individually reviewed the retained case account, its description of the AI contribution, and the cited evidence excerpts. This is a partial editorial assessment of that material. Original-source verification remains incomplete, and no independent human approval is recorded.",
+              "source_refs": [
+                "AIBD-0337-source-0001"
+              ],
+              "review_coverage": "partial"
+            }
+          ],
+          "scope": "These are the existing dated reviews of the named fields. They do not identify an original legacy rating assessor or date unless the event expressly does so.",
+          "human_approval_inferred": false
+        }
+      },
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Mapped from dated review provenance already stored on the named case fields. This mapping performs no new review and does not infer human approval or original rating authorship.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0337-source-0001"
+        ]
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial",
+      "display": {
+        "answer": "Dated reviews of the listed case fields are recorded. Each event retains its target, method, and any explicitly named reviewer; original legacy-rating attribution remains unresolved where it was not recorded."
+      }
+    },
+    "assessments[].depth": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "ratings": [
+            {
+              "group": "personal",
+              "depth": null,
+              "reason": "Taxpayers who corrected claims are not individually documented. Beyond the total count of prompts, no individual outcome is given."
+            },
+            {
+              "group": "organizational",
+              "depth": 1,
+              "reason": "The ATO estimates the revenue impact of one tax time at about $37 million. The estimate has no independent check in the sources and no comparison with total collections."
+            },
+            {
+              "group": "societal",
+              "depth": 1,
+              "reason": "The prompts protect public revenue at modest scale. They reached 7.5% of myTax users, and the stated impact is an estimate."
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 6 November 2026.",
+        "record_fields": [
+          "ratings"
+        ],
+        "source_refs": [
+          "AIBD-0337-source-0001",
+          "AIBD-0337-source-0002",
+          "AIBD-0337-source-0003",
+          "AIBD-0337-source-0004",
+          "AIBD-0337-source-0005",
+          "AIBD-0337-source-0006",
+          "AIBD-0337-source-0007",
+          "AIBD-0337-source-0008"
+        ],
+        "reviewed_on": "2026-11-06"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "People: Not assessed. Organizations: 1. Society: 1."
+      }
+    },
+    "assessments[].display_confidence": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "confidence": "low",
+          "evidence_word": "claimed",
+          "claim_status": "The makers' claim",
+          "basis": "Sources: one independent audit report, three reports from the makers and the makers' news report. For the benefit itself, the cited sources include no independent source and no finding by an external body.",
+          "interpretation": "Existing display rule preserved; the richer outcome-specific confidence question still needs review."
+        }
+      },
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Derived from the existing case display properties; not a new evidentiary judgment.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "assessments[].rationale": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "ratings": [
+            {
+              "group": "personal",
+              "depth": null,
+              "reason": "Taxpayers who corrected claims are not individually documented. Beyond the total count of prompts, no individual outcome is given."
+            },
+            {
+              "group": "organizational",
+              "depth": 1,
+              "reason": "The ATO estimates the revenue impact of one tax time at about $37 million. The estimate has no independent check in the sources and no comparison with total collections."
+            },
+            {
+              "group": "societal",
+              "depth": 1,
+              "reason": "The prompts protect public revenue at modest scale. They reached 7.5% of myTax users, and the stated impact is an estimate."
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "ratings"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "assessments[].rubric_version": {
+      "state": "unresolved",
+      "reason": "The version of the depth rubric under which the retained assessments were made has not been recorded. The current field-catalog version does not establish that historical rubric.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [
+          "ratings"
+        ],
+        "source_refs": [],
+        "follow_up": "The version of the rating scale that was used at the time is not yet known."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The version of the assessment rubric is unknown."
+      }
+    },
+    "assessments[].status_basis": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "case_benefit_status": "reported",
+          "answer": "The agency reports adjustments and estimates revenue impact, without an independent audit of incremental collections or costs.",
+          "scope": "Case-level category; individual outcome status retains its existing qualifications."
+        }
+      },
+      "display": {
+        "answer": "The agency reports adjustments and estimates revenue impact, without an independent audit of incremental collections or costs."
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Curatorial interpretation of existing reviewed assessments, with the retained title/account used where needed; no original source was freshly reopened for this assignment pass. Supporting retained fields: AIBD-0337:outcomes[].status, AIBD-0337:claims[].missingness, AIBD-0337:sources[].upstream_sources.",
+        "source_refs": [
+          "AIBD-0337-source-0001"
+        ],
+        "record_fields": [
+          "benefit_status"
+        ]
+      }
+    },
+    "assessments[].target": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "ratings": [
+            {
+              "group": "personal",
+              "depth": null,
+              "reason": "Taxpayers who corrected claims are not individually documented. Beyond the total count of prompts, no individual outcome is given."
+            },
+            {
+              "group": "organizational",
+              "depth": 1,
+              "reason": "The ATO estimates the revenue impact of one tax time at about $37 million. The estimate has no independent check in the sources and no comparison with total collections."
+            },
+            {
+              "group": "societal",
+              "depth": 1,
+              "reason": "The prompts protect public revenue at modest scale. They reached 7.5% of myTax users, and the stated impact is an estimate."
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "ratings"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "availability": {
+      "state": "unresolved",
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "reason": "Access to ATO myTax real-time analytics prompts using nearest-neighbor comparison models has not been established for a stated date. A published demonstration does not establish public availability.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Not yet checked against the sources.",
+        "record_fields": [
+          "summary"
+        ],
+        "source_refs": [],
+        "follow_up": "A dated source establishing the terms of access is needed."
+      }
+    },
+    "brief": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "answer": "ATO page: at tax time 2020 nearly 340,000 myTax users (7.5%) got real-time prompts from nearest-neighbor checks; adjustments had an estimated revenue impact of about $37 million.\n\nThe $37 million is an agency estimate, not an inspected independent audit of incremental tax collected. The retained material does not isolate prompt effects from other compliance activity or include costs and erroneous challenges to valid deductions.",
+          "source_refs": [
+            "AIBD-0337-source-0001",
+            "AIBD-0337-source-0002",
+            "AIBD-0337-source-0003",
+            "AIBD-0337-source-0004",
+            "AIBD-0337-source-0005",
+            "AIBD-0337-source-0006"
+          ],
+          "scope": "A presentation of the retained summary and available qualifications, not new evidence review or a complete synthesis of every claim."
+        }
+      },
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Curatorial presentation of the retained case summary and existing qualifications. No external source was opened and no new evidentiary judgment was made for this brief.",
+        "record_fields": [
+          "summary",
+          "title"
+        ],
+        "source_refs": [
+          "AIBD-0337-source-0001",
+          "AIBD-0337-source-0002",
+          "AIBD-0337-source-0003",
+          "AIBD-0337-source-0004",
+          "AIBD-0337-source-0005",
+          "AIBD-0337-source-0006"
+        ]
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial",
+      "display": {
+        "answer": "ATO page: at tax time 2020 nearly 340,000 myTax users (7.5%) got real-time prompts from nearest-neighbor checks; adjustments had an estimated revenue impact of about $37 million.\n\nThe $37 million is an agency estimate, not an inspected independent audit of incremental tax collected. The retained material does not isolate prompt effects from other compliance activity or include costs and erroneous challenges to valid deductions."
+      }
+    },
+    "case_kind": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "classification": "deployment",
+          "answer": "The record describes one tax time of a system that the ATO runs in its online lodgment service.",
+          "scope": "The period and activity described in the case."
+        }
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "record_fields": [
+          "account",
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0337-source-0001"
+        ],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "The record describes one tax time of a system that the ATO runs in its online lodgment service."
+      }
+    },
+    "case_links[]": {
+      "state": "unresolved",
+      "reason": "No related case is recorded.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "The record links no related case.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "claims[].evidence_links": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "retained_statement_links": [
+            {
+              "statement": "During tax time in 2020, nearly 340,000 taxpayers (around 7.5% of myTax users), received a pop-up message through myTax suggesting they review a specific label.",
+              "source_ref": "AIBD-0337-source-0001",
+              "url": "https://www.ato.gov.au/about-ato/commitments-and-reporting/information-and-privacy/how-we-use-data-and-analytics",
+              "citation": "Australian Taxation Office (n.d.). How we use data and analytics. ato.gov.au (undated page).",
+              "relationship": "The existing record attributes this quotation to this source. Its support for the case-level outcome or AI contribution has not been separately classified."
+            },
+            {
+              "statement": "These prompts caused taxpayers to make adjustments estimated to have a revenue impact of around $37 million.",
+              "source_ref": "AIBD-0337-source-0002",
+              "url": "https://web.archive.org/web/20210714025448/https://www.ato.gov.au/About-ATO/Commitments-and-reporting/Information-and-privacy/How-we-use-data-and-analytics/",
+              "citation": "Australian Taxation Office (2021). How we use data and analytics. ato.gov.au, Internet Archive capture of 14 Jul 2021 (earliest capture found; same figures as the live page).",
+              "relationship": "The existing record attributes this quotation to this source. Its support for the case-level outcome or AI contribution has not been separately classified."
+            },
+            {
+              "statement": "These prompts caused taxpayers to make adjustments estimated to have a revenue impact of around $37 million.",
+              "source_ref": "AIBD-0337-source-0003",
+              "url": "https://www.ato.gov.au/about-ato/commitments-and-reporting/information-and-privacy/how-we-use-data-and-analytics",
+              "citation": "Australian Taxation Office (n.d.). How we use data and analytics, section on real-time analytics prompts.",
+              "relationship": "The existing record attributes this quotation to this source. Its support for the case-level outcome or AI contribution has not been separately classified."
+            },
+            {
+              "statement": "Nearest neighbour methods are used to compare amounts being entered into myTax, with those of other people in similar circumstances, along with other checks.",
+              "source_ref": "AIBD-0337-source-0004",
+              "url": "https://www.ato.gov.au/about-ato/commitments-and-reporting/information-and-privacy/how-we-use-data-and-analytics",
+              "citation": "Australian Taxation Office (n.d.). How we use data and analytics, description of the nearest neighbour method.",
+              "relationship": "The existing record attributes this quotation to this source. Its support for the case-level outcome or AI contribution has not been separately classified."
+            },
+            {
+              "statement": "We use a common form of artificial intelligence known as machine learning.",
+              "source_ref": "AIBD-0337-source-0005",
+              "url": "https://www.ato.gov.au/about-ato/commitments-and-reporting/information-and-privacy/how-we-use-data-and-analytics",
+              "citation": "Australian Taxation Office (n.d.). How we use data and analytics, section on machine learning.",
+              "relationship": "The existing record attributes this quotation to this source. Its support for the case-level outcome or AI contribution has not been separately classified."
+            },
+            {
+              "statement": "partly effective",
+              "source_ref": "AIBD-0337-source-0006",
+              "url": "https://www.themandarin.com.au/287193-auditor-whacks-ato-over-artificial-intelligence/",
+              "citation": "Bajkowski, J. (2025). Auditor whacks ATO over artificial intelligence. The Mandarin, 25 Feb 2025 (ANAO finding).",
+              "relationship": "The existing record attributes this quotation to this source. Its support for the case-level outcome or AI contribution has not been separately classified."
+            }
+          ],
+          "scope": "Partial attribution of retained quotations only; not a complete claim-to-evidence map and not fresh source verification."
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Mapped from the retained case or existing profile metadata. This assignment performs no new source review or evidentiary assessment.",
+        "record_fields": [
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0337-source-0001",
+          "AIBD-0337-source-0002",
+          "AIBD-0337-source-0003",
+          "AIBD-0337-source-0004",
+          "AIBD-0337-source-0005",
+          "AIBD-0337-source-0006"
+        ]
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial",
+      "display": {
+        "answer": "The record attributes 6 retained quotations to their cited sources. Their support for the particular benefit and AI-contribution claims remains unclassified."
+      }
+    },
+    "claims[].evidence_strength": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "answer": "The makers' claim. Sources: one independent audit report, three reports from the makers and the makers' news report. For the benefit itself, the cited sources include no independent source and no finding by an external body.",
+          "evidence_word": "claimed",
+          "claim_status": "The makers' claim"
+        }
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 6 November 2026.",
+        "record_fields": [
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0337-source-0001",
+          "AIBD-0337-source-0002",
+          "AIBD-0337-source-0003",
+          "AIBD-0337-source-0004",
+          "AIBD-0337-source-0005",
+          "AIBD-0337-source-0006",
+          "AIBD-0337-source-0007",
+          "AIBD-0337-source-0008"
+        ],
+        "reviewed_on": "2026-11-06"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "The makers' claim. Sources: one independent audit report, three reports from the makers and the makers' news report. For the benefit itself, the cited sources include no independent source and no finding by an external body."
+      }
+    },
+    "claims[].missingness": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "The $37 million and the later $92.6 million are the ATO's own estimates, and the Australian National Audit Office did not test them. With its randomized trial, the ATO measured the effect of a message and did not compare model-selected prompts with prompts chosen by simple rules. The ATO has not isolated the costs of the prompts or their effect on valid claims."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "record_fields": [
+          "account",
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0337-source-0001",
+          "AIBD-0337-source-0002",
+          "AIBD-0337-source-0003",
+          "AIBD-0337-source-0004",
+          "AIBD-0337-source-0005",
+          "AIBD-0337-source-0006",
+          "AIBD-0337-source-0007",
+          "AIBD-0337-source-0008"
+        ],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The $37 million and the later $92.6 million are the ATO's own estimates, and the Australian National Audit Office did not test them. With its randomized trial, the ATO measured the effect of a message and did not compare model-selected prompts with prompts chosen by simple rules. The ATO has not isolated the costs of the prompts or their effect on valid claims."
+      }
+    },
+    "claims[].proposition": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "retained_case_account": "The Australian Taxation Office (ATO) page “How we use data and analytics” states that the ATO uses machine learning, a common form of artificial intelligence. Nearest neighbor methods compare amounts being entered into myTax with those of other people in similar circumstances. If a claim is significantly different from what is expected, a message prompts the taxpayer to check the figures. During tax time in 2020 nearly 340,000 taxpayers, around 7.5% of myTax users, received a pop-up message, the page reports. It suggested they review a specific label. These prompts caused taxpayers to make adjustments estimated to have a revenue impact of around $37 million. The same page says the ATO also uses machine-learning algorithms to forecast call-center volumes and speech recognition to transcribe inbound calls. Separately, in 2020 it automated 93,000 franking-credit refunds worth over $42 million for self-preparers over 60 (not described as machine learning). The only cited source independent of the ATO is The Mandarin's report of 25 February 2025. It says the Australian National Audit Office (ANAO) found the ATO's AI governance arrangements only partly effective, and gives no outcome figures. No non-vendor primary source on record gives a recovered figure attributable to machine learning. The $37 million is the ATO's own estimate. The page is undated; the outcome concerns tax time 2020. An Internet Archive copy dated 14 July 2021 contains the 340,000 and $37 million figures.",
+          "retained_ai_contribution_statement": {
+            "status": "assessed",
+            "statement": "The ATO page states that nearest-neighbor methods generate the prompts and that the ATO uses machine learning. It attributes the adjustments to the prompts, though taxpayers themselves make the changes. Only the deployer's account is among the sources for the outcome. The ATO built and runs the system in-house, so its page is both the developer's and the deployer's account. The ANAO audit reported by The Mandarin found AI governance “partly effective” and offers no outcome figures in the cited excerpt."
+          },
+          "retained_source_statements": [
+            {
+              "source_ref": "AIBD-0337-source-0001",
+              "statement": "During tax time in 2020, nearly 340,000 taxpayers (around 7.5% of myTax users), received a pop-up message through myTax suggesting they review a specific label.",
+              "attribution": "Quotation retained in the existing record; not freshly checked."
+            },
+            {
+              "source_ref": "AIBD-0337-source-0002",
+              "statement": "These prompts caused taxpayers to make adjustments estimated to have a revenue impact of around $37 million.",
+              "attribution": "Quotation retained in the existing record; not freshly checked."
+            },
+            {
+              "source_ref": "AIBD-0337-source-0003",
+              "statement": "These prompts caused taxpayers to make adjustments estimated to have a revenue impact of around $37 million.",
+              "attribution": "Quotation retained in the existing record; not freshly checked."
+            },
+            {
+              "source_ref": "AIBD-0337-source-0004",
+              "statement": "Nearest neighbour methods are used to compare amounts being entered into myTax, with those of other people in similar circumstances, along with other checks.",
+              "attribution": "Quotation retained in the existing record; not freshly checked."
+            },
+            {
+              "source_ref": "AIBD-0337-source-0005",
+              "statement": "We use a common form of artificial intelligence known as machine learning.",
+              "attribution": "Quotation retained in the existing record; not freshly checked."
+            },
+            {
+              "source_ref": "AIBD-0337-source-0006",
+              "statement": "partly effective",
+              "attribution": "Quotation retained in the existing record; not freshly checked."
+            }
+          ],
+          "scope": "Existing assertions are preserved as a case-level bundle. They have not been separated into atomic claims or independently verified by this assignment."
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Mapped from the retained case or existing profile metadata. This assignment performs no new source review or evidentiary assessment.",
+        "record_fields": [
+          "account",
+          "ai_role",
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0337-source-0001",
+          "AIBD-0337-source-0002",
+          "AIBD-0337-source-0003",
+          "AIBD-0337-source-0004",
+          "AIBD-0337-source-0005",
+          "AIBD-0337-source-0006"
+        ]
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial",
+      "display": {
+        "answer": "ATO page: at tax time 2020 nearly 340,000 myTax users (7.5%) got real-time prompts from nearest-neighbor checks; adjustments had an estimated revenue impact of about $37 million."
+      }
+    },
+    "cross_border_flows[]": {
+      "state": "unresolved",
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "reason": "Cross-border flows associated with ATO myTax real-time analytics prompts using nearest-neighbor comparison models have not been assessed. The locations of the participants alone do not establish a flow.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Not yet checked against the sources.",
+        "record_fields": [
+          "summary"
+        ],
+        "source_refs": [],
+        "follow_up": "Each cross-border flow needs a source that establishes its route."
+      }
+    },
+    "decisions[].action_outcome": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established institutional decisions record for this case. Applicability of action and observed consequence remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0337-source-0001",
+          "AIBD-0337-source-0002",
+          "AIBD-0337-source-0003",
+          "AIBD-0337-source-0004",
+          "AIBD-0337-source-0005",
+          "AIBD-0337-source-0006"
+        ],
+        "follow_up": "First establish whether a relevant institutional decisions record exists. Then identify its source and assign action and observed consequence without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The result of an institutional decision is not established."
+      },
+      "family": "institutional decisions"
+    },
+    "decisions[].grounds": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established institutional decisions record for this case. Applicability of decision grounds and alternatives remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0337-source-0001",
+          "AIBD-0337-source-0002",
+          "AIBD-0337-source-0003",
+          "AIBD-0337-source-0004",
+          "AIBD-0337-source-0005",
+          "AIBD-0337-source-0006"
+        ],
+        "follow_up": "First establish whether a relevant institutional decisions record exists. Then identify its source and assign decision grounds and alternatives without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The grounds for an institutional decision are unclear."
+      },
+      "family": "institutional decisions"
+    },
+    "decisions[].institution_task": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established institutional decisions record for this case. Applicability of institution and decision remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0337-source-0001",
+          "AIBD-0337-source-0002",
+          "AIBD-0337-source-0003",
+          "AIBD-0337-source-0004",
+          "AIBD-0337-source-0005",
+          "AIBD-0337-source-0006"
+        ],
+        "follow_up": "First establish whether a relevant institutional decisions record exists. Then identify its source and assign institution and decision without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "A relevant institutional decision has not been established."
+      },
+      "family": "institutional decisions"
+    },
+    "decisions[].success_criterion": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established institutional decisions record for this case. Applicability of what would show success remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0337-source-0001",
+          "AIBD-0337-source-0002",
+          "AIBD-0337-source-0003",
+          "AIBD-0337-source-0004",
+          "AIBD-0337-source-0005",
+          "AIBD-0337-source-0006"
+        ],
+        "follow_up": "First establish whether a relevant institutional decisions record exists. Then identify its source and assign what would show success without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The criterion for a successful institutional decision is unclear."
+      },
+      "family": "institutional decisions"
+    },
+    "deployment_stage": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "classification": "routine use",
+          "answer": "The system was in routine use. The prompts run inside myTax for every self-lodging taxpayer at tax time, and the ANAO dates the real-time analytics component to 2016.",
+          "scope": "The period and activity described in the case."
+        }
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "record_fields": [
+          "account",
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0337-source-0008"
+        ],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "The system was in routine use. The prompts run inside myTax for every self-lodging taxpayer at tax time, and the ANAO dates the real-time analytics component to 2016."
+      }
+    },
+    "economics[].amount": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "value": {
+            "amount": "$37 million",
+            "what": "revenue impact of the adjustments taxpayers made after myTax prompts at tax time 2020 (ATO's own estimate)",
+            "who": "the Australian Taxation Office (Australian Government revenue)",
+            "estimate": true,
+            "quote": "During tax time in 2020, nearly 340,000 taxpayers (around 7.5% of myTax users), received a pop-up message through myTax suggesting they review a specific label. These prompts caused taxpayers to make adjustments estimated to have a revenue impact of around $37 million.",
+            "url": "https://web.archive.org/web/20210714025448/https://www.ato.gov.au/About-ATO/Commitments-and-reporting/Information-and-privacy/How-we-use-data-and-analytics/"
+          }
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "value"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "economics[].costs[]": {
+      "state": "unresolved",
+      "reason": "A monetary observation is recorded, but cost components has not been assigned with a supported value. The retained amount is $37 million.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0337-source-0001",
+          "AIBD-0337-source-0002",
+          "AIBD-0337-source-0003",
+          "AIBD-0337-source-0004",
+          "AIBD-0337-source-0005",
+          "AIBD-0337-source-0006"
+        ],
+        "follow_up": "The costs are not yet known, and missing costs are left open."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "A monetary observation is recorded, but cost components has not been assigned with a supported value. The retained amount is $37 million."
+      }
+    },
+    "economics[].counterfactual": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "answer": "Amounts entered before versus after prompts; an untreated causal comparison is not supplied.",
+          "monetary_statements": [
+            {
+              "id": "DIV-0007",
+              "title": "myTax prompts and estimated tax revenue",
+              "monetary_role": "outcome_amount_claim",
+              "financial_type": "revenue",
+              "amount_basis": "incremental_change",
+              "net_benefit_established": false,
+              "source_review_status": "primary_excerpt_checked",
+              "curation_status": "curated",
+              "observations": [
+                {
+                  "id": "primary",
+                  "relationship": "primary",
+                  "amount": {
+                    "source_text": "About A$37 million",
+                    "value": "37000000",
+                    "qualifier": "approximately",
+                    "currency": "AUD",
+                    "currency_basis": "context",
+                    "price_basis": "Nominal source amount; price year not separately stated."
+                  },
+                  "period": "Australian tax time 2020.",
+                  "unit": "Aggregate adjustments following myTax prompts.",
+                  "realization": "retrospective_estimate",
+                  "accounting_boundary": "Estimated tax-revenue impact, not confirmed cash collection, net program return, or aggregate social benefit.",
+                  "source_review_status": "primary_excerpt_checked",
+                  "sources": [
+                    {
+                      "url": "https://www.ato.gov.au/api/public/content/0-55fbf5c1-cd9e-49b9-8c8a-42b607e83a36",
+                      "title": "ATO: How we use data and analytics",
+                      "quote": "These prompts caused taxpayers to make adjustments estimated to have a revenue impact of around $37 million.",
+                      "primary": true,
+                      "written_by": "deployer",
+                      "reviewed_at": "2026-10-23",
+                      "review_method": "indexed_excerpt",
+                      "locator": "Helping you make better choices"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Mapped from eligible Fructus statements DIV-0007. Each statement retains its source review status. The mapping performs no new source review or currency conversion and does not establish additional value from AI.",
+        "record_fields": [],
+        "source_refs": [
+          "https://www.ato.gov.au/api/public/content/0-55fbf5c1-cd9e-49b9-8c8a-42b607e83a36"
+        ]
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "economics[].currency_price_basis": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "answer": "AUD, identified from the source context. Nominal source amount; price year not separately stated.",
+          "monetary_statements": [
+            {
+              "id": "DIV-0007",
+              "title": "myTax prompts and estimated tax revenue",
+              "monetary_role": "outcome_amount_claim",
+              "financial_type": "revenue",
+              "amount_basis": "incremental_change",
+              "net_benefit_established": false,
+              "source_review_status": "primary_excerpt_checked",
+              "curation_status": "curated",
+              "observations": [
+                {
+                  "id": "primary",
+                  "relationship": "primary",
+                  "amount": {
+                    "source_text": "About A$37 million",
+                    "value": "37000000",
+                    "qualifier": "approximately",
+                    "currency": "AUD",
+                    "currency_basis": "context",
+                    "price_basis": "Nominal source amount; price year not separately stated."
+                  },
+                  "period": "Australian tax time 2020.",
+                  "unit": "Aggregate adjustments following myTax prompts.",
+                  "realization": "retrospective_estimate",
+                  "accounting_boundary": "Estimated tax-revenue impact, not confirmed cash collection, net program return, or aggregate social benefit.",
+                  "source_review_status": "primary_excerpt_checked",
+                  "sources": [
+                    {
+                      "url": "https://www.ato.gov.au/api/public/content/0-55fbf5c1-cd9e-49b9-8c8a-42b607e83a36",
+                      "title": "ATO: How we use data and analytics",
+                      "quote": "These prompts caused taxpayers to make adjustments estimated to have a revenue impact of around $37 million.",
+                      "primary": true,
+                      "written_by": "deployer",
+                      "reviewed_at": "2026-10-23",
+                      "review_method": "indexed_excerpt",
+                      "locator": "Helping you make better choices"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Mapped from eligible Fructus statements DIV-0007. Each statement retains its source review status. The mapping performs no new source review or currency conversion and does not establish additional value from AI.",
+        "record_fields": [],
+        "source_refs": [
+          "https://www.ato.gov.au/api/public/content/0-55fbf5c1-cd9e-49b9-8c8a-42b607e83a36"
+        ]
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "economics[].gross_net": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "answer": "Estimated tax-revenue impact, not confirmed cash collection, net program return, or aggregate social benefit.",
+          "monetary_statements": [
+            {
+              "id": "DIV-0007",
+              "title": "myTax prompts and estimated tax revenue",
+              "monetary_role": "outcome_amount_claim",
+              "financial_type": "revenue",
+              "amount_basis": "incremental_change",
+              "net_benefit_established": false,
+              "source_review_status": "primary_excerpt_checked",
+              "curation_status": "curated",
+              "observations": [
+                {
+                  "id": "primary",
+                  "relationship": "primary",
+                  "amount": {
+                    "source_text": "About A$37 million",
+                    "value": "37000000",
+                    "qualifier": "approximately",
+                    "currency": "AUD",
+                    "currency_basis": "context",
+                    "price_basis": "Nominal source amount; price year not separately stated."
+                  },
+                  "period": "Australian tax time 2020.",
+                  "unit": "Aggregate adjustments following myTax prompts.",
+                  "realization": "retrospective_estimate",
+                  "accounting_boundary": "Estimated tax-revenue impact, not confirmed cash collection, net program return, or aggregate social benefit.",
+                  "source_review_status": "primary_excerpt_checked",
+                  "sources": [
+                    {
+                      "url": "https://www.ato.gov.au/api/public/content/0-55fbf5c1-cd9e-49b9-8c8a-42b607e83a36",
+                      "title": "ATO: How we use data and analytics",
+                      "quote": "These prompts caused taxpayers to make adjustments estimated to have a revenue impact of around $37 million.",
+                      "primary": true,
+                      "written_by": "deployer",
+                      "reviewed_at": "2026-10-23",
+                      "review_method": "indexed_excerpt",
+                      "locator": "Helping you make better choices"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Mapped from eligible Fructus statements DIV-0007. Each statement retains its source review status. The mapping performs no new source review or currency conversion and does not establish additional value from AI.",
+        "record_fields": [],
+        "source_refs": [
+          "https://www.ato.gov.au/api/public/content/0-55fbf5c1-cd9e-49b9-8c8a-42b607e83a36"
+        ]
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "economics[].measure_type": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "value": {
+            "amount": "$37 million",
+            "what": "revenue impact of the adjustments taxpayers made after myTax prompts at tax time 2020 (ATO's own estimate)",
+            "who": "the Australian Taxation Office (Australian Government revenue)",
+            "estimate": true,
+            "quote": "During tax time in 2020, nearly 340,000 taxpayers (around 7.5% of myTax users), received a pop-up message through myTax suggesting they review a specific label. These prompts caused taxpayers to make adjustments estimated to have a revenue impact of around $37 million.",
+            "url": "https://web.archive.org/web/20210714025448/https://www.ato.gov.au/About-ATO/Commitments-and-reporting/Information-and-privacy/How-we-use-data-and-analytics/"
+          }
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "value"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "economics[].period_unit": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "answer": "Australian tax time 2020. Aggregate adjustments following myTax prompts.",
+          "monetary_statements": [
+            {
+              "id": "DIV-0007",
+              "title": "myTax prompts and estimated tax revenue",
+              "monetary_role": "outcome_amount_claim",
+              "financial_type": "revenue",
+              "amount_basis": "incremental_change",
+              "net_benefit_established": false,
+              "source_review_status": "primary_excerpt_checked",
+              "curation_status": "curated",
+              "observations": [
+                {
+                  "id": "primary",
+                  "relationship": "primary",
+                  "amount": {
+                    "source_text": "About A$37 million",
+                    "value": "37000000",
+                    "qualifier": "approximately",
+                    "currency": "AUD",
+                    "currency_basis": "context",
+                    "price_basis": "Nominal source amount; price year not separately stated."
+                  },
+                  "period": "Australian tax time 2020.",
+                  "unit": "Aggregate adjustments following myTax prompts.",
+                  "realization": "retrospective_estimate",
+                  "accounting_boundary": "Estimated tax-revenue impact, not confirmed cash collection, net program return, or aggregate social benefit.",
+                  "source_review_status": "primary_excerpt_checked",
+                  "sources": [
+                    {
+                      "url": "https://www.ato.gov.au/api/public/content/0-55fbf5c1-cd9e-49b9-8c8a-42b607e83a36",
+                      "title": "ATO: How we use data and analytics",
+                      "quote": "These prompts caused taxpayers to make adjustments estimated to have a revenue impact of around $37 million.",
+                      "primary": true,
+                      "written_by": "deployer",
+                      "reviewed_at": "2026-10-23",
+                      "review_method": "indexed_excerpt",
+                      "locator": "Helping you make better choices"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Mapped from eligible Fructus statements DIV-0007. Each statement retains its source review status. The mapping performs no new source review or currency conversion and does not establish additional value from AI.",
+        "record_fields": [],
+        "source_refs": [
+          "https://www.ato.gov.au/api/public/content/0-55fbf5c1-cd9e-49b9-8c8a-42b607e83a36"
+        ]
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "economics[].realization": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "answer": "Retrospective estimate.",
+          "monetary_statements": [
+            {
+              "id": "DIV-0007",
+              "title": "myTax prompts and estimated tax revenue",
+              "monetary_role": "outcome_amount_claim",
+              "financial_type": "revenue",
+              "amount_basis": "incremental_change",
+              "net_benefit_established": false,
+              "source_review_status": "primary_excerpt_checked",
+              "curation_status": "curated",
+              "observations": [
+                {
+                  "id": "primary",
+                  "relationship": "primary",
+                  "amount": {
+                    "source_text": "About A$37 million",
+                    "value": "37000000",
+                    "qualifier": "approximately",
+                    "currency": "AUD",
+                    "currency_basis": "context",
+                    "price_basis": "Nominal source amount; price year not separately stated."
+                  },
+                  "period": "Australian tax time 2020.",
+                  "unit": "Aggregate adjustments following myTax prompts.",
+                  "realization": "retrospective_estimate",
+                  "accounting_boundary": "Estimated tax-revenue impact, not confirmed cash collection, net program return, or aggregate social benefit.",
+                  "source_review_status": "primary_excerpt_checked",
+                  "sources": [
+                    {
+                      "url": "https://www.ato.gov.au/api/public/content/0-55fbf5c1-cd9e-49b9-8c8a-42b607e83a36",
+                      "title": "ATO: How we use data and analytics",
+                      "quote": "These prompts caused taxpayers to make adjustments estimated to have a revenue impact of around $37 million.",
+                      "primary": true,
+                      "written_by": "deployer",
+                      "reviewed_at": "2026-10-23",
+                      "review_method": "indexed_excerpt",
+                      "locator": "Helping you make better choices"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Mapped from eligible Fructus statements DIV-0007. Each statement retains its source review status. The mapping performs no new source review or currency conversion and does not establish additional value from AI.",
+        "record_fields": [],
+        "source_refs": [
+          "https://www.ato.gov.au/api/public/content/0-55fbf5c1-cd9e-49b9-8c8a-42b607e83a36"
+        ]
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "economics[].recipient_payer": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "value": {
+            "amount": "$37 million",
+            "what": "revenue impact of the adjustments taxpayers made after myTax prompts at tax time 2020 (ATO's own estimate)",
+            "who": "the Australian Taxation Office (Australian Government revenue)",
+            "estimate": true,
+            "quote": "During tax time in 2020, nearly 340,000 taxpayers (around 7.5% of myTax users), received a pop-up message through myTax suggesting they review a specific label. These prompts caused taxpayers to make adjustments estimated to have a revenue impact of around $37 million.",
+            "url": "https://web.archive.org/web/20210714025448/https://www.ato.gov.au/About-ATO/Commitments-and-reporting/Information-and-privacy/How-we-use-data-and-analytics/"
+          }
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "value"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "economics[].return_payback": {
+      "state": "unresolved",
+      "reason": "A monetary observation is recorded, but return or payback has not been assigned with a supported value. The retained amount is $37 million.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0337-source-0001",
+          "AIBD-0337-source-0002",
+          "AIBD-0337-source-0003",
+          "AIBD-0337-source-0004",
+          "AIBD-0337-source-0005",
+          "AIBD-0337-source-0006"
+        ],
+        "follow_up": "A return on investment needs matched costs and benefits, which the sources do not give."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "A monetary observation is recorded, but return or payback has not been assigned with a supported value. The retained amount is $37 million."
+      }
+    },
+    "economics[].valuation_method": {
+      "state": "unresolved",
+      "reason": "A monetary observation is recorded, but calculation and assumptions has not been assigned with a supported value. The retained amount is $37 million.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0337-source-0001",
+          "AIBD-0337-source-0002",
+          "AIBD-0337-source-0003",
+          "AIBD-0337-source-0004",
+          "AIBD-0337-source-0005",
+          "AIBD-0337-source-0006"
+        ],
+        "follow_up": "A money value needs the method and assumptions behind it, which the sources do not give."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "A monetary observation is recorded, but calculation and assumptions has not been assigned with a supported value. The retained amount is $37 million."
+      }
+    },
+    "editorial.capture_quality": {
+      "state": "not_assessed",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "editorial.inclusion_decision": {
+      "state": "not_assessed",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "editorial.information_gaps": {
+      "state": "not_assessed",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "editorial.review_state": {
+      "state": "not_assessed",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "evaluations[].ai_uplift": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "Not isolated: The trial tests the message, and the models select which claims are flagged."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "record_fields": [
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0337-source-0008"
+        ],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Not isolated: The trial tests the message, and the models select which claims are flagged."
+      }
+    },
+    "evaluations[].comparator": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "Taxpayers who did not receive a nudge message."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "record_fields": [
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0337-source-0008"
+        ],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Taxpayers who did not receive a nudge message."
+      }
+    },
+    "evaluations[].design": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "randomized."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "record_fields": [
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0337-source-0008"
+        ],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "randomized."
+      }
+    },
+    "evaluations[].effect": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "2.5 times more likely to review the return and 3 times more likely to adjust the data."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "record_fields": [
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0337-source-0008"
+        ],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "2.5 times more likely to review the return and 3 times more likely to adjust the data."
+      }
+    },
+    "evaluations[].exposure": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "Over 712,000 prompts in the 2023-24 income year."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "record_fields": [
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0337-source-0008"
+        ],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Over 712,000 prompts in the 2023-24 income year."
+      }
+    },
+    "evaluations[].id": {
+      "state": "value_present",
+      "value": {
+        "kind": "identifiers",
+        "identifiers": [
+          "AIBD-0337-evaluation-1"
+        ],
+        "role": "Evaluations of the benefit"
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "record_fields": [
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0337-source-0008"
+        ],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "randomized."
+      }
+    },
+    "evaluations[].measurement_method": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "ATO randomized control trial of real-time nudge messages in myTax, as summarized by the APSC."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "record_fields": [
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0337-source-0008"
+        ],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "ATO randomized control trial of real-time nudge messages in myTax, as summarized by the APSC."
+      }
+    },
+    "evaluations[].metric": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "Likelihood that a taxpayer reviews the return and adjusts the data."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "record_fields": [
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0337-source-0008"
+        ],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Likelihood that a taxpayer reviews the return and adjusts the data."
+      }
+    },
+    "evaluations[].reproduction_materials": {
+      "state": "unresolved",
+      "reason": "The evaluation does not state this detail.",
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "record_fields": [
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0337-source-0008"
+        ],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "partial"
+    },
+    "evaluations[].setting_sample": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "Self-lodging myTax users, 2023–24 income year. Sample size not stated."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "record_fields": [
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0337-source-0008"
+        ],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Self-lodging myTax users, 2023–24 income year. Sample size not stated."
+      }
+    },
+    "evaluations[].uncertainty_limitations": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "The ATO ran and reported the trial itself. The APSC summary contains no sample size, confidence interval or effect on revenue from the trial."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "record_fields": [
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0337-source-0008"
+        ],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "The ATO ran and reported the trial itself. The APSC summary contains no sample size, confidence interval or effect on revenue from the trial."
+      }
+    },
+    "external_references[]": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "paired_incident": {
+            "source": "NPR",
+            "date": "2023-05-16",
+            "title": "IRS chief says agency is 'deeply concerned' by higher audit rates for Black taxpayers",
+            "url": "https://www.npr.org/2023/05/16/1176441745/irs-audits-black-taxpayers",
+            "severity": null,
+            "group": "personal",
+            "basis": "A comparable harm: NPR reported on May 16, 2023, that the Internal Revenue Service told the Senate Finance Committee in a letter of May 15 that its own investigation supported the conclusion that Black taxpayers may be audited at higher rates than their share of the population would predict. NPR added that researchers from several universities and the Treasury Department had found in January 2023 that Black taxpayers were audited three to five times as often as other taxpayers, and that the study traced the main reason to audits tied to the Earned Income Tax Credit. The IRS said that it would review its audit algorithms for anti-poverty tax credits and evaluate how its exam priorities and automated processes contribute to the disparity. The IRS case concerns audit selection and the Australian Taxation Office prompts concern claims before lodgment, and the benefit's sources do not cite this letter."
+          }
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Mapped from the revised AIBD record; see its revision history for the sources of the revision.",
+        "record_fields": [
+          "paired_incident"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "follow_up[]": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "later": {
+            "status": "scaled",
+            "date": null,
+            "note": "For the 2023–24 income year the ATO reports over 712,000 prompts and an estimated $92.6 million of revenue protected. At tax time 2020 the figures were nearly 340,000 prompts and about $37 million. The ATO says that it is cautious about adding more messages because more messages may weaken their effect. Both sets of figures are the ATO's own estimates.",
+            "quote": "Real-time analytics enabled over 712,000 real-time prompts to taxpayers to check amounts in their",
+            "url": "https://web.archive.org/web/20260406031639/https://www.apsc.gov.au/initiatives-and-programs/workforce-information/research-analysis-and-publications/state-service/state-service-report-2024-25/ways-working-ai-aps/nudge-messaging-using-real-time-analytics-tax-time"
+          }
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Mapped from the revised AIBD record; see its revision history for the sources of the revision.",
+        "record_fields": [
+          "later"
+        ],
+        "source_refs": [
+          "AIBD-0337-source-0008"
+        ]
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "human_oversight": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "The taxpayer decides whether to change a figure after a prompt. The Australian National Audit Office found that the ATO's governance of artificial intelligence was only partly effective. It also found that the ATO did not document the weights behind the real-time analytics model."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "record_fields": [
+          "account",
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0337-source-0001",
+          "AIBD-0337-source-0002",
+          "AIBD-0337-source-0003",
+          "AIBD-0337-source-0004",
+          "AIBD-0337-source-0005",
+          "AIBD-0337-source-0006",
+          "AIBD-0337-source-0007",
+          "AIBD-0337-source-0008"
+        ],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The taxpayer decides whether to change a figure after a prompt. The Australian National Audit Office found that the ATO's governance of artificial intelligence was only partly effective. It also found that the ATO did not document the weights behind the real-time analytics model."
+      }
+    },
+    "id": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "id": "AIBD-0337"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "id"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "infrastructure_dependencies[]": {
+      "state": "unresolved",
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "reason": "The infrastructure needed for ATO myTax real-time analytics prompts using nearest-neighbor comparison models has not been assessed.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Not yet checked against the sources.",
+        "record_fields": [
+          "summary"
+        ],
+        "source_refs": [],
+        "follow_up": "Documentation of the infrastructure needed for this deployment is required."
+      }
+    },
+    "outcomes[].beneficiaries": {
+      "state": "unresolved",
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "reason": "The record has personal, organizational, societal assessments, but the actual beneficiaries have not been separately extracted into this field. Their identities or defined populations, and the distinction between actual and intended beneficiaries, need confirmation.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Not yet checked against the sources.",
+        "record_fields": [
+          "summary"
+        ],
+        "source_refs": [],
+        "follow_up": "The recipients need to be named or defined as a population, distinguishing actual from intended beneficiaries."
+      }
+    },
+    "outcomes[].beneficiary_count": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "Nearly 340,000 taxpayers, around 7.5% of myTax users, received a prompt at tax time 2020. This is a count of people prompted, and the taxpayers who adjusted their claims are not counted in any source."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "record_fields": [
+          "account",
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0337-source-0001",
+          "AIBD-0337-source-0002",
+          "AIBD-0337-source-0003",
+          "AIBD-0337-source-0004",
+          "AIBD-0337-source-0005",
+          "AIBD-0337-source-0006",
+          "AIBD-0337-source-0007",
+          "AIBD-0337-source-0008"
+        ],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "partial",
+      "display": {
+        "answer": "Nearly 340,000 taxpayers, around 7.5% of myTax users, received a prompt at tax time 2020. This is a count of people prompted, and the taxpayers who adjusted their claims are not counted in any source."
+      }
+    },
+    "outcomes[].benefit_type": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "benefit_type": "Reduced Risk"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "benefit_type"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "outcomes[].claim": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "account": "On its page “How we use data and analytics”, the Australian Taxation Office (ATO) states that it uses machine learning, a common form of artificial intelligence. Nearest neighbor methods compare amounts being entered into myTax with those of other people in similar circumstances. If a claim differs markedly from what is expected, a message prompts the taxpayer to check the figures. The ATO reports that during tax time in 2020 nearly 340,000 taxpayers, around 7.5% of myTax users, received a pop-up message. The message prompted them to review a specific label. These prompts caused taxpayers to make adjustments estimated to have a revenue impact of around $37 million. The $37 million is the ATO's own estimate. On the same page, the ATO says that it uses machine-learning algorithms to forecast call-center volumes. It says that it uses speech recognition to transcribe inbound calls.  The page is undated. The outcome concerns tax time 2020. An Internet Archive copy dated July 14, 2021, contains the 340,000 figure. That copy contains the $37 million figure. In an audit of February 24, 2025, the Australian National Audit Office (ANAO) found that the real-time analytics component uses nearest neighbor analysis at lodgment. It found that the ATO did not document the weights behind that component. The Mandarin reported on February 25, 2025, that the ANAO found that the ATO's governance arrangements for artificial intelligence were only partly effective. The ANAO gave no outcome figures. No recovered figure due to machine learning from anyone independent of the ATO appears in the sources. In its State of the Service Report 2024–25, the Australian Public Service Commission (APSC) reported ATO figures for the 2023–24 income year. They showed over 712,000 prompts. They put the revenue protected at an estimated $92.6 million. The APSC reported that, in a randomized trial by the ATO, nudged taxpayers were 3 times more likely to adjust their data than taxpayers without a message.",
+          "benefit_type": "Reduced Risk"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "account",
+          "benefit_type"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "outcomes[].distribution": {
+      "state": "unresolved",
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "reason": "The distribution of the personal, organizational, societal benefits has not been assessed.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Not yet checked against the sources.",
+        "record_fields": [
+          "summary"
+        ],
+        "source_refs": [],
+        "follow_up": "Subgroup outcome or access evidence is needed; geographical presence alone does not establish distributional benefit."
+      }
+    },
+    "outcomes[].duration": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "The ATO reports nearly 340,000 prompts at tax time 2020 with an estimated revenue impact of around $37 million. For the 2023-24 income year it reports over 712,000 prompts and an estimated $92.6 million of revenue protected. Both sets of figures are the ATO's own estimates."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "record_fields": [
+          "account",
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0337-source-0001",
+          "AIBD-0337-source-0002",
+          "AIBD-0337-source-0003",
+          "AIBD-0337-source-0004",
+          "AIBD-0337-source-0005",
+          "AIBD-0337-source-0006",
+          "AIBD-0337-source-0007",
+          "AIBD-0337-source-0008"
+        ],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The ATO reports nearly 340,000 prompts at tax time 2020 with an estimated revenue impact of around $37 million. For the 2023-24 income year it reports over 712,000 prompts and an estimated $92.6 million of revenue protected. Both sets of figures are the ATO's own estimates."
+      }
+    },
+    "outcomes[].id": {
+      "state": "unresolved",
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "reason": "The case has not been divided into separately identified stakeholder-specific outcomes. Its case identifier names the entry, not an enumerated benefit; outcome boundaries and stable identifiers need an explicit editorial decision.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Not yet checked against the sources.",
+        "record_fields": [
+          "summary"
+        ],
+        "source_refs": [],
+        "follow_up": "An editorial decision is needed that delineates distinct outcomes before assigning identifiers; case and stakeholder counts are not outcome counts."
+      }
+    },
+    "outcomes[].stakeholder_group": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "ratings": [
+            {
+              "group": "personal",
+              "depth": null,
+              "reason": "Taxpayers who corrected claims are not individually documented. Beyond the total count of prompts, no individual outcome is given."
+            },
+            {
+              "group": "organizational",
+              "depth": 1,
+              "reason": "The ATO estimates the revenue impact of one tax time at about $37 million. The estimate has no independent check in the sources and no comparison with total collections."
+            },
+            {
+              "group": "societal",
+              "depth": 1,
+              "reason": "The prompts protect public revenue at modest scale. They reached 7.5% of myTax users, and the stated impact is an estimate."
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "ratings"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "outcomes[].status": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "The ATO reported that taxpayers adjusted claims after prompts, and it estimated a revenue impact."
+      },
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "The editor individually reviewed the retained case account, its description of the AI contribution, and the cited evidence excerpts. This is a partial editorial assessment of that material. Original-source verification remains incomplete, and no independent human approval is recorded.",
+        "record_fields": [
+          "account",
+          "ai_role",
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0337-source-0001"
+        ],
+        "reviewed_on": "2026-10-27",
+        "follow_up": "Resolve the specific support gaps described in this assessment and inspect the remaining original evidence."
+      },
+      "review_state": "reviewed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The ATO reported that taxpayers adjusted claims after prompts, and it estimated a revenue impact."
+      }
+    },
+    "outcomes[].tradeoffs": {
+      "state": "value_present",
+      "value": {
+        "kind": "text",
+        "text": "No cost or harm to taxpayers is documented. The ATO says that it is cautious about adding more messages because more messages may weaken their effect."
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "record_fields": [
+          "account",
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0337-source-0001",
+          "AIBD-0337-source-0002",
+          "AIBD-0337-source-0003",
+          "AIBD-0337-source-0004",
+          "AIBD-0337-source-0005",
+          "AIBD-0337-source-0006",
+          "AIBD-0337-source-0007",
+          "AIBD-0337-source-0008"
+        ],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "partial",
+      "display": {
+        "answer": "No cost or harm to taxpayers is documented. The ATO says that it is cautious about adding more messages because more messages may weaken their effect."
+      }
+    },
+    "outcomes[].unexpected": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "unexpected": false,
+          "purpose": "The Australian Taxation Office built the prompts to ask myTax users, in real time and before lodgment, to check claims that differ from those of similar taxpayers."
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "unexpected",
+          "purpose"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "places[]": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "location": "Australia (national, online myTax lodgment)",
+          "developer_country": "Australia",
+          "deployer_country": "Australia"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "location",
+          "developer_country",
+          "deployer_country"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "publication_terms": {
+      "state": "not_assessed",
+      "review_state": "not_assessed",
+      "coverage": "partial"
+    },
+    "purpose": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "purpose": "The Australian Taxation Office built the prompts to ask myTax users, in real time and before lodgment, to check claims that differ from those of similar taxpayers."
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "purpose"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "record_dates": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "date_observed": "2020-01-01",
+          "date_basis": "event",
+          "date_precision": "year"
+        }
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "record_fields": [
+          "date_observed",
+          "date_basis",
+          "date_precision"
+        ],
+        "source_refs": [
+          "AIBD-0337-source-0002"
+        ],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "complete",
+      "display": {
+        "answer": "Observed 2020. The ATO page dates the prompts and adjustments to tax time in 2020 without a month or day. The record's earlier date of July 14, 2021, is the date of the earliest archived copy of the page."
+      }
+    },
+    "replication.attempts[]": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "replication": {
+            "produced_by": [
+              "Large volumes of pre-filled third-party data (over 85 million pieces in 2020) giving a comparison base",
+              "Nearest-neighbor comparison of entered amounts against taxpayers in similar circumstances",
+              "A real-time prompt inside myTax before lodgment",
+              "Taxpayers' own decision to adjust a flagged label"
+            ],
+            "must_hold": [
+              "Comparison groups and thresholds that keep prompts credible to taxpayers",
+              "Continued use of myTax self-preparation at scale",
+              "AI governance that the ANAO found only partly effective in 2025 being maintained or improved",
+              "The ATO's method of estimating revenue impact remaining the only measure, since no independent evaluation is among the sources"
+            ],
+            "echoes": [
+              {
+                "date": null,
+                "setting": "myTax real-time prompts for 2023-24 income tax returns: over 712,000 prompts and an estimated $92.6 million of revenue protected (ATO figures in the APSC State of the Service Report 2024-25)",
+                "model_version": null,
+                "outcome": "recurred",
+                "source": "https://web.archive.org/web/20260406031639/https://www.apsc.gov.au/initiatives-and-programs/workforce-information/research-analysis-and-publications/state-service/state-service-report-2024-25/ways-working-ai-aps/nudge-messaging-using-real-time-analytics-tax-time"
+              }
+            ]
+          }
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Mapped from the revised AIBD record; see its revision history for the sources of the revision.",
+        "record_fields": [
+          "replication"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "replication.conditions": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "replication": {
+            "produced_by": [
+              "Large volumes of pre-filled third-party data (over 85 million pieces in 2020) giving a comparison base",
+              "Nearest-neighbor comparison of entered amounts against taxpayers in similar circumstances",
+              "A real-time prompt inside myTax before lodgment",
+              "Taxpayers' own decision to adjust a flagged label"
+            ],
+            "must_hold": [
+              "Comparison groups and thresholds that keep prompts credible to taxpayers",
+              "Continued use of myTax self-preparation at scale",
+              "AI governance that the ANAO found only partly effective in 2025 being maintained or improved",
+              "The ATO's method of estimating revenue impact remaining the only measure, since no independent evaluation is among the sources"
+            ],
+            "echoes": [
+              {
+                "date": null,
+                "setting": "myTax real-time prompts for 2023-24 income tax returns: over 712,000 prompts and an estimated $92.6 million of revenue protected (ATO figures in the APSC State of the Service Report 2024-25)",
+                "model_version": null,
+                "outcome": "recurred",
+                "source": "https://web.archive.org/web/20260406031639/https://www.apsc.gov.au/initiatives-and-programs/workforce-information/research-analysis-and-publications/state-service/state-service-report-2024-25/ways-working-ai-aps/nudge-messaging-using-real-time-analytics-tax-time"
+              }
+            ]
+          }
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "replication"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "revision_history[]": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "revisions": [
+            {
+              "date": "2026-10-20",
+              "change": "Record drafted from the cited sources.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-10-21",
+              "change": "Headline reworded to state the event without naming who claims it.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-10-21",
+              "change": "Title reworded to state the event without naming who claims it.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-10-21",
+              "change": "Added the value as stated from the cited sources.",
+              "source": "https://web.archive.org/web/20210714025448/https://www.ato.gov.au/About-ATO/Commitments-and-reporting/Information-and-privacy/How-we-use-data-and-analytics/",
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-10-21",
+              "change": "Benefit type set to Reduced Risk under Trustible's full taxonomy of 23 types; it was Improved Organizational Efficiency among the six first used.",
+              "source": "https://trustible.ai/post/a-framework-for-measuring-the-benefits-of-ai/",
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-10-21",
+              "change": "Country of the developer and the deployer added from the organization's own site or a registry.",
+              "source": "https://en.wikipedia.org/wiki/Australian_Taxation_Office; https://en.wikipedia.org/wiki/Australian_Taxation_Office",
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-10-21",
+              "change": "Rewrote the account, the purpose and the statement of the system's part in shorter sentences, with abbreviations expanded; facts, figures and quotations unchanged.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-10-21",
+              "change": "Notes about which sources could be read were reworded for readers; facts, figures and quotations unchanged.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-10-29",
+              "change": "Added two sources, one of them independent; dated the record to 2020 (observed); recorded what the benefit is measured against; recorded what happened later (scaled); revised the account of the AI's contribution; recorded one other attempt to repeat the benefit.",
+              "source": "https://web.archive.org/web/20261014065948/https://www.anao.gov.au/work/performance-audit/governance-of-artificial-intelligence-the-australian-taxation-office",
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-10-29",
+              "change": "Edited the title, headline, summary, account of events for accuracy and clarity; restated earlier revision notes.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-10-29",
+              "change": "Corrected the kind of event.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-10-29",
+              "change": "Classified the record as an aggregate result, a benefit measured across many people or cases.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-10-31",
+              "change": "Rewrote the prose in plain sentences, with its facts, figures and quotations unchanged.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-10-31",
+              "change": "Classified the external body's report as a finding by that body.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-10-31",
+              "change": "Removed the references to other databases.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-10-31",
+              "change": "Linked the record to its broad benefits, the O*NET work activities that the AI performed.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-01",
+              "change": "Split sentences that were joined by semicolons.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-01",
+              "change": "Placed the benefit under its broad categories and recorded its reach, duration, distribution and frequency from its sources.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-01",
+              "change": "A source that does not cover this benefit no longer counts as support.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-03",
+              "change": "Reworded the account in the house style. No fact changed.",
+              "source": null,
+              "editor": "AIBD"
+            },
+            {
+              "date": "2026-11-06",
+              "change": "Reworded a sentence that the second reading flagged.",
+              "source": null,
+              "editor": "AIBD"
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "revisions"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "sector": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "domain": "Public administration: tax compliance",
+          "segment": "National revenue agency"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "domain",
+          "segment"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "sources[].access_version": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "reviewed_on": "2026-10-27",
+          "latest_inspections": [
+            {
+              "url": "https://www.ato.gov.au/api/public/content/0-55fbf5c1-cd9e-49b9-8c8a-42b607e83a36",
+              "source_refs": [
+                "AIBD-0337-source-0001"
+              ],
+              "title": "Original agency account, alternate access link",
+              "relationship": "Original agency account, alternate access link",
+              "contribution": "No new original-source confirmation.",
+              "locator": "Access attempt, 27 October 2026",
+              "access_status": "403; only a search-index excerpt was visible."
+            }
+          ],
+          "latest_limitations": "The current page and API returned access errors; the archived response supplied no substantive content. Existing facts remain attributed to the retained account, not newly confirmed."
+        }
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "record_fields": [
+          "account",
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0337-source-0001",
+          "AIBD-0337-source-0002",
+          "AIBD-0337-source-0003",
+          "AIBD-0337-source-0004",
+          "AIBD-0337-source-0005",
+          "AIBD-0337-source-0006",
+          "AIBD-0337-source-0007",
+          "AIBD-0337-source-0008"
+        ],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The ATO page is undated. An Internet Archive copy dated July 14, 2021, contains the 340,000 and $37 million figures."
+      }
+    },
+    "sources[].citation_locator": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "evidence": [
+            {
+              "kind": "report",
+              "citation": "Australian Taxation Office (n.d.). How we use data and analytics. ato.gov.au (undated page).",
+              "title": "How we use data and analytics",
+              "url": "https://www.ato.gov.au/about-ato/commitments-and-reporting/information-and-privacy/how-we-use-data-and-analytics",
+              "date": null,
+              "written_by": "makers",
+              "quote": "During tax time in 2020, nearly 340,000 taxpayers (around 7.5% of myTax users), received a pop-up message through myTax suggesting they review a specific label."
+            },
+            {
+              "kind": "report",
+              "citation": "Australian Taxation Office (2021). How we use data and analytics. ato.gov.au, Internet Archive capture of 14 July 2021 (earliest capture found, with the same figures as the live page).",
+              "title": "How we use data and analytics (Internet Archive capture, 14 Jul 2021)",
+              "url": "https://web.archive.org/web/20210714025448/https://www.ato.gov.au/About-ATO/Commitments-and-reporting/Information-and-privacy/How-we-use-data-and-analytics/",
+              "date": "2021-07-14",
+              "written_by": "makers",
+              "quote": "These prompts caused taxpayers to make adjustments estimated to have a revenue impact of around $37 million."
+            },
+            {
+              "kind": "report",
+              "citation": "Australian Taxation Office (n.d.). How we use data and analytics, section on real-time analytics prompts.",
+              "title": "How we use data and analytics (revenue impact of prompts)",
+              "url": "https://www.ato.gov.au/about-ato/commitments-and-reporting/information-and-privacy/how-we-use-data-and-analytics",
+              "date": null,
+              "written_by": "makers",
+              "quote": "These prompts caused taxpayers to make adjustments estimated to have a revenue impact of around $37 million."
+            },
+            {
+              "kind": "report",
+              "citation": "Australian Taxation Office (n.d.). How we use data and analytics, description of the nearest neighbour method.",
+              "title": "How we use data and analytics (nearest neighbour)",
+              "url": "https://www.ato.gov.au/about-ato/commitments-and-reporting/information-and-privacy/how-we-use-data-and-analytics",
+              "date": null,
+              "written_by": "makers",
+              "quote": "Nearest neighbour methods are used to compare amounts being entered into myTax, with those of other people in similar circumstances, along with other checks."
+            },
+            {
+              "kind": "report",
+              "citation": "Australian Taxation Office (n.d.). How we use data and analytics, section on machine learning.",
+              "title": "How we use data and analytics (machine learning)",
+              "url": "https://www.ato.gov.au/about-ato/commitments-and-reporting/information-and-privacy/how-we-use-data-and-analytics",
+              "date": null,
+              "written_by": "makers",
+              "quote": "We use a common form of artificial intelligence known as machine learning."
+            },
+            {
+              "kind": "news report",
+              "citation": "Bajkowski, J. (2025). Auditor whacks ATO over artificial intelligence. The Mandarin, 25 February 2025 (ANAO finding). The story only relays the makers' account. The story does not discuss this benefit.",
+              "title": "Auditor whacks ATO over artificial intelligence",
+              "url": "https://www.themandarin.com.au/287193-auditor-whacks-ato-over-artificial-intelligence/",
+              "date": "2025-02-25",
+              "written_by": "makers",
+              "quote": "partly effective",
+              "supports_benefit": false
+            },
+            {
+              "kind": "audit report",
+              "citation": "Australian National Audit Office, Governance of Artificial Intelligence at the Australian Taxation Office, Auditor-General Report No. 26 of 2024–25, 24 February 2025. The audit office is independent of the ATO. Its auditors describe the real-time analytics component and find that the ATO did not document the weights behind it. They do not test its revenue effect.",
+              "title": "Governance of Artificial Intelligence at the Australian Taxation Office",
+              "url": "https://web.archive.org/web/20261014065948/https://www.anao.gov.au/work/performance-audit/governance-of-artificial-intelligence-the-australian-taxation-office",
+              "date": "2025-02-24",
+              "written_by": "independent",
+              "quote": "The ATO did not document: the basis for certain decisions made during model development, such as the weights given to certain model criteria for the Nexus and real-time analytics models",
+              "supports_benefit": false
+            },
+            {
+              "kind": "report",
+              "citation": "Australian Public Service Commission, Nudge messaging using real-time analytics at tax time, State of the Service Report 2024-25 case study, 2025. The Commission published the case study, but its text cites the ATO's own page, and the prompt counts, revenue estimate and trial are the ATO's own.",
+              "title": "Nudge messaging using real-time analytics at tax time",
+              "url": "https://web.archive.org/web/20260406031639/https://www.apsc.gov.au/initiatives-and-programs/workforce-information/research-analysis-and-publications/state-service/state-service-report-2024-25/ways-working-ai-aps/nudge-messaging-using-real-time-analytics-tax-time",
+              "date": null,
+              "written_by": "makers",
+              "quote": "This resulted in an estimated $92.6 million of revenue protected by averting incorrect returns."
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "evidence"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "sources[].id": {
+      "state": "value_present",
+      "value": {
+        "kind": "identifiers",
+        "identifiers": [
+          "AIBD-0337-source-0001",
+          "AIBD-0337-source-0002",
+          "AIBD-0337-source-0003",
+          "AIBD-0337-source-0004",
+          "AIBD-0337-source-0005",
+          "AIBD-0337-source-0006",
+          "AIBD-0337-source-0007",
+          "AIBD-0337-source-0008"
+        ],
+        "role": "Existing evidence items, in their original order"
+      },
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Stable within the fingerprinted record version; no source content or source review has been added.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "complete"
+    },
+    "sources[].language": {
+      "state": "unresolved",
+      "reason": "Original-language and translation metadata have not been assigned for the 6 retained source entries. Titles and excerpts alone do not establish the language or translation history of every original.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0337-source-0001",
+          "AIBD-0337-source-0002",
+          "AIBD-0337-source-0003",
+          "AIBD-0337-source-0004",
+          "AIBD-0337-source-0005",
+          "AIBD-0337-source-0006"
+        ],
+        "follow_up": "The language of each source, and any translation, is not yet recorded."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The source languages and any translation history are unclear."
+      }
+    },
+    "sources[].relationship": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "evidence": [
+            {
+              "kind": "report",
+              "citation": "Australian Taxation Office (n.d.). How we use data and analytics. ato.gov.au (undated page).",
+              "title": "How we use data and analytics",
+              "url": "https://www.ato.gov.au/about-ato/commitments-and-reporting/information-and-privacy/how-we-use-data-and-analytics",
+              "date": null,
+              "written_by": "makers",
+              "quote": "During tax time in 2020, nearly 340,000 taxpayers (around 7.5% of myTax users), received a pop-up message through myTax suggesting they review a specific label."
+            },
+            {
+              "kind": "report",
+              "citation": "Australian Taxation Office (2021). How we use data and analytics. ato.gov.au, Internet Archive capture of 14 July 2021 (earliest capture found, with the same figures as the live page).",
+              "title": "How we use data and analytics (Internet Archive capture, 14 Jul 2021)",
+              "url": "https://web.archive.org/web/20210714025448/https://www.ato.gov.au/About-ATO/Commitments-and-reporting/Information-and-privacy/How-we-use-data-and-analytics/",
+              "date": "2021-07-14",
+              "written_by": "makers",
+              "quote": "These prompts caused taxpayers to make adjustments estimated to have a revenue impact of around $37 million."
+            },
+            {
+              "kind": "report",
+              "citation": "Australian Taxation Office (n.d.). How we use data and analytics, section on real-time analytics prompts.",
+              "title": "How we use data and analytics (revenue impact of prompts)",
+              "url": "https://www.ato.gov.au/about-ato/commitments-and-reporting/information-and-privacy/how-we-use-data-and-analytics",
+              "date": null,
+              "written_by": "makers",
+              "quote": "These prompts caused taxpayers to make adjustments estimated to have a revenue impact of around $37 million."
+            },
+            {
+              "kind": "report",
+              "citation": "Australian Taxation Office (n.d.). How we use data and analytics, description of the nearest neighbour method.",
+              "title": "How we use data and analytics (nearest neighbour)",
+              "url": "https://www.ato.gov.au/about-ato/commitments-and-reporting/information-and-privacy/how-we-use-data-and-analytics",
+              "date": null,
+              "written_by": "makers",
+              "quote": "Nearest neighbour methods are used to compare amounts being entered into myTax, with those of other people in similar circumstances, along with other checks."
+            },
+            {
+              "kind": "report",
+              "citation": "Australian Taxation Office (n.d.). How we use data and analytics, section on machine learning.",
+              "title": "How we use data and analytics (machine learning)",
+              "url": "https://www.ato.gov.au/about-ato/commitments-and-reporting/information-and-privacy/how-we-use-data-and-analytics",
+              "date": null,
+              "written_by": "makers",
+              "quote": "We use a common form of artificial intelligence known as machine learning."
+            },
+            {
+              "kind": "news report",
+              "citation": "Bajkowski, J. (2025). Auditor whacks ATO over artificial intelligence. The Mandarin, 25 February 2025 (ANAO finding). The story only relays the makers' account. The story does not discuss this benefit.",
+              "title": "Auditor whacks ATO over artificial intelligence",
+              "url": "https://www.themandarin.com.au/287193-auditor-whacks-ato-over-artificial-intelligence/",
+              "date": "2025-02-25",
+              "written_by": "makers",
+              "quote": "partly effective",
+              "supports_benefit": false
+            },
+            {
+              "kind": "audit report",
+              "citation": "Australian National Audit Office, Governance of Artificial Intelligence at the Australian Taxation Office, Auditor-General Report No. 26 of 2024–25, 24 February 2025. The audit office is independent of the ATO. Its auditors describe the real-time analytics component and find that the ATO did not document the weights behind it. They do not test its revenue effect.",
+              "title": "Governance of Artificial Intelligence at the Australian Taxation Office",
+              "url": "https://web.archive.org/web/20261014065948/https://www.anao.gov.au/work/performance-audit/governance-of-artificial-intelligence-the-australian-taxation-office",
+              "date": "2025-02-24",
+              "written_by": "independent",
+              "quote": "The ATO did not document: the basis for certain decisions made during model development, such as the weights given to certain model criteria for the Nexus and real-time analytics models",
+              "supports_benefit": false
+            },
+            {
+              "kind": "report",
+              "citation": "Australian Public Service Commission, Nudge messaging using real-time analytics at tax time, State of the Service Report 2024-25 case study, 2025. The Commission published the case study, but its text cites the ATO's own page, and the prompt counts, revenue estimate and trial are the ATO's own.",
+              "title": "Nudge messaging using real-time analytics at tax time",
+              "url": "https://web.archive.org/web/20260406031639/https://www.apsc.gov.au/initiatives-and-programs/workforce-information/research-analysis-and-publications/state-service/state-service-report-2024-25/ways-working-ai-aps/nudge-messaging-using-real-time-analytics-tax-time",
+              "date": null,
+              "written_by": "makers",
+              "quote": "This resulted in an estimated $92.6 million of revenue protected by averting incorrect returns."
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "evidence"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "sources[].upstream_sources": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "origins": [
+            {
+              "url": "https://www.ato.gov.au/api/public/content/0-55fbf5c1-cd9e-49b9-8c8a-42b607e83a36",
+              "source_refs": [
+                "AIBD-0337-source-0001"
+              ],
+              "title": "Original agency account, alternate access link",
+              "relationship": "Original agency account, alternate access link",
+              "contribution": "No new original-source confirmation.",
+              "locator": "Access attempt, 27 October 2026",
+              "access_status": "403; only a search-index excerpt was visible."
+            }
+          ],
+          "latest_review": {
+            "reviewed_on": "2026-10-27",
+            "status": "source_unavailable",
+            "source_inspections": [
+              {
+                "url": "https://www.ato.gov.au/api/public/content/0-55fbf5c1-cd9e-49b9-8c8a-42b607e83a36",
+                "source_refs": [
+                  "AIBD-0337-source-0001"
+                ],
+                "title": "Original agency account, alternate access link",
+                "relationship": "Original agency account, alternate access link",
+                "contribution": "No new original-source confirmation.",
+                "locator": "Access attempt, 27 October 2026",
+                "access_status": "403; only a search-index excerpt was visible."
+              }
+            ],
+            "limitations": "The current page and API returned access errors; the archived response supplied no substantive content. Existing facts remain attributed to the retained account, not newly confirmed.",
+            "origin_chain": "https://www.ato.gov.au/api/public/content/0-55fbf5c1-cd9e-49b9-8c8a-42b607e83a36"
+          },
+          "reviewed_on": "2026-10-27",
+          "scope": "The listed original sources or intermediaries were inspected for the identified claims. Access limits remain explicit.",
+          "lead_source_ref": "AIBD-0337-source-0001",
+          "retained_source_order": [
+            "AIBD-0337-source-0001",
+            "AIBD-0337-source-0002",
+            "AIBD-0337-source-0003",
+            "AIBD-0337-source-0004",
+            "AIBD-0337-source-0005",
+            "AIBD-0337-source-0006",
+            "AIBD-0337-source-0007",
+            "AIBD-0337-source-0008"
+          ],
+          "ordering_basis": "The existing lead supports the central case account. Additional material records the original evidence and its qualifications; source independence is assessed separately."
+        }
+      },
+      "provenance": {
+        "kind": "source_review",
+        "basis": "Reviewed against the cited sources on 29 October 2026.",
+        "record_fields": [
+          "account",
+          "evidence"
+        ],
+        "source_refs": [
+          "AIBD-0337-source-0001",
+          "AIBD-0337-source-0002",
+          "AIBD-0337-source-0003",
+          "AIBD-0337-source-0004",
+          "AIBD-0337-source-0005",
+          "AIBD-0337-source-0006",
+          "AIBD-0337-source-0007",
+          "AIBD-0337-source-0008"
+        ],
+        "reviewed_on": "2026-10-29"
+      },
+      "review_state": "reviewed",
+      "coverage": "partial",
+      "display": {
+        "answer": "Every outcome figure comes from the ATO. The 2020 figures appear on its undated page and in an Internet Archive copy of July 14, 2021. In its case study the Australian Public Service Commission gives the ATO's figures for 2023–24 and cites that page. The Australian National Audit Office describes the real-time analytics component without testing the revenue estimates, and The Mandarin reports its finding."
+      }
+    },
+    "strategic_assessments[]": {
+      "state": "unresolved",
+      "reason": "The structured profile does not identify an established strategic assessments record for this case. Applicability of geopolitical interpretation remains unresolved.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "This is an explicit unresolved assignment from the current structured data inventory. It does not claim that external sources were opened or that this question received substantive review.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0337-source-0001",
+          "AIBD-0337-source-0002",
+          "AIBD-0337-source-0003",
+          "AIBD-0337-source-0004",
+          "AIBD-0337-source-0005",
+          "AIBD-0337-source-0006"
+        ],
+        "follow_up": "First establish whether a relevant strategic assessments record exists. Then identify its source and assign geopolitical interpretation without inventing a related entity."
+      },
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "display": {
+        "answer": "The geopolitical implications are unclear."
+      },
+      "family": "strategic assessments"
+    },
+    "summary": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "summary": "At tax time 2020, nearest-neighbor checks in the Australian Taxation Office's myTax prompted nearly 340,000 users to review a claim. The office puts the impact on revenue at about $37 million.",
+          "account": "On its page “How we use data and analytics”, the Australian Taxation Office (ATO) states that it uses machine learning, a common form of artificial intelligence. Nearest neighbor methods compare amounts being entered into myTax with those of other people in similar circumstances. If a claim differs markedly from what is expected, a message prompts the taxpayer to check the figures. The ATO reports that during tax time in 2020 nearly 340,000 taxpayers, around 7.5% of myTax users, received a pop-up message. The message prompted them to review a specific label. These prompts caused taxpayers to make adjustments estimated to have a revenue impact of around $37 million. The $37 million is the ATO's own estimate. On the same page, the ATO says that it uses machine-learning algorithms to forecast call-center volumes. It says that it uses speech recognition to transcribe inbound calls.  The page is undated. The outcome concerns tax time 2020. An Internet Archive copy dated July 14, 2021, contains the 340,000 figure. That copy contains the $37 million figure. In an audit of February 24, 2025, the Australian National Audit Office (ANAO) found that the real-time analytics component uses nearest neighbor analysis at lodgment. It found that the ATO did not document the weights behind that component. The Mandarin reported on February 25, 2025, that the ANAO found that the ATO's governance arrangements for artificial intelligence were only partly effective. The ANAO gave no outcome figures. No recovered figure due to machine learning from anyone independent of the ATO appears in the sources. In its State of the Service Report 2024–25, the Australian Public Service Commission (APSC) reported ATO figures for the 2023–24 income year. They showed over 712,000 prompts. They put the revenue protected at an estimated $92.6 million. The APSC reported that, in a randomized trial by the ATO, nudged taxpayers were 3 times more likely to adjust their data than taxpayers without a message."
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "summary",
+          "account"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "systems[].autonomy_permissions": {
+      "state": "value_present",
+      "review_state": "reviewed",
+      "coverage": "partial",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "The retained ATO account describes peer comparisons and taxpayer prompts. This pass could not reopen its substantive text. The current page and API returned access errors; the archived response supplied no substantive content. Existing facts remain attributed to the retained account, not newly confirmed. ATO page, Wayback capture and public-content API access attempts. The original could not be reopened in this pass; this answer relies on the retained account.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0337-source-0001",
+          "AIBD-0337-source-0003"
+        ],
+        "reviewed_on": "2026-10-27"
+      },
+      "display": {
+        "answer": "Taxpayers chose whether to revise their entries after the prompt. The system did not automatically rewrite the claim."
+      },
+      "value": {
+        "kind": "text",
+        "text": "Taxpayers chose whether to revise their entries after the prompt. The system did not automatically rewrite the claim."
+      }
+    },
+    "systems[].component_role": {
+      "state": "unresolved",
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "reason": "The role of each component in ATO myTax real-time analytics prompts using nearest-neighbor comparison models remains unassessed.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Not yet checked against the sources.",
+        "record_fields": [
+          "summary"
+        ],
+        "source_refs": [],
+        "follow_up": "Documentation is needed that explains each component’s role."
+      }
+    },
+    "systems[].deployment_configuration": {
+      "state": "unresolved",
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "reason": "The configuration of ATO myTax real-time analytics prompts using nearest-neighbor comparison models used in this case remains unconfirmed.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Not yet checked against the sources.",
+        "record_fields": [
+          "summary"
+        ],
+        "source_refs": [],
+        "follow_up": "Documentation of the configuration used in this case is needed."
+      }
+    },
+    "systems[].inputs_outputs": {
+      "state": "value_present",
+      "review_state": "reviewed",
+      "coverage": "partial",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "The retained ATO account describes peer comparisons and taxpayer prompts. This pass could not reopen its substantive text. The current page and API returned access errors; the archived response supplied no substantive content. Existing facts remain attributed to the retained account, not newly confirmed. ATO page, Wayback capture and public-content API access attempts. The original could not be reopened in this pass; this answer relies on the retained account.",
+        "record_fields": [],
+        "source_refs": [
+          "AIBD-0337-source-0001",
+          "AIBD-0337-source-0004"
+        ],
+        "reviewed_on": "2026-10-27"
+      },
+      "display": {
+        "answer": "Nearest-neighbor comparisons checked entered myTax amounts against similar taxpayers and returned a prompt to review an unusual claim."
+      },
+      "value": {
+        "kind": "text",
+        "text": "Nearest-neighbor comparisons checked entered myTax amounts against similar taxpayers and returned a prompt to review an unusual claim."
+      }
+    },
+    "systems[].model_name": {
+      "state": "unresolved",
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "reason": "The record identifies ATO myTax real-time analytics prompts using nearest-neighbor comparison models, but no separate underlying-model identification is available in this field. The model name and its role need confirmation from a contemporaneous technical or deployment account; an application name alone is insufficient.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Not yet checked against the sources.",
+        "record_fields": [
+          "summary"
+        ],
+        "source_refs": [],
+        "follow_up": "Contemporaneous technical documentation is needed to identify the underlying model separately from the application."
+      }
+    },
+    "systems[].model_version": {
+      "state": "unresolved",
+      "review_state": "not_assessed",
+      "coverage": "partial",
+      "reason": "The model release used by ATO myTax real-time analytics prompts using nearest-neighbor comparison models remains unconfirmed.",
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Not yet checked against the sources.",
+        "record_fields": [
+          "summary"
+        ],
+        "source_refs": [],
+        "follow_up": "Documentation identifying the model release used in this case is needed."
+      }
+    },
+    "systems[].product_name": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "system": "ATO myTax real-time analytics prompts using nearest-neighbor comparison models"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "system"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "systems[].provider": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "application_developer": "Australian Taxation Office (in-house data and analytics)"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Mapped from the existing case description without a new external source review.",
+        "record_fields": [
+          "developer"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "taxonomy_crosswalks[]": {
+      "state": "value_present",
+      "value": {
+        "kind": "structured",
+        "data": {
+          "mapping": [
+            {
+              "taxonomy": "Trustible AI Benefits Framework",
+              "version": "2024-05-01",
+              "dimension": "Benefit type",
+              "category": "Reduced Risk",
+              "relationship": "exact retained category",
+              "inferred": false,
+              "source_url": "https://trustible.ai/ai-benefits/reduced-risk/",
+              "basis_field": "benefit_type"
+            }
+          ]
+        }
+      },
+      "provenance": {
+        "kind": "derivation",
+        "basis": "The retained benefit category is linked to its published definition. OECD task correspondences are qualified inferences from the stated system and purpose, with their textual basis retained.",
+        "record_fields": [
+          "benefit_type",
+          "system",
+          "purpose",
+          "ai_role"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial",
+      "display": {
+        "answer": "The benefit falls under Trustible’s “Reduced Risk” category.",
+        "inferred": false
+      }
+    },
+    "title": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "title": "Nearest-neighbor comparison chooses prompts in the Australian Taxation Office's myTax. They reach nearly 340,000 taxpayers at tax time 2020. The office estimates that the resulting adjustments had an impact of $37 million on revenue",
+          "headline": "Prompts in Australia's myTax lead taxpayers to adjust unusual claims"
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "title",
+          "headline"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    },
+    "version": {
+      "state": "value_present",
+      "value": {
+        "kind": "identifiers",
+        "identifiers": [
+          "388bba3b04caa7dc7389700b0f88f1bbd24d020665874c3562cd3fad070a5c08"
+        ],
+        "role": "SHA-256 of normalized original case data"
+      },
+      "provenance": {
+        "kind": "curatorial",
+        "basis": "Deterministic content version assigned by the local migration.",
+        "record_fields": [],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "complete"
+    },
+    "workflow": {
+      "state": "value_present",
+      "value": {
+        "kind": "record_fields",
+        "fields": {
+          "account": "On its page “How we use data and analytics”, the Australian Taxation Office (ATO) states that it uses machine learning, a common form of artificial intelligence. Nearest neighbor methods compare amounts being entered into myTax with those of other people in similar circumstances. If a claim differs markedly from what is expected, a message prompts the taxpayer to check the figures. The ATO reports that during tax time in 2020 nearly 340,000 taxpayers, around 7.5% of myTax users, received a pop-up message. The message prompted them to review a specific label. These prompts caused taxpayers to make adjustments estimated to have a revenue impact of around $37 million. The $37 million is the ATO's own estimate. On the same page, the ATO says that it uses machine-learning algorithms to forecast call-center volumes. It says that it uses speech recognition to transcribe inbound calls.  The page is undated. The outcome concerns tax time 2020. An Internet Archive copy dated July 14, 2021, contains the 340,000 figure. That copy contains the $37 million figure. In an audit of February 24, 2025, the Australian National Audit Office (ANAO) found that the real-time analytics component uses nearest neighbor analysis at lodgment. It found that the ATO did not document the weights behind that component. The Mandarin reported on February 25, 2025, that the ANAO found that the ATO's governance arrangements for artificial intelligence were only partly effective. The ANAO gave no outcome figures. No recovered figure due to machine learning from anyone independent of the ATO appears in the sources. In its State of the Service Report 2024–25, the Australian Public Service Commission (APSC) reported ATO figures for the 2023–24 income year. They showed over 712,000 prompts. They put the revenue protected at an estimated $92.6 million. The APSC reported that, in a randomized trial by the ATO, nudged taxpayers were 3 times more likely to adjust their data than taxpayers without a message.",
+          "replication": {
+            "produced_by": [
+              "Large volumes of pre-filled third-party data (over 85 million pieces in 2020) giving a comparison base",
+              "Nearest-neighbor comparison of entered amounts against taxpayers in similar circumstances",
+              "A real-time prompt inside myTax before lodgment",
+              "Taxpayers' own decision to adjust a flagged label"
+            ],
+            "must_hold": [
+              "Comparison groups and thresholds that keep prompts credible to taxpayers",
+              "Continued use of myTax self-preparation at scale",
+              "AI governance that the ANAO found only partly effective in 2025 being maintained or improved",
+              "The ATO's method of estimating revenue impact remaining the only measure, since no independent evaluation is among the sources"
+            ],
+            "echoes": [
+              {
+                "date": null,
+                "setting": "myTax real-time prompts for 2023-24 income tax returns: over 712,000 prompts and an estimated $92.6 million of revenue protected (ATO figures in the APSC State of the Service Report 2024-25)",
+                "model_version": null,
+                "outcome": "recurred",
+                "source": "https://web.archive.org/web/20260406031639/https://www.apsc.gov.au/initiatives-and-programs/workforce-information/research-analysis-and-publications/state-service/state-service-report-2024-25/ways-working-ai-aps/nudge-messaging-using-real-time-analytics-tax-time"
+              }
+            ]
+          }
+        }
+      },
+      "provenance": {
+        "kind": "legacy_record",
+        "basis": "Preserved from the existing AIBD record; external sources were not rechecked.",
+        "record_fields": [
+          "account",
+          "replication"
+        ],
+        "source_refs": []
+      },
+      "review_state": "record_mapped",
+      "coverage": "partial"
+    }
+  },
+  "curation_complete": false
+}

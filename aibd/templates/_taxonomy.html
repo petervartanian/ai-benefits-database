@@ -1,0 +1,15 @@
+{% for grp, word in [('personal', 'For a person'), ('organizational', 'For an organization'), ('societal', 'For society')] %}
+<h3 class="tax-group">{{ word }}</h3>
+<div class="cases">
+  {% for b in taxonomy.benefits if b.group.value == grp %}
+  <article class="case">
+    <div class="n">{{ taxonomy_counts[b.name] }}<small>benefits</small></div>
+    <div>
+      <h3><a href="benefits.html?type={{ b.name|urlencode }}">{{ b.name|numeral }} {{ b.name }}</a></h3>
+      <p>{{ b.description }}</p>
+      <div class="meta"><span>{{ b.category }}</span></div>
+    </div>
+  </article>
+  {% endfor %}
+</div>
+{% endfor %}
